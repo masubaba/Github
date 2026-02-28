@@ -1,0 +1,24 @@
+
+*** TURAN ARDA BOSTANOGLU - FINAL CALISMA KAMPI (16-29 ARALIK) ***
+Hedef: Fizik Agirlikli | Kutuphane: H.Ici 22:00, H.Sonu 17:00 | Sinav: 29 Aralik
+
+------------------------------------------------------------------------------------------------------------------
+| GUN          | 09:00 - 12:30 (SABAH)     | 13:30 - 15:30 (OGLE)      | 16:00 - 19:00 (AKSAM) | 20:30 - 22:00 (GECE) |
+------------------------------------------------------------------------------------------------------------------
+| PAZARTESI    | Kahvalti + FIZIK Calisma  | OKUL: YZM101 & MAT101     | Kutuphane: MAT101    | KUTUPHANE (Kapanis 22) |
+------------------------------------------------------------------------------------------------------------------
+| SALI         | OKUL: FIZ101 (09:30 Baslar) | OKUL: YZM103              | SPOR (16:15 Cikis->Spor) | Hafif Tekrar (Yorgunluk) |
+------------------------------------------------------------------------------------------------------------------
+| CARSAMBA     | OKUL: MAT101 (10:30 Baslar) | OKUL: LAB Dersleri        | Bosluk / Kutuphane   | KUTUPHANE (FIZIK ODAK) |
+------------------------------------------------------------------------------------------------------------------
+| PERSEMBE     | OKUL: YZM105 + KUTUPHANE  | KUTUPHANE (KAMP MODU)     | SPOR (Antrenman)     | Evde Konu Tekrari    |
+------------------------------------------------------------------------------------------------------------------
+| CUMA (BOS)   | KUTUPHANE (FIZIK DENEME)  | KUTUPHANE (KODLAMA)       | KUTUPHANE (Eksikler) | Serbest / Dinlenme   |
+------------------------------------------------------------------------------------------------------------------
+| CUMARTESI    | KUTUPHANE (Erken Git)     | KUTUPHANE (17:00 Kapanis) | SPOR (Antrenman)     | Dinlenme / Film      |
+------------------------------------------------------------------------------------------------------------------
+| PAZAR        | KUTUPHANE (GENEL TEKRAR)  | KUTUPHANE (Sinav Hazirlik) | Dinlenme / Yuruyus   | Erken Uyku (Sinav Yarin) |
+------------------------------------------------------------------------------------------------------------------
+
+NOT: Sali, Persembe, Cumartesi 16:00-19:00 SPOR vardir.
+NOT: Kutuphane Hafta ici 22:00, Hafta sonu 17:00 kapanir.

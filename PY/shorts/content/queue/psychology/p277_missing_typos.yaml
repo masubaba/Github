@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Can't See Your Own Typos
+description: |-
+  Why proofreading your own writing is hard: your brain reads what you meant to write, not what's on the page.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [typos, proofreading, brain, writing tips, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: notebook calm beach
+scenes:
+- text: Why you can't see
+  highlight: your own typos
+- text: 1. Your brain knows what you meant to say
+- text: 2. So it fills in what it expects
+- text: 3. Errors slip right past
+- text: 4. Others see them more easily
+- text: Read it out loud or change the font

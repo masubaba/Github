@@ -1,0 +1,28 @@
+mode: relax
+title: Which Waterside Animal Is Your Favorite? 🦆
+label: which waterside animal is yours?
+description: |-
+  Duck, heron, beaver or frog. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [animals, lake, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: duck lake
+  duration: 5
+  text: duck
+- query: heron
+  duration: 5
+  text: heron
+- query: beaver
+  duration: 5
+  text: beaver
+- query: frog pond
+  duration: 5
+  text: frog

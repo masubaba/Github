@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick an Autumn Lake 🍁
+label: Pick an autumn lake
+description: |-
+  Reflections, mist, a wooden dock or sunset. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [autumn, lake, fall colors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: autumn lake reflection
+  duration: 4.5
+  text: A
+- query: misty autumn lake
+  duration: 4.5
+  text: B
+- query: autumn lake dock
+  duration: 4.5
+  text: C
+- query: autumn lake sunset
+  duration: 4.5
+  text: D

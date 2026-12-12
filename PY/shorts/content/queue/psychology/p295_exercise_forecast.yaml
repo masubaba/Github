@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: You'll Enjoy That Workout More Than You Think
+description: |-
+  Research found people often underestimate how much they'll enjoy exercise, partly because they focus on the hard start.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [exercise, motivation, fitness, mindset, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach calm
+scenes:
+- text: You'll enjoy it more
+  highlight: than you think
+- text: 1. We often dread exercise beforehand
+- text: 2. We focus on the hard first minutes
+- text: 3. Studies found people enjoyed it more than predicted
+- text: 4. Workouts often end feeling good
+- text: Remember how you feel after

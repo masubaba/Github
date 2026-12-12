@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Narwhal's Tusk Is Actually a Tooth 🦄
+description: |-
+  Narwhal facts: the long tusk is a tooth, it can grow around 3 meters, and medieval Europeans sold narwhal tusks as unicorn horns.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [narwhal, arctic animals, ocean animals, whale facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This whale has a real-life *unicorn* horn.
+  query: arctic ocean
+- text: The narwhal's tusk is actually a long *tooth*.
+  query: narwhal
+- text: It can grow to around *3 meters* long.
+  query: arctic ice
+- text: It mostly grows on *males*.
+  query: whales
+- text: In medieval Europe, tusks were sold as *unicorn* horns.
+  query: unicorn
+- text: Follow for more *ocean* facts.
+  query: ice ocean

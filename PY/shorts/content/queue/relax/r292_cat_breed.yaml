@@ -1,0 +1,28 @@
+mode: relax
+title: Which Cat Breed Is the Most Beautiful? 🐱
+label: which cat breed is most beautiful?
+description: |-
+  Persian, Siamese, Maine Coon or British Shorthair. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [cats, cat breeds, cute cats, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: persian cat
+  duration: 5
+  text: persian
+- query: siamese cat
+  duration: 5
+  text: siamese
+- query: maine coon
+  duration: 5
+  text: maine coon
+- query: british shorthair
+  duration: 5
+  text: british shorthair

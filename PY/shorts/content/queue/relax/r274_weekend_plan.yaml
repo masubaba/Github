@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Cozy Weekend Plan 🛋️
+label: Pick your cozy weekend plan
+description: |-
+  Reading, baking, a movie or a slow walk. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [weekend, cozy, slow living, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: reading book cozy
+  duration: 4.5
+  text: A
+- query: baking cookies
+  duration: 4.5
+  text: B
+- query: movie night
+  duration: 4.5
+  text: C
+- query: autumn walk
+  duration: 4.5
+  text: D

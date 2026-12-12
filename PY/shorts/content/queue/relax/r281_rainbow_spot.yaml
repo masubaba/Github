@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You See a Rainbow? 🌈
+label: Where would you see a rainbow?
+description: |-
+  Over a waterfall, mountains, the ocean or a field. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [rainbow, nature, hope, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: waterfall rainbow
+  duration: 4.5
+  text: A
+- query: mountain rainbow
+  duration: 4.5
+  text: B
+- query: ocean rainbow
+  duration: 4.5
+  text: C
+- query: field rainbow
+  duration: 4.5
+  text: D

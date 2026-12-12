@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Being Near Water Calms You 🌊
+description: |-
+  Research on 'blue spaces' links time near water, like coasts and lakes, with better wellbeing.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [blue space, ocean, wellbeing, calm, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean waves
+scenes:
+- text: Why being near water
+  highlight: calms you
+- text: 1. Time near water is linked to wellbeing
+- text: 2. Researchers call these blue spaces
+- text: 3. Coasts, lakes and rivers all count
+- text: 4. Even watching water may help you relax
+- text: Find some water near you this week

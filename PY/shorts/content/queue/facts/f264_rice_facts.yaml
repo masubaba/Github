@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Rice Feeds Half the World 🍚
+description: |-
+  Rice facts: it feeds over half of humanity, has tens of thousands of varieties, why paddies are flooded and what wild rice really is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [rice, food facts, agriculture, world facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This tiny grain feeds over *half* the world.
+  query: rice
+- text: Rice is a main food for *billions* of people.
+  query: rice bowl
+- text: There are *tens of thousands* of rice varieties.
+  query: rice grains
+- text: Flooding paddies helps keep *weeds* away.
+  query: rice paddy
+- text: '*Wild rice* is actually a different plant.'
+  query: wild grass
+- text: Rice with *every* meal? Comment below.
+  query: rice terraces

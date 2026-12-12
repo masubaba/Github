@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Horn Effect: One Flaw Can Ruin First Impressions'
+description: |-
+  The horn effect is the opposite of the halo effect: one negative trait can color how we judge everything else about a person.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [horn effect, first impressions, cognitive bias, judgment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sky sea
+scenes:
+- text: One flaw can
+  highlight: change everything
+- text: This is called the horn effect
+- text: 1. One bad trait colors the whole person
+- text: 2. A messy desk can seem 'lazy'
+- text: 3. A quiet person can seem 'cold'
+- text: Look for the full picture

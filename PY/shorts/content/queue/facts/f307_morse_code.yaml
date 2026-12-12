@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Morse Code Facts You Didn't Know 📡
+description: |-
+  Morse code facts: the first long-distance message in 1844, why SOS was chosen and how dots and dashes changed communication.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [morse code, history facts, communication, inventions, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Dots and dashes *changed* the world.
+  query: telegraph
+- text: Samuel Morse helped create the code in the *1830s*.
+  query: old letter
+- text: In 1844, he sent a famous message by *telegraph*.
+  query: telegraph poles
+- text: 'It read: ''What hath God *wrought*?'''
+  query: old paper
+- text: SOS doesn't stand for anything. It's just *easy* to send.
+  query: ship sea
+- text: Three dots, three dashes, three dots. *Follow* for more.
+  query: radio

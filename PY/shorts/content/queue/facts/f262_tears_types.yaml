@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: You Have Three Kinds of Tears 😢
+description: |-
+  Tear facts: basal tears, reflex tears and emotional tears, and what each one does.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tears, crying, human body, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You actually make *three* kinds of tears.
+  query: tear drop
+- text: '*Basal* tears keep your eyes moist all day.'
+  query: eye closeup
+- text: '*Reflex* tears wash out smoke or onion fumes.'
+  query: onion cutting
+- text: '*Emotional* tears come with strong feelings.'
+  query: rain window
+- text: Tears also contain proteins that fight *germs*.
+  query: water drop
+- text: Your body is *amazing*. Follow for more.
+  query: satisfying slime

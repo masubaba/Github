@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Read It Out Loud to Remember It
+description: |-
+  The production effect: research shows words you say out loud are often remembered better than words read silently.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [production effect, memory, study tips, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour sea
+scenes:
+- text: Say it out loud
+  highlight: to remember it
+- text: This is called the production effect
+- text: 1. Words read aloud stand out more
+- text: 2. Your brain tags them as different
+- text: 3. Even mouthing words can help a bit
+- text: Say key points out loud when you study

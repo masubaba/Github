@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Story World 📚
+label: Pick your story world
+description: |-
+  A fantasy castle, a foggy mystery street, Paris romance or a jungle adventure. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [books, stories, fantasy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: fantasy castle
+  duration: 4.5
+  text: A
+- query: foggy street night
+  duration: 4.5
+  text: B
+- query: paris romantic
+  duration: 4.5
+  text: C
+- query: jungle adventure
+  duration: 4.5
+  text: D

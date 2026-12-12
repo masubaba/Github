@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: We Regret What We Didn't Do More
+description: |-
+  Research found that in the long run, people tend to regret things they didn't do more than things they did.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [regret, life advice, courage, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset ocean horizon
+scenes:
+- text: We regret what
+  highlight: we didn't do
+- text: 1. Short term, we regret our mistakes
+- text: 2. Long term, we regret chances we didn't take
+- text: 3. Inaction leaves endless 'what ifs'
+- text: 4. Action at least teaches us something
+- text: What will you finally try?

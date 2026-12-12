@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why No One Asks Questions in Class
+description: |-
+  Pluralistic ignorance: everyone privately feels unsure, but assumes others understand, so no one speaks up.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [pluralistic ignorance, speaking up, social psychology, school, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why no one asks
+  highlight: questions in class
+- text: This is called pluralistic ignorance
+- text: 1. You're confused, but everyone looks fine
+- text: 2. So you think you're the only one
+- text: 3. Everyone else thinks the same
+- text: Ask. Others will thank you.

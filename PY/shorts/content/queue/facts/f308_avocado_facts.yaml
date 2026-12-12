@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Avocado Facts That Sound Fake 🥑
+description: |-
+  Avocado facts: botanically a berry, they don't ripen on the tree, and the name comes from the Aztec Nahuatl language.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [avocado, food facts, fruit facts, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Avocado facts that sound *fake*.
+  query: avocado
+- text: Botanists classify avocados as a kind of *berry*.
+  query: avocado cut
+- text: They don't ripen while still on the *tree*.
+  query: avocado tree
+- text: They only soften after being *picked*.
+  query: avocados
+- text: The name comes from the Aztec word *ahuacatl*.
+  query: mexico
+- text: Team *avocado* toast? Comment below.
+  query: avocado toast

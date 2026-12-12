@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How the Sun Makes Its Energy ☀️
+description: |-
+  How the Sun shines: nuclear fusion turns hydrogen into helium and converts millions of tons of matter into energy every second.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sun, nuclear fusion, space facts, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How does the Sun *shine*?
+  query: sun
+- text: Deep inside, it squeezes *hydrogen* into helium.
+  query: sun surface
+- text: This is called nuclear *fusion*.
+  query: fire
+- text: A little mass turns into a *huge* amount of energy.
+  query: sun rays
+- text: The Sun turns about *4 million* tons of matter into energy every second.
+  query: solar flare
+- text: And it has fuel for *billions* of years.
+  query: sunset
+- text: Follow for more *space* facts.
+  query: stars

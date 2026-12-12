@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Can't Tickle Yourself
+description: |-
+  Your brain predicts the result of your own movements and dampens the sensation, so self-tickling barely works.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [tickling, brain, neuroscience, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: soft pink sky sea
+scenes:
+- text: Why you can't
+  highlight: tickle yourself
+- text: 1. Your brain predicts your own movements
+- text: 2. It knows exactly what's coming
+- text: 3. So it turns the feeling down
+- text: 4. Tickles work best as a surprise
+- text: Your brain is always a step ahead

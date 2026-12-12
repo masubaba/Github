@@ -1,0 +1,28 @@
+mode: relax
+title: Which Rainforest Animal Is Your Favorite? 🦜
+label: which rainforest animal is yours?
+description: |-
+  Toucan, jaguar, tree frog or sloth. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [rainforest, wildlife, animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: toucan
+  duration: 5
+  text: toucan
+- query: jaguar
+  duration: 5
+  text: jaguar
+- query: tree frog
+  duration: 5
+  text: tree frog
+- query: sloth
+  duration: 5
+  text: sloth

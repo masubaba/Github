@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Love Round-Number Goals
+description: |-
+  A study of marathon finish times found more runners finished just before round times like 4 hours than just after.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [goals, motivation, running, round numbers, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach run
+scenes:
+- text: Why we push for
+  highlight: round-number goals
+- text: 1. Researchers studied millions of marathon times
+- text: 2. More runners finished just under round times
+- text: 3. Like 3:59 instead of 4:01
+- text: 4. Round numbers work as motivating targets
+- text: Set a clear, round goal

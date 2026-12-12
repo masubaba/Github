@@ -1,0 +1,28 @@
+mode: relax
+title: Which Pet Would You Adopt? 🐾
+label: which pet would you adopt?
+description: |-
+  A cat, a dog, a rabbit or a hamster. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [pets, adopt, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: cat
+  duration: 5
+  text: cat
+- query: dog
+  duration: 5
+  text: dog
+- query: rabbit
+  duration: 5
+  text: rabbit
+- query: hamster
+  duration: 5
+  text: hamster

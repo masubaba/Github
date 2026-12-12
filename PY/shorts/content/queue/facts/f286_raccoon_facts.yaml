@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Raccoons Are Smarter Than You Think 🦝
+description: |-
+  Raccoon facts: super sensitive paws, why they seem to 'wash' food and how long they remember solutions to puzzles.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [raccoon, animal facts, smart animals, wildlife, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Raccoons are *smarter* than you think.
+  query: raccoon
+- text: Their front paws are *super* sensitive.
+  query: raccoon paws
+- text: They often dunk food in water before *eating*.
+  query: raccoon water
+- text: Wet paws may help them *feel* things better.
+  query: stream
+- text: They can remember puzzle solutions for up to *three* years.
+  query: raccoon closeup
+- text: Tiny *bandits*. Follow for more.
+  query: raccoon night

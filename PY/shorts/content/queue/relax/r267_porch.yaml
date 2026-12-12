@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Porch to Sit On 🏡
+label: Pick a porch to sit on
+description: |-
+  Farmhouse, beach, snowy or rainy porch. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [porch, slow living, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: farmhouse porch
+  duration: 4.5
+  text: A
+- query: beach porch
+  duration: 4.5
+  text: B
+- query: snowy porch
+  duration: 4.5
+  text: C
+- query: rainy porch
+  duration: 4.5
+  text: D

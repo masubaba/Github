@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What Really Happens When You Crack Your Knuckles?
+description: |-
+  What makes the knuckle-cracking sound: a gas bubble forming in joint fluid, seen in an MRI study, and why you can't crack again right away.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [knuckle cracking, human body, science explained, joints, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: What *really* happens when you crack your knuckles?
+  query: hands
+- text: Your joints are surrounded by *fluid*.
+  query: satisfying slime
+- text: Pulling the joint lowers the *pressure*.
+  query: fingers
+- text: A gas *bubble* forms in the fluid.
+  query: bubbles
+- text: An MRI study *filmed* it happening.
+  query: mri scan
+- text: That's why you can't crack it again *right away*.
+  query: hand stretch
+- text: Do you crack *yours*? Comment below.
+  query: satisfying cutting

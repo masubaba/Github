@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Leonardo da Vinci Was More Than a Painter 🎨
+description: |-
+  Leonardo da Vinci facts: mirror writing, flying machine designs, detailed anatomy drawings and a notebook Bill Gates bought.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [leonardo da vinci, history facts, renaissance, genius, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Leonardo da Vinci was more than a *painter*.
+  query: renaissance painting
+- text: He often wrote *backwards*, in mirror writing.
+  query: old notebook
+- text: He sketched *flying* machines centuries before planes.
+  query: flying machine
+- text: He made detailed drawings of the human *body*.
+  query: anatomy sketch
+- text: In 1994, Bill Gates bought one of his *notebooks*.
+  query: old manuscript
+- text: Follow for more *history* facts.
+  query: florence

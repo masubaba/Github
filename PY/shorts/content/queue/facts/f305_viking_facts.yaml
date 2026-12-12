@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Vikings Didn't Wear Horned Helmets ⚔️
+description: |-
+  Viking facts: horned helmets came from 1800s costumes, Vikings reached North America around 1000 AD and Thursday is named after Thor.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [vikings, history facts, norse, myths, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Vikings didn't wear *horned* helmets.
+  query: viking
+- text: That image came from 1800s *costumes* and art.
+  query: theater stage
+- text: Vikings reached North America around *1000 AD*.
+  query: viking ship
+- text: That's about *500 years* before Columbus.
+  query: sea storm
+- text: And *Thursday* is named after the god Thor.
+  query: thunder
+- text: Follow for more *history* facts.
+  query: fjord

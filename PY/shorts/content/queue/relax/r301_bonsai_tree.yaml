@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bonsai Tree 🌳
+label: Pick a bonsai tree
+description: |-
+  Pine, maple, flowering or juniper bonsai. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bonsai, trees, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bonsai pine
+  duration: 4.5
+  text: A
+- query: bonsai maple
+  duration: 4.5
+  text: B
+- query: flowering bonsai
+  duration: 4.5
+  text: C
+- query: juniper bonsai
+  duration: 4.5
+  text: D

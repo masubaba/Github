@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do You Get Motion Sickness? 🚗
+description: |-
+  Why motion sickness happens: your eyes and inner ear send mixed signals. Why looking at the horizon can help.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [motion sickness, car sick, human body, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do some people get *carsick*?
+  query: car window
+- text: Your inner ear feels the *motion*.
+  query: road trip
+- text: But your eyes see a still *phone* or book.
+  query: phone
+- text: Your brain gets *mixed* signals.
+  query: satisfying paint mixing
+- text: That confusion can make you feel *sick*.
+  query: boat waves
+- text: Looking at the *horizon* can help.
+  query: horizon
+- text: Do you get *motion sick*? Comment below.
+  query: highway

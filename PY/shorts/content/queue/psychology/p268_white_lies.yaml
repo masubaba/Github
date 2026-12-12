@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why People Tell White Lies
+description: |-
+  Research suggests small, kind lies are common in daily life, often told to protect others' feelings.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [white lies, honesty, social psychology, relationships, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean waves
+scenes:
+- text: Why people tell
+  highlight: white lies
+- text: 1. Diary studies found lies are common
+- text: 2. Many are small and meant to be kind
+- text: 3. 'I love the gift' protects feelings
+- text: 4. Most people tell few big lies
+- text: Kind honesty is a skill

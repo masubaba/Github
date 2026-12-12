@@ -1,0 +1,28 @@
+mode: relax
+title: Which Gentle Giant Is Your Favorite? 🐘
+label: which gentle giant is yours?
+description: |-
+  Elephant, whale, giraffe or moose. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [animals, wildlife, gentle giants, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: elephant
+  duration: 5
+  text: elephant
+- query: whale
+  duration: 5
+  text: whale
+- query: giraffe
+  duration: 5
+  text: giraffe
+- query: moose
+  duration: 5
+  text: moose

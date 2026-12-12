@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Galatea Effect: Believing in Yourself Matters'
+description: |-
+  The Galatea effect: research suggests your own expectations about your ability can shape how well you perform.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [galatea effect, self belief, confidence, performance, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean calm
+scenes:
+- text: Your own expectations
+  highlight: shape your results
+- text: This is called the Galatea effect
+- text: 1. What you expect of yourself matters
+- text: 2. Higher self-belief can boost effort
+- text: 3. More effort can lead to better results
+- text: Talk to yourself like you'll succeed

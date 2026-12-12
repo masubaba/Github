@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Fishing Spot 🎣
+label: Pick your fishing spot
+description: |-
+  A lake boat, a river, a pier or the ice. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [fishing, calm, outdoors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: lake boat fishing
+  duration: 4.5
+  text: A
+- query: river fishing
+  duration: 4.5
+  text: B
+- query: pier fishing
+  duration: 4.5
+  text: C
+- query: ice fishing
+  duration: 4.5
+  text: D

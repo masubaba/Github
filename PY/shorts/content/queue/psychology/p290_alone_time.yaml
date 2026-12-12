@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Alone Time Is Good for You
+description: |-
+  Research suggests time alone, when chosen, can help people relax, reflect and recharge.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [alone time, solitude, introvert, self care, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: lone beach sunset
+scenes:
+- text: Why alone time
+  highlight: is good for you
+- text: 1. Chosen solitude can feel calming
+- text: 2. It gives your mind room to reflect
+- text: 3. It can help you recharge
+- text: 4. Alone is not the same as lonely
+- text: Take 15 minutes just for you

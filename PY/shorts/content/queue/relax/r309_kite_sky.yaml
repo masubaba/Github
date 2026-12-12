@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Place to Fly a Kite 🪁
+label: Pick a place to fly a kite
+description: |-
+  A beach, a hill, a field or a park. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [kites, summer, freedom, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: kite beach
+  duration: 4.5
+  text: A
+- query: kite hill
+  duration: 4.5
+  text: B
+- query: kite field
+  duration: 4.5
+  text: C
+- query: kite park
+  duration: 4.5
+  text: D

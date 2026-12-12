@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Duck Facts That Will Surprise You 🦆
+description: |-
+  Duck facts: waterproof feathers, feet that resist the cold and ducklings that follow the first thing they see.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ducks, birds, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ducks are *cooler* than you think.
+  query: duck
+- text: They coat their feathers with oil to stay *waterproof*.
+  query: duck water
+- text: Their feet have a heat exchange system against *cold*.
+  query: duck ice
+- text: Ducklings often bond with the first moving thing they *see*.
+  query: ducklings
+- text: Scientists call this behavior *imprinting*.
+  query: duck family
+- text: Tag someone who loves *ducks*.
+  query: ducks lake

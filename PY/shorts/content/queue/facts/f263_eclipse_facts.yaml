@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Total Solar Eclipse Facts That Give You Chills 🌑
+description: |-
+  Solar eclipse facts: totality's maximum length, how fast the Moon's shadow moves, temperature drops and confused animals.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [solar eclipse, eclipse, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: A total solar eclipse is *eerie*. Here's why.
+  query: solar eclipse
+- text: Totality can last up to about *7.5 minutes*.
+  query: eclipse
+- text: The Moon's shadow races across Earth at over *1,700 km/h*.
+  query: earth from space
+- text: The air can get noticeably *colder*.
+  query: dark sky
+- text: Birds may go quiet as if it's *night*.
+  query: birds tree
+- text: Never look at the Sun without *eclipse glasses*.
+  query: sun
+- text: Have you seen one? *Comment* below.
+  query: eclipse sky

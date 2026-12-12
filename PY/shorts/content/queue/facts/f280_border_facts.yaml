@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Strangest Borders in the World 🗺️
+description: |-
+  Weird border facts: the longest border, an island that switches countries, a town with borders through cafés and unclaimed land in Africa.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [borders, geography facts, world facts, maps, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The world's *strangest* borders are real.
+  query: world map
+- text: The US and Canada share the *longest* international border.
+  query: canada
+- text: Pheasant Island switches between Spain and France every *six months*.
+  query: river island
+- text: In Baarle, the border runs through *cafés* and homes.
+  query: small town
+- text: Bir Tawil in Africa is land *no country* claims.
+  query: desert
+- text: Which one is the *weirdest*? Comment below.
+  query: globe

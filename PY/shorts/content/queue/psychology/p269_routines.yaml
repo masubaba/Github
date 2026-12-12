@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Your Brain Loves Routines
+description: |-
+  Routines reduce decisions and make life feel more predictable, which can help the mind feel calmer.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [routines, habits, productivity, calm, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning coffee sea
+scenes:
+- text: Why your brain
+  highlight: loves routines
+- text: 1. Routines mean fewer decisions
+- text: 2. Predictability can feel calming
+- text: 3. Habits free up mental energy
+- text: 4. Small rituals can anchor busy days
+- text: What's your favorite daily ritual?

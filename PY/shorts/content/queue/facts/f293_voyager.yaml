@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Farthest Human-Made Object in Space 🛰️
+description: |-
+  Voyager 1 facts: launched in 1977, now in interstellar space, carrying the Golden Record, with signals taking about a day to reach Earth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [voyager 1, nasa, space facts, space exploration, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This spacecraft is the *farthest* human-made object.
+  query: space probe
+- text: '*Voyager 1* launched in 1977.'
+  query: rocket launch
+- text: It has left the Sun's bubble into *interstellar* space.
+  query: deep space
+- text: Its signals take about a *day* to reach Earth.
+  query: radio dish
+- text: It carries a *Golden Record* with sounds of Earth.
+  query: gold record
+- text: A message for anyone *out there*. Follow for more.
+  query: stars

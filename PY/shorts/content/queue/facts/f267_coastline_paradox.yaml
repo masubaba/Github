@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: No One Knows How Long a Coastline Is 🗺️
+description: |-
+  The coastline paradox: a coastline's measured length changes depending on the size of your ruler.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [coastline paradox, math, geography, mind blowing, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: No one knows how *long* a coastline really is.
+  query: coastline aerial
+- text: Measure it with a *big* ruler and you get one number.
+  query: map
+- text: Use a *smaller* ruler and it gets longer.
+  query: rocky coast
+- text: You capture more *bends* and wiggles.
+  query: waves rocks
+- text: It's called the *coastline paradox*.
+  query: beach
+- text: Mind *blown*? Follow for more.
+  query: ocean

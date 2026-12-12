@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Fireflies Aren't Flies 🪲
+description: |-
+  Firefly facts: they're beetles, each species has its own flash pattern, some flash in sync and some females trick other species.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fireflies, insects, nature facts, summer, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Fireflies *aren't* flies. They're beetles.
+  query: fireflies
+- text: Each species has its own *flash* pattern.
+  query: fireflies night
+- text: They use flashes to find a *mate*.
+  query: firefly macro
+- text: Some fireflies flash in perfect *sync*.
+  query: forest night
+- text: Some females copy other species' flashes to *hunt* them.
+  query: dark forest
+- text: Have you ever seen *fireflies*? Comment below.
+  query: summer night

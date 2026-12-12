@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Watch Whales? 🐋
+label: Where would you watch whales?
+description: |-
+  From cliffs, a boat, a kayak or the beach. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [whales, ocean, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ocean cliffs
+  duration: 4.5
+  text: A
+- query: whale watching boat
+  duration: 4.5
+  text: B
+- query: kayak ocean
+  duration: 4.5
+  text: C
+- query: beach whales
+  duration: 4.5
+  text: D

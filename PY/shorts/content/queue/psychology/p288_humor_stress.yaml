@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Laughing Helps You Cope
+description: |-
+  Research suggests humor can help people cope with stress and reframe hard situations.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [humor, stress relief, coping, laughter, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach friends laughing
+scenes:
+- text: Why laughing
+  highlight: helps you cope
+- text: 1. Humor can shrink a problem's weight
+- text: 2. Laughing together builds support
+- text: 3. It can help you see things differently
+- text: 4. It doesn't mean you don't care
+- text: Find one funny thing today

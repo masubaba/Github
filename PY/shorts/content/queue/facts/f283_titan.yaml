@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Titan Is the Strangest Moon in the Solar System 🌕
+description: |-
+  Titan facts: a moon bigger than Mercury with a thick atmosphere, methane rain and lakes, and a NASA drone mission planned for it.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [titan, saturn, space facts, moons, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Saturn's moon *Titan* is a strange world.
+  query: saturn
+- text: It's *bigger* than the planet Mercury.
+  query: planet
+- text: It has a thick, hazy *atmosphere*.
+  query: orange haze
+- text: It rains liquid *methane* there.
+  query: rain
+- text: A probe called Huygens *landed* on it in 2005.
+  query: spacecraft
+- text: NASA plans to send a *drone* called Dragonfly.
+  query: drone
+- text: Would you visit *Titan*? Comment below.
+  query: stars

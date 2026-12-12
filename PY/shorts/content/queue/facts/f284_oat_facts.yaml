@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Oat Facts for Oatmeal Lovers 🥣
+description: |-
+  Oat facts: Samuel Johnson's famous joke, Scotland's porridge tradition and why oats are often not gluten-free.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [oats, oatmeal, food facts, breakfast, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Oatmeal lovers, this is for *you*.
+  query: oatmeal
+- text: An old English dictionary joked oats were food for *horses*.
+  query: horse
+- text: And for people in *Scotland*.
+  query: scotland
+- text: Scotland proudly made *porridge* a tradition.
+  query: porridge
+- text: Oats are naturally gluten-free, but often *mixed* with wheat in factories.
+  query: oats
+- text: How do *you* eat your oats? Comment below.
+  query: breakfast bowl

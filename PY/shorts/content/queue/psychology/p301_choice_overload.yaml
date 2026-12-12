@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Too Many Choices Can Stop You Choosing
+description: |-
+  Choice overload: in a famous jam study, a big display drew more shoppers, but a small one led to more purchases.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [choice overload, decision making, shopping, paradox of choice, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Too many choices
+  highlight: can freeze you
+- text: 1. A store showed 24 jams one day, 6 another
+- text: 2. The big display drew more shoppers
+- text: 3. The small one led to more purchases
+- text: 4. Too many options can feel overwhelming
+- text: Narrow it down to 3, then choose

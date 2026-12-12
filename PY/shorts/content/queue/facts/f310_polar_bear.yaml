@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Polar Bears Aren't Actually White 🐻‍❄️
+description: |-
+  Polar bear facts: black skin, see-through fur, record-breaking swims and why they're classed as marine mammals.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [polar bear, arctic animals, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Polar bears aren't actually *white*.
+  query: polar bear
+- text: Their skin is *black* under the fur.
+  query: polar bear closeup
+- text: Their hairs are *see-through* and scatter light.
+  query: polar bear snow
+- text: One female swam for about *nine* days straight.
+  query: polar bear swimming
+- text: They're even classed as *marine* mammals.
+  query: arctic sea ice
+- text: Follow for more *animal* facts.
+  query: arctic

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Winter Morning ❄️
+label: Pick a winter morning
+description: |-
+  Frosty windows, snowy sunrise, winter fog or coffee by the snow. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [winter morning, winter, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: frost window
+  duration: 4.5
+  text: A
+- query: snowy sunrise
+  duration: 4.5
+  text: B
+- query: winter fog
+  duration: 4.5
+  text: C
+- query: coffee snow
+  duration: 4.5
+  text: D

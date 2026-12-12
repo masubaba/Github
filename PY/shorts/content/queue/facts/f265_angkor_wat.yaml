@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Angkor Wat Is the Largest Religious Monument 🛕
+description: |-
+  Angkor Wat facts: the world's largest religious monument, built in the 1100s, first Hindu then Buddhist, and on Cambodia's flag.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [angkor wat, cambodia, history facts, travel, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This is the *largest* religious monument on Earth.
+  query: angkor wat
+- text: It's *Angkor Wat*, in Cambodia.
+  query: cambodia temple
+- text: It was built in the early *1100s*.
+  query: ancient temple
+- text: It began as a *Hindu* temple.
+  query: temple carvings
+- text: Over time, it gradually became a *Buddhist* temple.
+  query: temple sunrise
+- text: It even appears on Cambodia's national *flag*.
+  query: flag
+- text: Would you visit at *sunrise*? Comment below.
+  query: jungle ruins

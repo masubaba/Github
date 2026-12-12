@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Funny Names for Groups of Animals 🦒
+description: |-
+  Real collective nouns for animals: a tower of giraffes, a crash of rhinos, a dazzle of zebras, a bloat of hippos and a business of ferrets.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [animal names, collective nouns, english facts, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These animal group names are *real*.
+  query: animals
+- text: A group of giraffes is a *tower*.
+  query: giraffes
+- text: A group of rhinos is a *crash*.
+  query: rhino
+- text: A group of zebras is a *dazzle*.
+  query: zebras
+- text: A group of hippos can be called a *bloat*.
+  query: hippos
+- text: A group of ferrets is a *business*.
+  query: ferret
+- text: Which one is your *favorite*? Comment below.
+  query: safari

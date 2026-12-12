@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why a Head Start Keeps You Going
+description: |-
+  The endowed progress effect: a car wash study found cards with 2 free stamps were completed far more often.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [endowed progress, motivation, goals, marketing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea calm
+scenes:
+- text: Why a head start
+  highlight: keeps you going
+- text: 1. One car wash card needed 8 stamps
+- text: 2. Another needed 10, but came with 2 free
+- text: 3. Many more people completed that one
+- text: 4. Feeling ahead boosts motivation
+- text: Count the progress you've already made

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Is the Night Sky Dark? 🌌
+description: |-
+  Olbers' paradox: with countless stars, why isn't the night sky bright? Because the universe has an age and is expanding.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [night sky, olbers paradox, space facts, universe, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: If there are *countless* stars, why is the night sky dark?
+  query: night sky
+- text: Scientists called this a *paradox* for centuries.
+  query: stars
+- text: The universe has a *beginning*, about 13.8 billion years ago.
+  query: galaxy
+- text: Light from far stars hasn't *reached* us yet.
+  query: deep space
+- text: And space is *expanding*, stretching that light.
+  query: nebula
+- text: Mind *blown*? Follow for more.
+  query: milky way

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pufferfish Facts That Sound Made Up 🐡
+description: |-
+  Pufferfish facts: they inflate by gulping water, many carry a powerful toxin, Japan licenses fugu chefs and some males draw art in the sand.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pufferfish, ocean animals, weird animals, fish facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Pufferfish facts that sound *made up*.
+  query: pufferfish
+- text: They puff up by gulping lots of *water*.
+  query: puffer fish
+- text: Many carry a toxin far stronger than *cyanide*.
+  query: fish underwater
+- text: In Japan, chefs need a *license* to serve it.
+  query: japanese food
+- text: Some males draw huge circles in the *sand* to attract mates.
+  query: sand ocean floor
+- text: Follow for more *ocean* facts.
+  query: coral reef

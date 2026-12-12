@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Look Where Others Look 👀
+description: |-
+  Gaze following: humans automatically follow where others are looking, a habit that starts in infancy.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gaze following, social psychology, attention, body language, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea sunset
+scenes:
+- text: Why you look where
+  highlight: others look
+- text: 1. We follow other people's gaze automatically
+- text: 2. Even babies start doing it early
+- text: 3. It helps us spot what matters
+- text: 4. Ads sometimes use it to guide your eyes
+- text: 'Try it: look up in a crowd'

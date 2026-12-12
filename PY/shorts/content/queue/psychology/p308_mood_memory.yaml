@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Sad Moods Bring Back Sad Memories
+description: |-
+  Mood-congruent memory: research shows we more easily recall memories that match our current mood.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mood, memory, emotions, mental health, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: rainy sea dusk
+scenes:
+- text: Why sad moods bring
+  highlight: back sad memories
+- text: 1. Memories that match your mood come easier
+- text: 2. Sad moods pull up sad memories
+- text: 3. Then the mood feels even heavier
+- text: 4. It's a pattern, not the full picture
+- text: Good memories are still there too

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Remember Things About You Best
+description: |-
+  The self-reference effect: research found people remember information better when they relate it to themselves.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self-reference effect, memory, study tips, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: turquoise sea calm
+scenes:
+- text: Why you remember
+  highlight: what relates to you
+- text: This is called the self-reference effect
+- text: 1. Info linked to you sticks better
+- text: 2. Asking 'does this describe me?' helps
+- text: 3. It gives memory a strong hook
+- text: Connect new ideas to your own life

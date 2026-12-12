@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Red Panda Was the First 'Panda' 🐼
+description: |-
+  Red panda facts: the name panda was used for them first, they're not closely related to giant pandas and they use their tails as blankets.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [red panda, cute animals, animal facts, panda, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The *red panda* was called a panda first.
+  query: red panda
+- text: Scientists described it decades before the *giant* panda.
+  query: red panda tree
+- text: Yet the two are not *closely* related.
+  query: panda
+- text: Red pandas have their own animal *family*.
+  query: red panda closeup
+- text: They wrap their fluffy tails around them like a *blanket*.
+  query: red panda sleeping
+- text: Red or *giant*? Comment your favorite.
+  query: red panda cute

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Beautiful Words With No English Translation 🌍
+description: |-
+  Words with no direct English translation: komorebi, fika, hiraeth, sobremesa and gezellig.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [words, languages, beautiful words, culture, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Beautiful words English *doesn't* have.
+  query: books
+- text: '*Komorebi* is Japanese for sunlight through trees.'
+  query: sunbeams forest
+- text: '*Fika* is a Swedish coffee break with friends.'
+  query: coffee friends
+- text: '*Hiraeth* is Welsh for longing for home.'
+  query: wales hills
+- text: '*Sobremesa* is Spanish for chatting after a meal.'
+  query: dinner table
+- text: '*Gezellig* is Dutch for cozy togetherness.'
+  query: cozy room
+- text: Which word is your *favorite*? Comment below.
+  query: dictionary

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Glass Dome to Sleep In 🌌
+label: Pick a glass dome to sleep in
+description: |-
+  Under the stars, in the snow, in the forest or by the sea. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [glass dome, travel, dream stay, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: glass dome stars
+  duration: 4.5
+  text: A
+- query: glass dome snow
+  duration: 4.5
+  text: B
+- query: glass house forest
+  duration: 4.5
+  text: C
+- query: glass house sea
+  duration: 4.5
+  text: D

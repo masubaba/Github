@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Tea Field to Walk Through 🍃
+label: Pick a tea field to walk through
+description: |-
+  Rolling hills, misty terraces, sunrise or a tea garden. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [tea fields, nature, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tea plantation hills
+  duration: 4.5
+  text: A
+- query: tea terraces mist
+  duration: 4.5
+  text: B
+- query: tea field sunrise
+  duration: 4.5
+  text: C
+- query: tea garden
+  duration: 4.5
+  text: D

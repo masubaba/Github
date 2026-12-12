@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why the Past Always Feels Better
+description: |-
+  Rosy retrospection: we tend to remember past events more positively than we experienced them at the time.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [rosy retrospection, nostalgia, memory, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset sea
+scenes:
+- text: Why the past
+  highlight: always feels better
+- text: This is called rosy retrospection
+- text: 1. We remember trips better than they felt
+- text: 2. Annoying details fade
+- text: 3. Good parts stay bright
+- text: Today will look better in memory too

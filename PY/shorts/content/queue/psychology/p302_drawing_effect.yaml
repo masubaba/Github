@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Draw It to Remember It ✏️
+description: |-
+  The drawing effect: studies found people remembered words better when they drew them than when they wrote them out.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [drawing effect, memory, study tips, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean blue
+scenes:
+- text: Draw it to
+  highlight: remember it
+- text: 1. Studies compared drawing and writing words
+- text: 2. Drawn words were remembered better
+- text: 3. You don't need to draw well
+- text: 4. Drawing makes you think about meaning
+- text: Try doodling your next notes

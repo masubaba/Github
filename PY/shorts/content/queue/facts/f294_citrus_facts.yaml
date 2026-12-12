@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Citrus Facts That Sound Fake 🍊
+description: |-
+  Citrus facts: oranges and lemons are hybrids, grapefruit's odd name and why ripe oranges can stay green in the tropics.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [citrus, oranges, fruit facts, food facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Citrus facts that sound *fake*.
+  query: oranges
+- text: Oranges are a *hybrid* of pomelo and mandarin.
+  query: orange tree
+- text: Most lemons are *hybrids* too.
+  query: lemons
+- text: Grapefruit got its name because it grows in *clusters*, like grapes.
+  query: grapefruit
+- text: In hot places, ripe oranges can stay *green*.
+  query: green oranges
+- text: Orange or *lemon*? Comment below.
+  query: citrus slices

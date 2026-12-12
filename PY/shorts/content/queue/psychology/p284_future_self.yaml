@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Your Future Self Feels Like a Stranger
+description: |-
+  Brain research suggests we may think about our future selves a bit like other people, which can make saving and planning harder.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [future self, procrastination, saving money, self control, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: horizon sea calm
+scenes:
+- text: Your future self
+  highlight: feels like a stranger
+- text: 1. We often treat future-us like someone else
+- text: 2. So we leave them our problems
+- text: 3. Seeing an aged photo made people save more
+- text: 4. Connecting to future-you helps planning
+- text: Do one kind thing for future you

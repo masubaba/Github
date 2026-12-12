@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Fans Say 'We Won'
+description: |-
+  Basking in reflected glory: a classic study found students wore more school clothing after their team won.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sports fans, identity, social psychology, belonging, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stadium lights sea
+scenes:
+- text: Why fans say
+  highlight: '''we won'''
+- text: This is basking in reflected glory
+- text: 1. Students wore more school shirts after wins
+- text: 2. After losses, they said 'they lost'
+- text: 3. We link ourselves to winners
+- text: Who's your team?

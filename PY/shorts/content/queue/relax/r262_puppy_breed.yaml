@@ -1,0 +1,28 @@
+mode: relax
+title: Which Puppy Is the Cutest? 🐶
+label: which puppy is cutest?
+description: |-
+  Golden retriever, corgi, husky or pomeranian. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [puppies, cute dogs, wholesome, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: golden retriever puppy
+  duration: 5
+  text: golden
+- query: corgi
+  duration: 5
+  text: corgi
+- query: husky puppy
+  duration: 5
+  text: husky
+- query: pomeranian
+  duration: 5
+  text: pomeranian

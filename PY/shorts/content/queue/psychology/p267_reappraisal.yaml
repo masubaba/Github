@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How to Reframe a Bad Day
+description: |-
+  Cognitive reappraisal: research suggests changing how you interpret a situation can change how you feel about it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [reframing, emotional regulation, mindset, resilience, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise after rain
+scenes:
+- text: How to reframe
+  highlight: a bad day
+- text: This is called cognitive reappraisal
+- text: 1. Notice the story you're telling yourself
+- text: '2. Ask: is there another way to see it?'
+- text: 3. Studies link reframing to calmer emotions
+- text: Nervous can also mean excited

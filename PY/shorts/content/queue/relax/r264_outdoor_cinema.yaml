@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick an Outdoor Movie Night 🎬
+label: Pick an outdoor movie night
+description: |-
+  Rooftop, beach, garden or drive-in. Where would you watch a movie?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [movie night, outdoor cinema, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rooftop cinema
+  duration: 4.5
+  text: A
+- query: beach cinema
+  duration: 4.5
+  text: B
+- query: garden projector
+  duration: 4.5
+  text: C
+- query: drive in cinema
+  duration: 4.5
+  text: D

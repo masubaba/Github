@@ -1,0 +1,28 @@
+mode: relax
+title: Which Season Are Mountains Most Beautiful? 🏔️
+label: when are mountains most beautiful?
+description: |-
+  Spring, summer, autumn or winter mountains. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [mountains, seasons, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: spring mountains
+  duration: 5
+  text: spring
+- query: summer mountains
+  duration: 5
+  text: summer
+- query: autumn mountains
+  duration: 5
+  text: autumn
+- query: winter mountains
+  duration: 5
+  text: winter

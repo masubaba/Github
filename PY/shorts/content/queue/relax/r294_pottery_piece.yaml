@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Handmade Pottery Piece 🏺
+label: Pick a handmade pottery piece
+description: |-
+  A vase, a bowl, a teapot or a mug. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pottery, ceramics, handmade, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ceramic vase
+  duration: 4.5
+  text: A
+- query: ceramic bowl
+  duration: 4.5
+  text: B
+- query: ceramic teapot
+  duration: 4.5
+  text: C
+- query: ceramic mug
+  duration: 4.5
+  text: D

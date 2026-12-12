@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Planes Leave White Trails? ✈️
+description: |-
+  Why airplanes leave contrails: hot, humid engine exhaust meets freezing air and forms ice crystals.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [contrails, airplanes, science explained, sky, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do planes leave white *trails* in the sky?
+  query: airplane sky
+- text: Those lines in the sky are called *contrails*.
+  query: contrail
+- text: Engines release hot, *humid* exhaust.
+  query: jet engine
+- text: High up, the air is *freezing* cold.
+  query: blue sky
+- text: The water freezes into tiny ice *crystals*.
+  query: ice crystals
+- text: It's basically a *cloud* made by a plane.
+  query: clouds
+- text: Follow for more *sky* science.
+  query: sunset sky

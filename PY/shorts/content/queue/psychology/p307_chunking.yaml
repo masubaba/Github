@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Phone Numbers Come in Chunks
+description: |-
+  Chunking: working memory holds only a few items at once, so grouping information into chunks makes it easier to remember.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [chunking, memory, study tips, working memory, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea calm
+scenes:
+- text: Why phone numbers
+  highlight: come in chunks
+- text: 1. Working memory holds only a few items
+- text: 2. Grouping makes them easier to hold
+- text: 3. 5551234567 is hard to remember
+- text: 4. 555-123-4567 is much easier
+- text: Group what you need to learn

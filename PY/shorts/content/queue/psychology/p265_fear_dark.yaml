@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Humans Fear the Dark
+description: |-
+  Why darkness can feel scary: limited vision, an active imagination and a brain built to watch for danger.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [fear of the dark, fear, evolution, emotions, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky calm sea
+scenes:
+- text: Why humans
+  highlight: fear the dark
+- text: 1. We rely heavily on our eyes
+- text: 2. Darkness hides what's around us
+- text: 3. Imagination fills in the gaps
+- text: 4. Our ancestors had good reason to be careful
+- text: A small light can help the mind relax

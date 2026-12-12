@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Seaside Path 🌊
+label: Pick a seaside path
+description: |-
+  Coastal trail, boardwalk, cliff path or dunes. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [coast, walking, ocean, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: coastal trail
+  duration: 4.5
+  text: A
+- query: boardwalk beach
+  duration: 4.5
+  text: B
+- query: cliff path ocean
+  duration: 4.5
+  text: C
+- query: sand dunes path
+  duration: 4.5
+  text: D

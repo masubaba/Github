@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Flower Tunnel to Walk Through 🌸
+label: Pick a flower tunnel to walk through
+description: |-
+  Wisteria, roses, cherry blossoms or bougainvillea. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [flowers, spring, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: wisteria tunnel
+  duration: 4.5
+  text: A
+- query: rose arch
+  duration: 4.5
+  text: B
+- query: cherry blossom tunnel
+  duration: 4.5
+  text: C
+- query: bougainvillea
+  duration: 4.5
+  text: D

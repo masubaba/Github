@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Board Game Origins That Sound Fake 🎲
+description: |-
+  Board game facts: Scrabble invented by an architect, UNO by a barber, Jenga's creator and Snakes and Ladders from ancient India.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [board games, games history, fun facts, toys, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Board game origins that sound *fake*.
+  query: board games
+- text: Scrabble was invented by an *architect*.
+  query: scrabble
+- text: UNO was created by a *barber* in Ohio.
+  query: playing cards
+- text: Jenga was created by *Leslie Scott*.
+  query: jenga
+- text: Snakes and Ladders comes from ancient *India*.
+  query: dice
+- text: What's your *favorite* board game? Comment below.
+  query: game night

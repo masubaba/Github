@@ -1,0 +1,21 @@
+mode: text
+style: psych_list
+title: 'Savoring: How to Make Good Moments Last'
+description: |-
+  Savoring: research suggests slowing down and paying attention to good moments can increase positive feelings.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [savoring, happiness, mindfulness, positive psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour beach calm
+scenes:
+- text: How to make good
+  highlight: moments last
+- text: This is called savoring
+- text: 1. Slow down during good moments
+- text: 2. Notice what you see, smell and feel
+- text: 3. Share the moment with someone
+- text: 4. Remember it later on purpose
+- text: Savor one small thing today

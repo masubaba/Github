@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Expensive Feels Better
+description: |-
+  A study found people rated the same wine as tastier when told it was more expensive.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [price psychology, marketing, expectations, taste, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset waves calm
+scenes:
+- text: Why expensive
+  highlight: feels better
+- text: 1. People tasted the same wine twice
+- text: 2. They were told different prices
+- text: 3. The 'expensive' one tasted better to them
+- text: 4. Expectations can change experience
+- text: Try a blind taste test sometime

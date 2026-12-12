@@ -1,0 +1,28 @@
+mode: relax
+title: Which Snow Day Activity Is Yours? ⛄
+label: which snow day activity is yours?
+description: |-
+  Sledding, a snowman, hot cocoa or a snowy walk. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [snow day, winter, fun, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: sledding
+  duration: 5
+  text: sledding
+- query: snowman
+  duration: 5
+  text: snowman
+- query: hot cocoa
+  duration: 5
+  text: hot cocoa
+- query: snowy walk
+  duration: 5
+  text: snowy walk

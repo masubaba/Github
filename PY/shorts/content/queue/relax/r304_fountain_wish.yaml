@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Fountain to Make a Wish ⛲
+label: Pick a fountain to make a wish
+description: |-
+  A grand city fountain, a garden fountain, a night fountain or a stone fountain. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [fountain, travel, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: trevi fountain
+  duration: 4.5
+  text: A
+- query: garden fountain
+  duration: 4.5
+  text: B
+- query: fountain night lights
+  duration: 4.5
+  text: C
+- query: stone fountain
+  duration: 4.5
+  text: D

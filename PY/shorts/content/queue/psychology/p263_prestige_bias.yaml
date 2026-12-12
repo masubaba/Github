@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Copy Successful People
+description: |-
+  Prestige bias: people often copy the habits of successful or admired people, even in areas unrelated to their success.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [prestige bias, influence, celebrities, social learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean sunset
+scenes:
+- text: Why we copy
+  highlight: successful people
+- text: 1. We often copy people we admire
+- text: 2. Even habits unrelated to their success
+- text: 3. Like what they eat or wear
+- text: 4. It helped humans learn from skilled people
+- text: 'Ask: is this why they succeeded?'

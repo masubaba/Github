@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Bread Goes Stale Faster in the Fridge 🍞
+description: |-
+  Why bread goes stale: it's starch changing structure, not just drying out. That's why the fridge makes it worse and toasting helps.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bread, kitchen tips, food science, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your fridge makes bread go stale *faster*.
+  query: bread
+- text: Stale bread isn't just *dry* bread.
+  query: bread slices
+- text: Its starch slowly *changes* and hardens.
+  query: bread closeup
+- text: Cold fridge temperatures *speed* this up.
+  query: fridge
+- text: Toasting can *soften* it again for a while.
+  query: toast
+- text: Freeze bread instead if you need it to *last*.
+  query: freezer
+- text: Did you know *this*? Comment below.
+  query: bakery

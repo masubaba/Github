@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Frozen Wonderland ❄️
+label: Pick a frozen wonderland
+description: |-
+  Frozen waterfalls, frosted trees, ice bubbles or snowy peaks. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [winter, frozen, ice, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: frozen waterfall
+  duration: 4.5
+  text: A
+- query: frosted trees
+  duration: 4.5
+  text: B
+- query: frozen lake bubbles
+  duration: 4.5
+  text: C
+- query: snowy peaks
+  duration: 4.5
+  text: D

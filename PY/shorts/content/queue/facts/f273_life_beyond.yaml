@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Places in Space That Might Have Life 👽
+description: |-
+  Where scientists look for life beyond Earth: Europa's hidden ocean, Enceladus's geysers, Titan's methane lakes and ice on Mars.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [alien life, space facts, astrobiology, planets, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Where might *alien life* be hiding?
+  query: space
+- text: Jupiter's moon Europa may hide an *ocean* under ice.
+  query: ice
+- text: Saturn's moon Enceladus shoots *water* geysers into space.
+  query: geyser
+- text: Titan has lakes of liquid *methane*.
+  query: saturn
+- text: Mars has *water ice* at its poles.
+  query: mars
+- text: So far, scientists are *still* searching for proof.
+  query: telescope
+- text: Do you think we're *alone*? Comment below.
+  query: galaxy

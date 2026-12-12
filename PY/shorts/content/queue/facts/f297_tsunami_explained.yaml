@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Earthquakes Create Tsunamis 🌊
+description: |-
+  How tsunamis form: undersea earthquakes move the seafloor, which lifts huge amounts of water. Why the sea can pull back first.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tsunami, earthquake, ocean, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How does an earthquake create a *tsunami*?
+  query: ocean waves
+- text: Some quakes suddenly *move* the seafloor.
+  query: deep sea
+- text: That pushes a huge amount of *water* up.
+  query: big wave
+- text: The wave races across the ocean, often barely *visible*.
+  query: ocean aerial
+- text: Near shore, it slows down and grows *taller*.
+  query: coastline
+- text: If the sea suddenly *pulls back*, head to high ground.
+  query: beach
+- text: Stay *safe*. Follow for more.
+  query: sea

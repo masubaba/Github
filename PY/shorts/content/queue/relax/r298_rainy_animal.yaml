@@ -1,0 +1,28 @@
+mode: relax
+title: Which Rainy Day Animal Are You? 🐸
+label: which rainy day animal are you?
+description: |-
+  A frog, a duck, a snail or a cat by the window. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [rainy day, cute animals, mood, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: frog rain
+  duration: 5
+  text: frog
+- query: duck rain
+  duration: 5
+  text: duck
+- query: snail rain
+  duration: 5
+  text: snail
+- query: cat window rain
+  duration: 5
+  text: cat by the window

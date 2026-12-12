@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Internet Firsts You've Never Heard Of 🌐
+description: |-
+  Internet history: the first webcam watched a coffee pot, the first emoji set from 1999, the first tweet and when google.com was registered.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [internet history, tech facts, emoji, technology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Internet firsts that sound *fake*.
+  query: computer
+- text: The first webcam watched a *coffee pot* at Cambridge.
+  query: coffee pot
+- text: People checked it to see if coffee was *ready*.
+  query: coffee
+- text: Early emoji were designed in *1999* in Japan.
+  query: emoji
+- text: The first tweet was posted in *2006*.
+  query: phone
+- text: Google.com was registered in *1997*.
+  query: laptop
+- text: What was your first *website*? Comment below.
+  query: keyboard

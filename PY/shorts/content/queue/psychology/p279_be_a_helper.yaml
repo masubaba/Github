@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Be a Helper' Works Better Than 'Help'
+description: |-
+  A study found children helped more when asked to 'be a helper' instead of 'help'. Identity words can motivate.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [identity, motivation, parenting, language, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset beach
+scenes:
+- text: Why 'be a helper'
+  highlight: beats 'help'
+- text: 1. Kids were asked to 'help' or 'be a helper'
+- text: 2. 'Be a helper' got more kids helping
+- text: 3. Identity words feel bigger than actions
+- text: 4. It can work for adults too
+- text: Be a reader, not just 'read more'

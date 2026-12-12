@@ -1,0 +1,28 @@
+mode: relax
+title: Which Farm Baby Is the Cutest? 🐑
+label: which farm baby is the cutest?
+description: |-
+  A lamb, a piglet, a calf or a chick. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [farm animals, baby animals, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: lamb
+  duration: 5
+  text: lamb
+- query: piglet
+  duration: 5
+  text: piglet
+- query: calf
+  duration: 5
+  text: calf
+- query: chick
+  duration: 5
+  text: chick

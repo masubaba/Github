@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Peacock Facts You Didn't Know 🦚
+description: |-
+  Peacock facts: only males have long trains, it's not technically a tail, the colors come from structure not pigment, and they can fly.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [peacock, birds, animal facts, colors, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Peacocks are *stranger* than they look.
+  query: peacock
+- text: Only *males* have the long, colorful train.
+  query: peacock feathers
+- text: Those long feathers aren't really its *tail*.
+  query: peacock display
+- text: They grow *above* the true tail feathers.
+  query: peacock closeup
+- text: Their shine comes from tiny *structures*, not just pigment.
+  query: feather macro
+- text: And yes, peacocks can *fly*.
+  query: peacock flying
+- text: Follow for more *beautiful* facts.
+  query: peafowl

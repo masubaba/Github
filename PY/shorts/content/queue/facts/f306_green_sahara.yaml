@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Sahara Was Once Green 🌿
+description: |-
+  The Green Sahara: thousands of years ago, the Sahara had lakes, grasslands and hippos, thanks to a shift in Earth's orbit.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sahara, desert, earth history, climate, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Sahara was once *green*.
+  query: sahara desert
+- text: Thousands of years ago, it had *lakes* and grasslands.
+  query: green savanna
+- text: Hippos and crocodiles lived where sand is *today*.
+  query: hippo
+- text: A slow wobble in Earth's *orbit* brought more rain.
+  query: earth from space
+- text: Rock art there shows people and animals in a *greener* land.
+  query: rock art
+- text: Earth is always *changing*. Follow for more.
+  query: desert dunes

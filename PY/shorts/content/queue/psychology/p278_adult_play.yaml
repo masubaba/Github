@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Adults Need to Play Too
+description: |-
+  Play isn't just for kids. Research links playful activities with lower stress and more creativity in adults.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [play, fun, stress relief, creativity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach friends playing
+scenes:
+- text: Why adults
+  highlight: need to play too
+- text: 1. Play is not just for kids
+- text: 2. Fun activities can lower stress
+- text: 3. Playfulness is linked to creativity
+- text: 4. Games build social connection
+- text: Do something just for fun this week

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do We Yawn? Scientists Still Debate It 🥱
+description: |-
+  Why do we yawn? Leading ideas include cooling the brain and boosting alertness, and why yawns are contagious.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [yawning, brain, science explained, human body, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do we *yawn*? Scientists still debate it.
+  query: yawning
+- text: 'One idea: yawning helps *cool* the brain.'
+  query: brain
+- text: 'Another: it helps us feel more *alert*.'
+  query: morning
+- text: We even yawn *before* we're born.
+  query: baby
+- text: And seeing yawns can make us *yawn* too.
+  query: yawning cat
+- text: Did you yawn *yet*? Be honest.
+  query: sleepy dog

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Tulip Color Is the Prettiest? 🌷
+label: which tulip color is the prettiest?
+description: |-
+  Red, yellow, pink or white tulips. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [tulips, flowers, spring, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: red tulips
+  duration: 5
+  text: red
+- query: yellow tulips
+  duration: 5
+  text: yellow
+- query: pink tulips
+  duration: 5
+  text: pink
+- query: white tulips
+  duration: 5
+  text: white

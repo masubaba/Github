@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Motivation Dips in the Middle
+description: |-
+  Research suggests motivation is often highest at the start and end of a goal, and lowest in the middle.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [motivation, goals, productivity, habits, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea horizon
+scenes:
+- text: Why motivation dips
+  highlight: in the middle
+- text: 1. Starting feels exciting
+- text: 2. The finish line feels close and motivating
+- text: 3. The middle feels long and endless
+- text: 4. Researchers call it 'stuck in the middle'
+- text: Break the middle into smaller goals

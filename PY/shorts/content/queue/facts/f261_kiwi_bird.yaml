@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Kiwi Bird Is Wonderfully Weird 🥝
+description: |-
+  Kiwi bird facts: flightless, nostrils at the tip of the beak, active at night, and a surprising relative from Madagascar.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [kiwi bird, new zealand, birds, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The kiwi is one of the *weirdest* birds alive.
+  query: kiwi bird
+- text: It *can't* fly at all.
+  query: new zealand forest
+- text: Its nostrils are at the *tip* of its long beak.
+  query: bird beak
+- text: It sniffs out worms in the *dark*.
+  query: night forest
+- text: DNA suggests its closest relative was Madagascar's extinct *elephant bird*.
+  query: madagascar
+- text: New Zealanders even call themselves *Kiwis*.
+  query: new zealand
+- text: Follow for more *weird* animals.
+  query: forest floor

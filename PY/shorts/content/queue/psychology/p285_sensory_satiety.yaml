@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Always Have Room for Dessert
+description: |-
+  Sensory-specific satiety: we get tired of one taste but stay interested in new ones, so dessert still sounds good.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [food psychology, dessert, eating habits, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm beach evening
+scenes:
+- text: Why you always have
+  highlight: room for dessert
+- text: This is sensory-specific satiety
+- text: 1. You get tired of one food's taste
+- text: 2. But a new taste still feels exciting
+- text: 3. That's why buffets make us eat more
+- text: Fewer choices can mean less overeating

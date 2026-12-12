@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Beliefs Stick Even After They're Disproven
+description: |-
+  Belief perseverance: studies show people often keep a belief even after learning the evidence for it was false.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [belief perseverance, critical thinking, cognitive bias, beliefs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: foggy ocean calm
+scenes:
+- text: Why beliefs stick
+  highlight: even when disproven
+- text: This is called belief perseverance
+- text: 1. People got fake feedback on a test
+- text: 2. Later they learned it was fake
+- text: 3. Many still believed the feedback
+- text: Update your beliefs when facts change

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Sugar Facts That Will Surprise You 🍬
+description: |-
+  Sugar history facts: sugarcane from New Guinea, sugar as a luxury called white gold and what brown sugar usually is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sugar, food history, food facts, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sugar has a *surprising* history.
+  query: sugar
+- text: Sugarcane was first grown in *New Guinea*.
+  query: sugarcane
+- text: Sugar was once a luxury called *white gold*.
+  query: sugar cubes
+- text: Only the *rich* could afford it in old Europe.
+  query: old palace
+- text: Most brown sugar is white sugar with *molasses* added.
+  query: brown sugar
+- text: How *sweet* is your tooth? Comment below.
+  query: candy

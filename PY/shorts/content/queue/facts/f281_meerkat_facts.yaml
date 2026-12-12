@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Meerkats Have Built-In Sunglasses 🕶️
+description: |-
+  Meerkat facts: dark eye patches that cut glare, sentinels on guard duty, living in mobs and resistance to some venom.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [meerkat, animal facts, africa, cute animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Meerkats basically come with built-in *sunglasses*.
+  query: meerkat
+- text: Dark patches around their eyes help reduce *glare*.
+  query: meerkat closeup
+- text: One meerkat often stands *guard* while others eat.
+  query: meerkat standing
+- text: If danger comes, it gives an *alarm* call.
+  query: desert
+- text: A group of meerkats is called a *mob*.
+  query: meerkats group
+- text: They can handle some *scorpion* venom.
+  query: scorpion
+- text: Tiny but *tough*. Follow for more.
+  query: meerkats

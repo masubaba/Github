@@ -1,0 +1,28 @@
+mode: relax
+title: Which Forest Morning Is Yours? 🌲
+label: which forest morning is yours?
+description: |-
+  Misty, sunny, rainy or snowy. Pick your forest morning.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [forest, morning, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: misty forest morning
+  duration: 5
+  text: misty
+- query: sunny forest
+  duration: 5
+  text: sunny
+- query: rainy forest
+  duration: 5
+  text: rainy
+- query: snowy forest
+  duration: 5
+  text: snowy

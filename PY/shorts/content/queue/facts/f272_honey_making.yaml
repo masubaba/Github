@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Bees Turn Flowers Into Honey 🍯
+description: |-
+  How honey is made: bees collect nectar, add enzymes, fan it dry with their wings and seal it in wax.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [honey, bees, science explained, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How do bees turn flowers into *honey*?
+  query: bee flower
+- text: Bees suck up sweet *nectar* from flowers.
+  query: bee nectar
+- text: They store it in a special *honey stomach*.
+  query: honeybee
+- text: Enzymes start changing the nectar's *sugars*.
+  query: honeycomb
+- text: Bees *fan* their wings to dry it out.
+  query: bees hive
+- text: Then they seal it in *wax* cells.
+  query: honeycomb closeup
+- text: Thank a bee *today*. Follow for more.
+  query: honey dripping

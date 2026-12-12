@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bear Cub to Cuddle 🐻
+label: Pick a bear cub to cuddle
+description: |-
+  Brown bear cub, polar bear cub, panda cub or black bear cub. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bears, baby animals, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: brown bear cub
+  duration: 4.5
+  text: A
+- query: polar bear cub
+  duration: 4.5
+  text: B
+- query: panda cub
+  duration: 4.5
+  text: C
+- query: black bear cub
+  duration: 4.5
+  text: D

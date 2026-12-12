@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Can't Resist Clickbait
+description: |-
+  The information gap theory: a small gap in what we know creates curiosity that feels like an itch we need to scratch.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [clickbait, curiosity, social media, attention, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night ocean calm
+scenes:
+- text: Why you can't
+  highlight: resist clickbait
+- text: 1. A small knowledge gap sparks curiosity
+- text: 2. It feels like an itch to scratch
+- text: 3. Headlines create gaps on purpose
+- text: 4. 'You won't believe number 3...'
+- text: Notice the hook before you click

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Taj Mahal Facts You Didn't Know 🕌
+description: |-
+  Taj Mahal facts: built by Shah Jahan for Mumtaz Mahal, about 20,000 workers, over 20 years and marble that changes color with the light.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [taj mahal, india, history facts, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Taj Mahal was built for *love*.
+  query: taj mahal
+- text: Emperor Shah Jahan built it for his wife, *Mumtaz Mahal*.
+  query: india palace
+- text: Around *20,000* workers helped build it.
+  query: marble
+- text: It took about *20 years* to complete.
+  query: taj mahal garden
+- text: Its marble seems to change color with the *light*.
+  query: taj mahal sunset
+- text: Is it on your *bucket list*? Comment below.
+  query: india

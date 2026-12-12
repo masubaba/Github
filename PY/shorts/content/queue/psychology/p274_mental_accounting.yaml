@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Mental Accounting: Why Money Isn''t Just Money'
+description: |-
+  Mental accounting: we treat money differently depending on where it came from or what we label it for.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mental accounting, money psychology, spending, behavioral economics, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden coins sea sunset
+scenes:
+- text: Why we treat money
+  highlight: differently
+- text: This is called mental accounting
+- text: 1. Bonus money feels easier to spend
+- text: 2. 'Fun money' feels different from bills money
+- text: 3. But a dollar is always a dollar
+- text: Treat every dollar like it matters

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Axolotl Can Regrow Its Body Parts 🦎
+description: |-
+  Axolotl facts: regrowing limbs and organs, staying in larval form for life and living wild only in Mexico.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [axolotl, weird animals, regeneration, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This smiling animal can *regrow* its body parts.
+  query: axolotl
+- text: Axolotls can regrow legs, tail and even parts of the *heart*.
+  query: axolotl closeup
+- text: They keep their baby-like form their *whole* life.
+  query: axolotl swimming
+- text: Those frilly things are *gills*.
+  query: aquarium
+- text: In the wild, they live only near *Mexico City*.
+  query: mexico lake
+- text: Sadly, wild axolotls are *critically endangered*.
+  query: canal water
+- text: Is the axolotl your *favorite*? Comment below.
+  query: pink axolotl

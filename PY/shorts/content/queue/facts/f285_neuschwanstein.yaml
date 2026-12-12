@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Real Castle Behind Disney's Fairytale ✨
+description: |-
+  Neuschwanstein Castle facts: King Ludwig II's dream castle, never finished, the king barely lived there and it inspired Disney.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [neuschwanstein, castle, germany, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This real castle helped inspire *Disney*.
+  query: neuschwanstein
+- text: This is *Neuschwanstein* Castle in southern Germany.
+  query: castle mountains
+- text: King Ludwig II built it as his *dream* home.
+  query: castle
+- text: It was *never* fully finished.
+  query: castle interior
+- text: The king lived there only for a *few months*.
+  query: bavaria
+- text: Would you visit this *castle*? Comment below.
+  query: castle snow

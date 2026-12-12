@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Prefer Curves Over Sharp Edges
+description: |-
+  Research found people tend to prefer objects with curved contours over sharp, angular ones.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [design psychology, shapes, perception, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: smooth waves sunset
+scenes:
+- text: Why we prefer
+  highlight: curves
+- text: 1. In studies, people preferred curved objects
+- text: 2. Sharp angles can feel more threatening
+- text: 3. Designers often use rounded shapes
+- text: 4. Think phone corners and app icons
+- text: 'Look around: how many curves do you see?'

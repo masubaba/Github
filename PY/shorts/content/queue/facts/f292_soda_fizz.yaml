@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Does Soda Fizz? 🥤
+description: |-
+  Why soda fizzes: carbon dioxide under pressure, bubbles forming when you open it and the Mentos reaction explained.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [soda, science explained, chemistry, bubbles, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does soda *fizz* when you open it?
+  query: soda pouring
+- text: Carbon dioxide is *pushed* into it under pressure.
+  query: bottle
+- text: Opening the bottle *releases* that pressure.
+  query: opening bottle
+- text: The gas escapes as tiny *bubbles*.
+  query: bubbles glass
+- text: Mentos have rough surfaces where bubbles form *fast*.
+  query: soda explosion
+- text: Follow for more *simple* science.
+  query: fizzy drink

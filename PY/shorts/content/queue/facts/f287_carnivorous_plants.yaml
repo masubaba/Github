@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Plants That Eat Meat 🌱
+description: |-
+  Carnivorous plant facts: where Venus flytraps really grow, sticky sundews and pitcher plants used as toilets by tree shrews.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [carnivorous plants, venus flytrap, plants, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Believe it or not, some plants eat *meat*.
+  query: venus flytrap
+- text: Wild Venus flytraps grow only in a small part of the *Carolinas*.
+  query: swamp
+- text: Sundews trap insects with sticky *droplets*.
+  query: sundew
+- text: Pitcher plants drown prey in a slippery *cup*.
+  query: pitcher plant
+- text: Some giant pitchers are used as *toilets* by tree shrews.
+  query: jungle
+- text: The plant *feeds* on the droppings.
+  query: rainforest
+- text: Nature is *weird*. Follow for more.
+  query: plants

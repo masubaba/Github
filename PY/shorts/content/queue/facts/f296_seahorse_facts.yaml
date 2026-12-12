@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Seahorses Are Fish (And Other Weird Facts) 🐴
+description: |-
+  Seahorse facts: they're fish, they swim slowly, eyes that move separately and no true stomach.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [seahorse, ocean animals, weird animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Seahorses are actually a kind of *fish*.
+  query: seahorse
+- text: They are famously very *slow* swimmers.
+  query: seahorse swimming
+- text: They grip sea grass with their *tails*.
+  query: sea grass
+- text: Their eyes can move *separately*.
+  query: seahorse closeup
+- text: They have no true stomach, so they eat *often*.
+  query: coral reef
+- text: Follow for more *ocean* facts.
+  query: ocean underwater

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Look Different in Photos
+description: |-
+  Research suggests we prefer our mirror image because it's the face we're used to, while friends prefer the photo version.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [photos, selfies, mere exposure, self image, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset sea
+scenes:
+- text: Why you look weird
+  highlight: in photos
+- text: 1. You mostly see your face in mirrors
+- text: 2. Mirrors show it flipped
+- text: 3. You prefer the version you see most
+- text: 4. Friends prefer the real, unflipped one
+- text: Your photos look normal to everyone else

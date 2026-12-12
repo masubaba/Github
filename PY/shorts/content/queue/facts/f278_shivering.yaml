@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do We Shiver When We're Cold? 🥶
+description: |-
+  Why we shiver: fast muscle movements make heat to keep your core warm.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [shivering, cold, human body, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do you *shiver* when you're cold?
+  query: snow
+- text: Your brain notices your body *cooling* down.
+  query: winter
+- text: It makes your muscles *twitch* very fast.
+  query: kinetic sand
+- text: Those tiny movements create *heat*.
+  query: fire
+- text: It helps protect your *core* temperature.
+  query: blanket
+- text: Stay *warm*. Follow for more.
+  query: hot chocolate

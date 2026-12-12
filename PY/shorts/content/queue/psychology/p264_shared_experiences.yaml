@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Shared Moments Feel Stronger
+description: |-
+  A study found that experiences shared with another person can feel more intense than the same experience alone.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [shared experiences, friendship, happiness, social connection, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: friends sunset beach
+scenes:
+- text: Why shared moments
+  highlight: feel stronger
+- text: 1. In a study, people tasted chocolate
+- text: 2. Some tasted it at the same time as someone else
+- text: 3. It felt more intense when shared
+- text: 4. Sharing can amplify feelings
+- text: Share your next good moment

@@ -1,0 +1,21 @@
+mode: text
+style: psych_list
+title: Why We Trust Things That Look Hard Work
+description: |-
+  The labor illusion: research found people often value a service more when they can see the effort behind it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [labor illusion, consumer psychology, marketing, effort, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea dusk
+scenes:
+- text: Why we love
+  highlight: seeing the effort
+- text: This is called the labor illusion
+- text: 1. Booking sites show 'searching...' screens
+- text: 2. Visible effort can make results feel better
+- text: 3. Even when we wait a bit longer
+- text: 4. Open kitchens use a similar idea
+- text: Effort we can see feels more valuable

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Every Animal Loves the Capybara 🦫
+description: |-
+  Capybara facts: the world's largest rodent, webbed feet, holding their breath for minutes and why other animals sit on them.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [capybara, cute animals, animal facts, rodents, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Meet the *chillest* animal on Earth.
+  query: capybara
+- text: The capybara is the world's largest living *rodent*.
+  query: capybara grass
+- text: They have slightly *webbed* feet for swimming.
+  query: capybara water
+- text: They can hold their breath for about *five* minutes.
+  query: capybara swimming
+- text: Birds and other animals often *sit* on them.
+  query: capybara bird
+- text: Would you hang out with one? *Comment* below.
+  query: capybara family

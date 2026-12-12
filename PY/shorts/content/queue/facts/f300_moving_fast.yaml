@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: You're Moving Faster Than You Think 🚀
+description: |-
+  Speed facts: Earth spins about 1,600 km/h at the equator, orbits the Sun at about 107,000 km/h and the fastest spacecraft ever built.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [speed, earth, space facts, physics, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sitting still? You're moving *incredibly* fast.
+  query: earth from space
+- text: At the equator, Earth spins about *1,600 km/h*.
+  query: earth rotating
+- text: Earth orbits the Sun at about *107,000 km/h*.
+  query: sun
+- text: Light travels about *300,000 km* every second.
+  query: light
+- text: NASA's Parker Solar Probe passed *690,000 km/h*.
+  query: spacecraft
+- text: Feeling *dizzy* yet? Follow for more.
+  query: galaxy

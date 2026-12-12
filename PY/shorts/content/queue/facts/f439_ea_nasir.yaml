@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The World's Oldest Customer Complaint 📜
+description: |-
+  A clay tablet from about 1750 BC shows a man named Nanni complaining to merchant Ea-nasir about bad copper. It's often called the oldest known written complaint.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ea nasir, ancient history, mesopotamia, funny history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This is the world's oldest known *complaint*.
+  query: clay tablet
+- text: It was written around *1750 BC*.
+  query: ancient writing
+- text: A man named Nanni was *angry*.
+  query: ancient ruins
+- text: Merchant *Ea-nasir* sold him bad copper.
+  query: copper
+- text: Nanni wrote it all down on *clay*.
+  query: cuneiform
+- text: Bad service is *ancient*. Follow for more.
+  query: museum

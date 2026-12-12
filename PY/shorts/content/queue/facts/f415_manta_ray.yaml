@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Manta Rays Have Huge Brains 🧠
+description: |-
+  Manta ray facts: wingspans up to about 7 meters, one of the largest brains of any fish, and a study suggesting they may react to their reflection.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [manta ray, ocean animals, smart animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Manta rays are *giants* of the ocean.
+  query: manta ray
+- text: Their wingspan can reach about *7 meters*.
+  query: manta ray swimming
+- text: They have one of the largest *brains* of any fish.
+  query: ocean blue
+- text: One study suggests they may react to their own *reflection*.
+  query: manta closeup
+- text: Scientists still debate what that *means*.
+  query: deep ocean
+- text: Follow for more *ocean* facts.
+  query: manta reef

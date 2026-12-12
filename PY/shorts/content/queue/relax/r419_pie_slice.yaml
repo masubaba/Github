@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Slice of Pie 🥧
+label: Pick a slice of pie
+description: |-
+  Apple, cherry, pumpkin or lemon meringue. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pie, dessert, baking, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: apple pie
+  duration: 4.5
+  text: A
+- query: cherry pie
+  duration: 4.5
+  text: B
+- query: pumpkin pie
+  duration: 4.5
+  text: C
+- query: lemon meringue pie
+  duration: 4.5
+  text: D

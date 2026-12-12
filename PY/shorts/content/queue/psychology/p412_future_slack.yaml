@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Think You'll Have More Time Later
+description: |-
+  Research suggests people expect to have more free time in the future than now, so they overcommit to future plans.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [time management, overcommitment, planning, productivity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea horizon
+scenes:
+- text: Why you think you'll have
+  highlight: more time later
+- text: 1. Next month always looks emptier
+- text: 2. So we say yes to future plans
+- text: 3. Then it arrives just as busy
+- text: 4. Researchers found this pattern often
+- text: 'Ask: would I say yes if it were tomorrow?'

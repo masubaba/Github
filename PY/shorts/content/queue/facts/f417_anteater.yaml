@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: An Anteater's Tongue Is Longer Than You Think 👅
+description: |-
+  Giant anteater facts: a tongue up to about 60 cm, flicking up to around 150 times a minute, no teeth and tens of thousands of insects a day.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [anteater, weird animals, wildlife, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: An anteater's tongue is *wild*.
+  query: anteater
+- text: A giant anteater's tongue can reach about *60 cm*.
+  query: anteater walking
+- text: It can flick about *150* times a minute.
+  query: ants
+- text: Anteaters have no *teeth* at all.
+  query: anteater closeup
+- text: They can eat tens of *thousands* of insects a day.
+  query: termite mound
+- text: Follow for more *weird* animals.
+  query: savanna

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Galileo Didn't Invent the Telescope 🔭
+description: |-
+  Galileo facts: he improved the telescope in 1609, discovered Jupiter's four largest moons, was placed under house arrest and the Church admitted its error in 1992.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [galileo, science history, astronomy, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Galileo didn't invent the *telescope*.
+  query: telescope
+- text: But in 1609, he made a much *better* one.
+  query: old telescope
+- text: He spotted Jupiter's four biggest *moons*.
+  query: jupiter
+- text: His ideas about the Sun got him put under house *arrest*.
+  query: old italy
+- text: The Church formally admitted its error in *1992*.
+  query: vatican
+- text: Follow for more *science* history.
+  query: night sky

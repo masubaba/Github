@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Salmon Find Their Way Home by Smell 🐟
+description: |-
+  Salmon facts: many swim back to the exact stream where they hatched, guided largely by smell, and most Pacific salmon die after spawning.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [salmon, fish, migration, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Salmon can find their way *home*.
+  query: salmon
+- text: They hatch in rivers, then swim out to *sea*.
+  query: river
+- text: Years later, many return to the *exact* stream they came from.
+  query: salmon jumping
+- text: They use their sense of *smell* to find it.
+  query: salmon river
+- text: Most Pacific salmon die after *spawning*.
+  query: stream forest
+- text: Follow for more *animal* facts.
+  query: waterfall salmon

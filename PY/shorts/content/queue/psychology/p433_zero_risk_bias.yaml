@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Love Zero Risk
+description: |-
+  Zero-risk bias: people often prefer to eliminate a small risk completely rather than greatly reduce a bigger one.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [zero risk bias, risk, decision making, bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean clear
+scenes:
+- text: Why we love
+  highlight: zero risk
+- text: This is called zero-risk bias
+- text: 1. Cutting a small risk to zero feels great
+- text: 2. Halving a big risk feels less exciting
+- text: 3. Even when it helps more overall
+- text: Focus on the biggest risk reduction

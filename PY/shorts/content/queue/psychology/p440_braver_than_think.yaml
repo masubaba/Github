@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're Braver Than You Think
+description: |-
+  Courage isn't only big heroic acts. Everyday signs you're braver than you give yourself credit for.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [courage, bravery, self esteem, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea sunrise
+scenes:
+- text: Signs you're braver
+  highlight: than you think
+- text: 1. You keep going on hard days
+- text: 2. You ask for help when you need it
+- text: 3. You admit when you're wrong
+- text: 4. You try new things while nervous
+- text: 5. You're still kind after being hurt

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Picture the Steps, Not Just the Win
+description: |-
+  Research found students who imagined the process of studying did better than those who only imagined getting a top grade.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [visualization, goals, study tips, motivation, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Picture the steps,
+  highlight: not just the win
+- text: 1. Some students imagined a great grade
+- text: 2. Others imagined studying step by step
+- text: 3. The process group studied more
+- text: 4. And they tended to score higher
+- text: Imagine the work, not just the trophy

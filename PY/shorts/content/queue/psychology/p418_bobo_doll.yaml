@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Kids Copy What They See
+description: |-
+  The Bobo doll experiment: in the 1960s, children who watched an adult hit a doll were more likely to copy that behavior.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [bobo doll, child psychology, learning, role models, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: soft sea morning
+scenes:
+- text: Kids copy
+  highlight: what they see
+- text: 1. Kids watched an adult hit a toy doll
+- text: 2. Later, many copied the same actions
+- text: 3. They learned by watching, not by being told
+- text: 4. Adults learn this way too
+- text: Be what you want others to copy

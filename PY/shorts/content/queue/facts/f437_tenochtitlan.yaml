@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Aztec Capital Was Built on a Lake 🏝️
+description: |-
+  Tenochtitlan facts: the Aztec capital stood on an island in Lake Texcoco, with floating gardens. Mexico City now stands on top of it.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tenochtitlan, aztec, mexico city, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Aztec capital was built on a *lake*.
+  query: lake
+- text: Tenochtitlan stood on an island in Lake *Texcoco*.
+  query: ancient city
+- text: Farmers grew food on floating *gardens*.
+  query: floating garden
+- text: Causeways connected it to the *shore*.
+  query: causeway
+- text: Today, Mexico City stands right on *top* of it.
+  query: mexico city
+- text: Follow for more *history* facts.
+  query: aztec temple

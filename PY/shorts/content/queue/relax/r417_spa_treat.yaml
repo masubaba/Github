@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Spa Treat 🧖
+label: Pick a spa treat
+description: |-
+  A petal bath, candles, hot stones or a bubble bath. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [spa, self care, relax, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bath petals
+  duration: 4.5
+  text: A
+- query: spa candles
+  duration: 4.5
+  text: B
+- query: spa stones
+  duration: 4.5
+  text: C
+- query: bubble bath
+  duration: 4.5
+  text: D

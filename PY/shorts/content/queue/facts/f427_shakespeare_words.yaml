@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Words First Recorded by Shakespeare ✒️
+description: |-
+  Shakespeare facts: the earliest recorded uses of words like 'lonely', 'swagger' and 'eyeball' appear in his plays.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [shakespeare, words, english, language facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You use Shakespeare's words *every* day.
+  query: shakespeare
+- text: The first recorded use of '*lonely*' is in his work.
+  query: old book
+- text: The same goes for '*swagger*'.
+  query: theater
+- text: And '*eyeball*' first shows up there too.
+  query: stage
+- text: He didn't invent them all, but he made many *popular*.
+  query: quill pen
+- text: Follow for more *language* facts.
+  query: library

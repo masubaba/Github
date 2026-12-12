@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Sparta Facts That Sound Unreal 🛡️
+description: |-
+  Sparta facts: boys began military training around age 7, Spartan women had unusual freedoms for ancient Greece and 'laconic' comes from their homeland.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sparta, ancient greece, history facts, warriors, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sparta facts that sound *unreal*.
+  query: spartan helmet
+- text: Spartan boys began military training around age *7*.
+  query: ancient greece
+- text: Spartan women could own *property*.
+  query: greek ruins
+- text: They had more freedom than many other Greek *women*.
+  query: greek statue
+- text: Spartans were famous for saying very *little*.
+  query: spartan
+- text: That's where the word '*laconic*' comes from.
+  query: old book
+- text: Follow for more *history* facts.
+  query: greece mountains

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Wild Cat Is the Cutest? 🐾
+label: which wild cat is the cutest?
+description: |-
+  Lynx, serval, snow leopard or ocelot. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [wild cats, cats, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: lynx
+  duration: 5
+  text: lynx
+- query: serval
+  duration: 5
+  text: serval
+- query: snow leopard
+  duration: 5
+  text: snow leopard
+- query: ocelot
+  duration: 5
+  text: ocelot

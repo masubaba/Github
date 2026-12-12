@@ -1,0 +1,28 @@
+mode: relax
+title: Which Deer Moment Is the Cutest? 🦌
+label: which deer moment is the cutest?
+description: |-
+  A fawn, a deer in the snow, a reindeer or a deer in a meadow. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [deer, cute animals, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: fawn
+  duration: 5
+  text: fawn
+- query: deer snow
+  duration: 5
+  text: in the snow
+- query: reindeer
+  duration: 5
+  text: reindeer
+- query: deer meadow
+  duration: 5
+  text: in a meadow

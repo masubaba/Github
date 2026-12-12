@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Swordfish Heat Their Own Eyes 🗡️
+description: |-
+  Swordfish facts: a special heater organ warms their eyes and brain for sharper vision in cold water, and they slash prey with their bill.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [swordfish, ocean animals, fish facts, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Swordfish can *heat* their own eyes.
+  query: swordfish
+- text: A special organ warms their eyes and *brain*.
+  query: deep ocean
+- text: That helps them see in cold, deep *water*.
+  query: dark ocean
+- text: Their sharp vision helps them hunt fast *prey*.
+  query: fish school
+- text: They use their bill to *slash*, not stab.
+  query: ocean
+- text: Follow for more *ocean* facts.
+  query: ocean waves

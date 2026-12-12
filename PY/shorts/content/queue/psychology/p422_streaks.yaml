@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Breaking a Streak Hurts So Much 🔥
+description: |-
+  Research suggests streaks can boost motivation, but once broken, people sometimes lose interest in the habit altogether.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [streaks, habits, motivation, apps, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea calm
+scenes:
+- text: Why breaking a streak
+  highlight: hurts so much
+- text: 1. Streaks make progress visible
+- text: 2. We don't want to break the chain
+- text: 3. Research suggests breaks can kill motivation
+- text: 4. Some people quit after one missed day
+- text: Missing once is fine. Missing twice is a choice

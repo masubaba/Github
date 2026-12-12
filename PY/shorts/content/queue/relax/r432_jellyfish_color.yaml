@@ -1,0 +1,28 @@
+mode: relax
+title: Which Jellyfish Is the Prettiest? 🪼
+label: which jellyfish is the prettiest?
+description: |-
+  Pink, glowing, moon jelly or orange. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [jellyfish, ocean, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: pink jellyfish
+  duration: 5
+  text: pink
+- query: glowing jellyfish
+  duration: 5
+  text: glowing
+- query: moon jellyfish
+  duration: 5
+  text: moon jelly
+- query: orange jellyfish
+  duration: 5
+  text: orange

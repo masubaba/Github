@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Giving Advice Can Motivate You
+description: |-
+  Research found people who were struggling felt more motivated after giving advice to others than after receiving it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [advice, motivation, confidence, self improvement, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea calm
+scenes:
+- text: Giving advice can
+  highlight: motivate you
+- text: 1. People struggling with goals were studied
+- text: 2. Some gave advice to others
+- text: 3. Givers felt more motivated afterward
+- text: 4. It reminds you what you already know
+- text: Help someone with what you're working on

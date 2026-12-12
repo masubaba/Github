@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Does Your Foot 'Fall Asleep'? 🦶
+description: |-
+  Pins and needles explained: pressure on a nerve interrupts its signals, and the tingling comes as the nerve starts working normally again.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pins and needles, human body, nerves, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does your foot '*fall asleep*'?
+  query: feet
+- text: Sitting a certain way squeezes a *nerve*.
+  query: sitting
+- text: Signals from that area get *interrupted*.
+  query: nerves
+- text: When you move, the nerve starts working *again*.
+  query: walking
+- text: That restart feels like *pins and needles*.
+  query: foot
+- text: Follow for more *body* facts.
+  query: human body

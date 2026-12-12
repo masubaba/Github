@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cheese Treat 🧀
+label: Pick a cheese treat
+description: |-
+  A cheese board, brie, fondue or grilled cheese. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cheese, food, comfort food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cheese board
+  duration: 4.5
+  text: A
+- query: brie cheese
+  duration: 4.5
+  text: B
+- query: cheese fondue
+  duration: 4.5
+  text: C
+- query: grilled cheese
+  duration: 4.5
+  text: D

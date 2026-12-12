@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Cockroaches Are Almost Unstoppable 🪳
+description: |-
+  Cockroach facts: they can live about a week without a head, hold their breath for around 40 minutes and their relatives go back about 300 million years.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cockroach, insects, animal facts, survival, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cockroaches are honestly almost *unstoppable*.
+  query: cockroach
+- text: One can live about a week without its *head*.
+  query: insect closeup
+- text: It breathes through tiny holes in its *body*.
+  query: insect macro
+- text: It can hold its breath for around *40 minutes*.
+  query: water drop
+- text: Their ancient relatives go back about *300 million* years.
+  query: fossil
+- text: Respect, I guess. *Follow* for more.
+  query: insect

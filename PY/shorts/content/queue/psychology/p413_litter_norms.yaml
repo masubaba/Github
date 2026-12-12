@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Mess Makes People Mess More
+description: |-
+  Studies found people were more likely to litter in places that already looked messy or showed signs of rule-breaking.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [social norms, behavior, environment, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm clean sea
+scenes:
+- text: Why mess makes
+  highlight: people mess more
+- text: 1. Researchers tested clean and messy streets
+- text: 2. More people littered where it was messy
+- text: 3. Signs of rule-breaking spread more of it
+- text: 4. Our setting tells us what's normal
+- text: Small cleanups can change behavior

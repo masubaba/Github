@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Alexander the Great Was Taught by Aristotle 🏛️
+description: |-
+  Alexander the Great facts: tutored by Aristotle, famous for undefeated battles, founder of many cities named Alexandria and dead at just 32.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [alexander the great, ancient greece, history facts, empires, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Alexander the Great had a famous *teacher*.
+  query: ancient greece
+- text: He was tutored by the philosopher *Aristotle*.
+  query: greek statue
+- text: He's often said to have never lost a *battle*.
+  query: ancient battle
+- text: He founded many cities named *Alexandria*.
+  query: ancient city
+- text: He built a huge empire and died at just *32*.
+  query: ruins
+- text: Follow for more *history* facts.
+  query: greece

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Clownfish Can Change From Male to Female 🐠
+description: |-
+  Clownfish facts: they're born male, the biggest fish in a group becomes female, and a mucus coating protects them from anemone stings.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [clownfish, ocean animals, coral reef, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Clownfish are all born *male*.
+  query: clownfish
+- text: Each group has one dominant *female*.
+  query: clownfish anemone
+- text: If she dies, the biggest male becomes *female*.
+  query: coral reef
+- text: They live safely inside stinging *anemones*.
+  query: sea anemone
+- text: A mucus coating helps protect them from the *stings*.
+  query: clownfish closeup
+- text: Follow for more *ocean* facts.
+  query: reef fish

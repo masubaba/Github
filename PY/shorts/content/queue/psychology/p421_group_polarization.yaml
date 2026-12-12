@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Groups Make Opinions More Extreme
+description: |-
+  Group polarization: research shows discussion among like-minded people tends to push their views further in the same direction.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [group polarization, social psychology, opinions, echo chamber, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea grey
+scenes:
+- text: Why groups make
+  highlight: opinions more extreme
+- text: This is called group polarization
+- text: 1. Like-minded people discuss a topic
+- text: 2. They hear more arguments for their side
+- text: 3. Views often become more extreme
+- text: Seek out people who see it differently

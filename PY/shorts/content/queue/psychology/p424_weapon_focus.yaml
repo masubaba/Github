@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Stress Narrows What You Notice
+description: |-
+  The weapon focus effect: research found witnesses often remember a weapon clearly but recall faces and other details less well.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [memory, stress, attention, eyewitness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: dark sea calm
+scenes:
+- text: Why stress narrows
+  highlight: what you notice
+- text: This is called the weapon focus effect
+- text: 1. A threat grabs all your attention
+- text: 2. Witnesses remember the weapon clearly
+- text: 3. Faces and details are recalled less well
+- text: Stress turns attention into a spotlight

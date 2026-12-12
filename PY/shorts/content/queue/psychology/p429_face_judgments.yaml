@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: People Judge Competence From Your Face
+description: |-
+  A study found quick judgments of competence from candidates' faces predicted about 70% of the U.S. Senate races tested.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [first impressions, faces, elections, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: grey sea calm
+scenes:
+- text: People judge competence
+  highlight: from your face
+- text: 1. People saw two candidates' faces briefly
+- text: 2. They picked who looked more competent
+- text: 3. Those picks predicted about 70% of races
+- text: 4. Snap judgments can shape big choices
+- text: Look beyond the face

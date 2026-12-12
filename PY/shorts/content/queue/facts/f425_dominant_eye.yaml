@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: You Have a Dominant Eye 👁️
+description: |-
+  Most people have a dominant eye. Try the quick triangle test to find yours.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eyes, vision, human body, test yourself, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You have a *dominant* eye. Let's find it.
+  query: eye closeup
+- text: Make a small triangle with your *hands*.
+  query: hands
+- text: Look through it at something far *away*.
+  query: distance
+- text: Close one eye, then the *other*.
+  query: eyes
+- text: The eye that keeps it centered is your *dominant* one.
+  query: vision
+- text: Which one is yours? *Comment* below.
+  query: eye

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Marie Curie's Notebooks Are Still Radioactive ☢️
+description: |-
+  Marie Curie facts: the first woman to win a Nobel Prize, the only person to win in two different sciences, and notebooks still kept in lead-lined boxes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [marie curie, science history, women in science, nobel prize, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Marie Curie's notebooks are still *radioactive*.
+  query: old notebook
+- text: They're stored in lead-lined *boxes*.
+  query: laboratory
+- text: She was the first woman to win a *Nobel Prize*.
+  query: nobel medal
+- text: She's the only person to win in *two* different sciences.
+  query: science lab
+- text: She won in physics *and* chemistry.
+  query: chemistry
+- text: A true *legend*. Follow for more.
+  query: library

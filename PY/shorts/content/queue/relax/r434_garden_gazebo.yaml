@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Garden Gazebo 🌿
+label: Pick a garden gazebo
+description: |-
+  In a garden, by a lake, a white gazebo or one with lights. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [gazebo, garden, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: gazebo garden
+  duration: 4.5
+  text: A
+- query: gazebo lake
+  duration: 4.5
+  text: B
+- query: white gazebo
+  duration: 4.5
+  text: C
+- query: gazebo lights
+  duration: 4.5
+  text: D

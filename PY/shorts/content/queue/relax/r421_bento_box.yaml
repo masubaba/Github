@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bento Box 🍱
+label: Pick a bento box
+description: |-
+  Classic, sushi, cute or colorful veggie bento. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bento, japanese food, lunch, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bento box
+  duration: 4.5
+  text: A
+- query: sushi bento
+  duration: 4.5
+  text: B
+- query: cute bento
+  duration: 4.5
+  text: C
+- query: vegetable bento
+  duration: 4.5
+  text: D

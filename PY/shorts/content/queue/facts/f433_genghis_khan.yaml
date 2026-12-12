@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Genghis Khan Built a Giant Postal System 🐎
+description: |-
+  Genghis Khan facts: the Mongol Empire became the largest connected land empire in history, a horse relay postal system and a burial place still unknown.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [genghis khan, mongol empire, history facts, empires, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Mongol Empire became the largest connected land *empire* ever.
+  query: mongolia
+- text: It started with *Genghis Khan*.
+  query: steppe
+- text: Riders carried messages using relay *stations*.
+  query: horse riding
+- text: Fresh horses let messages travel *fast*.
+  query: horses running
+- text: His burial place is still *unknown*.
+  query: mongolia mountains
+- text: Follow for more *history* facts.
+  query: yurt

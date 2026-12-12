@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Fruit Popsicle 🍭
+label: Pick a fruit popsicle
+description: |-
+  Strawberry, mango, watermelon or berry. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [popsicle, summer, dessert, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: strawberry popsicle
+  duration: 4.5
+  text: A
+- query: mango popsicle
+  duration: 4.5
+  text: B
+- query: watermelon popsicle
+  duration: 4.5
+  text: C
+- query: berry popsicle
+  duration: 4.5
+  text: D

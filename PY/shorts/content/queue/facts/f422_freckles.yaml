@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do Some People Have Freckles? ☀️
+description: |-
+  Freckle facts: small clusters of melanin, often triggered by sunlight and strongly influenced by genes. Babies aren't usually born with them.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [freckles, skin, human body, genetics, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do some people have *freckles*?
+  query: freckles
+- text: Freckles are small clusters of *melanin*.
+  query: skin closeup
+- text: Sunlight often makes them *appear*.
+  query: sunshine
+- text: Genes decide how *easily* you get them.
+  query: dna
+- text: Babies usually aren't born with *freckles*.
+  query: baby
+- text: They often fade in *winter*. Follow for more.
+  query: winter

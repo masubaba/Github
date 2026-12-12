@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Left-Handed Facts You Didn't Know ✍️
+description: |-
+  Left-handed facts: about 10% of people are lefties, it's shaped by genes and environment, and many everyday tools are made for right-handers.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [left handed, human body, fun facts, lefties, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: About *10%* of people are left-handed.
+  query: writing left hand
+- text: It's shaped by genes and *environment*.
+  query: dna
+- text: Many tools are made for *right-handers*.
+  query: scissors
+- text: Like scissors, can openers and *notebooks*.
+  query: notebook
+- text: August 13 is International Left-Handers *Day*.
+  query: calendar
+- text: Are you a *lefty*? Comment below.
+  query: hand writing

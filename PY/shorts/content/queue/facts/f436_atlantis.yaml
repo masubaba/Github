@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Where Did the Story of Atlantis Come From? 🌊
+description: |-
+  The Atlantis story comes from the Greek philosopher Plato around 360 BC. Most historians see it as a story with a lesson, not a real place.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [atlantis, myths, ancient greece, mysteries, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Where did the story of *Atlantis* come from?
+  query: underwater ruins
+- text: It first appears in writings by *Plato*.
+  query: greek philosopher
+- text: That was around *360 BC*.
+  query: ancient scroll
+- text: He described a powerful island that sank into the *sea*.
+  query: ocean storm
+- text: Most historians see it as a story with a *lesson*.
+  query: old book
+- text: No real evidence of it has been *found*. Follow for more.
+  query: deep sea

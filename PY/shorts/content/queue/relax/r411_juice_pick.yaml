@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Fresh Juice 🍊
+label: Pick a fresh juice
+description: |-
+  Orange, lemonade, watermelon or apple. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [juice, summer, drinks, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: orange juice
+  duration: 4.5
+  text: A
+- query: lemonade
+  duration: 4.5
+  text: B
+- query: watermelon juice
+  duration: 4.5
+  text: C
+- query: apple juice
+  duration: 4.5
+  text: D

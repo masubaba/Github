@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Music Can Change How Food Tastes 🎶
+description: |-
+  Research suggests high-pitched sounds can make food seem sweeter, and lower sounds more bitter. Scientists call it 'sonic seasoning'.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sonic seasoning, food psychology, senses, music, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: warm sea dusk
+scenes:
+- text: Music can change
+  highlight: how food tastes
+- text: 1. High-pitched music can seem 'sweet'
+- text: 2. Low, deep sounds can seem 'bitter'
+- text: 3. Studies found it shifts taste ratings
+- text: 4. Your senses blend together
+- text: Try dessert with light, bright music

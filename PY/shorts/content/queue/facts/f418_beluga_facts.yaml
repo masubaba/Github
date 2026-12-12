@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Beluga Whales Can Turn Their Heads 🐋
+description: |-
+  Beluga facts: flexible necks that let them turn their heads, a forehead 'melon' that changes shape and the nickname 'canaries of the sea'.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [beluga, whales, arctic, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Beluga whales can turn their *heads*.
+  query: beluga whale
+- text: Most other whales simply *can't*.
+  query: whale
+- text: Their rounded forehead can change *shape*.
+  query: beluga closeup
+- text: They make so many sounds they're called '*canaries* of the sea'.
+  query: beluga underwater
+- text: Babies are born *grey* and turn white later.
+  query: beluga calf
+- text: Follow for more *ocean* facts.
+  query: arctic ocean

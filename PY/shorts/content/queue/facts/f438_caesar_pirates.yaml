@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Julius Caesar Was Kidnapped by Pirates 🏴‍☠️
+description: |-
+  According to Plutarch, young Julius Caesar was kidnapped by pirates, demanded they ask for a higher ransom, and later captured and punished them.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [julius caesar, pirates, ancient rome, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Julius Caesar was once kidnapped by *pirates*.
+  query: pirate ship
+- text: He was a young man at the *time*.
+  query: ancient rome
+- text: Plutarch says he told them to ask for a *bigger* ransom.
+  query: gold coins
+- text: He promised he'd come back and *punish* them.
+  query: sea storm
+- text: After he was freed, he *did*.
+  query: roman ship
+- text: Follow for more *history* facts.
+  query: colosseum

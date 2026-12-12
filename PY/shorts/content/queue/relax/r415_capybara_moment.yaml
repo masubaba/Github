@@ -1,0 +1,28 @@
+mode: relax
+title: Which Capybara Moment Is the Cutest? 🦫
+label: which capybara moment is the cutest?
+description: |-
+  In a hot spring, with a bird friend, swimming or a baby. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [capybara, cute animals, chill, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: capybara hot spring
+  duration: 5
+  text: hot spring
+- query: capybara bird
+  duration: 5
+  text: bird friend
+- query: capybara swimming
+  duration: 5
+  text: swimming
+- query: baby capybara
+  duration: 5
+  text: baby

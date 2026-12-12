@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Cleopatra Wasn't Egyptian by Descent 👑
+description: |-
+  Cleopatra facts: she came from a Greek-Macedonian dynasty, spoke several languages and is said to be the first of her family to learn Egyptian.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cleopatra, ancient egypt, history facts, queens, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cleopatra wasn't Egyptian by *descent*.
+  query: cleopatra
+- text: Her family came from *Macedonia*, in Greece.
+  query: ancient greece
+- text: They ruled Egypt for nearly *300* years.
+  query: ancient egypt
+- text: She reportedly spoke *several* languages.
+  query: ancient scroll
+- text: She's said to be the first in her family to learn *Egyptian*.
+  query: hieroglyphs
+- text: Follow for more *history* facts.
+  query: pyramids

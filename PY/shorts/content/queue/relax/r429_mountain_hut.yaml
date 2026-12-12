@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Mountain Hut to Sleep In 🏔️
+label: Pick a mountain hut to sleep in
+description: |-
+  An alpine hut, a mountain refuge, a stone hut or a hut under the stars. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [mountain hut, mountains, adventure, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: alpine hut
+  duration: 4.5
+  text: A
+- query: mountain refuge
+  duration: 4.5
+  text: B
+- query: stone hut mountains
+  duration: 4.5
+  text: C
+- query: mountain hut stars
+  duration: 4.5
+  text: D

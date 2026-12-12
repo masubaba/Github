@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Beach Day Activity 🏖️
+label: Pick a beach day activity
+description: |-
+  Surfing, building a sandcastle, snorkeling or a beach walk. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [beach, summer, vacation, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: surfing
+  duration: 4.5
+  text: A
+- query: sandcastle
+  duration: 4.5
+  text: B
+- query: snorkeling
+  duration: 4.5
+  text: C
+- query: beach walk sunset
+  duration: 4.5
+  text: D

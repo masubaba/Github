@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Read the Color, Not the Word 🎨
+description: |-
+  The Stroop effect: naming the ink color of a word is slower when the word spells a different color, because reading is automatic.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [stroop effect, brain, attention, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: colorful sunset sea
+scenes:
+- text: Say the color,
+  highlight: not the word
+- text: This is called the Stroop effect
+- text: 1. The word 'RED' printed in blue ink
+- text: 2. Naming the color 'blue' feels slower
+- text: 3. Your brain reads words automatically
+- text: Reading is hard to switch off

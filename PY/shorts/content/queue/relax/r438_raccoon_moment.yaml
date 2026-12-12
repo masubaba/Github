@@ -1,0 +1,28 @@
+mode: relax
+title: Which Raccoon Moment Is the Cutest? 🦝
+label: which raccoon moment is the cutest?
+description: |-
+  Washing food, snacking, a baby raccoon or up a tree. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [raccoon, cute animals, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: raccoon washing
+  duration: 5
+  text: washing
+- query: raccoon eating
+  duration: 5
+  text: snacking
+- query: baby raccoon
+  duration: 5
+  text: baby
+- query: raccoon tree
+  duration: 5
+  text: up a tree

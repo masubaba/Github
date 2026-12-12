@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: One of the Oldest Law Codes Ever Written ⚖️
+description: |-
+  Hammurabi's Code: about 282 laws carved on a stone pillar in ancient Babylon around 1754 BC, now displayed in the Louvre.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hammurabi, ancient history, law, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This is one of the oldest law codes *ever*.
+  query: stone pillar
+- text: King Hammurabi ruled ancient *Babylon*.
+  query: ancient babylon
+- text: Around *1754 BC*, his laws were carved in stone.
+  query: carved stone
+- text: It lists about *282* laws.
+  query: ancient writing
+- text: Some follow the idea of 'an eye for an *eye*'.
+  query: scales of justice
+- text: Today, the pillar is in the *Louvre*. Follow for more.
+  query: louvre

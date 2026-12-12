@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You See Colors That Aren't There
+description: |-
+  Afterimages: after staring at a color, your eyes' color receptors get tired, so you briefly see the opposite color.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [afterimage, vision, perception, illusion, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: colorful sky sea
+scenes:
+- text: Why you see colors
+  highlight: that aren't there
+- text: 1. Stare at a red dot for 30 seconds
+- text: 2. Look at a white wall
+- text: 3. You'll see a greenish dot
+- text: 4. Tired color receptors cause it
+- text: Your eyes play tricks every day

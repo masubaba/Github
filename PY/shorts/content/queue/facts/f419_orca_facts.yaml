@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Orca Grandmothers Lead the Family 🐳
+description: |-
+  Orca facts: they're the largest dolphins, grandmothers often lead their families, and different groups have their own 'dialects'.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [orca, killer whale, ocean animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Orca families are often led by *grandmothers*.
+  query: orca
+- text: Orcas are one of the few animals with *menopause*.
+  query: orcas swimming
+- text: Older females help guide the group to *food*.
+  query: orca family
+- text: Different groups have their own *dialects*.
+  query: orca underwater
+- text: Families can stay together for *life*.
+  query: ocean
+- text: Follow for more *ocean* facts.
+  query: orca jumping

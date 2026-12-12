@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Boardwalk to Walk 🌾
+label: Pick a boardwalk to walk
+description: |-
+  Through a marsh, along a beach, in a forest or over a lake. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [boardwalk, walk, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: boardwalk marsh
+  duration: 4.5
+  text: A
+- query: beach boardwalk sunset
+  duration: 4.5
+  text: B
+- query: forest boardwalk
+  duration: 4.5
+  text: C
+- query: lake boardwalk
+  duration: 4.5
+  text: D

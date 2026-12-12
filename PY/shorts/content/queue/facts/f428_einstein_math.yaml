@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Einstein Didn't Fail Math 🧮
+description: |-
+  Einstein myth busted: he excelled at math as a student. He even denied the rumor himself. He did fail non-math parts of a university entrance exam at 16.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [einstein, myths, history facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Einstein didn't actually fail *math*.
+  query: einstein
+- text: He was actually *excellent* at it.
+  query: math equations
+- text: He'd learned advanced math by his *teens*.
+  query: chalkboard
+- text: He himself *denied* the rumor.
+  query: old newspaper
+- text: He did fail *non-math* parts of an entrance exam at 16.
+  query: exam
+- text: Myth *busted*. Follow for more.
+  query: science

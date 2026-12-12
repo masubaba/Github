@@ -1,0 +1,28 @@
+mode: relax
+title: Which Coral Color Is the Prettiest? 🪸
+label: which coral color is the prettiest?
+description: |-
+  Pink, purple, orange or blue. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [coral, ocean, colors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: pink coral
+  duration: 5
+  text: pink
+- query: purple coral
+  duration: 5
+  text: purple
+- query: orange coral
+  duration: 5
+  text: orange
+- query: blue coral
+  duration: 5
+  text: blue

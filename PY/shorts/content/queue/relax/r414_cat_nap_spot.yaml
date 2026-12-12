@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Nap Spot for the Cat 🐈
+label: Pick a nap spot for the cat
+description: |-
+  A box, a window, a blanket or a sunbeam. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cats, cozy, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cat in box
+  duration: 4.5
+  text: A
+- query: cat window
+  duration: 4.5
+  text: B
+- query: cat blanket
+  duration: 4.5
+  text: C
+- query: cat sunbeam
+  duration: 4.5
+  text: D

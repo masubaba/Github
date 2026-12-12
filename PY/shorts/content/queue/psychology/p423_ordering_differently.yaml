@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Order Differently Than Your Friends
+description: |-
+  A bar study found people ordering out loud in groups picked different drinks from each other, and liked their choice less.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [social influence, uniqueness, decision making, restaurants, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: warm sunset sea
+scenes:
+- text: Why you order differently
+  highlight: than your friends
+- text: 1. In groups, people ordered out loud
+- text: 2. They avoided picking the same thing
+- text: 3. They wanted to seem unique
+- text: 4. They liked their drinks less
+- text: Order what you actually want

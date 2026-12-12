@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Matcha Treat 🍵
+label: Pick a matcha treat
+description: |-
+  Matcha latte, matcha cake, matcha ice cream or whisked matcha. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [matcha, green tea, dessert, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: matcha latte
+  duration: 4.5
+  text: A
+- query: matcha cake
+  duration: 4.5
+  text: B
+- query: matcha ice cream
+  duration: 4.5
+  text: C
+- query: matcha whisk
+  duration: 4.5
+  text: D

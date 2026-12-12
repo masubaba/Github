@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Nikola Tesla Facts You Didn't Know ⚡
+description: |-
+  Nikola Tesla facts: he helped make AC power practical, held around 300 patents, spoke several languages, loved pigeons and died nearly broke.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [nikola tesla, inventors, electricity, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Nikola Tesla helped power the *modern* world.
+  query: electricity
+- text: He helped make *AC* power practical.
+  query: power lines
+- text: He held around *300* patents.
+  query: old invention
+- text: He could speak *several* different languages.
+  query: old books
+- text: He loved feeding *pigeons* in New York.
+  query: pigeons
+- text: Yet he died nearly *broke* in 1943.
+  query: new york
+- text: Follow for more *history* facts.
+  query: lightning

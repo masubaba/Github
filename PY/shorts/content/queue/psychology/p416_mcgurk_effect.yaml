@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What You See Changes What You Hear 👀
+description: |-
+  The McGurk effect: when lip movements don't match a sound, people often hear a different sound than the one played.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mcgurk effect, perception, brain, senses, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm blue sea
+scenes:
+- text: What you see changes
+  highlight: what you hear
+- text: This is called the McGurk effect
+- text: '1. A sound is played: ''ba'''
+- text: 2. The lips on video say 'ga'
+- text: 3. Many people hear 'da'
+- text: Your senses work as a team

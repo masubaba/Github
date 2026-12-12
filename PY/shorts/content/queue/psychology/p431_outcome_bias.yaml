@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Good Results Don't Always Mean Good Decisions
+description: |-
+  Outcome bias: research shows people judge a decision by how it turned out, even when the result was mostly luck.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [outcome bias, decision making, luck, bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea grey
+scenes:
+- text: Good results don't always
+  highlight: mean good decisions
+- text: This is called outcome bias
+- text: 1. A risky bet pays off once
+- text: 2. We call it a smart move
+- text: 3. A good plan fails by bad luck
+- text: Judge the decision, not just the result

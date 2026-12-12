@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Mishear Song Lyrics 🎵
+description: |-
+  Mondegreens are misheard lyrics. Your brain fills unclear sounds with words it expects, often getting them wrong.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [misheard lyrics, music, perception, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea music
+scenes:
+- text: Why we mishear
+  highlight: song lyrics
+- text: 1. Singing blurs words together
+- text: 2. Your brain fills gaps with likely words
+- text: 3. Sometimes it guesses wrong
+- text: 4. Misheard lyrics are called mondegreens
+- text: What lyric did you get wrong for years?

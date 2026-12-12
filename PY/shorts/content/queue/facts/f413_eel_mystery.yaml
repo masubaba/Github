@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Eels Are One of Nature's Biggest Mysteries 🌊
+description: |-
+  European eel facts: they're born far away in the Sargasso Sea, travel thousands of kilometers, and their breeding has never been directly observed in the wild.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eels, ocean mysteries, migration, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Eels are one of nature's biggest *mysteries*.
+  query: eel
+- text: European eels are born in the *Sargasso* Sea.
+  query: ocean
+- text: Tiny larvae drift thousands of km to *Europe*.
+  query: ocean current
+- text: Years later, adults swim all the way *back*.
+  query: deep ocean
+- text: No one has directly seen them *breed* in the wild.
+  query: dark sea
+- text: Follow for more *ocean* mysteries.
+  query: underwater

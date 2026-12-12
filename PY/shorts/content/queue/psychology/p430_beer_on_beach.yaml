@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why the Same Drink Costs More at a Resort
+description: |-
+  Economist Richard Thaler found people would pay more for the same beer from a fancy resort than from a small store.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [transaction utility, money psychology, prices, behavioral economics, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach sunset calm
+scenes:
+- text: Why the same drink
+  highlight: feels fair at a resort
+- text: 1. Imagine buying a cold drink at the beach
+- text: 2. Would you pay more if it's from a resort?
+- text: 3. Many people said yes
+- text: 4. Same drink, different 'fair' price
+- text: We judge prices by where, not just what

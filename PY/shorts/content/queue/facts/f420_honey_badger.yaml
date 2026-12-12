@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Honey Badgers Are Tougher Than They Look 🦡
+description: |-
+  Honey badger facts: thick loose skin that lets them twist free, raids on beehives, fast digging and resistance to some snake venom.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [honey badger, animal facts, africa, wildlife, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Honey badgers are *tougher* than they look.
+  query: honey badger
+- text: Their skin is thick and *loose*.
+  query: badger
+- text: If grabbed, they can twist around and *fight* back.
+  query: savanna
+- text: They raid *beehives* for larvae and honey.
+  query: beehive
+- text: They can resist some snake *venom*.
+  query: snake
+- text: Follow for more *animal* facts.
+  query: africa wildlife

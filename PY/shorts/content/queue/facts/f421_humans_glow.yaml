@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Humans Actually Glow in the Dark ✨
+description: |-
+  A 2009 study found the human body gives off a tiny amount of visible light, about 1,000 times too weak for our eyes to see.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [human body, bioluminescence, science facts, body facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Believe it or not, humans actually *glow*.
+  query: dark room
+- text: A 2009 study captured light coming from people's *bodies*.
+  query: camera
+- text: It's about *1,000* times too weak for our eyes.
+  query: human silhouette
+- text: The face glowed more than other *areas*.
+  query: face dark
+- text: It changed over the course of the *day*.
+  query: clock
+- text: You're literally *glowing*. Follow for more.
+  query: glowing light

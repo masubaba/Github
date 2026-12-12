@@ -1,0 +1,28 @@
+mode: relax
+title: Which Bird of Prey Is the Coolest? 🦅
+label: which bird of prey is the coolest?
+description: |-
+  Eagle, falcon, hawk or barn owl. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [birds of prey, eagle, birds, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: eagle
+  duration: 5
+  text: eagle
+- query: falcon
+  duration: 5
+  text: falcon
+- query: hawk
+  duration: 5
+  text: hawk
+- query: barn owl flying
+  duration: 5
+  text: barn owl

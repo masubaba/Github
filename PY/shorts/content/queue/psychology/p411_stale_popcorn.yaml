@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Eat Popcorn Even When It's Stale 🍿
+description: |-
+  A study found habitual popcorn eaters ate about as much stale popcorn as fresh in a cinema, showing how strongly habits run on autopilot.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [habits, food psychology, autopilot, behavior, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea calm
+scenes:
+- text: Why you eat popcorn
+  highlight: even when it's stale
+- text: 1. People got fresh or stale popcorn
+- text: 2. In a cinema, habit eaters ate both
+- text: 3. In a meeting room, they ate less stale
+- text: 4. The setting triggered the habit
+- text: Change the setting to change the habit

@@ -8,3 +8,4 @@ config:
     publish_at: ""
     daily_limit: 6
     delete_after_upload: true
+    slots: ["16:30", "21:30"]

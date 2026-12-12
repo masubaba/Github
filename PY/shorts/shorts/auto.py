@@ -18,6 +18,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import upload as yt
+from .upload import AuthError, QuotaError
 from . import validate, video
 from .common import ROOT, load_script
 
@@ -97,7 +98,7 @@ def _order_key(f: Path):
     return (-prio, int(num.group(1)) if num else 0, f.name)
 
 
-def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Path | None:
+def _pick(topics: list[str], st: dict, only: str | None, uploading: bool, skip=()) -> Path | None:
     order = topics
     if only:
         order = [only]
@@ -111,6 +112,8 @@ def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Pat
     for n, t in enumerate(order):
         for f in sorted((QUEUE / t).glob("*.yaml"), key=_order_key):
             key = f.relative_to(ROOT).as_posix()
+            if key in skip:
+                continue  # bu çalışmada hata verdi, sıradakine geç
             nb = re.search(r'^not_before:\s*"?(\d{4}-\d{2}-\d{2})', f.read_text(encoding="utf-8")[:600], re.M)
             if nb and nb.group(1) > datetime.now().strftime("%Y-%m-%d"):
                 continue  # tarihi gelmedi (ör. yılbaşı videoları)
@@ -128,7 +131,9 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
         no_upload: bool = False, log=print) -> int:
     acfg = cfg.get("auto", {})
     topics = acfg.get("rotation", ["relax", "facts", "psychology"])
-    count = count or int(acfg.get("per_run", 1))
+    manual = count is not None
+    per_run = int(acfg.get("per_run", 1))
+    count = count or per_run
     can_upload = acfg.get("upload", True) and not no_upload and yt.has_credentials()
     if acfg.get("upload", True) and not no_upload and not can_upload:
         log("! YouTube izin dosyası yok: videolar üretilecek, yükleme izin dosyası gelince yapılacak.")
@@ -138,6 +143,13 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
         if left <= 0:
             log("Bugünkü yükleme sınırına ulaşıldı. Çıkılıyor.")
             return 0
+        if not manual:  # kaçan çalışmayı telafi et: o saate kadar yüklenmiş olması gereken kadar
+            now = datetime.now().strftime("%H:%M")
+            passed = sum(1 for x in acfg.get("slots", []) if x <= now)
+            count = per_run * max(1, passed) - _uploaded_today()
+            if count <= 0:
+                log("Bu saate kadarki yüklemeler zaten tamam. Çıkılıyor.")
+                return 0
         count = min(count, left)
 
     lock = LOGS / "auto.lock"
@@ -175,11 +187,45 @@ def _alive(lock: Path) -> bool:
     return code.value == 259  # STILL_ACTIVE
 
 
+def _quarantine(f: Path, t: str, reason: str, log) -> None:
+    """Defalarca hata veren senaryo kuyruktan çıkarılır (content/failed), sıradakine geçilir."""
+    bad = QUEUE.parent / "failed" / t / f.name
+    bad.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(f), str(bad))
+    log(f"  ! {f.name} tekrar tekrar hata verdi, content/failed klasörüne alındı: {reason[:150]}")
+
+
+def _summary(cfg, done_count: int, errors: list[str], left: dict, can_upload: bool, stopped: str = "") -> None:
+    """Tüm kanallar için tek dosyada kısa günlük özet: logs/daily_summary.log (ana klasör)."""
+    ch = cfg.get("_channel") or "calmtime"
+    total = sum(left.values())
+    low = [k for k, v in left.items() if v < 10]
+    parts = [datetime.now().strftime("%Y-%m-%d %H:%M"), f"{ch:<9}",
+             f"bu çalışma {done_count} {'yüklendi' if can_upload else 'üretildi'}",
+             f"bugün toplam {_uploaded_today()} yüklendi", f"kuyruk {total}"]
+    if errors:
+        parts.append(f"{len(errors)} hata: " + " | ".join(e[:80] for e in errors[:3]))
+    if stopped:
+        parts.append("DURDU: " + stopped[:160])
+    if total < 30 or low:
+        parts.append("UYARI kuyruk azalıyor: " + (", ".join(low) if low else str(total)))
+    p = ROOT / "logs" / "daily_summary.log"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with open(p, "a", encoding="utf-8") as fh:
+        fh.write("  ·  ".join(parts) + "\n")
+
+
 def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
     st = _load_state()
+    fails = st.setdefault("fails", {})
+    skip: set[str] = set()
+    errors: list[str] = []
+    stopped = ""
     done_count = 0
-    for _ in range(count):
-        f = _pick(topics, st, topic, can_upload)
+    tries = 0
+    while done_count < count and tries < count + 6:  # hatalı senaryo yüzünden hedef eksik kalmasın
+        tries += 1
+        f = _pick(topics, st, topic, can_upload, skip)
         if not f:
             log("Kuyrukta uygun senaryo kalmadı.")
             break
@@ -192,49 +238,84 @@ def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
             shutil.move(str(f), str(bad))
             log(f"  ! {f.name} geçersiz, content/invalid klasörüne alındı: {'; '.join(errs)}")
             continue
-        script = load_script(f)
         now = datetime.now().strftime("%Y-%m-%d %H:%M")
-        log(f"\n=== [{t}] {script.get('title')} ({f.name})")
+        title = f.stem
         try:
+            script = load_script(f)
+            title = script.get("title") or f.stem
+            log(f"\n=== [{t}] {title} ({f.name})")
             built = st["built"].get(key)
             if built and Path(built).exists():
                 out = Path(built)
                 log(f"  daha önce üretilmiş: {out}")
             else:
-                out = video.build(script, cfg, name=f.stem, log=log)
+                for attempt in (1, 2):  # geçici hatalara (ağ, ffmpeg) karşı bir kez daha dene
+                    try:
+                        out = video.build(script, cfg, name=f.stem, log=log)
+                        break
+                    except Exception as e:
+                        if attempt == 2:
+                            raise
+                        log(f"  ! üretim hatası ({e}), 60 sn sonra tekrar deneniyor")
+                        time.sleep(60)
                 st["built"][key] = str(out)
                 _save_state(st)
 
             if not can_upload:
-                _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": script.get("title"),
+                _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": title,
                       "durum": "üretildi (yükleme bekliyor)", "video": str(out), "youtube": ""})
                 st["last_topic"] = t
                 _save_state(st)
                 done_count += 1
                 continue
 
-            vid = yt.upload(out, script, cfg, log=log, publish_at=_next_publish_at(acfg.get("publish_at", "")))
+            for attempt in (1, 2, 3):
+                try:
+                    vid = yt.upload(out, script, cfg, log=log,
+                                    publish_at=_next_publish_at(acfg.get("publish_at", "")))
+                    break
+                except (AuthError, QuotaError):
+                    raise
+                except Exception as e:
+                    if attempt == 3:
+                        raise
+                    log(f"  ! yükleme hatası ({e}), {120 * attempt} sn sonra tekrar deneniyor")
+                    time.sleep(120 * attempt)
             if vid and acfg.get("delete_after_upload"):
                 _delete_output(out, log)
             dest = DONE / t / f.name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(f), str(dest))
             st["built"].pop(key, None)
+            fails.pop(key, None)
             st["last_topic"] = t
             _save_state(st)
-            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": script.get("title"),
+            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": title,
                   "durum": "yüklendi", "video": str(out), "youtube": f"https://youtube.com/shorts/{vid}"})
             done_count += 1
+        except (AuthError, QuotaError) as e:  # bunlar senaryonun suçu değil: çalışmayı durdur, video kalsın
+            stopped = str(e)
+            log(f"  ! DURDU: {e}")
+            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": title,
+                  "durum": f"durdu: {str(e)[:200]}", "video": "", "youtube": ""})
+            break
         except Exception as e:  # bir video bozulsa da diğerleri devam etsin
             log(f"  ! HATA: {e}")
-            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": script.get("title"),
+            errors.append(f"{f.name}: {e}")
+            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": title,
                   "durum": f"hata: {str(e)[:200]}", "video": "", "youtube": ""})
-            st["last_topic"] = t
+            skip.add(key)
+            fails[key] = fails.get(key, 0) + 1
+            if fails[key] >= 2 and f.exists():
+                _quarantine(f, t, str(e), log)
+                st["built"].pop(key, None)
+                fails.pop(key, None)
             _save_state(st)
 
     left = queue_status(topics)
     log(f"\nBitti: {done_count} video. Kuyrukta kalan: " + ", ".join(f"{k} {v}" for k, v in left.items()))
-    low = [k for k, v in left.items() if v < 3]
-    if low:
-        log("! Kuyruk azalıyor: " + ", ".join(low) + " için yeni senaryo ekle.")
+    low = [k for k, v in left.items() if v < 10]
+    if sum(left.values()) < 30 or low:
+        log("! UYARI: kuyruk azalıyor (" + (", ".join(low) or str(sum(left.values()))) + "), yeni senaryo ekle.")
+    _summary(cfg, done_count, errors, left, can_upload, stopped)
     return done_count

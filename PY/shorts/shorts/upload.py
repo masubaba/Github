@@ -1,6 +1,9 @@
 """YouTube Data API v3 ile yükleme (varsayılan: private)."""
 from __future__ import annotations
 
+import os
+import httplib2
+import time
 from pathlib import Path
 
 from google.auth.transport.requests import Request
@@ -14,6 +17,14 @@ from .common import env, resolve
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
 
+class AuthError(RuntimeError):
+    """YouTube bağlantısı (token) geçersiz: kullanıcı 'main.py [--channel X] auth' ile yeniden bağlamalı."""
+
+
+class QuotaError(RuntimeError):
+    """Günlük YouTube API kotası doldu: yarın (kota sıfırlanınca) devam edilir."""
+
+
 def _credentials() -> Credentials:
     secrets = resolve(env("YOUTUBE_CLIENT_SECRETS", "credentials/client_secret.json"))
     token = resolve(env("YOUTUBE_TOKEN_FILE", "credentials/token.json"))
@@ -21,7 +32,15 @@ def _credentials() -> Credentials:
     if creds and creds.valid:
         return creds
     if creds and creds.expired and creds.refresh_token:
-        creds.refresh(Request())
+        try:
+            creds.refresh(Request())
+        except Exception as e:
+            from google.auth.exceptions import RefreshError
+            if isinstance(e, RefreshError) or "invalid_grant" in str(e):
+                raise AuthError(f"YouTube token yenilenemedi ({e}). Yeniden bağlanmak gerekiyor: main.py auth") from e
+            raise  # ağ hatası vb.: üst katman yeniden dener
+    elif os.environ.get("SHORTS_UNATTENDED"):  # zamanlayıcıda tarayıcı açıp sonsuza dek bekleme
+        raise AuthError("YouTube token yok ya da geçersiz. Yeniden bağlanmak gerekiyor: main.py auth")
     else:
         if not secrets.exists():
             raise FileNotFoundError(
@@ -63,16 +82,38 @@ def upload(video: Path, script: dict, cfg: dict, privacy: str | None = None, log
     if publish_at:  # planlı yayın: private yüklenir, bu saatte YouTube kendisi herkese açar
         body["status"]["privacyStatus"] = "private"
         body["status"]["publishAt"] = publish_at
-    yt = build("youtube", "v3", credentials=_credentials())
+    from googleapiclient.errors import HttpError
+    yt = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
     req = yt.videos().insert(
         part="snippet,status", body=body,
         media_body=MediaFileUpload(str(video), mimetype="video/mp4", chunksize=8 << 20, resumable=True),
     )
-    resp = None
+    resp, fails = None, 0
     while resp is None:
-        status, resp = req.next_chunk()
-        if status:
-            log(f"  yükleniyor: %{int(status.progress() * 100)}")
+        try:
+            status, resp = req.next_chunk()
+            fails = 0
+            if status:
+                log(f"  yükleniyor: %{int(status.progress() * 100)}")
+        except HttpError as e:
+            text = str(e)
+            if "quotaExceeded" in text or "uploadLimitExceeded" in text or "dailyLimitExceeded" in text:
+                raise QuotaError(f"YouTube kotası/yükleme sınırı doldu: {text[:200]}") from e
+            if "accessNotConfigured" in text or "SERVICE_DISABLED" in text:
+                raise AuthError("Bu kanalın Cloud projesinde 'YouTube Data API v3' etkin değil, Enable'a basılmalı.") from e
+            if e.resp.status in (401,):
+                raise AuthError(f"YouTube yetki hatası: {text[:200]}") from e
+            if e.resp.status not in (500, 502, 503, 504) or fails >= 5:
+                raise
+            fails += 1
+            log(f"  ! geçici YouTube hatası ({e.resp.status}), {30 * fails} sn sonra tekrar deneniyor")
+            time.sleep(30 * fails)
+        except (OSError, ConnectionError, TimeoutError, httplib2.HttpLib2Error) as e:  # ağ koptu: kaldığı yerden devam
+            if fails >= 5:
+                raise
+            fails += 1
+            log(f"  ! ağ hatası ({e}), {30 * fails} sn sonra tekrar deneniyor")
+            time.sleep(30 * fails)
     vid = resp["id"]
     log(f"Yüklendi ({body['status']['privacyStatus']}): https://youtube.com/shorts/{vid}")
     return vid

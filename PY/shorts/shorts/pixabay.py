@@ -9,7 +9,7 @@ import re
 
 import requests
 
-from .common import CACHE, env, remember_clip, used_clips
+from .common import CACHE, env, http, remember_clip, used_clips
 
 API = "https://pixabay.com/api/videos/"
 
@@ -34,7 +34,7 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     no_people = bool(re.search(r"(no|without) (people|person|humans?)", query, re.I))
     if no_people:  # Pixabay "no people" kelimelerini aramaya katar; ifadeyi çıkarıp etiketlerden süzüyoruz
         query = re.sub(r"(no|without) (people|person|humans?)", " ", query, flags=re.I).strip()
-    r = requests.get(
+    r = http().get(
         API,
         params={"key": key, "q": query[:100], "per_page": max(3, int(cfg.get("per_page", 20))),
                 "safesearch": "true", "video_type": cfg.get("video_type", "film")},
@@ -61,7 +61,7 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     CACHE.mkdir(parents=True, exist_ok=True)
     dest = CACHE / ("pxb_" + hashlib.sha1(f["url"].encode()).hexdigest()[:16] + ".mp4")
     if not dest.exists():
-        with requests.get(f["url"], stream=True, timeout=120) as dl:
+        with http().get(f["url"], stream=True, timeout=120) as dl:
             dl.raise_for_status()
             tmp = dest.with_suffix(".part")
             with open(tmp, "wb") as fh:

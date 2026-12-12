@@ -97,3 +97,21 @@ def duration(path: str | Path) -> float:
 def ff_path(p: str | Path) -> str:
     """ffmpeg filtre içinde kullanılacak Windows yolu (C\\:/...)."""
     return str(Path(p).resolve()).replace("\\", "/").replace(":", "\\:")
+
+
+_HTTP = None
+
+
+def http():
+    """Ağ hatalarında bekleyip yeniden deneyen ortak requests oturumu (Pixabay/Pexels)."""
+    global _HTTP
+    if _HTTP is None:
+        import requests
+        from requests.adapters import HTTPAdapter
+        from urllib3.util.retry import Retry
+        _HTTP = requests.Session()
+        retry = Retry(total=5, connect=5, read=5, backoff_factor=2,
+                      status_forcelist=(429, 500, 502, 503, 504), allowed_methods=("GET",))
+        _HTTP.mount("https://", HTTPAdapter(max_retries=retry))
+        _HTTP.mount("http://", HTTPAdapter(max_retries=retry))
+    return _HTTP

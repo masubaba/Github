@@ -8,6 +8,7 @@ config:
     publish_at: ""
     daily_limit: 6
     delete_after_upload: true
+    slots: ["17:00", "22:00"]
   relax:
     music_volume: 0.12      # ney/enstrümantal iyice arkada
   ambient_volume: 0.45      # doğa sesi (assets/ambient/<tür>)

@@ -234,6 +234,7 @@ auto:                           # python main.py auto  (zamanlayıcı bunu çal�
   publish_at: ""                # "" = private kalır (telefondan sen yayınlarsın); "18:00" = o saatte otomatik yayın
   daily_limit: 6                # günde en fazla bu kadar yükleme (kaçırılan görevler üst üste binse de)
   delete_after_upload: true     # YouTube video id alınınca bilgisayardaki video klasörü silinir
+  slots: ["16:00", "21:00"]     # zamanlayıcı saatleri: kaçan çalışma telafi edilir (günlük sınırı aşmadan)
 
 music:
   auto_import_from: "~/Downloads"   # her build'de listedeki yeni müzikleri buradan assets\music\<konu> altına taşır ("" = kapalı)

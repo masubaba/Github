@@ -7,7 +7,7 @@ from pathlib import Path
 
 import requests
 
-from .common import CACHE, env, remember_clip, used_clips
+from .common import CACHE, env, http, remember_clip, used_clips
 
 API = "https://api.pexels.com/videos/search"
 
@@ -26,7 +26,7 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     key = env("PEXELS_API_KEY")
     if not key:
         return None
-    r = requests.get(
+    r = http().get(
         API,
         headers={"Authorization": key},
         params={"query": query, "orientation": cfg.get("orientation", "portrait"),
@@ -51,7 +51,7 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     name = hashlib.sha1(f["link"].encode()).hexdigest()[:16] + ".mp4"
     dest = CACHE / name
     if not dest.exists():
-        with requests.get(f["link"], stream=True, timeout=120) as dl:
+        with http().get(f["link"], stream=True, timeout=120) as dl:
             dl.raise_for_status()
             tmp = dest.with_suffix(".part")
             with open(tmp, "wb") as fh:

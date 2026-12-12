@@ -115,10 +115,17 @@ def main() -> int:
     vo = sp.add_parser("voices", help="Her ses profili için örnek mp3 üretir")
     vo.add_argument("--text", help="Tüm profillerde okunacak metin (boşsa profile özel örnek)")
     vo.add_argument("--profile", help="Sadece bu profil (ya da 'hype_facts_' gibi bir önek)")
+    im = sp.add_parser("import-music", help="İndirilen müzikleri konularına göre assets\\music altına taşır")
+    im.add_argument("--from", dest="src", default=str(Path.home() / "Downloads"))
+    im.add_argument("--apply", action="store_true", help="Gerçekten taşı (yoksa sadece listeler)")
     k = sp.add_parser("set-key", help="API anahtarını .env dosyasına güvenle yazar")
     k.add_argument("service", choices=list(KEY_NAMES))
     a = ap.parse_args()
 
+    if a.cmd == "import-music":
+        from shorts import music
+        music.import_music(Path(a.src), a.apply)
+        return 0
     if a.cmd == "set-key":
         return cmd_set_key(a.service)
     cfg = load_config(a.config)

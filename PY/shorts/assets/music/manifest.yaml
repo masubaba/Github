@@ -1,0 +1,38 @@
+# Müzik kataloğu: hangi parça hangi konuya ve ruh haline ait.
+# Kaynak: YouTube Studio Ses Kitaplığı (atıf gerektirmeyenler). Liste: Calmtime_Shorts müzik listesi.
+# import-music komutu dosya adını 'title' ile eşleştirip parçayı assets\music\<category>\ altına taşır.
+# mood: calm | dramatic | sad   (senaryoda 'music_mood' ile seçilebilir)
+tracks:
+  # --- relax ---
+  - {title: "Somnia Variation 1 relax and sleep", artist: "Reed Mathis", category: relax, mood: calm}
+  - {title: "Somnia Variation 3 relax and sleep", artist: "Reed Mathis", category: relax, mood: calm}
+  - {title: "Somnia Variation 5 relax and sleep", artist: "Reed Mathis", category: relax, mood: calm}
+  - {title: "Eternal Garden", artist: "Dan Henig", category: relax, mood: calm}
+  - {title: "Nebular Focus", artist: "Dan Henig", category: relax, mood: calm}
+  - {title: "Violet Spirit", artist: "Dan Henig", category: relax, mood: calm}
+  - {title: "Rain Over Kyoto Station", artist: "The Mini Vandals", category: relax, mood: calm}
+  - {title: "Floating Lanterns", artist: "The Mini Vandals", category: relax, mood: calm}
+  - {title: "Jomon Grove", artist: "The Mini Vandals", category: relax, mood: calm}
+  - {title: "Sleep Music No. 1", artist: "Chris Haugen", category: relax, mood: calm}
+  - {title: "Moonlight Magic", artist: "Asher Fulero", category: relax, mood: calm}
+  - {title: "Exploring The Crystal Caves", artist: "Asher Fulero", category: relax, mood: calm}
+  - {title: "The Palace Gardens", artist: "Asher Fulero", category: relax, mood: calm}
+  - {title: "Snowfall", artist: "Asher Fulero", category: relax, mood: calm}
+  - {title: "Owls", artist: "Lish Grooves", category: relax, mood: calm}
+  # --- facts ---
+  - {title: "Pulsar", artist: "The Grey Room / Density & Time", category: facts, mood: calm}
+  - {title: "Event Horizon", artist: "The Grey Room / Density & Time", category: facts, mood: calm}
+  - {title: "Laniakea", artist: "The Grey Room / Density & Time", category: facts, mood: calm}
+  - {title: "Galactic Bass", artist: "John Patitucci", category: facts, mood: calm}
+  - {title: "Phillip Glass Elevator", artist: "Ezra Lipp", category: facts, mood: calm}
+  - {title: "Sample Mind", artist: "Freedom Trail Studio", category: facts, mood: calm}
+  - {title: "Helium", artist: "TrackTribe", category: facts, mood: calm}
+  - {title: "Colony", artist: "TrackTribe", category: facts, mood: calm}
+  # --- psychology ---
+  - {title: "A Stroll Alone", artist: "Everet Almond", category: psychology, mood: calm}
+  - {title: "From Here on In", artist: "Everet Almond", category: psychology, mood: calm}
+  - {title: "perpetual paradigm", artist: "Lish Grooves", category: psychology, mood: calm}
+  - {title: "Drifting Memories", artist: "The Mini Vandals", category: psychology, mood: dramatic}
+  - {title: "Inconsciousness", artist: "Mini Vandals", category: psychology, mood: sad}
+  - {title: "Things I Could Have Said", artist: "Adam MacDougall", category: psychology, mood: sad}
+  - {title: "Between The Spaces", artist: "The Soundlings", category: psychology, mood: dramatic}

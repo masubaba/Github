@@ -188,6 +188,9 @@ tts:
   length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
   sapi_voice: ""                # boş = sistem varsayılanı
 
+music:
+  auto_import_from: "~/Downloads"   # her build'de listedeki yeni müzikleri buradan assets\music\<konu> altına taşır ("" = kapalı)
+
 relax:                          # konuşmasız rahatlatıcı videolar (mode: relax)
   scene_duration: 7             # sahnede 'duration' yoksa kullanılır (sn)
   fade: 0.6                     # sahne giriş/çıkış kararma süresi (sn)

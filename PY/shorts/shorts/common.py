@@ -33,6 +33,7 @@ def load_script(path: str | Path) -> dict:
         data = yaml.safe_load(f)
     if not data.get("scenes"):
         raise ValueError(f"{path}: 'scenes' listesi boş")
+    data["_path"] = str(Path(path).resolve())  # müzik konusu klasörden çıkarılır
     return data
 
 

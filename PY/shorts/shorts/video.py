@@ -6,7 +6,7 @@ import re
 import textwrap
 from pathlib import Path
 
-from . import stock, tts
+from . import music, stock, tts
 from .common import OUTPUT, ROOT, duration, ff_path, ffmpeg
 
 
@@ -93,9 +93,7 @@ def _pick_music(script: dict) -> Path | None:
         if not p.exists():
             raise FileNotFoundError(f"Müzik dosyası yok: {p}")
         return p
-    music_dir = ROOT / "assets" / "music"
-    tracks = [p for ext in ("*.mp3", "*.m4a", "*.wav", "*.ogg") for p in sorted(music_dir.glob(ext))]
-    return random.choice(tracks) if tracks else None
+    return music.pick(script)[0]
 
 
 def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
@@ -107,10 +105,14 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     work.mkdir(parents=True, exist_ok=True)
 
     cfg = {**cfg, "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": script.get("profile")}}
+    auto = (cfg.get("music") or {}).get("auto_import_from")
+    if auto and Path(auto).expanduser().exists():  # yeni inen müzikleri sormadan doğru klasöre al
+        music.import_music(Path(auto).expanduser(), apply=True, log=lambda m: log(m) if "taşındı" in m else None)
     track = _pick_music(script)
     if mode == "relax" and not track:
         raise FileNotFoundError(
-            "Rahatlatıcı videolar için müzik zorunlu: assets\\music klasörüne telifsiz bir mp3 koy "
+            "Rahatlatıcı videolar için müzik zorunlu: assets\\music\\relax klasörüne müzik koy "
+            "(python main.py import-music) "
             "ya da senaryoda 'music: dosya.mp3' yaz."
         )
 
@@ -137,7 +139,7 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
             "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
             "-movflags", "+faststart", final,
         )
-        log(f"  müzik: {track.name}")
+        log(f"  müzik ({music.category_for(script)}): {track.name}")
 
     total = duration(final)
     log(f"Bitti: {final} ({total:.1f} sn)")

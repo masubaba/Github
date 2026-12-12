@@ -16,6 +16,12 @@ CACHE = ROOT / "cache"
 
 load_dotenv(ROOT / ".env")
 
+try:  # HTTPS için Windows sertifika deposunu kullan (antivirüs/proxy SSL incelemesinde gerekli)
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 
 def load_config(path: str | Path | None = None) -> dict:
     with open(path or ROOT / "config.yaml", encoding="utf-8") as f:

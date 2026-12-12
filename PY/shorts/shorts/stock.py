@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from urllib.parse import quote_plus
 
 from . import pexels, pixabay
 from .common import env
@@ -26,7 +27,12 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int, log=prin
         try:
             clip = fn(query, min_duration, cfg.get(name, {}), want_w)
         except Exception as e:  # ağ/anahtar hatası -> sıradaki kaynak
-            log(f"  ! {name} hatası ({query}): {e}")
+            msg, key = str(e), env(SOURCES[name][1]) or ""
+            if key:
+                msg = msg.replace(key, "***").replace(quote_plus(key), "***")
+            if "400" in msg and name == "pixabay":
+                msg += " (anahtar geçersiz olabilir: python main.py set-key pixabay)"
+            log(f"  ! {name} hatası ({query}): {msg[:300]}")
             continue
         if clip:
             return clip, name

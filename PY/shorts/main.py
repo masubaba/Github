@@ -9,6 +9,7 @@ Kullanım:
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -29,7 +30,9 @@ def cmd_check(cfg: dict) -> int:
         ok &= bool(p)
     print(f"[{'OK' if tts.piper_available(cfg['tts']) else 'YOK'}] Piper: {resolve(cfg['tts']['piper_model'])} (yoksa Windows SAPI kullanılır)")
     print(f"[{'OK' if env('PEXELS_API_KEY') else 'YOK'}] PEXELS_API_KEY")
-    print(f"[{'OK' if env('PIXABAY_API_KEY') else 'YOK'}] PIXABAY_API_KEY")
+    pk = env("PIXABAY_API_KEY")
+    pk_state = "YOK" if not pk else ("OK" if re.fullmatch(r"\d+-[0-9a-fA-F]+", pk) else "HATALI")
+    print(f"[{pk_state}] PIXABAY_API_KEY" + (" (biçimi yanlış; tekrar gir: python main.py set-key pixabay)" if pk_state == "HATALI" else ""))
     act = stock.active_sources(cfg)
     print(f"[{'OK' if act else 'YOK'}] Video kaynağı ({cfg.get('stock', {}).get('source', 'auto')}): "
           f"{', '.join(act) if act else 'hiçbiri, düz renk arka plan kullanılır'}")
@@ -52,6 +55,9 @@ def cmd_set_key(service: str) -> int:
     value = getpass.getpass(f"{service} anahtarını yapıştır (ekranda görünmez) ve Enter'a bas: ").strip()
     if not value:
         print("Boş girildi, bir şey değişmedi.")
+        return 1
+    if " " in value or "main.py" in value or len(value) < 15:
+        print("Bu bir anahtara benzemiyor (boşluk ya da komut metni içeriyor). Sadece anahtarı yapıştır.")
         return 1
     set_key(str(env_file), KEY_NAMES[service], value, quote_mode="never")
     print(f"Kaydedildi: {env_file} ({KEY_NAMES[service]}, {len(value)} karakter)")

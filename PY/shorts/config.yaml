@@ -42,7 +42,15 @@ relax:                          # konuşmasız rahatlatıcı videolar (mode: rel
   music_volume: 0.8             # müzik burada ana ses, o yüzden yüksek
   text_y: "(h-text_h)/2"        # isteğe bağlı yazı ekranın ortasında
 
+stock:
+  source: "auto"                # auto | pexels | pixabay  (auto: anahtarı olan kaynakları sırayla dener)
+  prefer: "pexels"              # auto modunda önce denenecek kaynak
+
 pexels:
   orientation: "portrait"
   size: "medium"                # large | medium | small
   per_page: 8
+
+pixabay:
+  per_page: 10
+  video_type: "film"            # film | animation | all

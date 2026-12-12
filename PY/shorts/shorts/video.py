@@ -6,7 +6,7 @@ import re
 import textwrap
 from pathlib import Path
 
-from . import pexels, tts
+from . import stock, tts
 from .common import OUTPUT, ROOT, duration, ff_path, ffmpeg
 
 
@@ -51,14 +51,11 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         audio_in = ["-i", str(wav)]
         fade = 0.0
 
-    clip = None
-    if scene.get("clip"):  # yerel klip verilmişse Pexels'e gidilmez
-        clip = _local(scene["clip"])
+    clip, source = None, None
+    if scene.get("clip"):  # yerel klip verilmişse stok siteye gidilmez
+        clip, source = _local(scene["clip"]), "yerel"
     elif scene.get("query"):
-        try:
-            clip = pexels.fetch_clip(scene["query"], dur, cfg["pexels"], W)
-        except Exception as e:  # ağ hatası vb. -> düz arka plan
-            log(f"  ! Pexels hatası ({scene['query']}): {e}")
+        clip, source = stock.fetch_clip(scene["query"], dur, cfg, W, log)
 
     if clip:
         bg = ["-stream_loop", "-1", "-i", str(clip)]
@@ -83,7 +80,7 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         "-c:v", "libx264", "-preset", v["preset"], "-crf", str(v["crf"]), "-r", str(fps),
         "-c:a", "aac", "-b:a", "160k", out,
     )
-    log(f"  sahne {i + 1}: {dur:.1f} sn, ses={engine}, arka plan={'video' if clip else 'düz renk'}")
+    log(f"  sahne {i + 1}: {dur:.1f} sn, ses={engine}, arka plan={source or 'düz renk'}")
     return out
 
 

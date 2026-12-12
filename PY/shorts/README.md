@@ -34,9 +34,12 @@ C:\WORKS\.venv\Scripts\python.exe main.py build content\bilgi_ornek.yaml --uploa
 
 ## Anahtarlar (git'e girmez)
 
+Video kaynağı `config.yaml` → `stock.source` ile seçilir. `auto` hangi anahtar varsa onu kullanır; ikisi de varsa biri sonuç vermezse diğerini dener.
+
 | Ne | Nereden | Nereye |
 |---|---|---|
-| Pexels API anahtarı | https://www.pexels.com/api/ (ücretsiz) | `.env` → `PEXELS_API_KEY` |
+| Pixabay API anahtarı | https://pixabay.com/api/docs/ (ücretsiz, giriş yapınca sayfada görünür) | `.env` → `PIXABAY_API_KEY` |
+| Pexels API anahtarı (isteğe bağlı) | https://www.pexels.com/api/ | `.env` → `PEXELS_API_KEY` |
 | YouTube OAuth | Google Cloud Console → YouTube Data API v3'ü etkinleştir → OAuth consent screen (External, kendini test kullanıcısı ekle) → Credentials → OAuth client ID → **Desktop app** → JSON indir | `credentials\client_secret.json` |
 
 İlk yüklemede tarayıcı açılır; izin verince `credentials\token.json` oluşur.

@@ -1,0 +1,33 @@
+"""Stok video kaynağı seçimi: pexels | pixabay | auto (anahtarı olan kaynaklar sırayla denenir)."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from . import pexels, pixabay
+from .common import env
+
+SOURCES = {
+    "pexels": (pexels.fetch_clip, "PEXELS_API_KEY"),
+    "pixabay": (pixabay.fetch_clip, "PIXABAY_API_KEY"),
+}
+
+
+def active_sources(cfg: dict) -> list[str]:
+    choice = cfg.get("stock", {}).get("source", "auto")
+    order = list(SOURCES) if choice == "auto" else [choice]
+    if choice == "auto" and cfg.get("stock", {}).get("prefer") in SOURCES:
+        order.sort(key=lambda s: s != cfg["stock"]["prefer"])
+    return [s for s in order if s in SOURCES and env(SOURCES[s][1])]
+
+
+def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int, log=print) -> tuple[Path | None, str | None]:
+    for name in active_sources(cfg):
+        fn = SOURCES[name][0]
+        try:
+            clip = fn(query, min_duration, cfg.get(name, {}), want_w)
+        except Exception as e:  # ağ/anahtar hatası -> sıradaki kaynak
+            log(f"  ! {name} hatası ({query}): {e}")
+            continue
+        if clip:
+            return clip, name
+    return None, None

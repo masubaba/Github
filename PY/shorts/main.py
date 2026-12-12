@@ -13,7 +13,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from shorts import tts
+from shorts import stock, tts
 from shorts.common import ROOT, env, load_config, load_script, resolve
 
 for _s in (sys.stdout, sys.stderr):
@@ -28,7 +28,11 @@ def cmd_check(cfg: dict) -> int:
         print(f"[{'OK' if p else 'YOK'}] {b}: {p or '-'}")
         ok &= bool(p)
     print(f"[{'OK' if tts.piper_available(cfg['tts']) else 'YOK'}] Piper: {resolve(cfg['tts']['piper_model'])} (yoksa Windows SAPI kullanılır)")
-    print(f"[{'OK' if env('PEXELS_API_KEY') else 'YOK'}] PEXELS_API_KEY (yoksa düz renk arka plan)")
+    print(f"[{'OK' if env('PEXELS_API_KEY') else 'YOK'}] PEXELS_API_KEY")
+    print(f"[{'OK' if env('PIXABAY_API_KEY') else 'YOK'}] PIXABAY_API_KEY")
+    act = stock.active_sources(cfg)
+    print(f"[{'OK' if act else 'YOK'}] Video kaynağı ({cfg.get('stock', {}).get('source', 'auto')}): "
+          f"{', '.join(act) if act else 'hiçbiri, düz renk arka plan kullanılır'}")
     sec = resolve(env("YOUTUBE_CLIENT_SECRETS", "credentials/client_secret.json"))
     print(f"[{'OK' if sec.exists() else 'YOK'}] YouTube OAuth: {sec}")
     print(f"[{'OK' if Path(cfg['subtitles']['font']).exists() else 'YOK'}] Font: {cfg['subtitles']['font']}")

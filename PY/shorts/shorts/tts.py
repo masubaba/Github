@@ -1,4 +1,4 @@
-"""Metin -> WAV. Piper (ücretsiz, yerel, Türkçe ses) varsa onu, yoksa Windows SAPI kullanır."""
+"""Metin -> WAV. Motorlar: Kokoro (en doğal, İngilizce), Piper (Türkçe dahil), Windows SAPI (yedek)."""
 from __future__ import annotations
 
 import wave
@@ -12,6 +12,46 @@ from .common import ffmpeg, resolve, run
 def _load_voice(model: str):
     from piper_tts import PiperVoice  # pip paketi: piper-tts
     return PiperVoice.load(model)
+
+
+@lru_cache(maxsize=1)
+def _load_kokoro(model: str, voices: str):
+    from kokoro_onnx import Kokoro  # pip paketi: kokoro-onnx
+    return Kokoro(model, voices)
+
+
+def kokoro_available(cfg: dict) -> bool:
+    try:
+        import kokoro_onnx  # noqa: F401
+    except ImportError:
+        return False
+    k = cfg.get("kokoro") or {}
+    return bool(k) and resolve(k["model"]).exists() and resolve(k["voices"]).exists()
+
+
+def _kokoro(text: str, out: Path, cfg: dict) -> None:
+    """kokoro_voice: 'bm_george' ya da karışım: {'am_onyx': 0.6, 'am_michael': 0.4}"""
+    import numpy as np
+    k = cfg["kokoro"]
+    kok = _load_kokoro(str(resolve(k["model"])), str(resolve(k["voices"])))
+    v = cfg["kokoro_voice"]
+    if isinstance(v, dict):
+        total = sum(v.values())
+        v = sum(kok.get_voice_style(name) * (w / total) for name, w in v.items())
+        first = next(iter(cfg["kokoro_voice"]))
+    else:
+        first = v
+    lang = cfg.get("lang") or ("en-gb" if first.startswith("b") else "en-us")
+    samples, sr = kok.create(text, voice=v, speed=float(cfg.get("speed", 1.0)), lang=lang)
+    pause = float(cfg.get("sentence_silence", 0) or 0)
+    if pause:  # sonda kısa nefes payı
+        samples = np.concatenate([samples, np.zeros(int(sr * pause), dtype=samples.dtype)])
+    with wave.open(str(out), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes((np.clip(samples, -1, 1) * 32767).astype("<i2").tobytes())
+    _apply_fx(out, cfg)
 
 
 SYN_KEYS = ("length_scale", "noise_scale", "noise_w_scale", "sentence_silence", "volume")
@@ -90,6 +130,11 @@ def synthesize(text: str, out: Path, cfg: dict) -> str:
     """WAV üretir, kullanılan motorun adını döner."""
     out.parent.mkdir(parents=True, exist_ok=True)
     cfg = apply_profile(cfg)
+    if cfg.get("engine") == "kokoro":
+        if not kokoro_available(cfg):
+            raise RuntimeError("Kokoro kurulu değil ya da model dosyaları eksik (tools/kokoro).")
+        _kokoro(text, out, cfg)
+        return "kokoro"
     if cfg.get("engine", "piper") == "piper" and piper_available(cfg):
         _piper(text, out, cfg)
         return "piper"

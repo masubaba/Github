@@ -47,13 +47,54 @@ tts:
     john: "tools/voices/en_US-john-medium.onnx"
   # Ses profilleri = ses + hız (length_scale: büyük = yavaş) + vurgu (noise_scale: büyük = daha canlı)
   # + cümle arası sessizlik (sentence_silence, sn)
+  kokoro:                       # Kokoro TTS model dosyaları (github.com/thewh1teagle/kokoro-onnx)
+    model: "tools/kokoro/kokoro-v1.0.onnx"
+    voices: "tools/kokoro/voices-v1.0.bin"
   # Ses işleme zincirleri (ffmpeg): stüdyo kaydı gibi duyulması için
   fx_presets:
     clean: "highpass=f=70,deesser=i=0.3,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9"
     punchy: "highpass=f=80,equalizer=f=150:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1.2:g=3,deesser=i=0.4,acompressor=threshold=-22dB:ratio=4:attack=3:release=60:makeup=3,loudnorm=I=-14:TP=-1.5:LRA=7"
     warm: "highpass=f=60,equalizer=f=120:t=q:w=1:g=3,equalizer=f=5000:t=q:w=1.5:g=-2,deesser=i=0.3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9"
     deep_room: "rubberband=pitch=0.94,highpass=f=55,equalizer=f=110:t=q:w=1:g=3.5,equalizer=f=4500:t=q:w=1.5:g=-2.5,deesser=i=0.3,acompressor=threshold=-20dB:ratio=3:attack=8:release=150:makeup=2,aecho=0.8:0.6:35:0.07,loudnorm=I=-16:TP=-1.5:LRA=9"
+    studio: "highpass=f=60,equalizer=f=120:t=q:w=1:g=2,equalizer=f=6500:t=q:w=2:g=-1.5,deesser=i=0.25,acompressor=threshold=-21dB:ratio=2.5:attack=10:release=150:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9"
+    studio_room: "highpass=f=60,equalizer=f=120:t=q:w=1:g=2.5,equalizer=f=6500:t=q:w=2:g=-1.5,deesser=i=0.25,acompressor=threshold=-21dB:ratio=2.5:attack=10:release=150:makeup=2,aecho=0.8:0.55:30:0.06,loudnorm=I=-16:TP=-1.5:LRA=9"
   profiles:
+    # --- Belgesel sesi: Kokoro (en doğal) ---
+    doc_george:
+      description: "İngiliz, olgun ve derin belgesel anlatıcısı"
+      engine: kokoro
+      kokoro_voice: bm_george
+      speed: 0.9
+      sentence_silence: 0.25
+      fx: studio
+    doc_lewis:
+      description: "İngiliz, daha alçak ve ağır anlatım"
+      engine: kokoro
+      kokoro_voice: bm_lewis
+      speed: 0.9
+      sentence_silence: 0.25
+      fx: studio
+    doc_onyx:
+      description: "Amerikan, kalın ve tok ses"
+      engine: kokoro
+      kokoro_voice: am_onyx
+      speed: 0.92
+      sentence_silence: 0.25
+      fx: studio
+    doc_michael:
+      description: "Amerikan, sıcak ve güven veren anlatıcı"
+      engine: kokoro
+      kokoro_voice: am_michael
+      speed: 0.9
+      sentence_silence: 0.25
+      fx: studio
+    doc_blend:
+      description: "Karışım: Onyx'in tokluğu + Michael'ın sıcaklığı, hafif oda yankısı"
+      engine: kokoro
+      kokoro_voice: {am_onyx: 0.6, am_michael: 0.4}
+      speed: 0.9
+      sentence_silence: 0.3
+      fx: studio_room
     # --- Yeni versiyonlar (beğenilen 1 ve 2 için) ---
     hype_facts_a:
       description: "Doğal hız, temiz stüdyo sesi"

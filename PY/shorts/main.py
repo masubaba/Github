@@ -66,6 +66,8 @@ def cmd_voices(cfg: dict, text: str | None, only: str | None) -> int:
             continue
         wav = out_dir / f"{name}.wav"
         base = name.rsplit("_", 1)[0] if name.rsplit("_", 1)[-1] in ("a", "b", "c") else name
+        if name.startswith("doc_"):
+            base = "documentary"
         engine = tts.synthesize(text or DEMO_TEXT.get(name) or DEMO_TEXT.get(base, "This is a sample of my voice."), wav, dict(cfg["tts"], profile=name))
         mp3 = wav.with_suffix(".mp3")
         ffmpeg("-i", wav, "-b:a", "128k", mp3)

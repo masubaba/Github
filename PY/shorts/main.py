@@ -1,4 +1,4 @@
-﻿"""YouTube Shorts üretim hattı.
+"""YouTube Shorts üretim hattı.
 
 Kullanım:
   python main.py check                        # ortamı kontrol et
@@ -16,8 +16,9 @@ from pathlib import Path
 from shorts import tts
 from shorts.common import ROOT, env, load_config, load_script, resolve
 
-if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
+for _s in (sys.stdout, sys.stderr):
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8")
 
 
 def cmd_check(cfg: dict) -> int:
@@ -68,4 +69,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except (FileNotFoundError, ValueError) as e:
+        print(f"HATA: {e}", file=sys.stderr)
+        sys.exit(1)

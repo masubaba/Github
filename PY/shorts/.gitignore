@@ -10,3 +10,7 @@ output/
 cache/
 tools/
 __pycache__/
+
+# Müzik dosyaları (telif/boyut)
+assets/music/*
+!assets/music/README.txt

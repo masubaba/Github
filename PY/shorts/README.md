@@ -1,4 +1,4 @@
-﻿# YouTube Shorts üretici
+# YouTube Shorts üretici
 
 Senaryo (YAML) → seslendirme (Piper / Windows SAPI) → stok video (Pexels) → 9:16 video (ffmpeg, altyazılı) → YouTube'a **private** yükleme.
 Tüm araçlar ücretsiz. Kanal konusundan bağımsızdır.
@@ -10,11 +10,21 @@ cd C:\WORKS\PY\shorts
 C:\WORKS\.venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env      # sonra anahtarları doldur
 C:\WORKS\.venv\Scripts\python.exe main.py check
-C:\WORKS\.venv\Scripts\python.exe main.py build content\ornek.yaml
-C:\WORKS\.venv\Scripts\python.exe main.py build content\ornek.yaml --upload
+C:\WORKS\.venv\Scripts\python.exe main.py build contentilgi_ornek.yaml
+C:\WORKS\.venv\Scripts\python.exe main.py build contentilgi_ornek.yaml --upload
 ```
 
 Çıktı: `output\<isim>\<isim>.mp4`
+
+## İki format
+
+| | Bilgi (`mode: info`) | Rahatlatıcı (`mode: relax`) |
+|---|---|---|
+| Ses | Türkçe seslendirme (Piper) | Konuşma yok, sadece müzik |
+| Sahne süresi | Cümlenin uzunluğu belirler | `duration` (sn) ile sen belirlersin |
+| Yazı | Her cümle altyazı olur | İsteğe bağlı kısa yazı (`text`), ortada |
+| Müzik | İsteğe bağlı, kısık | **Zorunlu**, ana ses |
+| Örnek | `contentilgi_ornek.yaml` | `contentahatlatici_ornek.yaml` |
 
 ## Yapılandırma
 

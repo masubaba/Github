@@ -1,4 +1,4 @@
-﻿# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
+# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
 # sadece buradaki varsayılanları ve content/ altındaki senaryoları değiştir.
 
 channel:
@@ -35,6 +35,12 @@ tts:
   piper_model: "tools/voices/tr_TR-dfki-medium.onnx"
   length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
   sapi_voice: ""                # boş = sistem varsayılanı
+
+relax:                          # konuşmasız rahatlatıcı videolar (mode: relax)
+  scene_duration: 7             # sahnede 'duration' yoksa kullanılır (sn)
+  fade: 0.6                     # sahne giriş/çıkış kararma süresi (sn)
+  music_volume: 0.8             # müzik burada ana ses, o yüzden yüksek
+  text_y: "(h-text_h)/2"        # isteğe bağlı yazı ekranın ortasında
 
 pexels:
   orientation: "portrait"

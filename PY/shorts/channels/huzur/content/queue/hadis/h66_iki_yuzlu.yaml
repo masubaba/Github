@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Allah Katında İnsanların En Kötüsü
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kıyamet gününde Allah katında insanların en kötülerinden birinin, bunlara bir yüzle, şunlara başka bir yüzle giden iki yüzlü olduğunu görürsün."
+  (Kaynak: Buhârî, 6058)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dürüstlük, ahlak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mask shadow abstract landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İki yüzlülük
+  highlight: neden bu kadar kötü?
+- text: Kıyamet gününde Allah katında insanların
+- text: en kötülerinden birinin, bunlara bir
+- text: yüzle, şunlara başka bir yüzle giden iki
+- text: yüzlü olduğunu görürsün.
+- text: — Buhârî, 6058

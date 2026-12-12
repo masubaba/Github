@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: Bir Ayet Bile Olsa Tebliğ Edin
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Benden bir ayet bile olsa tebliğ edin."
+  (Kaynak: Buhârî, 3461)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [tebliğ, ilim, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: dandelion seeds wind landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bildiğin
+  highlight: bir ayet bile olsa
+- text: Benden bir ayet bile olsa tebliğ edin.
+- text: — Buhârî, 3461

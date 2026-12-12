@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: '"Bizi Zalimlerle Beraber Bulundurma"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Bizi zalimler topluluğu ile beraber bulundurma!"
+  (A'râf Suresi, 47)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [araf suresi, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: dusk sky mountains landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kiminle
+  highlight: olmak istersin?
+- text: Ey Rabbimiz! Bizi zalimler topluluğu ile beraber bulundurma!
+- text: — A'râf Suresi, 47

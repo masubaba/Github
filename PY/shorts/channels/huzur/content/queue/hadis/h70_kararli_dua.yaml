@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Dua Ederken "Dilersen" Deme
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Biriniz dua ettiğinde kararlılıkla istesin, "Allah'ım, dilersen bana ver" demesin. Çünkü Allah'ı zorlayacak kimse yoktur."
+  (Kaynak: Buhârî, 6338)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dua, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sunset sky clouds landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Nasıl
+  highlight: dua etmeli?
+- text: Biriniz dua ettiğinde kararlılıkla istesin,
+- text: '"Allah''ım, dilersen bana ver" demesin.'
+- text: Çünkü Allah'ı zorlayacak kimse yoktur.
+- text: — Buhârî, 6338

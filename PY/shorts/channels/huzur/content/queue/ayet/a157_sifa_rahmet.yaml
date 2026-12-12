@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Kur'an Müminler İçin Şifa ve Rahmettir
+description: |-
+  "Biz, Kur'an'dan öyle bir şey indiriyoruz ki o, müminler için şifa ve rahmettir."
+  (İsrâ Suresi, 82)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [isra suresi, kuran, şifa, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: quran rehal light landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kur'an
+  highlight: bir şifa
+- text: Biz, Kur'an'dan öyle bir şey indiriyoruz ki
+- text: o, müminler için şifa ve rahmettir.
+- text: — İsrâ Suresi, 82

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Küslükte Hayırlı Olan Kim?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Bir Müslümanın kardeşine üç günden fazla küs durması helal değildir. İkisinden hayırlı olanı, önce selam verendir."
+  (Kaynak: Buhârî, 6237)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [küslük, selam, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: bridge sunrise landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Küslükte
+  highlight: kim hayırlı?
+- text: Bir Müslümanın kardeşine üç günden
+- text: fazla küs durması helal değildir.
+- text: İkisinden hayırlı olanı, önce selam verendir.
+- text: — Buhârî, 6237

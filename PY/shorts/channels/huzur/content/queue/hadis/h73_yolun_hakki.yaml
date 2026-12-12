@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Yolun Hakkı Nedir?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Yolun hakkı; gözü haramdan sakınmak, kimseye eziyet etmemek, selamı almak, iyiliği emredip kötülükten sakındırmaktır."
+  (Kaynak: Buhârî, 2465)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [adap, sokak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: stone path moonlight landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Yolun da
+  highlight: hakkı var
+- text: Yolun hakkı; gözü haramdan sakınmak, kimseye eziyet etmemek,
+- text: selamı almak, iyiliği emredip kötülükten sakındırmaktır.
+- text: — Buhârî, 2465

@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: Her Canlıyı Sudan Yarattık 💧
+description: |-
+  "her canlı şeyi sudan yarattığımızı görüp düşünmediler mi?"
+  (Enbiyâ Suresi, 30)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [enbiya suresi, tefekkür, su, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: water drop splash macro no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Su
+  highlight: hayattır
+- text: her canlı şeyi sudan yarattığımızı görüp düşünmediler mi?
+- text: — Enbiyâ Suresi, 30

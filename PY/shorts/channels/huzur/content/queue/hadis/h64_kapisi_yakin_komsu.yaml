@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Hediyeyi Hangi Komşuya Vermeli?
+description: |-
+  "Hz. Âişe, iki komşusundan hangisine hediye vereceğini sordu. Peygamberimiz: "Kapısı sana daha yakın olana" buyurdu."
+  (Kaynak: Buhârî, 6020)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [komşu, hediye, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: wooden doors flowers landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İki komşu
+  highlight: hangisine?
+- text: Hz.
+- text: Âişe, iki komşusundan hangisine hediye vereceğini sordu.
+- text: 'Peygamberimiz: "Kapısı sana daha yakın olana" buyurdu.'
+- text: — Buhârî, 6020

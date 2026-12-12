@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Ölmeden Önce Helalleş
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kim kardeşinin şerefine ya da başka bir şeyine haksızlık ettiyse, altının ve gümüşün geçmeyeceği gün gelmeden önce bugün ondan helallik dilesin."
+  (Kaynak: Buhârî, 2449)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [helalleşmek, kul hakkı, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: two paths meeting landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Hakkını yediğin
+  highlight: biri var mı?
+- text: Kim kardeşinin şerefine ya da başka bir şeyine
+- text: haksızlık ettiyse, altının ve gümüşün geçmeyeceği gün
+- text: gelmeden önce bugün ondan helallik dilesin.
+- text: — Buhârî, 2449

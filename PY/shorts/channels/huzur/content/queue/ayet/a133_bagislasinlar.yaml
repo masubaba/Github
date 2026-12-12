@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Allah'ın Seni Bağışlamasını İstemez misin?
+description: |-
+  "bağışlasınlar; feragat göstersinler. Allah'ın sizi bağışlamasını arzulamaz mısınız? Allah çok bağışlayandır, çok merhametlidir."
+  (Nûr Suresi, 22)
+
+  Ayetin başında, varlıklı müminlerin akrabalarına ve yoksullara yardımı kesmeye yemin etmemeleri istenir.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [nur suresi, affetmek, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: soft sunrise clouds landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Affetmek
+  highlight: zor mu geliyor?
+- text: bağışlasınlar; feragat göstersinler.
+- text: Allah'ın sizi bağışlamasını arzulamaz mısınız?
+- text: Allah çok bağışlayandır, çok merhametlidir.
+- text: — Nûr Suresi, 22

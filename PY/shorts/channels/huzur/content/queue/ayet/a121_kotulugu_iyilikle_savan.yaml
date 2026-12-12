@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Kötülüğü İyilikle Savanlar
+description: |-
+  "Yine onlar, Rablerinin rızasını isteyerek sabreden, namazı dosdoğru kılan, kendilerine verdiğimiz rızıklardan gizli ve açık olarak (Allah yolunda) harcayan ve kötülüğü iyilikle savan kimselerdir. İşte onlar var ya, dünya yurdunun (güzel) sonu sadece onlarındır."
+  (Ra'd Suresi, 22)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [rad suresi, sabır, iyilik, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: garden fountain landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Güzel sonun
+  highlight: sahipleri
+- text: Yine onlar, Rablerinin rızasını isteyerek sabreden,
+- text: namazı dosdoğru kılan, kendilerine verdiğimiz
+- text: rızıklardan gizli ve açık olarak (Allah yolunda)
+- text: harcayan ve kötülüğü iyilikle savan kimselerdir.
+- text: İşte onlar var ya, dünya yurdunun
+- text: (güzel) sonu sadece onlarındır.
+- text: — Ra'd Suresi, 22

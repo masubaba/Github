@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Allah Sakınanlarla ve İyilerle Beraberdir
+description: |-
+  "Çünkü Allah, (kötülükten) sakınanlar ve güzel amel edenlerle beraberdir."
+  (Nahl Suresi, 128)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [nahl suresi, takva, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: sunrise forest path landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Allah
+  highlight: kiminle beraber?
+- text: Çünkü Allah, (kötülükten) sakınanlar ve
+- text: güzel amel edenlerle beraberdir.
+- text: — Nahl Suresi, 128

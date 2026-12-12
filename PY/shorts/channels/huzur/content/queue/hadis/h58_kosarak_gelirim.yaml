@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"O Bana Yürüyerek Gelirse Ben Ona Koşarak Gelirim"'
+description: |-
+  Peygamberimiz (s.a.v.), Allah Teâlâ'nın şöyle buyurduğunu bildirdi:
+  "Kul bana bir karış yaklaşırsa ben ona bir arşın yaklaşırım. O bana bir arşın yaklaşırsa ben ona bir kulaç yaklaşırım. O bana yürüyerek gelirse ben ona koşarak gelirim."
+  (Kaynak: Buhârî, 7536)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [tevbe, kudsi hadis, rahmet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: path to light landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir adım at
+  highlight: gerisi gelir
+- text: Kul bana bir karış yaklaşırsa ben ona bir arşın yaklaşırım.
+- text: O bana bir arşın yaklaşırsa ben ona bir kulaç yaklaşırım.
+- text: O bana yürüyerek gelirse ben ona koşarak gelirim.
+- text: — Buhârî, 7536

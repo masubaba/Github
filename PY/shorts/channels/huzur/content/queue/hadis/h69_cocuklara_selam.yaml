@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Peygamberimiz Çocuklara da Selam Verirdi
+description: |-
+  "Enes b. Mâlik çocukların yanından geçerken onlara selam verdi ve: "Peygamberimiz böyle yapardı" dedi."
+  (Kaynak: Buhârî, 6247)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [selam, çocuk, sünnet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: meadow flowers sunset landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Çocuklara
+  highlight: selam verir misin?
+- text: Enes b.
+- text: Mâlik çocukların yanından geçerken onlara selam verdi
+- text: 've: "Peygamberimiz böyle yapardı" dedi.'
+- text: — Buhârî, 6247

@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Meleklerin Aileler İçin Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Onları da, onların atalarından, zevcelerinden, nesillerinden iyi olanları da kendilerine vadettiğin Adn cennetlerine koy. Şüphesiz aziz ve hakim olan sensin."
+  (Mü'min Suresi, 8)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [melekler, aile, cennet, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: garden river light landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Melekler
+  highlight: ailen için de dua ediyor
+- text: Rabbimiz! Onları da, onların atalarından,
+- text: zevcelerinden, nesillerinden iyi olanları da
+- text: kendilerine vadettiğin Adn cennetlerine koy.
+- text: Şüphesiz aziz ve hakim olan sensin.
+- text: — Mü'min Suresi, 8

@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Emaneti Ehline Verin
+description: |-
+  "Allah size, mutlaka emanetleri ehli olanlara vermenizi ve insanlar arasında hükmettiğiniz zaman adaletle hükmetmenizi emreder. Allah size ne kadar güzel öğütler veriyor! Şüphesiz Allah her şeyi işitici, her şeyi görücüdür."
+  (Nisâ Suresi, 58)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [nisa suresi, emanet, adalet, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: scales balance landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Emanet
+  highlight: kime verilir?
+- text: Allah size, mutlaka emanetleri ehli olanlara
+- text: vermenizi ve insanlar arasında hükmettiğiniz
+- text: zaman adaletle hükmetmenizi emreder.
+- text: Allah size ne kadar güzel öğütler veriyor!
+- text: Şüphesiz Allah her şeyi işitici, her şeyi görücüdür.
+- text: — Nisâ Suresi, 58

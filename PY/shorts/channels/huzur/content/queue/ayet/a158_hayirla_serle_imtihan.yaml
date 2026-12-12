@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Hayırla da Şerle de İmtihan
+description: |-
+  "Her canlı, ölümü tadar. Bir deneme olarak sizi hayırla da, şerle de imtihan ederiz. Ve siz, ancak bize döndürüleceksiniz."
+  (Enbiyâ Suresi, 35)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [enbiya suresi, imtihan, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: day and night timelapse landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İyi günler de
+  highlight: bir sınav
+- text: Her canlı, ölümü tadar.
+- text: Bir deneme olarak sizi hayırla da, şerle de imtihan ederiz.
+- text: Ve siz, ancak bize döndürüleceksiniz.
+- text: — Enbiyâ Suresi, 35

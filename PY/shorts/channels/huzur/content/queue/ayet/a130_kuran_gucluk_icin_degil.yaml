@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Kur'an Sana Güçlük Çekesin Diye İnmedi
+description: |-
+  "Biz, Kur'an'ı sana, güçlük çekesin diye değil, ancak Allah'tan korkanlara bir öğüt olsun diye indirdik."
+  (Tâhâ Suresi, 2)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [taha suresi, kuran, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: open book sunlight no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Din seni
+  highlight: yormak için değil
+- text: Biz, Kur'an'ı sana, güçlük çekesin diye değil,
+- text: ancak Allah'tan korkanlara bir öğüt olsun diye indirdik.
+- text: — Tâhâ Suresi, 2

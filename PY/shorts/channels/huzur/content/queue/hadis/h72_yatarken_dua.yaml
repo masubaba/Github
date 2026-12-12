@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Yatmadan Önce Okunacak Dua
+description: |-
+  Peygamberimiz (s.a.v.), yatağa girerken sağ tarafına yatıp şöyle dua etmeyi öğretti:
+  "Allah'ım! Kendimi sana teslim ettim, işimi sana bıraktım, sana dayandım. Umarak ve korkarak sana yöneldim. Senden başka sığınak yoktur. İndirdiğin kitaba ve gönderdiğin peygambere iman ettim."
+  (Kaynak: Buhârî, 6311)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dua, uyku duası, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: night window moon landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Uyumadan
+  highlight: önce oku
+- text: Allah'ım!
+- text: Kendimi sana teslim ettim,
+- text: işimi sana bıraktım, sana dayandım.
+- text: Umarak ve korkarak sana yöneldim.
+- text: Senden başka sığınak yoktur.
+- text: İndirdiğin kitaba ve gönderdiğin peygambere iman ettim.
+- text: — Buhârî, 6311

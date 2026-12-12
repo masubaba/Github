@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Canımızı İyilerle Beraber Al"'
+description: |-
+  Kur'an'dan bir dua:
+  "Artık bizim günahlarımızı bağışla, kötülüklerimizi ört, ruhumuzu iyilerle beraber al, ey Rabbimiz."
+  (Âl-i İmrân Suresi, 193)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hüsnühatime, mağfiret, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sunset clouds golden landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Güzel bir son
+  highlight: için dua
+- text: Artık bizim günahlarımızı bağışla, kötülüklerimizi ört,
+- text: ruhumuzu iyilerle beraber al, ey Rabbimiz.
+- text: — Âl-i İmrân Suresi, 193

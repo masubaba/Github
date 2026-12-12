@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Yaptığın Her İyiliği Allah Katında Bulacaksın
+description: |-
+  "Namazı kılın, zekatı verin, önceden kendiniz için yaptığınız her iyiliği Allah'ın katında bulacaksınız. Şüphesiz Allah, yapmakta olduklarınızı noksansız görür."
+  (Bakara Suresi, 110)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [bakara suresi, iyilik, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: seeds sprouting timelapse no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Hiçbir iyilik
+  highlight: kaybolmaz
+- text: Namazı kılın, zekatı verin, önceden kendiniz için
+- text: yaptığınız her iyiliği Allah'ın katında bulacaksınız.
+- text: Şüphesiz Allah, yapmakta olduklarınızı noksansız görür.
+- text: — Bakara Suresi, 110

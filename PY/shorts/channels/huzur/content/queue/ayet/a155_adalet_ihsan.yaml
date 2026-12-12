@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Allah Adaleti ve İyiliği Emreder
+description: |-
+  "Muhakkak ki Allah, adaleti, iyiliği, akrabaya yardım etmeyi emreder, çirkin işleri, fenalık ve azgınlığı da yasaklar. O, düşünüp tutasınız diye size öğüt veriyor."
+  (Nahl Suresi, 90)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [nahl suresi, adalet, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: mosque minaret sky landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Cuma hutbelerinden
+  highlight: tanıdık bir ayet
+- text: Muhakkak ki Allah, adaleti, iyiliği, akrabaya yardım etmeyi
+- text: emreder, çirkin işleri, fenalık ve azgınlığı da yasaklar.
+- text: O, düşünüp tutasınız diye size öğüt veriyor.
+- text: — Nahl Suresi, 90

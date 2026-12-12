@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Allah'ı Çokça Anın
+description: |-
+  "Ey inananlar! Allah'ı çokça zikredin. Ve O'nu sabah-akşam tesbih edin."
+  (Ahzâb Suresi, 41-42)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [ahzab suresi, zikir, tesbih, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: morning evening sky timelapse landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bugün
+  highlight: O'nu andın mı?
+- text: Ey inananlar!
+- text: Allah'ı çokça zikredin.
+- text: Ve O'nu sabah-akşam tesbih edin.
+- text: — Ahzâb Suresi, 41-42

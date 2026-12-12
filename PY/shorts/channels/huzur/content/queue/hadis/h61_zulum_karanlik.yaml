@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: Zulüm Kıyamet Günü Karanlıktır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Zulüm, kıyamet gününde kat kat karanlıklardır."
+  (Kaynak: Buhârî, 2447)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [zulüm, adalet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: dark storm clouds landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Zulüm
+  highlight: karanlıktır
+- text: Zulüm, kıyamet gününde kat kat karanlıklardır.
+- text: — Buhârî, 2447

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Peygamberimizin Sıkıntı Anındaki Duası
+description: |-
+  Peygamberimiz (s.a.v.) sıkıntı anında şöyle dua ederdi:
+  "Azîm ve Halîm olan Allah'tan başka ilah yoktur. Göklerin, yerin ve yüce Arş'ın Rabbi olan Allah'tan başka ilah yoktur."
+  (Kaynak: Buhârî, 6345)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dua, sıkıntı, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night sky moon clouds landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Sıkıntıdaysan
+  highlight: bu duayı oku
+- text: Azîm ve Halîm olan Allah'tan başka ilah yoktur.
+- text: Göklerin, yerin ve yüce Arş'ın Rabbi
+- text: olan Allah'tan başka ilah yoktur.
+- text: — Buhârî, 6345

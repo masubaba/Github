@@ -12,7 +12,7 @@ tags: [sıla-i rahim, akraba, rızık, hadis, hadis-i şerif, peygamberimiz, isl
 music_category: huzur
 ambient: birds
 style_overrides:
-  shared_query: family house countryside landscape no people
+  shared_query: countryside house aerial no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

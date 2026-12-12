@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: 'Kullarıma Haber Ver: Ben Çok Bağışlayıcıyım'
+description: |-
+  "(Resulüm!) Kullarıma, benim, çok bağışlayıcı ve pek esirgeyici olduğumu haber ver."
+  (Hicr Suresi, 49)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [hicr suresi, mağfiret, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: moonlight sea landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Allah sana
+  highlight: bunu söylüyor
+- text: (Resulüm!) Kullarıma, benim, çok bağışlayıcı ve
+- text: pek esirgeyici olduğumu haber ver.
+- text: — Hicr Suresi, 49

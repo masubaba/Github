@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: '"Memnun Olasın Diye Sana Koştum Rabbim"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ben, memnun olasın diye sana acele ile geldim Rabbim."
+  (Tâhâ Suresi, 84)
+
+  Hz. Musa'nın Tûr'da Rabbine söylediği sözdür.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz musa, rıza, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mountain path sunrise landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Rızası için
+  highlight: acele etmek
+- text: Ben, memnun olasın diye sana acele ile geldim Rabbim.
+- text: — Tâhâ Suresi, 84

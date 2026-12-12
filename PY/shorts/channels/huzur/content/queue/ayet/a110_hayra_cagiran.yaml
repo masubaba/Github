@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Hayra Çağıran Bir Topluluk Olun
+description: |-
+  "Sizden, hayra çağıran, iyiliği emredip kötülüğü meneden bir topluluk bulunsun. İşte onlar kurtuluşa erenlerdir."
+  (Âl-i İmrân Suresi, 104)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [ali imran suresi, iyilik, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: lighthouse sea landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İyiliğe
+  highlight: çağıran ol
+- text: Sizden, hayra çağıran, iyiliği emredip
+- text: kötülüğü meneden bir topluluk bulunsun.
+- text: İşte onlar kurtuluşa erenlerdir.
+- text: — Âl-i İmrân Suresi, 104

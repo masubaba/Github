@@ -54,6 +54,19 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
         hits = [h for h in hits if not bad & {t.strip().lower() for t in h.get("tags", "").split(",")}]
     if not hits:
         return None
+    # Alaka: etiketleri sorgu kelimeleriyle en çok örtüşen klipler (netlik sıralaması alakasız klip seçmesin)
+    stop = {"the", "and", "with", "from", "into", "at", "of", "on", "in", "a", "an", "to", "for"}
+    words = [w for w in re.findall(r"[a-z]+", query.lower()) if len(w) > 2 and w not in stop]
+    def _score(h):
+        tags = h.get("tags", "").lower()
+        return sum(1 for w in words if w in tags or w.rstrip("s") in tags)
+    top = hits[:20]
+    best = max((_score(h) for h in top), default=0)
+    if best > 0:
+        need = best if len(words) <= 2 else max(1, best - 1)
+        hits = [h for h in top if _score(h) >= need]
+    else:
+        hits = hits[:8]
     # Netlik: kırpınca ~1080 genişlik veren klipler önce (4K yatay ya da dikey); bulanık upscale olmasın
     for floor in (want_w * 0.95, want_w * 0.66, 0):
         sharp = [h for h in hits if _best_eff(h) >= floor]

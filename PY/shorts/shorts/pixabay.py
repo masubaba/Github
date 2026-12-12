@@ -5,6 +5,8 @@ import hashlib
 import random
 from pathlib import Path
 
+import re
+
 import requests
 
 from .common import CACHE, env, remember_clip, used_clips
@@ -29,6 +31,9 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     key = env("PIXABAY_API_KEY")
     if not key:
         return None
+    no_people = bool(re.search(r"(no|without) (people|person|humans?)", query, re.I))
+    if no_people:  # Pixabay "no people" kelimelerini aramaya katar; ifadeyi çıkarıp etiketlerden süzüyoruz
+        query = re.sub(r"(no|without) (people|person|humans?)", " ", query, flags=re.I).strip()
     r = requests.get(
         API,
         params={"key": key, "q": query[:100], "per_page": max(3, int(cfg.get("per_page", 20))),
@@ -37,6 +42,10 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     )
     r.raise_for_status()
     hits = r.json().get("hits", [])
+    if no_people:
+        bad = {"people", "person", "man", "men", "woman", "women", "girl", "boy", "child", "children",
+               "human", "kid", "kids", "couple", "family", "tourist", "hiker", "walking", "silhouette"}
+        hits = [h for h in hits if not bad & {t.strip().lower() for t in h.get("tags", "").split(",")}]
     if not hits:
         return None
     portrait = [h for h in hits if any(f.get("height", 0) > f.get("width", 1) for f in h.get("videos", {}).values())]

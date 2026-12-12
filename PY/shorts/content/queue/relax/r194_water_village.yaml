@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Village on the Water 🛶
+label: Pick a village on the water
+description: |-
+  Canals, floating villages and lakeside towns. Which one would you live in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [canals, travel, water, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: venice canal
+  duration: 4.5
+  text: A
+- query: amsterdam canal
+  duration: 4.5
+  text: B
+- query: floating village
+  duration: 4.5
+  text: C
+- query: hallstatt
+  duration: 4.5
+  text: D

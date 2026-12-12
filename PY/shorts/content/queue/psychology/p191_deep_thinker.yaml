@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Deep Thinker
+description: |-
+  Common traits of deep thinkers: curiosity, reflection and a love of meaningful conversations.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [deep thinker, personality, introvert, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night stars ocean
+scenes:
+- text: Signs you're a
+  highlight: deep thinker
+- text: 1. You prefer meaningful conversations
+- text: 2. You question things others accept
+- text: 3. You notice patterns in people
+- text: 4. You need time alone to process
+- text: 5. You think before you act

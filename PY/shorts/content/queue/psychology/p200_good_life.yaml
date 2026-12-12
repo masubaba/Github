@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What Psychology Says About a Good Life
+description: |-
+  What decades of research suggest makes a good life: relationships, purpose, gratitude, movement and rest.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [good life, happiness, wellbeing, life advice, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset ocean
+scenes:
+- text: What makes
+  highlight: a good life
+- text: 1. Close, caring relationships
+- text: 2. A sense of purpose
+- text: 3. Noticing what you're grateful for
+- text: 4. Moving your body
+- text: 5. Rest and enough sleep

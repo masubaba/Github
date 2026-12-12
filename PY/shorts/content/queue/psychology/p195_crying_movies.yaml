@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Cry at Movies 🎬
+description: |-
+  Why stories make us cry: getting absorbed in a story, empathy for characters and the relief of a good cry.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [crying at movies, emotions, empathy, stories, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: rainy ocean calm
+scenes:
+- text: Why we cry
+  highlight: at movies
+- text: 1. Stories pull us into another world
+- text: 2. We feel what the characters feel
+- text: 3. Empathy is a very human strength
+- text: 4. A safe cry can feel like a release
+- text: Which movie made you cry?

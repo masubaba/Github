@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: English Words That Came From Turkish and More 🗺️
+description: |-
+  Surprising word origins: yogurt, kiosk and tulip from Turkish, coffee through Turkish, algebra from Arabic and ketchup from Chinese.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [word origins, etymology, english words, language facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Common English words with *surprising* origins.
+  query: dictionary
+- text: The word *yogurt* comes from Turkish.
+  query: yogurt
+- text: '*Kiosk* traces back to Turkish and Persian.'
+  query: kiosk
+- text: '*Tulip* comes from a Turkish word for turban.'
+  query: tulips
+- text: '*Coffee* reached English through Turkish kahve.'
+  query: turkish coffee
+- text: The word *algebra* comes from Arabic.
+  query: math
+- text: '*Ketchup* likely comes from a Chinese word for fish sauce.'
+  query: ketchup
+- text: Which one *surprised* you? Comment below.
+  query: satisfying sand

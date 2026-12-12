@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Ladybug Facts You Didn't Know 🐞
+description: |-
+  Ladybug facts: aphid-eating machines, bad-tasting defense fluid, colors beyond red and why spots don't show age.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ladybug, insects, garden, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ladybugs are *tougher* than they look.
+  query: ladybug
+- text: One ladybug can eat *thousands* of aphids in its life.
+  query: ladybug leaf
+- text: That's why gardeners *love* them.
+  query: garden
+- text: When scared, they release a bad-tasting *fluid*.
+  query: ladybug macro
+- text: Not all ladybugs are *red*.
+  query: yellow ladybug
+- text: Their spots *don't* show their age. That's a myth.
+  query: ladybug flower
+- text: Did you believe the *spots* myth? Comment below.
+  query: ladybugs

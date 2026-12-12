@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Animals That Use Electricity ⚡
+description: |-
+  Electric animals: eels that deliver hundreds of volts, bees that sense flowers' electric fields and platypuses that hunt with electricity.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [electric eel, animal facts, electricity, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some animals use *electricity*. Seriously.
+  query: lightning
+- text: Electric eels can deliver shocks of *hundreds* of volts.
+  query: eel
+- text: Bees can sense the *electric fields* of flowers.
+  query: bee flower
+- text: Platypuses hunt by sensing *electric* signals.
+  query: platypus
+- text: Your brain runs on about *20 watts*.
+  query: brain
+- text: That's less than many *light bulbs*.
+  query: light bulb
+- text: Follow for more *wild* facts.
+  query: satisfying cutting

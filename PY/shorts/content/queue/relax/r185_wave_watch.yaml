@@ -1,0 +1,28 @@
+mode: relax
+title: Which Wave Would You Watch? 🌊
+label: which wave would you watch?
+description: |-
+  A calm ripple, a rolling wave, a crashing wave or foamy shore. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [waves, ocean, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: water ripples
+  duration: 5
+  text: calm ripple
+- query: rolling wave
+  duration: 5
+  text: rolling wave
+- query: crashing wave
+  duration: 5
+  text: crashing wave
+- query: foamy shore
+  duration: 5
+  text: foamy shore

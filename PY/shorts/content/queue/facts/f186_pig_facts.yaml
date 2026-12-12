@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pigs Are Smarter Than You Think 🐷
+description: |-
+  Pig facts: pigs can use mirrors, roll in mud to stay cool, sniff out truffles and keep their sleeping areas clean.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pig facts, pigs, smart animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Pigs are *smarter* than most people think.
+  query: pig
+- text: In one study, pigs used a *mirror* to find food.
+  query: pig closeup
+- text: Pigs barely sweat, so they roll in *mud* to cool off.
+  query: pig mud
+- text: Their noses are great at sniffing out *truffles*.
+  query: truffles
+- text: Given space, pigs keep their sleeping area *clean*.
+  query: pig farm
+- text: Did this *change* your mind? Comment below.
+  query: piglets

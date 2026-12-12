@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Fear the Unknown More Than Risk
+description: |-
+  Ambiguity aversion: people often prefer a known risk over an unknown one, even when the odds could be better.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ambiguity aversion, decision making, risk, behavioral economics, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: fog sea calm
+scenes:
+- text: Why the unknown
+  highlight: feels scarier
+- text: This is called ambiguity aversion
+- text: 1. Known odds feel safer than unknown ones
+- text: 2. Even when the unknown could be better
+- text: 3. So we stick with what we know
+- text: Uncertain isn't the same as bad

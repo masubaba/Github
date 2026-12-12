@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Can't Remember Being a Baby
+description: |-
+  Childhood amnesia: most adults can't recall memories from before about age 3 or 4. Here's what researchers think.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [childhood amnesia, memory, brain, childhood, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why you can't remember
+  highlight: being a baby
+- text: This is called childhood amnesia
+- text: 1. Most first memories start around age 3 or 4
+- text: 2. A baby's brain is still building memory systems
+- text: 3. Early memories often fade over time
+- text: What's your earliest memory?

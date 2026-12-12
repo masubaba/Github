@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Your Ears Pop? ✈️
+description: |-
+  Why ears pop on planes and mountains: air pressure, the Eustachian tube and why yawning and swallowing help.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ears popping, human body, airplane, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do your ears *pop* on a plane?
+  query: airplane window
+- text: Air pressure *changes* as you go up or down.
+  query: airplane clouds
+- text: Your middle ear has air *trapped* inside.
+  query: ear
+- text: A tiny tube connects your ear to your *throat*.
+  query: satisfying paint mixing
+- text: When it opens, pressure *balances*. Pop!
+  query: bubble pop
+- text: Yawning and swallowing help *open* it.
+  query: yawning
+- text: Now you know. *Follow* for more.
+  query: sky

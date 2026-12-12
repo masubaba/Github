@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: 'Seals vs Sea Lions: The Difference 🦭'
+description: |-
+  Seal and sea lion facts: ear flaps, walking on flippers, elephant seals diving over 2,000 meters and seals living near the South Pole.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [seals, sea lions, ocean animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Seals and sea lions are *not* the same.
+  query: seal
+- text: Sea lions have small *ear flaps*. Seals don't.
+  query: sea lion
+- text: Sea lions can *walk* on their flippers.
+  query: sea lions beach
+- text: Seals *wiggle* on their bellies instead.
+  query: seal beach
+- text: Elephant seals can dive over *2,000 meters*.
+  query: elephant seal
+- text: Weddell seals live farther *south* than almost any mammal.
+  query: antarctica
+- text: Seal or sea lion? *Comment* your favorite.
+  query: seal swimming

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why FOMO Feels So Real
+description: |-
+  Fear of missing out: why seeing others' plans can make us anxious, and how to handle it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [fomo, social media, anxiety, wellbeing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: quiet beach sunset
+scenes:
+- text: Why FOMO
+  highlight: feels so real
+- text: 1. We're wired to want to belong
+- text: 2. Social media shows every event you missed
+- text: 3. Missing out can feel like being left out
+- text: 4. But you only see the highlights
+- text: 'Try JOMO: the joy of missing out'

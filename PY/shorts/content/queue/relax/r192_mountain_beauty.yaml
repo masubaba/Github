@@ -1,0 +1,28 @@
+mode: relax
+title: Which Mountain Is the Most Beautiful? 🏔️
+label: which mountain is most beautiful?
+description: |-
+  Mount Fuji, the Matterhorn, the Dolomites or Kilimanjaro. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [mountains, travel, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: mount fuji
+  duration: 5
+  text: mount fuji
+- query: matterhorn
+  duration: 5
+  text: matterhorn
+- query: dolomites
+  duration: 5
+  text: dolomites
+- query: kilimanjaro
+  duration: 5
+  text: kilimanjaro

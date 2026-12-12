@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: How Precise Is the Great Pyramid? 📐
+description: |-
+  Great Pyramid facts: millions of stone blocks, near-perfect alignment to north and how it has lost height over time.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [great pyramid, egypt, ancient engineering, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Great Pyramid is *scarily* precise.
+  query: great pyramid
+- text: It's made of over *two million* stone blocks.
+  query: stone blocks
+- text: Its sides line up with north almost *perfectly*.
+  query: compass
+- text: It was first about *146 meters* tall.
+  query: pyramid giza
+- text: Today it's around *139 meters*, after losing its top.
+  query: pyramid closeup
+- text: Built about *4,500* years ago. Follow for more.
+  query: desert sunset

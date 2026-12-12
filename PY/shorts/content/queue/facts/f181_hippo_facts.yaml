@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Hippos Are Scarier Than You Think 🦛
+description: |-
+  Hippo facts: natural red sunscreen, they can't really swim, holding their breath and why they're so dangerous.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hippo, hippo facts, africa, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Hippos are *way* scarier than they look.
+  query: hippo
+- text: They make a red oily fluid that acts like *sunscreen*.
+  query: hippo closeup
+- text: Despite living in rivers, hippos can't really *swim*.
+  query: hippo water
+- text: They walk or *bounce* along the river bottom.
+  query: river
+- text: They can hold their breath for about *five* minutes.
+  query: hippo underwater
+- text: They're among Africa's most *dangerous* large animals.
+  query: hippo mouth
+- text: Stay *far* away. Follow for more.
+  query: africa river

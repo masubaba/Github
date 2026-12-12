@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Survivorship Bias: The Mistake Behind Success Stories'
+description: |-
+  Survivorship bias: focusing on the winners and ignoring those who failed, as in the famous WWII aircraft example.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [survivorship bias, critical thinking, success, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sky clouds ocean
+scenes:
+- text: The mistake behind
+  highlight: success stories
+- text: This is called survivorship bias
+- text: 1. In WWII, planes came back with bullet holes
+- text: '2. A statistician said: armor where there are none'
+- text: 3. Planes hit there never came back
+- text: 'Ask: who isn''t in the story?'

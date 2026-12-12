@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Pond Would You Sit By? 🪷
+label: Which pond would you sit by?
+description: |-
+  Koi pond, lily pond, forest pond or frozen pond. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pond, peaceful, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: koi pond
+  duration: 4.5
+  text: A
+- query: lily pond
+  duration: 4.5
+  text: B
+- query: forest pond
+  duration: 4.5
+  text: C
+- query: frozen pond
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Short Breaks Help You Focus
+description: |-
+  Research suggests brief breaks can help keep attention steady during long tasks.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [breaks, focus, productivity, study tips, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake morning
+scenes:
+- text: Why short breaks
+  highlight: help you focus
+- text: 1. Focus fades during long tasks
+- text: 2. Short breaks can reset attention
+- text: 3. One study found breaks kept performance steady
+- text: 4. Step away from the screen, not to another one
+- text: Try a 5-minute break every hour

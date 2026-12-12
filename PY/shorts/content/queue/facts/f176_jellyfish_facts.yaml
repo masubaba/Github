@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Jellyfish Have No Brain 🪼
+description: |-
+  Jellyfish facts: no brain, no heart, mostly water, older than dinosaurs and box jellyfish with 24 eyes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [jellyfish, ocean facts, sea creatures, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Jellyfish get through life with *no* brain.
+  query: jellyfish
+- text: No heart and no bones *either*.
+  query: jellyfish swimming
+- text: Their bodies are about *95%* water.
+  query: water
+- text: They've been around for over *500 million* years.
+  query: deep ocean
+- text: Box jellyfish have *24* eyes.
+  query: box jellyfish
+- text: Older than the *dinosaurs*. Follow for more.
+  query: jellyfish glowing

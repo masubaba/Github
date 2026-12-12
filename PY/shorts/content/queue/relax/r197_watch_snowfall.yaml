@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Watch the Snow Fall? ❄️
+label: Where would you watch the snow fall?
+description: |-
+  From a window, a porch, a forest or a city street. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [snowfall, winter, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: snow window
+  duration: 4.5
+  text: A
+- query: porch snow
+  duration: 4.5
+  text: B
+- query: snowy forest
+  duration: 4.5
+  text: C
+- query: snowy street
+  duration: 4.5
+  text: D

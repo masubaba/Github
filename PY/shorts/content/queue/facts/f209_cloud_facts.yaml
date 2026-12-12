@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Cloud Facts You Never Learned ☁️
+description: |-
+  Cloud facts: clouds aren't water vapor, fog is a cloud on the ground and noctilucent clouds glow at the edge of space.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [clouds, weather facts, sky, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Clouds are *not* what you think.
+  query: clouds
+- text: Clouds aren't vapor. They're tiny *droplets* and ice.
+  query: cloud closeup
+- text: Fog is just a cloud on the *ground*.
+  query: fog
+- text: Some clouds float about *80 km* up.
+  query: noctilucent clouds
+- text: They glow *blue* after sunset.
+  query: night clouds
+- text: Which cloud is your *favorite*? Comment below.
+  query: clouds timelapse

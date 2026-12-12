@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Trust Confident People
+description: |-
+  Research suggests people often treat confidence as a sign of being right, even when it isn't.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [confidence, trust, persuasion, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset sea waves
+scenes:
+- text: Why we trust
+  highlight: confident people
+- text: 1. We often read confidence as competence
+- text: 2. Confident speakers can seem more correct
+- text: 3. Even when they're wrong
+- text: 4. Quiet experts can get overlooked
+- text: Check the facts, not just the tone

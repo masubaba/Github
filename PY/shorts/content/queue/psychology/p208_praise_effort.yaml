@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Should Praise Effort, Not Talent
+description: |-
+  A classic study found kids praised for effort chose harder challenges than kids praised for being smart.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [praise, growth mindset, parenting, motivation, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea calm
+scenes:
+- text: Praise effort,
+  highlight: not talent
+- text: 1. Kids solved puzzles and got praise
+- text: 2. Some heard 'you're so smart'
+- text: 3. Others heard 'you worked hard'
+- text: 4. Effort-praised kids picked harder puzzles
+- text: Praise the work, not the label

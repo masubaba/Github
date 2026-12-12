@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Time Flies as You Get Older
+description: |-
+  Why years seem to go faster with age: fewer new experiences and how memory marks time. Ideas researchers have suggested.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [time perception, aging, memory, life, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset timelapse sea
+scenes:
+- text: Why time flies
+  highlight: as you get older
+- text: 1. New experiences create more memories
+- text: 2. Childhood is full of firsts
+- text: 3. Routine days blur together
+- text: 4. So years can feel shorter looking back
+- text: Try something new to slow time down

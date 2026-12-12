@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Facts About Our Galaxy That Feel Unreal 🌌
+description: |-
+  Milky Way facts: its size, how far we are from the center, how many stars it holds and its future meeting with Andromeda.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [milky way, galaxy, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Our galaxy is *bigger* than you can imagine.
+  query: milky way
+- text: It's about *100,000* light years across.
+  query: galaxy
+- text: We're about *26,000* light years from the center.
+  query: stars
+- text: It holds *hundreds of billions* of stars.
+  query: star field
+- text: Its name comes from a *milky* band in the night sky.
+  query: night sky
+- text: Billions of years from now, it may *collide* with Andromeda.
+  query: andromeda
+- text: Feeling *small*? Follow for more.
+  query: galaxy space

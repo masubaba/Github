@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Like People Who Like Us
+description: |-
+  Reciprocal liking: research shows we tend to like people more when we believe they like us.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [reciprocal liking, attraction, relationships, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset sea
+scenes:
+- text: Why we like people
+  highlight: who like us
+- text: This is called reciprocal liking
+- text: 1. Feeling liked makes us like them back
+- text: 2. We become warmer around them
+- text: 3. They respond warmly too
+- text: Show people you enjoy them

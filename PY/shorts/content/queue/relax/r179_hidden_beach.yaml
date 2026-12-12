@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose a Hidden Beach 🏖️
+label: Choose a hidden beach
+description: |-
+  Secret coves and quiet lagoons. Which hidden beach would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [hidden beach, travel, paradise, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: hidden cove
+  duration: 4.5
+  text: A
+- query: lagoon
+  duration: 4.5
+  text: B
+- query: cliffs beach
+  duration: 4.5
+  text: C
+- query: cave beach
+  duration: 4.5
+  text: D

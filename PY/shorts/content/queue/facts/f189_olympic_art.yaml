@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Painting Used to Be an Olympic Event 🎨
+description: |-
+  Weird Olympic history: art competitions with medals, solo synchronized swimming and other strange events.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [olympics, sports history, art history, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Painting used to win *Olympic medals*.
+  query: painting
+- text: From *1912 to 1948*, there were art competitions.
+  query: art gallery
+- text: Painting, music, writing and *architecture* all counted.
+  query: sculpture
+- text: Solo *synchronized* swimming was once an event too.
+  query: swimming
+- text: Yes, synchronized swimming, but completely *alone*.
+  query: pool
+- text: Which event should come *back*? Comment below.
+  query: stadium

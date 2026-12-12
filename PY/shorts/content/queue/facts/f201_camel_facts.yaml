@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Camels Are Built for the Desert 🐫
+description: |-
+  Camel facts: drinking over 100 liters in minutes, three eyelids, closable nostrils and oval blood cells.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [camel facts, camels, desert animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Camels are *perfectly* built for the desert.
+  query: camel
+- text: A thirsty camel can drink over *100 liters* in minutes.
+  query: camel water
+- text: They have *three* eyelids to block sand.
+  query: camel eye
+- text: They can *close* their nostrils during sandstorms.
+  query: sandstorm
+- text: Their blood cells are *oval*, not round like ours.
+  query: camel desert
+- text: Desert *legends*. Follow for more.
+  query: camels sunset

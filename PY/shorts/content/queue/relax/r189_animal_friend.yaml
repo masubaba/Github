@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Peaceful Animal Friend 🦌
+label: Pick a peaceful animal friend
+description: |-
+  A deer, a horse, a cat or a dog. Who would you spend a calm day with?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [animals, wholesome, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: deer forest
+  duration: 4.5
+  text: A
+- query: horse field
+  duration: 4.5
+  text: B
+- query: cat sleeping
+  duration: 4.5
+  text: C
+- query: dog sleeping
+  duration: 4.5
+  text: D

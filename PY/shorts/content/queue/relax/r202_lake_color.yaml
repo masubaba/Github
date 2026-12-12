@@ -1,0 +1,28 @@
+mode: relax
+title: Which Lake Color Is the Most Beautiful? 💎
+label: which lake color is best?
+description: |-
+  Turquoise, emerald, deep blue or glacier blue. Pick your favorite lake.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [lakes, nature, colors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: turquoise lake
+  duration: 5
+  text: turquoise
+- query: emerald lake
+  duration: 5
+  text: emerald
+- query: dark blue lake
+  duration: 5
+  text: deep blue
+- query: glacier lake
+  duration: 5
+  text: glacier blue

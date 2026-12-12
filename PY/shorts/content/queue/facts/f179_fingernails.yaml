@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do We Have Fingernails? 💅
+description: |-
+  Why humans have fingernails: protecting fingertips, picking things up and sharpening our sense of touch.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fingernails, human body, science explained, evolution, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do humans have *fingernails*?
+  query: hands
+- text: They *protect* the tips of your fingers.
+  query: fingers
+- text: They help you *pick up* tiny things.
+  query: picking up
+- text: They support your fingertips, which helps your sense of *touch*.
+  query: touch
+- text: Nails are made of *keratin*, like your hair.
+  query: hair
+- text: Fingernails grow about *3 mm* a month.
+  query: nails
+- text: Do you *bite* your nails? Be honest.
+  query: satisfying slime

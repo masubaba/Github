@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Groupthink: Why Smart Groups Make Bad Decisions'
+description: |-
+  Groupthink: when the desire for agreement leads groups to ignore warning signs and alternatives.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [groupthink, decision making, teamwork, leadership, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: clouds over sea
+scenes:
+- text: Why smart groups make
+  highlight: bad decisions
+- text: This is called groupthink
+- text: 1. People want the group to agree
+- text: 2. Doubts stay unspoken
+- text: 3. Warning signs get ignored
+- text: Ask someone to play devil's advocate

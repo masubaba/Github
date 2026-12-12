@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why People Watching Can Help or Hurt You
+description: |-
+  Social facilitation: an audience can boost performance on easy tasks and hurt it on hard or new ones.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [social facilitation, performance, pressure, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stadium sunset calm sea
+scenes:
+- text: Why being watched
+  highlight: helps or hurts
+- text: This is called social facilitation
+- text: 1. An audience can boost easy, practiced tasks
+- text: 2. But it can hurt hard or new tasks
+- text: 3. Pressure magnifies what you already know
+- text: Practice alone, then perform

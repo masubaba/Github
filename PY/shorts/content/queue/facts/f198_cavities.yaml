@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What Really Causes Cavities? 🦷
+description: |-
+  How cavities form: mouth bacteria, sugar, acid and why frequent snacking matters.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cavities, teeth, dental health, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: What *really* causes cavities in your teeth?
+  query: teeth
+- text: Your mouth is full of *bacteria*.
+  query: toothbrush
+- text: Some feed on the *sugar* you eat.
+  query: candy
+- text: They turn it into *acid*.
+  query: lemon
+- text: Acid slowly wears away tooth *enamel*.
+  query: smile
+- text: Snacking all day gives them *more* chances.
+  query: snacks
+- text: Go *brush* your teeth. Follow for more.
+  query: toothpaste

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Jupiter Facts That Will Blow Your Mind 🪐
+description: |-
+  Jupiter facts: over 1,300 Earths could fit inside, the shortest day in the solar system, volcanic Io and Europa's hidden ocean.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [jupiter, planets, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Jupiter is a *monster* of a planet.
+  query: jupiter
+- text: Over *1,300* Earths could fit inside it.
+  query: earth space
+- text: A day on Jupiter lasts only about *10 hours*.
+  query: planet rotation
+- text: Its moon Io is the most *volcanic* place known.
+  query: volcano
+- text: Its moon Europa may hide an *ocean* under its ice.
+  query: ice
+- text: Jupiter even has faint *rings*.
+  query: planet rings
+- text: Follow for more *space* facts.
+  query: galaxy

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Vivid Memories Can Still Be Wrong
+description: |-
+  Flashbulb memories feel vivid and certain, but research shows they can change over time just like normal memories.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [flashbulb memory, memory, false memory, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night city lights calm
+scenes:
+- text: Vivid memories
+  highlight: can still be wrong
+- text: These are called flashbulb memories
+- text: 1. Big events feel burned into memory
+- text: 2. We feel very confident about them
+- text: 3. Studies found details change over time
+- text: Confidence isn't the same as accuracy

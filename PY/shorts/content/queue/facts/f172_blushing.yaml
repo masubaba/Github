@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Humans Blush? 😳
+description: |-
+  Why we blush: what happens in your body, why Darwin found it so human and what blushing may signal to others.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [blushing, human body, emotions, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do humans *blush* when they feel embarrassed?
+  query: face closeup
+- text: Embarrassment triggers a rush of *adrenaline*.
+  query: kinetic sand
+- text: It makes blood vessels in your face *widen*.
+  query: satisfying paint mixing
+- text: More blood flow makes your cheeks turn *red*.
+  query: red
+- text: Darwin called blushing the most *human* expression.
+  query: old books
+- text: Some researchers think it signals that you *care*.
+  query: friends talking
+- text: Do you blush *easily*? Comment below.
+  query: satisfying slime

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Morning Person or Night Owl? It's Partly Biology
+description: |-
+  Chronotypes: whether you're a morning person or night owl is partly biological and changes with age.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [morning person, night owl, chronotype, sleep, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise and moon sea
+scenes:
+- text: Morning person or
+  highlight: night owl?
+- text: 1. Your chronotype is partly in your genes
+- text: 2. Teens naturally shift to later sleep
+- text: 3. Many people get earlier with age
+- text: 4. Fighting it fully can be exhausting
+- text: Plan hard tasks for your best hours

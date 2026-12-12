@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Is the Ocean Blue? 🌊
+description: |-
+  Why the ocean is blue: water absorbs red light and scatters blue. It's not just a reflection of the sky.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [why is the ocean blue, science explained, ocean, physics, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is the ocean *blue*? It's not just the sky.
+  query: blue ocean
+- text: Water *absorbs* red, orange and yellow light.
+  query: underwater light
+- text: Blue light gets *scattered* back to your eyes.
+  query: turquoise water
+- text: The deeper the water, the *bluer* it looks.
+  query: deep blue sea
+- text: Reflections of the sky add a *little* too.
+  query: sky reflection water
+- text: A glass of water looks clear because it's too *shallow*.
+  query: glass water
+- text: Follow for more *simple* science.
+  query: ocean waves

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Truth About the Sphinx's Missing Nose 🗿
+description: |-
+  Great Sphinx facts: carved from one piece of bedrock, its size, its age and why Napoleon didn't break its nose.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sphinx, ancient egypt, history facts, myths, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Who broke the *Sphinx's* nose?
+  query: sphinx
+- text: It's often blamed on *Napoleon's* soldiers.
+  query: desert
+- text: But drawings from *before* him show it already missing.
+  query: old drawing
+- text: The Sphinx was carved from one mass of *bedrock*.
+  query: limestone
+- text: It's about *73 meters* long.
+  query: sphinx egypt
+- text: It's thought to be around *4,500* years old.
+  query: pyramids
+- text: Follow for more *history* myths busted.
+  query: egypt sunset

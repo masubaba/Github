@@ -1,0 +1,28 @@
+mode: relax
+title: Which Fruit Tree Would You Pick From? 🍎
+label: which tree would you pick from?
+description: |-
+  Apple, orange, cherry or lemon tree. Which one would you pick from?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [fruit trees, garden, summer, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: apple tree
+  duration: 5
+  text: apple
+- query: orange tree
+  duration: 5
+  text: orange
+- query: cherry tree fruit
+  duration: 5
+  text: cherry
+- query: lemon tree
+  duration: 5
+  text: lemon

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Does an Hour Have 60 Minutes? ⏱️
+description: |-
+  Why time is counted in 60s: the Babylonian base-60 number system and the Egyptian origins of the 24-hour day.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [time, history facts, math, ancient history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does an hour have *60* minutes, not 100?
+  query: clock
+- text: You can thank the ancient *Babylonians* for that.
+  query: ancient ruins
+- text: They counted in groups of *60*.
+  query: numbers
+- text: '60 splits evenly in *many* ways: 2, 3, 4, 5, 6.'
+  query: pie chart
+- text: The *24-hour* day goes back to ancient Egypt.
+  query: sundial
+- text: Now you *know*. Follow for more.
+  query: hourglass

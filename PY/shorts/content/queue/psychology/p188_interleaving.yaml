@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Mix Up Your Practice to Learn Faster
+description: |-
+  Interleaving: research suggests mixing different types of problems in practice can improve learning compared to doing one type at a time.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [study tips, interleaving, learning, memory, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning ocean calm
+scenes:
+- text: Mix it up to
+  highlight: learn better
+- text: This is called interleaving
+- text: 1. Practicing one type of problem feels easier
+- text: 2. Mixing types feels harder
+- text: 3. But studies show mixing often sticks better
+- text: Shuffle your practice questions

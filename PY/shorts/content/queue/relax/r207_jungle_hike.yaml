@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Jungle Adventure 🌴
+label: Pick your jungle adventure
+description: |-
+  Jungle trails, rope bridges, waterfalls or misty canopies. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [jungle, adventure, rainforest, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rainforest trail
+  duration: 4.5
+  text: A
+- query: jungle bridge
+  duration: 4.5
+  text: B
+- query: jungle waterfall
+  duration: 4.5
+  text: C
+- query: misty jungle
+  duration: 4.5
+  text: D

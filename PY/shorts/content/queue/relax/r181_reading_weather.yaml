@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Reading Weather 📖
+label: Pick your reading weather
+description: |-
+  Rain, snow, sunshine or a storm. What's the perfect weather to read?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [reading, books, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rain window book
+  duration: 4.5
+  text: A
+- query: snow window
+  duration: 4.5
+  text: B
+- query: sunny garden book
+  duration: 4.5
+  text: C
+- query: storm clouds
+  duration: 4.5
+  text: D

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Moonlit Scene Is Most Peaceful? 🌙
+label: which moonlit scene is peaceful?
+description: |-
+  Moonlit beach, forest, snow or mountains. Which feels most peaceful?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [moonlight, night, peaceful, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: moonlit beach
+  duration: 5
+  text: beach
+- query: moonlit forest
+  duration: 5
+  text: forest
+- query: moonlight snow
+  duration: 5
+  text: snow
+- query: moonlit mountains
+  duration: 5
+  text: mountains

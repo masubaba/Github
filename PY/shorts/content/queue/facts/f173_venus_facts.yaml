@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Venus Is Basically Hell 🔥
+description: |-
+  Venus facts: it spins backward, has sulfuric acid clouds, crushing pressure and Soviet landers that survived only about two hours.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [venus, planets, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Venus is the closest thing to *hell* in our solar system.
+  query: venus
+- text: It spins *backward* compared to most planets.
+  query: planet
+- text: Its clouds are made of *sulfuric acid*.
+  query: yellow clouds
+- text: Its surface pressure is about *90 times* Earth's.
+  query: deep sea
+- text: Soviet landers survived only about *two hours* there.
+  query: space probe
+- text: Yet it's the *brightest* planet in our night sky.
+  query: evening star
+- text: Would you *visit*? Comment below.
+  query: stars

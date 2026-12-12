@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Oldest Foods Ever Found 🍞
+description: |-
+  Ancient food facts: 14,000-year-old bread, 4,000-year-old noodles, 8,000-year-old wine and ancient popcorn.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ancient food, food history, archaeology, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These foods are *thousands* of years old.
+  query: ancient ruins
+- text: The oldest known bread is about *14,000* years old.
+  query: bread
+- text: It was found in *Jordan*.
+  query: desert
+- text: Noodles around *4,000* years old were found in China.
+  query: noodles
+- text: Evidence of wine making goes back about *8,000* years.
+  query: grapes
+- text: People in Peru were eating *popcorn* thousands of years ago.
+  query: popcorn
+- text: Which food can't you *live* without? Comment below.
+  query: food

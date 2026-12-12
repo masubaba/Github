@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cave to Explore 🕳️
+label: Pick a cave to explore
+description: |-
+  Ice caves, sea caves, cave lakes or glowworm caves. Which would you explore?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [caves, adventure, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ice cave
+  duration: 4.5
+  text: A
+- query: sea cave
+  duration: 4.5
+  text: B
+- query: cave lake
+  duration: 4.5
+  text: C
+- query: glowworm cave
+  duration: 4.5
+  text: D

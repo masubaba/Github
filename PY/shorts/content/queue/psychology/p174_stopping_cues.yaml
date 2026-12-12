@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why It's So Hard to Stop Scrolling
+description: |-
+  Why endless feeds are hard to put down: missing stopping cues, small rewards and habit loops.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [scrolling, social media, habits, focus, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake night
+scenes:
+- text: Why it's so hard
+  highlight: to stop scrolling
+- text: 1. Endless feeds have no natural end point
+- text: 2. Without a stopping cue, we keep going
+- text: 3. Each new post might be the good one
+- text: 4. Habit takes over and time disappears
+- text: 'Set your own stopping point: a timer'

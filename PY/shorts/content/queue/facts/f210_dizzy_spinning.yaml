@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do You Get Dizzy After Spinning? 🌀
+description: |-
+  Why spinning makes you dizzy: fluid in your inner ear keeps moving after you stop, confusing your brain.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dizzy, inner ear, human body, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do you feel *dizzy* after spinning?
+  query: spinning
+- text: Your inner ear has tiny tubes filled with *fluid*.
+  query: ear
+- text: When you spin, the fluid *spins* too.
+  query: water swirl
+- text: When you stop, it *keeps* moving for a moment.
+  query: satisfying paint mixing
+- text: Your brain thinks you're *still* spinning.
+  query: carousel
+- text: Dancers *spot* to reduce dizziness.
+  query: ballet
+- text: Try it, *carefully*. Follow for more.
+  query: satisfying slime

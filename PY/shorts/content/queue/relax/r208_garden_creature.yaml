@@ -1,0 +1,28 @@
+mode: relax
+title: Which Garden Visitor Is the Cutest? 🦔
+label: which garden visitor is cutest?
+description: |-
+  Hedgehog, rabbit, robin or butterfly. Which one would you love to see?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [cute animals, garden, wholesome, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: hedgehog
+  duration: 5
+  text: hedgehog
+- query: rabbit garden
+  duration: 5
+  text: rabbit
+- query: robin bird
+  duration: 5
+  text: robin
+- query: butterfly garden
+  duration: 5
+  text: butterfly

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Weird Things Are Easier to Remember
+description: |-
+  The bizarreness effect: unusual or strange information is often remembered better than ordinary information.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [memory, memory tips, study tips, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm morning beach
+scenes:
+- text: Why weird things
+  highlight: are easier to remember
+- text: This is called the bizarreness effect
+- text: 1. Strange images stand out in memory
+- text: 2. Ordinary things blend together
+- text: 3. That's why weird examples stick
+- text: 'Study tip: make it silly and vivid'

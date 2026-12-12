@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Road Through the Trees 🌳
+label: Pick a road through the trees
+description: |-
+  Tree tunnels, autumn roads, snowy roads or cherry blossoms. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [trees, road, seasons, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tree tunnel road
+  duration: 4.5
+  text: A
+- query: autumn road
+  duration: 4.5
+  text: B
+- query: snowy road
+  duration: 4.5
+  text: C
+- query: cherry blossom road
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Restraint Bias: Why We Overestimate Our Self-Control'
+description: |-
+  Restraint bias: people tend to overestimate their ability to resist temptation, which can lead them into tempting situations.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [restraint bias, self control, temptation, habits, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean evening
+scenes:
+- text: You have less self-control
+  highlight: than you think
+- text: This is called restraint bias
+- text: 1. We overrate our ability to resist
+- text: 2. So we get close to temptation
+- text: 3. Then it's harder to say no
+- text: Make temptation harder to reach

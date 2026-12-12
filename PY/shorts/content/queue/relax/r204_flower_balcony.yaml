@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Balcony Full of Flowers 🌸
+label: Pick a balcony full of flowers
+description: |-
+  Paris flowers, green plants, fairy lights or a sea view. Pick your balcony.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [balcony, flowers, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: balcony flowers
+  duration: 4.5
+  text: A
+- query: balcony plants
+  duration: 4.5
+  text: B
+- query: balcony fairy lights
+  duration: 4.5
+  text: C
+- query: balcony sea view
+  duration: 4.5
+  text: D

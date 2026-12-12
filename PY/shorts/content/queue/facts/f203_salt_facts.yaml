@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Salt Changed History 🧂
+description: |-
+  Salt facts: preserving food, Gandhi's Salt March, where pink Himalayan salt really comes from and why your body needs it.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [salt, history facts, food facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Salt has *changed* world history.
+  query: salt
+- text: Before fridges, salt helped *preserve* food.
+  query: salted fish
+- text: Salt taxes caused anger for *centuries*.
+  query: old coins
+- text: In 1930, *Gandhi* marched to the sea to make salt.
+  query: india sea
+- text: Pink Himalayan salt mostly comes from *Pakistan*.
+  query: pink salt
+- text: Your body needs a little salt to *work*.
+  query: cooking
+- text: Do you salt your food *before* tasting? Comment below.
+  query: salt shaker

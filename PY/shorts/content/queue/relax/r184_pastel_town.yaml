@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Colorful Town to Live In 🏘️
+label: Pick a colorful town to live in
+description: |-
+  Pastel houses and colorful harbors. Which town would you live in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [colorful houses, travel, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: colorful houses town
+  duration: 4.5
+  text: A
+- query: pastel street
+  duration: 4.5
+  text: B
+- query: burano
+  duration: 4.5
+  text: C
+- query: colorful harbor
+  duration: 4.5
+  text: D

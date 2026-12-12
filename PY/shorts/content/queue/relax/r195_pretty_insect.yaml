@@ -1,0 +1,28 @@
+mode: relax
+title: Which Tiny Creature Is the Prettiest? 🦋
+label: which tiny creature is prettiest?
+description: |-
+  Butterfly, dragonfly, ladybug or firefly. Which one is the prettiest?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [insects, nature, macro, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: butterfly
+  duration: 5
+  text: butterfly
+- query: dragonfly
+  duration: 5
+  text: dragonfly
+- query: ladybug
+  duration: 5
+  text: ladybug
+- query: firefly
+  duration: 5
+  text: firefly

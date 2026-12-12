@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Change Blindness: You Miss More Than You Think'
+description: |-
+  Change blindness: in a famous study, many people didn't notice when the person they were talking to was swapped.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [change blindness, attention, perception, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon calm
+scenes:
+- text: You miss more
+  highlight: than you think
+- text: This is called change blindness
+- text: 1. A stranger asked people for directions
+- text: 2. Mid-chat, a door passed between them
+- text: 3. The stranger was swapped for someone else
+- text: 4. About half didn't notice

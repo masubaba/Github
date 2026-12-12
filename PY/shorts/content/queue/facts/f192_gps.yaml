@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Your Phone Knows Where You Are 📍
+description: |-
+  How GPS works: satellites, why you need at least four, and why Einstein's relativity matters for your map app.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [gps, technology, science explained, satellites, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How does your phone know *exactly* where you are?
+  query: phone map
+- text: Around *30* GPS satellites circle the Earth.
+  query: satellite
+- text: Your phone listens to signals from at least *four*.
+  query: earth orbit
+- text: It measures how long each signal *took* to arrive.
+  query: clock
+- text: Satellite clocks run slightly *faster* than ours.
+  query: space
+- text: Without *Einstein's* relativity, GPS would drift off.
+  query: math formula
+- text: Mind *blown*? Follow for more.
+  query: city aerial

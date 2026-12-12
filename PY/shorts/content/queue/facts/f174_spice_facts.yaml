@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Spice Facts That Sound Fake 🌿
+description: |-
+  Spice facts: saffron's 150,000 flowers per kilo, vanilla from orchids, nutmeg and mace from one fruit and cinnamon from tree bark.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [spices, food facts, cooking, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Spice facts that sound *fake*. All true.
+  query: spices
+- text: '*Saffron* is the world''s most expensive spice.'
+  query: saffron
+- text: A kilo needs around *150,000* crocus flowers.
+  query: crocus flowers
+- text: '*Vanilla* comes from an orchid.'
+  query: vanilla
+- text: Nutmeg and mace come from the *same* fruit.
+  query: nutmeg
+- text: '*Cinnamon* is the bark of a tree.'
+  query: cinnamon
+- text: Black pepper was once so prized it was called *black gold*.
+  query: black pepper
+- text: What's your *favorite* spice? Comment below.
+  query: cooking

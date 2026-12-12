@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Birds Fly Distances That Sound Impossible 🕊️
+description: |-
+  Bird migration facts: an 11-day nonstop flight, navigating by stars, swifts that stay airborne for months and why geese fly in V shapes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bird migration, birds, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Birds fly distances that sound *impossible*.
+  query: birds flying
+- text: A bar-tailed godwit flew about *13,500 km* nonstop.
+  query: seabird
+- text: That's about *11 days* without landing.
+  query: ocean sky
+- text: Some songbirds navigate using the *stars*.
+  query: night stars
+- text: Common swifts can stay in the air for about *ten months*.
+  query: swift bird
+- text: Geese fly in a V to save *energy*.
+  query: geese flying
+- text: Nature is *incredible*. Follow for more.
+  query: sunset birds

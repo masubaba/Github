@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Cave Facts That Sound Unreal 🦇
+description: |-
+  Cave facts: the world's longest cave system, glowworm caves and how slowly stalactites grow.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [caves, nature facts, geology, travel, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Caves are *stranger* than you think.
+  query: cave
+- text: Mammoth Cave in Kentucky has over *680 km* of mapped passages.
+  query: cave tunnel
+- text: It's the *longest* known cave system on Earth.
+  query: cave dark
+- text: Stalactites hang *down*. Stalagmites grow *up*.
+  query: stalactites
+- text: They can take *thousands* of years to grow.
+  query: cave formations
+- text: New Zealand has caves lit by glowing *larvae*.
+  query: glowworm cave
+- text: Would you go *caving*? Comment below.
+  query: cave light

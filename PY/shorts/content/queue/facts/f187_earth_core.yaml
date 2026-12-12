@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What's Really Inside the Earth? 🌍
+description: |-
+  Earth core facts: an inner core as hot as the Sun's surface, the deepest hole ever drilled and the wandering magnetic north pole.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [earth core, earth science, geology, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: What's *really* under your feet?
+  query: earth
+- text: Earth's inner core is about as hot as the Sun's *surface*.
+  query: lava
+- text: It's a *solid* ball of iron and nickel.
+  query: metal ball
+- text: The deepest hole ever drilled is only about *12 km*.
+  query: drilling
+- text: That's barely a *scratch* on the surface.
+  query: earth from space
+- text: Magnetic north *moves* over time.
+  query: compass
+- text: Follow for more *Earth* facts.
+  query: planet earth

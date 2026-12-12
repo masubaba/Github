@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The First Hot Air Balloon Passengers Were Animals 🎈
+description: |-
+  Hot air balloon history: the Montgolfier brothers, a sheep, a duck and a rooster, and the first human flight in 1783.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hot air balloon, history facts, aviation, inventions, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The first balloon passengers were a *sheep*, a duck and a rooster.
+  query: hot air balloon
+- text: The *Montgolfier* brothers launched them in France.
+  query: france
+- text: It happened in *1783*, in front of the king.
+  query: palace
+- text: All three animals landed *safely*.
+  query: farm animals
+- text: About two months later, *humans* flew for the first time.
+  query: balloons sky
+- text: Would you ride one? *Comment* below.
+  query: balloons sunrise

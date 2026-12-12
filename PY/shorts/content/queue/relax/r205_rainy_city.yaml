@@ -1,0 +1,28 @@
+mode: relax
+title: Which Rainy City Is the Most Beautiful? 🌧️
+label: which rainy city is best?
+description: |-
+  London, Tokyo, Paris or New York in the rain. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [rainy city, rain aesthetic, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: london rain
+  duration: 5
+  text: london
+- query: tokyo rain
+  duration: 5
+  text: tokyo
+- query: paris rain
+  duration: 5
+  text: paris
+- query: new york rain
+  duration: 5
+  text: new york

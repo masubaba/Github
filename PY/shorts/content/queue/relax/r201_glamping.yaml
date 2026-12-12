@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Glamping Tent ⛺
+label: Pick your glamping tent
+description: |-
+  Bubble tent, safari tent, yurt or tipi. Where would you spend the night?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [glamping, camping, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bubble tent
+  duration: 4.5
+  text: A
+- query: safari tent
+  duration: 4.5
+  text: B
+- query: yurt
+  duration: 4.5
+  text: C
+- query: tipi
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Speed Up Near the Finish Line
+description: |-
+  The goal gradient effect: a study found coffee shop customers bought faster as they got closer to a free drink.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [goal gradient, motivation, goals, habits, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach calm
+scenes:
+- text: Why you speed up
+  highlight: near the finish line
+- text: This is called the goal gradient effect
+- text: 1. Coffee card buyers came back faster
+- text: 2. The closer they got to a free coffee
+- text: 3. Progress makes us push harder
+- text: Break big goals into small finish lines

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Now' Always Wins Over 'Later'
+description: |-
+  Hyperbolic discounting: we tend to choose smaller rewards now over bigger rewards later.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [hyperbolic discounting, self control, money psychology, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea horizon
+scenes:
+- text: Why 'now' always
+  highlight: beats 'later'
+- text: This is called hyperbolic discounting
+- text: 1. $100 today often beats $110 next week
+- text: 2. We value now much more than later
+- text: 3. It's why saving and diets feel hard
+- text: Make future rewards feel closer

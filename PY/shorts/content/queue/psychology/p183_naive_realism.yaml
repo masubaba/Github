@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Think You See Things as They Are
+description: |-
+  Naive realism: the belief that we see the world objectively, and that people who disagree must be biased.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [naive realism, bias, disagreement, critical thinking, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: horizon ocean calm
+scenes:
+- text: Why you think
+  highlight: you're the objective one
+- text: This is called naive realism
+- text: 1. We feel we see things as they really are
+- text: 2. So others who disagree seem biased
+- text: 3. They think the same about us
+- text: Assume others have reasons too

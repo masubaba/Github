@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Island Hideaway 🏝️
+label: Pick your island hideaway
+description: |-
+  Overwater bungalow, beach hut, jungle hut or island cabin. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [island, vacation, tropical, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: overwater bungalow
+  duration: 4.5
+  text: A
+- query: beach hut
+  duration: 4.5
+  text: B
+- query: jungle hut
+  duration: 4.5
+  text: C
+- query: island cabin
+  duration: 4.5
+  text: D

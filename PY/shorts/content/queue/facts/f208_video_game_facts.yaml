@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Video Game Facts That Sound Fake 🎮
+description: |-
+  Video game facts: Tetris from the Soviet Union, Pac-Man's pizza inspiration, Mario's original name and Minecraft's record sales.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [video games, gaming facts, minecraft, mario, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Gaming facts that sound *fake*. All true.
+  query: gaming setup
+- text: Tetris was made in the *Soviet Union* in 1984.
+  query: tetris blocks
+- text: Pac-Man's shape was inspired by a *pizza* with a missing slice.
+  query: pizza
+- text: Mario was first called *Jumpman*.
+  query: retro game
+- text: Minecraft is the *best-selling* video game ever.
+  query: minecraft
+- text: One of the first video games was *tennis*, in 1958.
+  query: oscilloscope
+- text: What's your *favorite* game? Comment below.
+  query: controller

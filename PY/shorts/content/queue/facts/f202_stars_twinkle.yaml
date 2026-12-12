@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Stars Twinkle? ✨
+description: |-
+  Why stars twinkle: Earth's moving atmosphere bends starlight, and why planets usually twinkle less.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [stars, twinkle, science explained, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do stars *twinkle*? They don't, really.
+  query: stars night
+- text: Starlight passes through our *moving* air.
+  query: night sky
+- text: Moving air *bends* the light a tiny bit.
+  query: heat haze
+- text: So the star seems to *flicker*.
+  query: stars timelapse
+- text: Planets look steadier and usually twinkle *less*.
+  query: venus evening
+- text: In space, stars *don't* twinkle at all.
+  query: space stars
+- text: Look up tonight and *check*. Follow for more.
+  query: milky way

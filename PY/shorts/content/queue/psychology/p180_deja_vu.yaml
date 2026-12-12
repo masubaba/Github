@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Déjà Vu Happens
+description: |-
+  Déjà vu is very common. Researchers think it may be a brief memory glitch, not a sign of anything mysterious.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [deja vu, memory, brain, mystery, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night ocean clouds
+scenes:
+- text: Why déjà vu
+  highlight: happens
+- text: 1. Most people have felt déjà vu
+- text: 2. It's a feeling of familiar but new
+- text: 3. It may be a brief memory glitch
+- text: 4. Your brain checks and finds no real memory
+- text: When did you last feel it?

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: You Can Get Sunburned on a Cloudy Day ☁️
+description: |-
+  Sunburn facts: UV rays get through clouds, snow reflects UV, and why sunburned skin turns red.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sunburn, uv rays, summer, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You can get *sunburned* on a cloudy day.
+  query: cloudy sky
+- text: Most UV rays can pass *through* clouds.
+  query: clouds sun
+- text: Snow can *reflect* most UV back at you.
+  query: snow sun
+- text: That's why skiers can get *burned*.
+  query: skiing
+- text: UV damages skin cells, and the body sends more *blood*.
+  query: beach
+- text: That's why sunburned skin turns *red*.
+  query: sunscreen
+- text: Do you wear *sunscreen*? Be honest.
+  query: summer beach

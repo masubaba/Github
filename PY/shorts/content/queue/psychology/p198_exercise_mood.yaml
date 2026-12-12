@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How Exercise Lifts Your Mood
+description: |-
+  Research links regular physical activity with better mood and less stress. General information, not medical advice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [exercise, mood, mental health, fitness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach run
+scenes:
+- text: How exercise
+  highlight: lifts your mood
+- text: 1. Movement is linked to better mood
+- text: 2. Even a short walk can help
+- text: 3. Regular activity is linked to less stress
+- text: 4. Moving with others can feel even better
+- text: Move your body for 10 minutes today

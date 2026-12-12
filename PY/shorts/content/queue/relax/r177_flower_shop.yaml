@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Flower Shop Would You Walk Into? 💐
+label: Which flower shop would you walk into?
+description: |-
+  Tulips, roses, wildflowers or sunflowers. Pick your flower shop.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [flowers, flower shop, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tulips shop
+  duration: 4.5
+  text: A
+- query: roses bouquet
+  duration: 4.5
+  text: B
+- query: wildflowers
+  duration: 4.5
+  text: C
+- query: sunflowers bouquet
+  duration: 4.5
+  text: D

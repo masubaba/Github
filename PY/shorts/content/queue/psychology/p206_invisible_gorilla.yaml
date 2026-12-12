@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Invisible Gorilla Experiment 🦍
+description: |-
+  Inattentional blindness: in a famous study, many people counting passes missed a person in a gorilla suit.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [invisible gorilla, attention, perception, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: jungle mist calm
+scenes:
+- text: Would you see
+  highlight: the gorilla?
+- text: This is called inattentional blindness
+- text: 1. People counted basketball passes
+- text: 2. A person in a gorilla suit walked through
+- text: 3. About half didn't see it
+- text: Focus hides more than you think

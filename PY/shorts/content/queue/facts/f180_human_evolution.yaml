@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Human History Facts That Sound Fake 🦴
+description: |-
+  Human evolution facts: Neanderthal DNA in modern people, the 'hobbit' humans of Indonesia, ancient cave art and early arrivals in Australia.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [human evolution, neanderthals, prehistory, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Human history is *weirder* than you were taught.
+  query: cave
+- text: Many people today carry a little *Neanderthal* DNA.
+  query: skull
+- text: Often around *1 to 2%* for people outside Africa.
+  query: dna
+- text: A tiny human species about *one meter* tall lived in Indonesia.
+  query: indonesia forest
+- text: Scientists nicknamed them the *hobbits*.
+  query: jungle
+- text: Some cave art is over *50,000* years old.
+  query: cave painting
+- text: Humans reached *Australia* tens of thousands of years ago.
+  query: australia
+- text: Follow for more *mind-blowing* history.
+  query: ancient ruins

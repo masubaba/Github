@@ -1,0 +1,28 @@
+mode: relax
+title: Which Scene Would You Paint? 🎨
+label: which scene would you paint?
+description: |-
+  A stormy sea, sunny field, foggy morning or snowy village. Which would you paint?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [painting, art, landscapes, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: stormy sea
+  duration: 5
+  text: stormy sea
+- query: sunny field
+  duration: 5
+  text: sunny field
+- query: foggy morning
+  duration: 5
+  text: foggy morning
+- query: snowy village
+  duration: 5
+  text: snowy village

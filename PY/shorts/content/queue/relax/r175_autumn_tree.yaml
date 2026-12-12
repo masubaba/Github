@@ -1,0 +1,28 @@
+mode: relax
+title: Which Autumn Tree Is the Prettiest? 🍁
+label: which autumn tree is prettiest?
+description: |-
+  Red maple, golden birch, brown oak or yellow ginkgo. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [autumn, trees, fall colors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: red maple tree
+  duration: 5
+  text: red maple
+- query: birch trees autumn
+  duration: 5
+  text: golden birch
+- query: oak tree autumn
+  duration: 5
+  text: old oak
+- query: ginkgo tree
+  duration: 5
+  text: ginkgo

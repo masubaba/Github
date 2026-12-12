@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Crave Junk Food After Bad Sleep
+description: |-
+  Research suggests poor sleep can increase appetite and cravings for high-calorie foods. General information, not medical advice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sleep, cravings, food, health, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning calm sea
+scenes:
+- text: Why bad sleep
+  highlight: makes you crave junk food
+- text: 1. Poor sleep can change hunger hormones
+- text: 2. Tired brains want quick energy
+- text: 3. Studies found more cravings for high-calorie foods
+- text: 4. Self-control feels harder when tired
+- text: Sleep is part of healthy eating

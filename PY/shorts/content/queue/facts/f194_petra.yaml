@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: 'Petra: The City Carved Into Rock 🏜️'
+description: |-
+  Petra facts: a city carved into pink sandstone, rediscovered by the West in 1812 and famous from an Indiana Jones movie.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [petra, jordan, ancient history, travel facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This city was *carved* straight into a cliff.
+  query: petra
+- text: This is *Petra*, hidden in the deserts of Jordan.
+  query: petra jordan
+- text: The Nabataeans built it about *2,000* years ago.
+  query: ancient ruins
+- text: It's nicknamed the *Rose City* for its pink stone.
+  query: pink rocks
+- text: Europeans *rediscovered* it in 1812.
+  query: desert canyon
+- text: It appeared in an *Indiana Jones* movie in 1989.
+  query: canyon
+- text: Would you visit *Petra*? Comment below.
+  query: desert sunset

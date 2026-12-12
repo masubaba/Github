@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What Your Body Does While You Sleep 😴
+description: |-
+  Sleep facts: you spend about a third of life asleep, your muscles relax deeply in REM sleep and you dream several times a night.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sleep facts, human body, dreams, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your body is *busy* while you sleep.
+  query: sleeping
+- text: You spend about a *third* of your life asleep.
+  query: bed
+- text: During dreams, most muscles go almost *limp*.
+  query: night bedroom
+- text: That stops you from *acting out* your dreams.
+  query: dream clouds
+- text: Most people dream *several* times a night.
+  query: moon night
+- text: Newborns can sleep around *14 to 17* hours a day.
+  query: baby sleeping
+- text: How many hours do *you* sleep? Comment below.
+  query: satisfying slime

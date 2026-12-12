@@ -1,0 +1,28 @@
+mode: relax
+title: Which Flower Is Your Vibe? 🌺
+label: which flower is your vibe?
+description: |-
+  Peony, lily, daisy or orchid. Which flower matches you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [flowers, aesthetic, personality, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: peony
+  duration: 5
+  text: peony
+- query: lily flower
+  duration: 5
+  text: lily
+- query: daisy
+  duration: 5
+  text: daisy
+- query: orchid
+  duration: 5
+  text: orchid

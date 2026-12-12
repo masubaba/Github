@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Parrots Are Geniuses 🦜
+description: |-
+  Parrot facts: long lifespans, Alex the African grey, using feet like hands and clever kea parrots.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [parrot, birds, smart animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Parrots are *way* smarter than you think.
+  query: parrot
+- text: Some parrots can live over *60 years*.
+  query: macaw
+- text: An African grey named Alex knew about *100* words.
+  query: african grey parrot
+- text: He could name colors, shapes and *numbers*.
+  query: colorful parrot
+- text: Parrots hold food with their feet, like *hands*.
+  query: parrot eating
+- text: New Zealand's *kea* parrots solve puzzles.
+  query: kea
+- text: Do you have a *parrot*? Comment below.
+  query: parrots

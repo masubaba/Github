@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Meetings Waste Time on Small Things
+description: |-
+  The law of triviality, or bike-shedding: groups spend more time on simple topics than on complex, important ones.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [bikeshedding, law of triviality, meetings, productivity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea clouds
+scenes:
+- text: Why meetings waste time
+  highlight: on small things
+- text: This is called bike-shedding
+- text: 1. Easy topics invite everyone's opinion
+- text: 2. Hard topics feel risky to discuss
+- text: 3. So small things get the most time
+- text: Put the big topic first

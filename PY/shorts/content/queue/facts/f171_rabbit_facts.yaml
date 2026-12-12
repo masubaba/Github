@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Rabbit Facts You Didn't Know 🐰
+description: |-
+  Rabbit facts: rabbits aren't rodents, the happy binky jump, hares vs rabbits and why rabbits eat some of their own droppings.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [rabbit facts, bunny, pets, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Rabbits are *stranger* than they look.
+  query: bunny
+- text: Surprisingly, rabbits are *not* rodents at all.
+  query: rabbit
+- text: Happy rabbits do a jump-and-twist called a *binky*.
+  query: rabbit jumping
+- text: Baby hares are born with fur and *open* eyes.
+  query: hare
+- text: Baby rabbits are born *blind* and hairless.
+  query: baby rabbits
+- text: Rabbits eat some of their own droppings to get *nutrients*.
+  query: rabbit eating
+- text: Do you have a *bunny*? Comment below.
+  query: cute bunny

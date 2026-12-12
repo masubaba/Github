@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Night Walk 🌙
+label: Pick a night walk
+description: |-
+  City streets, a beach, a lantern path or snowy streets. Where would you walk tonight?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [night walk, night aesthetic, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: city night street
+  duration: 4.5
+  text: A
+- query: beach night
+  duration: 4.5
+  text: B
+- query: lantern path
+  duration: 4.5
+  text: C
+- query: snowy street night
+  duration: 4.5
+  text: D

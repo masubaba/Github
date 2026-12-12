@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The False Consensus Effect: Not Everyone Agrees With You'
+description: |-
+  The false consensus effect: we tend to overestimate how many people share our opinions and choices.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [false consensus effect, cognitive bias, opinions, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea clouds calm
+scenes:
+- text: Not everyone
+  highlight: agrees with you
+- text: This is the false consensus effect
+- text: 1. We think most people think like us
+- text: 2. In studies, people guessed others would choose like them
+- text: 3. They were often wrong
+- text: Ask, don't assume

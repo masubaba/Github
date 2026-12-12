@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Does Birth Order Shape Your Personality?
+description: |-
+  Big studies suggest birth order has little to no effect on personality traits. The firstborn stereotype may be overrated.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [birth order, siblings, personality, psychology myths, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach family sunset
+scenes:
+- text: Does birth order
+  highlight: shape your personality?
+- text: 1. Firstborns are often called bossy
+- text: 2. Youngest kids are called spoiled
+- text: 3. Large studies found little real difference
+- text: 4. Family life matters more than order
+- text: Are you oldest, middle or youngest?

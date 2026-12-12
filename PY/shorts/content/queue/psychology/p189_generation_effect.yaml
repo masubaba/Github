@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Testing Yourself Beats Rereading
+description: |-
+  The generation effect: information you produce yourself is often remembered better than information you just read.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [generation effect, study tips, memory, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour sea
+scenes:
+- text: Make it yourself,
+  highlight: remember it better
+- text: This is called the generation effect
+- text: 1. Words you complete yourself stick better
+- text: 2. Than words you only read
+- text: 3. Effort helps lock in memory
+- text: Cover your notes and explain them out loud

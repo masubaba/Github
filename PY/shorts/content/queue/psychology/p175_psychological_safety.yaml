@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why the Best Teams Feel Safe
+description: |-
+  Psychological safety: research on teams suggests people perform better when they feel safe to speak up and make mistakes.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [psychological safety, teamwork, leadership, work, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean waves
+scenes:
+- text: Why the best teams
+  highlight: feel safe
+- text: This is called psychological safety
+- text: 1. People feel safe to speak up
+- text: 2. Mistakes can be shared without fear
+- text: 3. Research links it to better teamwork
+- text: Thank people for asking questions

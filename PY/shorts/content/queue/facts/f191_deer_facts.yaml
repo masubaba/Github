@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Deer and Reindeer Facts That Sound Fake 🦌
+description: |-
+  Deer facts: reindeer eyes that change color, female reindeer with antlers, fast-growing antlers and moose that dive underwater.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [deer, reindeer, moose, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Deer facts that sound *fake*. All true.
+  query: deer
+- text: Reindeer eyes change *color* from summer to winter.
+  query: reindeer
+- text: Both male and female reindeer grow *antlers*.
+  query: reindeer snow
+- text: Antlers are among the *fastest* growing tissues in nature.
+  query: deer antlers
+- text: Moose can dive *underwater* to eat plants.
+  query: moose
+- text: Deer don't see *orange* the way we do.
+  query: deer forest
+- text: Which one *surprised* you? Comment below.
+  query: deer snow

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Colosseum Secrets Most People Don't Know 🏛️
+description: |-
+  Colosseum facts: a giant shade awning, underground elevators for animals, how fast it was built and the earthquakes that damaged it.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [colosseum, ancient rome, history facts, rome, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Colosseum had *secrets* under its floor.
+  query: colosseum
+- text: It was built in about *ten* years.
+  query: rome ruins
+- text: A huge cloth awning shaded the *crowd*.
+  query: roman arena
+- text: Below the arena was a maze called the *hypogeum*.
+  query: underground tunnel
+- text: Lifts raised animals *up* into the arena.
+  query: old ruins
+- text: Later *earthquakes* damaged much of it.
+  query: colosseum rome
+- text: Would you visit *Rome*? Comment below.
+  query: rome sunset

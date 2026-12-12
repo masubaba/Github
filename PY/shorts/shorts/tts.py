@@ -5,7 +5,7 @@ import wave
 from functools import lru_cache
 from pathlib import Path
 
-from .common import resolve, run
+from .common import ffmpeg, resolve, run
 
 
 @lru_cache(maxsize=4)
@@ -27,7 +27,7 @@ def apply_profile(cfg: dict) -> dict:
         raise ValueError(f"Bilinmeyen ses profili: {name} (seçenekler: {', '.join(profiles)})")
     out = dict(cfg)
     for k, v in profiles[name].items():
-        if k == "voice" and cfg.get("voice"):
+        if (k == "voice" and cfg.get("voice")) or k == "description":
             continue
         out[k] = v
     return out
@@ -50,6 +50,18 @@ def _piper(text: str, out: Path, cfg: dict) -> None:
     syn = SynthesisConfig(**{k: float(cfg[k]) for k in SYN_KEYS if cfg.get(k) is not None})
     with wave.open(str(out), "wb") as wf:
         voice.synthesize_wav(text, wf, syn_config=syn)
+    _apply_fx(out, cfg)
+
+
+def _apply_fx(wav: Path, cfg: dict) -> None:
+    """Profilin 'fx' ayarı: hazır ses işleme zinciri adı (fx_presets) ya da doğrudan ffmpeg filtresi."""
+    fx = cfg.get("fx")
+    if not fx:
+        return
+    chain = (cfg.get("fx_presets") or {}).get(fx, fx)
+    tmp = wav.with_name(wav.stem + "_fx.wav")
+    ffmpeg("-i", wav, "-af", f"aresample=48000,{chain}", "-ar", "48000", tmp)
+    tmp.replace(wav)
 
 
 def _sapi(text: str, out: Path, cfg: dict) -> None:

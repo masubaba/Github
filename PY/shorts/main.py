@@ -46,8 +46,8 @@ def cmd_check(cfg: dict) -> int:
 
 
 DEMO_TEXT = {
-    "hype_facts": "Did you know? An octopus has three hearts and blue blood. Wait until you hear the next one!",
-    "documentary": "Deep beneath the ocean surface, life has found a way to survive in complete darkness.",
+    "hype_facts": "Did you know an octopus has three hearts? Two of them pump blood to the gills. And the third one? It keeps the rest of the body going.",
+    "documentary": "Deep beneath the ocean's surface, where sunlight never reaches, life has found a way to survive. Here, in total darkness, some animals make their own light.",
     "calm_therapist": "Take a slow breath. Naming your feelings can make them a little easier to handle.",
     "bestie": "Okay, this tiny habit changed my mornings. Seriously, you have to try it.",
     "british_storyteller": "In the winter of sixteen sixty six, a small bakery fire changed London forever.",
@@ -62,10 +62,11 @@ def cmd_voices(cfg: dict, text: str | None, only: str | None) -> int:
     out_dir = OUTPUT / "ses_ornekleri"
     out_dir.mkdir(parents=True, exist_ok=True)
     for name in (cfg["tts"].get("profiles") or {}):
-        if only and name != only:
+        if only and not name.startswith(only):
             continue
         wav = out_dir / f"{name}.wav"
-        engine = tts.synthesize(text or DEMO_TEXT.get(name, "This is a sample of my voice."), wav, dict(cfg["tts"], profile=name))
+        base = name.rsplit("_", 1)[0] if name.rsplit("_", 1)[-1] in ("a", "b", "c") else name
+        engine = tts.synthesize(text or DEMO_TEXT.get(name) or DEMO_TEXT.get(base, "This is a sample of my voice."), wav, dict(cfg["tts"], profile=name))
         mp3 = wav.with_suffix(".mp3")
         ffmpeg("-i", wav, "-b:a", "128k", mp3)
         wav.unlink()
@@ -111,7 +112,7 @@ def main() -> int:
     u.add_argument("--privacy", choices=["private", "unlisted", "public"])
     vo = sp.add_parser("voices", help="Her ses profili için örnek mp3 üretir")
     vo.add_argument("--text", help="Tüm profillerde okunacak metin (boşsa profile özel örnek)")
-    vo.add_argument("--profile", help="Sadece bu profil")
+    vo.add_argument("--profile", help="Sadece bu profil (ya da 'hype_facts_' gibi bir önek)")
     k = sp.add_parser("set-key", help="API anahtarını .env dosyasına güvenle yazar")
     k.add_argument("service", choices=list(KEY_NAMES))
     a = ap.parse_args()

@@ -47,7 +47,63 @@ tts:
     john: "tools/voices/en_US-john-medium.onnx"
   # Ses profilleri = ses + hız (length_scale: büyük = yavaş) + vurgu (noise_scale: büyük = daha canlı)
   # + cümle arası sessizlik (sentence_silence, sn)
+  # Ses işleme zincirleri (ffmpeg): stüdyo kaydı gibi duyulması için
+  fx_presets:
+    clean: "highpass=f=70,deesser=i=0.3,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9"
+    punchy: "highpass=f=80,equalizer=f=150:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1.2:g=3,deesser=i=0.4,acompressor=threshold=-22dB:ratio=4:attack=3:release=60:makeup=3,loudnorm=I=-14:TP=-1.5:LRA=7"
+    warm: "highpass=f=60,equalizer=f=120:t=q:w=1:g=3,equalizer=f=5000:t=q:w=1.5:g=-2,deesser=i=0.3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9"
+    deep_room: "rubberband=pitch=0.94,highpass=f=55,equalizer=f=110:t=q:w=1:g=3.5,equalizer=f=4500:t=q:w=1.5:g=-2.5,deesser=i=0.3,acompressor=threshold=-20dB:ratio=3:attack=8:release=150:makeup=2,aecho=0.8:0.6:35:0.07,loudnorm=I=-16:TP=-1.5:LRA=9"
   profiles:
+    # --- Yeni versiyonlar (beğenilen 1 ve 2 için) ---
+    hype_facts_a:
+      description: "Doğal hız, temiz stüdyo sesi"
+      voice: ryan
+      length_scale: 0.96
+      noise_scale: 0.667
+      noise_w_scale: 0.85
+      sentence_silence: 0.15
+      fx: clean
+    hype_facts_b:
+      description: "Enerjik, güçlü ve öne çıkan (TikTok tarzı)"
+      voice: ryan
+      length_scale: 0.92
+      noise_scale: 0.75
+      noise_w_scale: 1.0
+      sentence_silence: 0.08
+      fx: punchy
+    hype_facts_c:
+      description: "Rahat anlatım, sıcak ton"
+      voice: ryan
+      length_scale: 1.0
+      noise_scale: 0.6
+      noise_w_scale: 0.9
+      sentence_silence: 0.2
+      fx: warm
+    documentary_a:
+      description: "Norman, sakin ve sıcak"
+      voice: norman
+      length_scale: 1.05
+      noise_scale: 0.667
+      noise_w_scale: 0.85
+      sentence_silence: 0.35
+      fx: warm
+    documentary_b:
+      description: "Norman, daha yavaş, derin ve oda yankılı"
+      voice: norman
+      length_scale: 1.1
+      noise_scale: 0.6
+      noise_w_scale: 0.95
+      sentence_silence: 0.45
+      fx: deep_room
+    documentary_c:
+      description: "Ryan (yüksek kalite), kalınlaştırılmış belgesel sesi"
+      voice: ryan
+      length_scale: 1.08
+      noise_scale: 0.6
+      noise_w_scale: 0.9
+      sentence_silence: 0.4
+      fx: deep_room
+    # --- İlk 8 profil ---
     hype_facts:          # Hızlı, enerjik erkek: "Did you know?" / ilginç bilgi videoları
       voice: ryan
       length_scale: 0.88

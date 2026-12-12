@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Bakara Suresinin Son Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Unutursak veya hataya düşersek bizi sorumlu tutma. Ey Rabbimiz! Bizden öncekilere yüklediğin gibi bize de ağır bir yük yükleme. Ey Rabbimiz! Bize gücümüzün yetmediği işler de yükleme! Bizi affet! Bizi bağışla."
+  (Bakara Suresi, 286)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [amenerrasulu, bakara suresi, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night clouds moon
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bakara'nın
+  highlight: son duası
+- text: Rabbimiz! Unutursak veya hataya düşersek bizi sorumlu tutma.
+- text: Ey Rabbimiz! Bizden öncekilere yüklediğin gibi
+- text: bize de ağır bir yük yükleme.
+- text: Ey Rabbimiz! Bize gücümüzün yetmediği işler de yükleme!
+- text: Bizi affet! Bizi bağışla.
+- text: — Bakara Suresi, 286

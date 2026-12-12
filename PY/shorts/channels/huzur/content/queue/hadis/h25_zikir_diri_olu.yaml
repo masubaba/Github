@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Zikreden ile Zikretmeyen Arasındaki Fark
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Rabbini zikreden ile zikretmeyenin durumu, diri ile ölü gibidir."
+  (Kaynak: Buhârî, 6407)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [zikir, kalp, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: green sprout soil
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kalbin
+  highlight: diri mi?
+- text: Rabbini zikreden ile zikretmeyenin
+- text: durumu, diri ile ölü gibidir.
+- text: — Buhârî, 6407

@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Taşıyamayacağın Yük Sana Verilmez
+description: |-
+  "Allah her şahsı, ancak gücünün yettiği ölçüde mükellef kılar."
+  (Bakara Suresi, 286)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [bakara suresi, sabır, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rain on window
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bugün çok mu
+  highlight: yoruldun?
+- text: Allah her şahsı, ancak gücünün
+- text: yettiği ölçüde mükellef kılar.
+- text: — Bakara Suresi, 286

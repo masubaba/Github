@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Dile Hafif, Mizanda Ağır İki Kelime
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "İki kelime vardır ki dile hafif, mizanda ağır, Rahman'a sevimlidir: Sübhânallâhi ve bihamdihî, Sübhânallâhil azîm."
+  (Kaynak: Buhârî, 6682)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [zikir, tesbih, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: prayer beads
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Dile hafif,
+  highlight: mizanda ağır
+- text: İki kelime vardır ki dile hafif, mizanda ağır,
+- text: 'Rahman''a sevimlidir: Sübhânallâhi ve bihamdihî,'
+- text: Sübhânallâhil azîm.
+- text: — Buhârî, 6682

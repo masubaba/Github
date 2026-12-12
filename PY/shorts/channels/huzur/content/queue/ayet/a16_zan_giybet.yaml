@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Zan, Kusur Araştırma ve Gıybet
+description: |-
+  "Ey iman edenler! Zannın çoğundan kaçının. Çünkü zannın bir kısmı günahtır. Birbirinizin kusurunu araştırmayın. Biriniz diğerinizi arkasından çekiştirmesin."
+  (Hucurât Suresi, 12)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [hucurat suresi, gıybet, ahlak, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: foggy forest
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Üç şeyden
+  highlight: uzak dur
+- text: Ey iman edenler!
+- text: Zannın çoğundan kaçının.
+- text: Çünkü zannın bir kısmı günahtır.
+- text: Birbirinizin kusurunu araştırmayın.
+- text: Biriniz diğerinizi arkasından çekiştirmesin.
+- text: — Hucurât Suresi, 12

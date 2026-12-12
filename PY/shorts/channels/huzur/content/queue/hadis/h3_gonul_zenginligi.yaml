@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Gerçek Zenginlik Nedir?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Zenginlik mal çokluğu değildir. Asıl zenginlik gönül zenginliğidir."
+  (Kaynak: Buhârî, 6446)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kanaat, zenginlik, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: calm lake mountains
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Gerçek zenginlik
+  highlight: nedir?
+- text: Zenginlik mal çokluğu değildir.
+- text: Asıl zenginlik gönül zenginliğidir.
+- text: — Buhârî, 6446

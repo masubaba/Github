@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Allah Tevekkül Edenleri Sever
+description: |-
+  "Kararını verdiğin zaman da artık Allah'a dayanıp güven. Çünkü Allah, kendisine dayanıp güvenenleri sever."
+  (Âl-i İmrân Suresi, 159)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [ali imran suresi, tevekkül, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: eagle sky mountains
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kararını verdin mi?
+  highlight: gerisini O'na bırak
+- text: Kararını verdiğin zaman da artık Allah'a dayanıp güven.
+- text: Çünkü Allah, kendisine dayanıp güvenenleri sever.
+- text: — Âl-i İmrân Suresi, 159

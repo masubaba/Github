@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Nerede Olursan Ol, O Seninle
+description: |-
+  "Nerede olsanız, O sizinle beraberdir. Allah yaptıklarınızı görür."
+  (Hadîd Suresi, 4)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [hadid suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: desert night stars
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Nerede olursan
+  highlight: ol
+- text: Nerede olsanız, O sizinle beraberdir.
+- text: Allah yaptıklarınızı görür.
+- text: — Hadîd Suresi, 4

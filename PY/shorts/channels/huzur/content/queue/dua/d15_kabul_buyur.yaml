@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Hz. İbrahim ve İsmail'in Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Bizden bunu kabul buyur; şüphesiz sen işitensin, bilensin."
+  (Bakara Suresi, 127)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz ibrahim, kabul, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mosque minaret sky
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir işi bitirince
+  highlight: bunu söyle
+- text: Ey Rabbimiz!
+- text: Bizden bunu kabul buyur; şüphesiz sen işitensin, bilensin.
+- text: — Bakara Suresi, 127

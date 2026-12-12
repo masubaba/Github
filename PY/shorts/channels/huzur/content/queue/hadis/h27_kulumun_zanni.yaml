@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: '"Ben Kulumun Zannı Üzereyim"'
+description: |-
+  Peygamberimiz (s.a.v.), Allah Teâlâ'nın şöyle buyurduğunu bildirdi:
+  "Ben kulumun beni zannı üzereyim. Kulum beni andığı zaman ben onunla beraberim."
+  (Kaynak: Buhârî, 7405)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [hüsnüzan, zikir, kudsi hadis, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sun rays clouds
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Allah hakkında
+  highlight: güzel düşün
+- text: Ben kulumun beni zannı üzereyim.
+- text: Kulum beni andığı zaman ben onunla beraberim.
+- text: — Buhârî, 7405

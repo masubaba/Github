@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Allah Sana Şah Damarından Daha Yakın
+description: |-
+  "Andolsun, insanı biz yarattık ve nefsinin kendisine fısıldadıklarını biliriz ve biz ona şah damarından daha yakınız."
+  (Kâf Suresi, 16)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [kaf suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: starry sky milky way
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Sana şah damarından
+  highlight: daha yakın
+- text: Andolsun, insanı biz yarattık ve nefsinin
+- text: kendisine fısıldadıklarını biliriz ve biz
+- text: ona şah damarından daha yakınız.
+- text: — Kâf Suresi, 16

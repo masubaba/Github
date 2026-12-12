@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Kalpten Kini Silen Dua
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Bizi ve bizden önce gelip geçmiş imanlı kardeşlerimizi bağışla; kalplerimizde, iman edenlere karşı hiçbir kin bırakma! Rabbimiz! Şüphesiz ki sen çok şefkatli, çok merhametlisin."
+  (Haşr Suresi, 10)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [kardeşlik, kalp, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: calm lake sunset
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kalbinde
+  highlight: kin kalmasın
+- text: Rabbimiz! Bizi ve bizden önce gelip geçmiş imanlı
+- text: kardeşlerimizi bağışla; kalplerimizde,
+- text: iman edenlere karşı hiçbir kin bırakma!
+- text: Rabbimiz! Şüphesiz ki sen çok şefkatli, çok merhametlisin.
+- text: — Haşr Suresi, 10

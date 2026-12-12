@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Ayaklarımızı Sabit Kıl" Duası'
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Günahlarımızı ve işimizdeki taşkınlığımızı bağışla; ayaklarımızı (yolunda) sabit kıl."
+  (Âl-i İmrân Suresi, 147)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [sebat, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mountain summit clouds
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Yolundan
+  highlight: sapmamak için
+- text: Ey Rabbimiz! Günahlarımızı ve işimizdeki taşkınlığımızı
+- text: bağışla; ayaklarımızı (yolunda) sabit kıl.
+- text: — Âl-i İmrân Suresi, 147

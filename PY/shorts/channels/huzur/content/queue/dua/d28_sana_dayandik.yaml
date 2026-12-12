@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Sana Dayandık, Sana Yöneldik"'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Ancak sana dayandık, sana yöneldik. Dönüş de ancak sanadır."
+  (Mümtehine Suresi, 4)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [tevekkül, hz ibrahim, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: lone tree hill sunset
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Tevekkül
+  highlight: duası
+- text: Rabbimiz! Ancak sana dayandık, sana yöneldik.
+- text: Dönüş de ancak sanadır.
+- text: — Mümtehine Suresi, 4

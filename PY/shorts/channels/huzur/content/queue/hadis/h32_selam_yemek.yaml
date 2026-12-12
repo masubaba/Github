@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: İslam'ın En Hayırlı Ameli Hangisi?
+description: |-
+  Bir adam, İslam'ın hangi amelinin daha hayırlı olduğunu sordu. Peygamberimiz (s.a.v.) buyurdu ki:
+  "Yemek yedirmen, tanıdığın ve tanımadığın herkese selam vermendir."
+  (Kaynak: Buhârî, 12)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [selam, ikram, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: bread table sunlight
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: En hayırlı
+  highlight: amel hangisi?
+- text: Yemek yedirmen, tanıdığın ve
+- text: tanımadığın herkese selam vermendir.
+- text: — Buhârî, 12

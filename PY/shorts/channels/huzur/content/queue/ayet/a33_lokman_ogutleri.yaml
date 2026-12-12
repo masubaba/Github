@@ -1,0 +1,30 @@
+mode: text
+style: psych_list
+title: Lokman'ın Oğluna Öğütleri
+description: |-
+  "Küçümseyerek insanlardan yüz çevirme ve yeryüzünde böbürlenerek yürüme. Zira Allah, kendini beğenmiş övünüp duran kimseleri asla sevmez. Yürüyüşünde tabii ol, sesini alçalt. Unutma ki, seslerin en çirkini merkeplerin sesidir."
+  (Lokmân Suresi, 18-19)
+
+  Bu ayetler, Lokman Suresi'nde Hz. Lokman'ın oğluna verdiği öğütler arasında yer alır.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [lokman suresi, öğüt, ahlak, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: old tree field
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir babanın
+  highlight: oğluna öğüdü
+- text: Küçümseyerek insanlardan yüz çevirme ve
+- text: yeryüzünde böbürlenerek yürüme.
+- text: Zira Allah, kendini beğenmiş övünüp
+- text: duran kimseleri asla sevmez.
+- text: Yürüyüşünde tabii ol, sesini alçalt.
+- text: Unutma ki, seslerin en çirkini merkeplerin sesidir.
+- text: — Lokmân Suresi, 18-19

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Diktiğin Ağaç Sana Sadaka Olur 🌱
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Bir Müslüman bir ağaç diker veya bir ekin ekerse, ondan bir kuş, insan ya da hayvan yediğinde, bu onun için mutlaka bir sadaka olur."
+  (Kaynak: Buhârî, 2320)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sadaka, doğa, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: tree growing sunlight
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir ağaç dik
+  highlight: sevabı sürsün
+- text: Bir Müslüman bir ağaç diker veya bir ekin ekerse,
+- text: ondan bir kuş, insan ya da hayvan yediğinde,
+- text: bu onun için mutlaka bir sadaka olur.
+- text: — Buhârî, 2320

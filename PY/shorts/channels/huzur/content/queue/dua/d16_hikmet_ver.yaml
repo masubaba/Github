@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Hz. İbrahim'in Hikmet Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Bana hikmet ver ve beni iyiler arasına kat. Bana, sonra gelecekler içinde, iyilikle anılmak nasip eyle. Beni, Naim cennetinin varislerinden kıl."
+  (Şuarâ Suresi, 83-85)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz ibrahim, hikmet, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sunrise sky
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Hikmet
+  highlight: iste
+- text: Rabbim! Bana hikmet ver ve beni iyiler arasına kat.
+- text: Bana, sonra gelecekler içinde, iyilikle anılmak nasip eyle.
+- text: Beni, Naim cennetinin varislerinden kıl.
+- text: — Şuarâ Suresi, 83-85

@@ -1,0 +1,13 @@
+# Huzur Notu — Türkçe, ayet/hadis/dua (yazılı, seslendirmesiz). config.yaml üstüne yazılır.
+name: Huzur Notu
+config:
+  auto:
+    per_run: 3
+    rotation: ["ayet", "hadis", "dua"]
+    upload: true
+    publish_at: ""
+    daily_limit: 6
+    delete_after_upload: true
+  relax:
+    music_volume: 0.12      # ney/enstrümantal iyice arkada
+  ambient_volume: 0.45      # doğa sesi (assets/ambient/<tür>)

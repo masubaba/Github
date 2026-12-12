@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Hz. Eyyub'un Sabır Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Başıma bu dert geldi. Sen, merhametlilerin en merhametlisisin."
+  (Enbiyâ Suresi, 83)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz eyyub, sabır, şifa, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rain on leaves
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Dertliysen
+  highlight: bu duayı bil
+- text: Başıma bu dert geldi.
+- text: Sen, merhametlilerin en merhametlisisin.
+- text: — Enbiyâ Suresi, 83

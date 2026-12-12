@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Hz. Yusuf'un Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey gökleri ve yeri yaratan! Sen dünyada da ahirette de benim sahibimsin. Beni müslüman olarak öldür ve beni salihler arasına kat."
+  (Yûsuf Suresi, 101)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz yusuf, hüsnühatime, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sky clouds sunset
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Her şeye rağmen
+  highlight: şükreden bir kalp
+- text: Ey gökleri ve yeri yaratan!
+- text: Sen dünyada da ahirette de benim sahibimsin.
+- text: Beni müslüman olarak öldür ve beni salihler arasına kat.
+- text: — Yûsuf Suresi, 101

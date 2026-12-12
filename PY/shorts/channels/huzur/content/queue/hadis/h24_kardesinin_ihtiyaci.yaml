@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Kardeşinin İhtiyacını Gör, Allah Seninkini Görsün
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kim kardeşinin bir ihtiyacını görürse Allah da onun ihtiyacını görür. Kim bir Müslümanın bir sıkıntısını giderirse, Allah da kıyamet günü onun sıkıntılarından birini giderir."
+  (Kaynak: Buhârî, 2442)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [yardım, kardeşlik, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: open road sunrise
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Birine yardım et
+  highlight: Allah sana yardım etsin
+- text: Kim kardeşinin bir ihtiyacını görürse
+- text: Allah da onun ihtiyacını görür.
+- text: Kim bir Müslümanın bir sıkıntısını giderirse,
+- text: Allah da kıyamet günü onun sıkıntılarından birini giderir.
+- text: — Buhârî, 2442

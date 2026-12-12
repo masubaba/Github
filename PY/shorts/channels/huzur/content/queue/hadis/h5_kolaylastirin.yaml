@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Kolaylaştırın, Zorlaştırmayın
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kolaylaştırın, zorlaştırmayın. Müjdeleyin, nefret ettirmeyin."
+  (Kaynak: Buhârî, 69)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kolaylık, tebliğ, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: green hills
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Dinde
+  highlight: temel bir ölçü
+- text: Kolaylaştırın, zorlaştırmayın.
+- text: Müjdeleyin, nefret ettirmeyin.
+- text: — Buhârî, 69

@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Rızkının Genişlemesini İster misin?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kim rızkının genişlemesini ve ömrünün uzamasını istiyorsa, akrabalık bağını gözetsin."
+  (Kaynak: Buhârî, 5986)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sıla-i rahim, akraba, rızık, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: family house countryside
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Rızkın
+  highlight: genişlesin mi?
+- text: Kim rızkının genişlemesini ve ömrünün uzamasını
+- text: istiyorsa, akrabalık bağını gözetsin.
+- text: — Buhârî, 5986

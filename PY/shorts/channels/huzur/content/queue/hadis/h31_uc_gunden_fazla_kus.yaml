@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Üç Günden Fazla Küs Durmak
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Birbirinize buğzetmeyin, birbirinizi kıskanmayın, birbirinize sırt çevirmeyin. Ey Allah'ın kulları, kardeş olun. Bir Müslümanın kardeşine üç günden fazla küs durması helal değildir."
+  (Kaynak: Buhârî, 6065)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [küslük, kardeşlik, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: bridge mist
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Küs olduğun
+  highlight: biri var mı?
+- text: Birbirinize buğzetmeyin, birbirinizi
+- text: kıskanmayın, birbirinize sırt çevirmeyin.
+- text: Ey Allah'ın kulları, kardeş olun.
+- text: Bir Müslümanın kardeşine üç günden
+- text: fazla küs durması helal değildir.
+- text: — Buhârî, 6065

@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: En Hayırlınız Ahlakı En Güzel Olanınızdır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Sizin en hayırlılarınız, ahlakı en güzel olanlarınızdır."
+  (Kaynak: Buhârî, 6035)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [ahlak, güzel ahlak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: sunrise lake
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: En hayırlı
+  highlight: insan kim?
+- text: Sizin en hayırlılarınız, ahlakı en güzel olanlarınızdır.
+- text: — Buhârî, 6035

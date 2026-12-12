@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Sınav ve Konuşma Öncesi Hz. Musa'nın Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! dedi, yüreğime genişlik ver. İşimi bana kolaylaştır. Dilimden (şu) bağı çöz. Ki sözümü anlasınlar."
+  (Tâhâ Suresi, 25-28)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [rabbişrahli, hz musa, sınav duası, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mountain sunrise
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Zor bir işten
+  highlight: önce oku
+- text: Rabbim! dedi, yüreğime genişlik ver.
+- text: İşimi bana kolaylaştır.
+- text: Dilimden (şu) bağı çöz.
+- text: Ki sözümü anlasınlar.
+- text: — Tâhâ Suresi, 25-28

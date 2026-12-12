@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Bir Diken Batsa Bile…
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Müslümana isabet eden yorgunluk, hastalık, keder, üzüntü, eziyet ve gam, hatta batan bir diken bile olsa, Allah onu günahlarına kefaret kılar."
+  (Kaynak: Buhârî, 5641)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sabır, hastalık, keder, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rose thorn rain
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Yaşadığın sıkıntı
+  highlight: boşa değil
+- text: Müslümana isabet eden yorgunluk, hastalık,
+- text: keder, üzüntü, eziyet ve gam, hatta batan bir diken
+- text: bile olsa, Allah onu günahlarına kefaret kılar.
+- text: — Buhârî, 5641

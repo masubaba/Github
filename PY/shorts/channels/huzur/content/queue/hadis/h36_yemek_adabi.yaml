@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Peygamberimizin Bir Çocuğa Öğrettiği Sofra Adabı
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Ey oğul! Allah'ın adını an, sağ elinle ye ve önünden ye."
+  (Kaynak: Buhârî, 5376)
+
+  Peygamberimizin yanında büyüyen Ömer b. Ebî Seleme, çocukken yemek kabında elini rastgele gezdirince bu öğüdü almıştır.
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sofra adabı, besmele, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: bread olives table
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir çocuğa
+  highlight: üç öğüt
+- text: Ey oğul!
+- text: Allah'ın adını an, sağ elinle ye ve önünden ye.
+- text: — Buhârî, 5376

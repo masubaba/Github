@@ -158,6 +158,16 @@ def _pick_music(script: dict) -> Path | None:
     return music.pick(script)[0]
 
 
+def _pick_ambient(script: dict) -> Path | None:
+    """ambient: rain|water|waves|wind|birds -> assets/ambient/<tür>/ içinden rastgele bir doğa sesi."""
+    kind = script.get("ambient")
+    if not kind:
+        return None
+    files = [p for p in (ROOT / "assets" / "ambient" / str(kind)).glob("*")
+             if p.suffix.lower() in music.AUDIO_EXT]
+    return random.choice(files) if files else None
+
+
 def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     mode = script.get("mode", "info")
     if mode not in ("info", "relax", "text"):
@@ -184,7 +194,10 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     if auto and Path(auto).expanduser().exists():  # yeni inen müzikleri sormadan doğru klasöre al
         music.import_music(Path(auto).expanduser(), apply=True, log=lambda m: log(m) if "taşındı" in m else None)
     track = _pick_music(script)
-    if mode in ("relax", "text") and not track:
+    amb = _pick_ambient(script)
+    if script.get("ambient") and not amb:
+        log(f"  ! assets/ambient/{script['ambient']} boş: doğa sesi eklenmedi")
+    if mode in ("relax", "text") and not track and not amb:
         raise FileNotFoundError(
             "Rahatlatıcı videolar için müzik zorunlu: assets\\music\\relax klasörüne müzik koy "
             "(python main.py import-music) "
@@ -202,20 +215,25 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
 
     final = OUTPUT / name / f"{name}.mp4"
     vol = float(cfg["relax"]["music_volume"] if mode in ("relax", "text") else cfg["video"].get("music_volume", 0))
-    if not track or vol <= 0:
+    beds = [(p, v) for p, v in ((track, vol), (amb, float(cfg.get("ambient_volume", 0.5)))) if p and v > 0]
+    if not beds:
         ffmpeg("-i", joined, "-c", "copy", "-movflags", "+faststart", final)
     else:
         total = duration(joined)
         fo = min(2.0, total / 4)
-        ffmpeg(
-            "-i", joined, "-stream_loop", "-1", "-i", track,
-            "-filter_complex",
-            f"[1:a]volume={vol},afade=t=in:d=1,afade=t=out:st={total - fo:.3f}:d={fo:.3f}[m];"
-            f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
-            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
-            "-movflags", "+faststart", final,
-        )
-        log(f"  müzik ({music.category_for(script)}): {track.name}")
+        args, fl = ["-i", joined], []
+        for k, (p, v) in enumerate(beds, 1):
+            args += ["-stream_loop", "-1", "-i", p]
+            fl.append(f"[{k}:a]volume={v},afade=t=in:d=1,afade=t=out:st={total - fo:.3f}:d={fo:.3f}[b{k}]")
+        mix = "[0:a]" + "".join(f"[b{k}]" for k in range(1, len(beds) + 1))
+        fl.append(f"{mix}amix=inputs={len(beds) + 1}:duration=first:dropout_transition=0:normalize=0[a]")
+        ffmpeg(*args, "-filter_complex", ";".join(fl),
+               "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+               "-movflags", "+faststart", final)
+        if track:
+            log(f"  müzik ({music.category_for(script)}): {track.name}")
+        if amb:
+            log(f"  doğa sesi ({script.get('ambient')}): {amb.name}")
 
     total = duration(final)
     log(f"Bitti: {final} ({total:.1f} sn)")

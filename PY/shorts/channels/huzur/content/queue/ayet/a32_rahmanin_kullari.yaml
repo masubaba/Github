@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Rahman'ın Kulları Nasıl Yürür?
+description: |-
+  "Rahman'ın (has) kulları onlardır ki, yeryüzünde tevazu ile yürürler ve kendini bilmez kimseler onlara laf attığında (incitmeksizin) "Selam!" derler (geçerler)."
+  (Furkân Suresi, 63)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [furkan suresi, tevazu, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: quiet path garden
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Laf atana
+  highlight: ne denir?
+- text: Rahman'ın (has) kulları onlardır ki, yeryüzünde tevazu ile
+- text: yürürler ve kendini bilmez kimseler onlara laf attığında
+- text: (incitmeksizin) "Selam!" derler (geçerler).
+- text: — Furkân Suresi, 63

@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Allah Kulunun Tevbesine Ne Kadar Sevinir?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Allah, kulunun tevbesine, sizden birinin çölde kaybettiği devesini bulmasından daha çok sevinir."
+  (Kaynak: Buhârî, 6309)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [tevbe, rahmet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: desert sunrise dunes
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Tevbe etmekten
+  highlight: çekinme
+- text: Allah, kulunun tevbesine, sizden birinin çölde
+- text: kaybettiği devesini bulmasından daha çok sevinir.
+- text: — Buhârî, 6309

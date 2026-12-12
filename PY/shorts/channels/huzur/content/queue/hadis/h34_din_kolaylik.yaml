@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Din Kolaylıktır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Din kolaylıktır. Dini aşırı zorlaştıran ona yenik düşer. Orta yolu tutun, en iyisine yaklaşmaya çalışın ve müjdelenin."
+  (Kaynak: Buhârî, 39)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kolaylık, denge, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: gentle river valley
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kendini
+  highlight: tüketme
+- text: Din kolaylıktır.
+- text: Dini aşırı zorlaştıran ona yenik düşer.
+- text: Orta yolu tutun, en iyisine
+- text: yaklaşmaya çalışın ve müjdelenin.
+- text: — Buhârî, 39

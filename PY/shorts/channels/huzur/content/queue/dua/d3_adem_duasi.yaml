@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Hz. Âdem'in Tevbe Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Biz kendimize zulmettik. Eğer bizi bağışlamaz ve bize acımazsan mutlaka ziyan edenlerden oluruz."
+  (A'râf Suresi, 23)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [tevbe, hz adem, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rain forest
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Hata ettiğinde
+  highlight: bu duayı oku
+- text: Ey Rabbimiz! Biz kendimize zulmettik.
+- text: Eğer bizi bağışlamaz ve bize acımazsan
+- text: mutlaka ziyan edenlerden oluruz.
+- text: — A'râf Suresi, 23

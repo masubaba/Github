@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: İyilik Nedir, Günah Nedir?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "İyilik, güzel ahlaktır. Günah ise vicdanını rahatsız eden ve insanların bilmesini istemediğin şeydir."
+  (Kaynak: Müslim (Nevevî, 40 Hadis, 27))
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [vicdan, ahlak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: clear lake reflection
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İyilik ve günah
+  highlight: nasıl ayırt edilir?
+- text: İyilik, güzel ahlaktır.
+- text: Günah ise vicdanını rahatsız eden ve
+- text: insanların bilmesini istemediğin şeydir.
+- text: — Müslim (Nevevî, 40 Hadis, 27)

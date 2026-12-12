@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Aile İçin Kur'an'dan Dua
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Bize gözümüzü aydınlatacak eşler ve zürriyetler bağışla ve bizi takva sahiplerine önder kıl!"
+  (Furkân Suresi, 74)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [aile, evlat, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: cozy house lights evening
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Ailen için
+  highlight: bir dua
+- text: Rabbimiz! Bize gözümüzü aydınlatacak eşler ve zürriyetler
+- text: bağışla ve bizi takva sahiplerine önder kıl!
+- text: — Furkân Suresi, 74

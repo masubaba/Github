@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Kendin İçin İstediğini Kardeşin İçin İste
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Sizden biriniz, kendisi için istediğini kardeşi için de istemedikçe gerçek anlamda iman etmiş olmaz."
+  (Kaynak: Buhârî, 13)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kardeşlik, iman, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sunset field
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İmanın
+  highlight: bir ölçüsü
+- text: Sizden biriniz, kendisi için istediğini kardeşi için de
+- text: istemedikçe gerçek anlamda iman etmiş olmaz.
+- text: — Buhârî, 13

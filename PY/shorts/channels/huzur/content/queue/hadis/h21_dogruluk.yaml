@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Doğruluk Nereye Götürür?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Doğruluk iyiliğe götürür, iyilik de cennete götürür. Kişi doğru söyleye söyleye sonunda sıddîk olur."
+  (Kaynak: Buhârî, 6094)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [doğruluk, dürüstlük, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: clear stream
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Doğruluk
+  highlight: seni nereye götürür?
+- text: Doğruluk iyiliğe götürür, iyilik de cennete götürür.
+- text: Kişi doğru söyleye söyleye sonunda sıddîk olur.
+- text: — Buhârî, 6094

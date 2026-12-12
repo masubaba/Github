@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: '"Siz Beni Anın, Ben de Sizi Anayım"'
+description: |-
+  "Öyle ise siz beni (ibadetle) anın ki ben de sizi anayım. Bana şükredin; sakın bana nankörlük etmeyin."
+  (Bakara Suresi, 152)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [bakara suresi, zikir, şükür, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: clouds moving sky
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Sen O'nu
+  highlight: anarsan…
+- text: Öyle ise siz beni (ibadetle) anın ki ben de sizi anayım.
+- text: Bana şükredin; sakın bana nankörlük etmeyin.
+- text: — Bakara Suresi, 152

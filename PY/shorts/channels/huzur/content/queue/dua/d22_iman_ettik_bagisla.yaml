@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"İman Ettik, Bizi Bağışla"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! İman ettik; bizim günahlarımızı bağışla, bizi ateş azabından koru!"
+  (Âl-i İmrân Suresi, 16)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [mağfiret, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: starry night
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kısa bir
+  highlight: bağışlanma duası
+- text: Ey Rabbimiz! İman ettik; bizim günahlarımızı
+- text: bağışla, bizi ateş azabından koru!
+- text: — Âl-i İmrân Suresi, 16

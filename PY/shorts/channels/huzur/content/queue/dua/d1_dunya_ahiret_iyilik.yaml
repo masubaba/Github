@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Dünya ve Ahiret İçin Kur'an'dan Bir Dua
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver. Bizi cehennem azabından koru!"
+  (Bakara Suresi, 201)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [rabbena atina, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night sky stars
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kur'an'daki en bilinen
+  highlight: dualardan biri
+- text: Ey Rabbimiz!
+- text: Bize dünyada da iyilik ver, ahirette de iyilik ver.
+- text: Bizi cehennem azabından koru!
+- text: — Bakara Suresi, 201

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Biz İman Ettik, Bizi Affet"'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Biz iman ettik; öyle ise bizi affet; bize acı! Sen, merhametlilerin en iyisisin."
+  (Mü'minûn Suresi, 109)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [mağfiret, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: moon over sea
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Merhamet
+  highlight: dile
+- text: Rabbimiz! Biz iman ettik; öyle ise bizi affet; bize acı!
+- text: Sen, merhametlilerin en iyisisin.
+- text: — Mü'minûn Suresi, 109

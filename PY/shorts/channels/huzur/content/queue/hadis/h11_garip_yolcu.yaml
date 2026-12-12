@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Dünyada Bir Yolcu Gibi Ol
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Dünyada bir garip veya bir yolcu gibi ol."
+  (Kaynak: Buhârî, 6416)
+
+  Peygamberimiz bu sözü Abdullah b. Ömer'in omzunu tutarak söylemiştir.
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dünya, ahiret, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: desert road
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bu dünyada
+  highlight: nasıl yaşamalı?
+- text: Dünyada bir garip veya bir yolcu gibi ol.
+- text: — Buhârî, 6416

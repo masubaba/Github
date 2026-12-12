@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: Her İyilik Bir Sadakadır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Her iyilik bir sadakadır."
+  (Kaynak: Buhârî, 6021)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sadaka, iyilik, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: flowers sunlight
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Paran yoksa da
+  highlight: sadaka verebilirsin
+- text: Her iyilik bir sadakadır.
+- text: — Buhârî, 6021

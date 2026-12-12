@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Hz. İbrahim ve İsmail'in Tevbe Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Bizi sana boyun eğenlerden kıl, neslimizden de sana itaat eden bir ümmet çıkar, bize ibadet usullerimizi göster, tevbemizi kabul et; zira, tevbeleri çokça kabul eden, çok merhametli olan ancak sensin."
+  (Bakara Suresi, 128)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz ibrahim, tevbe, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: minaret sunset
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Tevbe ederken
+  highlight: bu duayı oku
+- text: Ey Rabbimiz!
+- text: Bizi sana boyun eğenlerden kıl, neslimizden de sana itaat
+- text: eden bir ümmet çıkar, bize ibadet usullerimizi göster,
+- text: tevbemizi kabul et; zira, tevbeleri çokça kabul eden,
+- text: çok merhametli olan ancak sensin.
+- text: — Bakara Suresi, 128

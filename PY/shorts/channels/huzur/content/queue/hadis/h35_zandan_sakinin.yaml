@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Zan, Sözün En Yalanıdır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Zandan sakının. Çünkü zan, sözün en yalanıdır. Birbirinizin kusurunu araştırmayın, birbirinizi kıskanmayın ve Allah'ın kardeş kulları olun."
+  (Kaynak: Buhârî, 6064)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [zan, ahlak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: fog lifting forest
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Zan
+  highlight: neden tehlikeli?
+- text: Zandan sakının.
+- text: Çünkü zan, sözün en yalanıdır.
+- text: Birbirinizin kusurunu araştırmayın,
+- text: birbirinizi kıskanmayın ve Allah'ın
+- text: kardeş kulları olun.
+- text: — Buhârî, 6064

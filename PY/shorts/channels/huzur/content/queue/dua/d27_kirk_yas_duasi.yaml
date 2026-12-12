@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Kırk Yaş Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Bana ve ana-babama verdiğin nimete şükretmemi ve razı olacağın yararlı iş yapmamı temin et. Benim için de zürriyetim için de iyiliği devam ettir. Ben sana döndüm. Ve elbette ki ben müslümanlardanım."
+  (Ahkâf Suresi, 15)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [ahkaf suresi, anne baba, şükür, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: autumn forest path
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kırk yaşına
+  highlight: gelince…
+- text: Rabbim! Bana ve ana-babama verdiğin nimete şükretmemi ve
+- text: razı olacağın yararlı iş yapmamı temin et.
+- text: Benim için de zürriyetim için de iyiliği devam ettir.
+- text: Ben sana döndüm.
+- text: Ve elbette ki ben müslümanlardanım.
+- text: — Ahkâf Suresi, 15

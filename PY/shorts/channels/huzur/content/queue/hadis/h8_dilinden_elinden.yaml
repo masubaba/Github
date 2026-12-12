@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Gerçek Müslüman Kimdir?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Müslüman, dilinden ve elinden Müslümanların güvende olduğu kimsedir."
+  (Kaynak: Buhârî, 10)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [ahlak, dil, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: mosque courtyard
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Gerçek Müslüman
+  highlight: kimdir?
+- text: Müslüman, dilinden ve elinden
+- text: Müslümanların güvende olduğu kimsedir.
+- text: — Buhârî, 10

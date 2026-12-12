@@ -1,0 +1,29 @@
+mode: text
+style: psych_list
+title: Allah Katında En Değerli Kim?
+description: |-
+  "Ey insanlar! Doğrusu biz sizi bir erkekle bir dişiden yarattık. Ve birbirinizle tanışmanız için sizi kavimlere ve kabilelere ayırdık. Muhakkak ki Allah yanında en değerli olanınız, O'ndan en çok korkanınızdır. Şüphesiz Allah bilendir, her şeyden haberdardır."
+  (Hucurât Suresi, 13)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [hucurat suresi, takva, eşitlik, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: earth from space
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: En değerli
+  highlight: kimdir?
+- text: Ey insanlar!
+- text: Doğrusu biz sizi bir erkekle bir dişiden yarattık.
+- text: Ve birbirinizle tanışmanız için sizi
+- text: kavimlere ve kabilelere ayırdık.
+- text: Muhakkak ki Allah yanında en değerli
+- text: olanınız, O'ndan en çok korkanınızdır.
+- text: Şüphesiz Allah bilendir, her şeyden haberdardır.
+- text: — Hucurât Suresi, 13

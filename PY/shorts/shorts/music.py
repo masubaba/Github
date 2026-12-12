@@ -64,8 +64,8 @@ def import_music(src: Path, apply: bool, log=print) -> int:
 
 def category_for(script: dict) -> str:
     mc = script.get("music_category")
-    if mc and (mc in CATEGORIES or (MUSIC_DIR / mc).is_dir()):
-        return script["music_category"]
+    if mc:  # senaryo kategoriyi açıkça seçtiyse başka konunun müziğine düşme
+        return mc
     path = Path(script.get("_path", ""))
     for part in reversed(path.parts):
         if part in CATEGORIES:

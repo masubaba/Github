@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: 'En Kısa Dualardan Biri: İlmimi Artır'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim, benim ilmimi artır."
+  (Tâhâ Suresi, 114)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [ilim, öğrenci, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: library books light
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Öğrenci
+  highlight: misin?
+- text: Rabbim, benim ilmimi artır.
+- text: — Tâhâ Suresi, 114

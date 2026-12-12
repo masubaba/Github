@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: '"Bize Bol Bol Sabır Ver"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Bize bol bol sabır ver, müslüman olarak canımızı al."
+  (A'râf Suresi, 126)
+
+  Bu dua, Hz. Musa'ya iman eden sihirbazların Firavun'un tehdidi karşısındaki duasıdır.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [sabır, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: stormy sea
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Sabır
+  highlight: iste
+- text: Ey Rabbimiz!
+- text: Bize bol bol sabır ver, müslüman olarak canımızı al.
+- text: — A'râf Suresi, 126

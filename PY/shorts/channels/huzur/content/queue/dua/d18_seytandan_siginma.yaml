@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Vesveseden Allah'a Sığınma Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Şeytanların kışkırtmalarından sana sığınırım. Onların yanımda bulunmalarından da sana sığınırım, Rabbim."
+  (Mü'minûn Suresi, 97-98)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [vesvese, sığınma, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night sky stars
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Vesvese
+  highlight: geldiğinde
+- text: Rabbim! Şeytanların kışkırtmalarından sana sığınırım.
+- text: Onların yanımda bulunmalarından da sana sığınırım, Rabbim.
+- text: — Mü'minûn Suresi, 97-98

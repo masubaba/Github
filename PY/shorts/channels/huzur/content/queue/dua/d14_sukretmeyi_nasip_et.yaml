@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Hz. Süleyman'ın Şükür Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbim! Beni, gerek bana gerekse ana-babama verdiğin nimete şükretmeye ve hoşnut olacağın iyi işler yapmaya muvaffak kıl. Rahmetinle, beni iyi kulların arasına kat."
+  (Neml Suresi, 19)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz süleyman, şükür, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: flower field sunrise
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Şükretmeyi
+  highlight: de iste
+- text: Ey Rabbim! Beni, gerek bana gerekse ana-babama
+- text: verdiğin nimete şükretmeye ve hoşnut
+- text: olacağın iyi işler yapmaya muvaffak kıl.
+- text: Rahmetinle, beni iyi kulların arasına kat.
+- text: — Neml Suresi, 19

@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: '"Korkmayın, Ben Sizinle Beraberim"'
+description: |-
+  "Buyurdu ki: Korkmayın, çünkü ben sizinle beraberim; işitir ve görürüm."
+  (Tâhâ Suresi, 46)
+
+  Bu ayette Allah, Firavun'a gönderdiği Hz. Musa ve Hz. Harun'a hitap etmektedir.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [taha suresi, hz musa, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: sea waves rocks
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Korktuğunda
+  highlight: bunu hatırla
+- text: 'Buyurdu ki: Korkmayın, çünkü ben sizinle'
+- text: beraberim; işitir ve görürüm.
+- text: — Tâhâ Suresi, 46

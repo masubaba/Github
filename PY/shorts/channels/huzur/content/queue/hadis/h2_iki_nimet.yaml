@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Çoğu İnsanın Kaybettiği 2 Nimet
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Çoğu insanın farkına varamadığı iki nimet vardır: Sağlık ve boş vakit."
+  (Kaynak: Buhârî, 6412)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [zaman, sağlık, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: hourglass sand
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Çoğu insan bu
+  highlight: iki nimeti kaçırıyor
+- text: Çoğu insanın farkına varamadığı iki
+- text: 'nimet vardır: Sağlık ve boş vakit.'
+- text: — Buhârî, 6412

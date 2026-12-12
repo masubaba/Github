@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Hz. Yunus'un Karanlıklardaki Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Senden başka hiçbir tanrı yoktur. Seni tenzih ederim. Gerçekten ben zalimlerden oldum!"
+  (Enbiyâ Suresi, 87)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz yunus, sıkıntı, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: deep ocean underwater
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Karanlıktan
+  highlight: bir dua
+- text: Senden başka hiçbir tanrı yoktur.
+- text: Seni tenzih ederim.
+- text: Gerçekten ben zalimlerden oldum!
+- text: — Enbiyâ Suresi, 87

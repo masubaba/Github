@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Meleklerin Müminler İçin Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Senin rahmet ve ilmin her şeyi kuşatmıştır. O halde tevbe eden ve senin yoluna gidenleri bağışla, onları cehennem azabından koru!"
+  (Mü'min Suresi, 7)
+
+  Bu ayette, Arş'ı taşıyan ve çevresinde bulunan meleklerin müminler için yaptığı dua anlatılır.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [melekler, tevbe, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: light rays heaven clouds
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Melekler
+  highlight: senin için dua ediyor
+- text: Ey Rabbimiz! Senin rahmet ve ilmin her şeyi kuşatmıştır.
+- text: O halde tevbe eden ve senin yoluna gidenleri
+- text: bağışla, onları cehennem azabından koru!
+- text: — Mü'min Suresi, 7

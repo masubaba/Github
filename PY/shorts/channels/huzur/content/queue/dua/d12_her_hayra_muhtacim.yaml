@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Hz. Musa'nın "Muhtacım" Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Doğrusu bana indireceğin her hayra (lütfuna) muhtacım."
+  (Kasas Suresi, 24)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz musa, rızık, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: tree shade desert
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Çaresiz
+  highlight: hissediyorsan
+- text: Rabbim!
+- text: Doğrusu bana indireceğin her hayra (lütfuna) muhtacım.
+- text: — Kasas Suresi, 24

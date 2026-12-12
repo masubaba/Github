@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Mümin Mümin İçin Bir Bina Gibidir
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Mümin, mümin için bir bina gibidir; bir kısmı diğerini güçlendirir."
+  (Kaynak: Buhârî, 6026)
+
+  Peygamberimiz bunu söyledikten sonra parmaklarını birbirine geçirmiştir.
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kardeşlik, dayanışma, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: old stone wall
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Birbirimizin
+  highlight: duvarıyız
+- text: Mümin, mümin için bir bina gibidir;
+- text: bir kısmı diğerini güçlendirir.
+- text: — Buhârî, 6026

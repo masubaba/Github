@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Napoleon Wasn't Actually Short 📏
+description: |-
+  Napoleon facts: he was about 1.69 m, roughly average for his time. Confusion between French and English units and British cartoons built the myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [napoleon, history myths, france, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Napoleon wasn't actually that *short*.
+  query: napoleon
+- text: He was about *1.69 meters* tall.
+  query: measuring
+- text: That was around *average* for his time.
+  query: old painting
+- text: French inches were longer than English *inches*.
+  query: ruler
+- text: British cartoons also mocked him as *tiny*.
+  query: old cartoon
+- text: History myths are *everywhere*. Follow for more.
+  query: paris

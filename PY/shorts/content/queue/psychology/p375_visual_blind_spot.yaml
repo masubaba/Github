@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: You Have a Blind Spot in Each Eye 👁️
+description: |-
+  Each eye has a blind spot where the optic nerve connects. Your brain fills in the gap, so you never notice it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [blind spot, vision, brain, perception, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: blue sea calm
+scenes:
+- text: You have a blind spot
+  highlight: in each eye
+- text: 1. Each eye has a spot with no light sensors
+- text: 2. It's where the optic nerve connects
+- text: 3. Your brain fills in the gap
+- text: 4. Your other eye helps cover it too
+- text: What you see is partly made up

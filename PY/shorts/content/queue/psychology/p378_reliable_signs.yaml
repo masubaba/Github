@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Reliable Person
+description: |-
+  Reliable people build trust through small, consistent actions. Common signs you're one of them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [reliability, trust, character, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: steady sea horizon
+scenes:
+- text: Signs you're a
+  highlight: reliable person
+- text: 1. You do what you say you'll do
+- text: 2. You reply even when it's a 'no'
+- text: 3. You're on time or you warn people
+- text: 4. You don't overpromise
+- text: 5. People come to you in a crisis

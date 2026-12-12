@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Edison Didn't Invent the First Light Bulb 💡
+description: |-
+  Light bulb history: many inventors made electric lights before Edison. His team made a practical long-lasting bulb, and one bulb has glowed since 1901.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [light bulb, edison, inventions, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Edison didn't invent the first *light bulb*.
+  query: light bulb
+- text: Many inventors made electric lights *before* him.
+  query: vintage lamp
+- text: His team made a *practical*, longer-lasting bulb.
+  query: edison bulb
+- text: They tested thousands of *materials*.
+  query: laboratory
+- text: One bulb in California has glowed since *1901*.
+  query: glowing bulb
+- text: Follow for more *invention* facts.
+  query: lights

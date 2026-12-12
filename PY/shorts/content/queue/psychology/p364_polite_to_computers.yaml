@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We're Polite to Machines 🤖
+description: |-
+  Research from the 1990s found people treat computers socially, even being polite to them, though they know they're machines.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [technology, ai, human behavior, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea blue
+scenes:
+- text: Why we're polite
+  highlight: to machines
+- text: 1. People say 'please' to voice assistants
+- text: 2. 1990s studies found people were polite to PCs
+- text: 3. They rated a PC nicer when it asked itself
+- text: 4. Our brains treat talking things as social
+- text: Being polite is a habit, not a mistake

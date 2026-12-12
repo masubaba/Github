@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Ski Lodge View 🎿
+label: Pick a ski lodge view
+description: |-
+  Snowy slopes, a cozy lodge, a chairlift or snowy peaks. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [ski, winter, mountains, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ski slope
+  duration: 4.5
+  text: A
+- query: snowy lodge
+  duration: 4.5
+  text: B
+- query: chairlift snow
+  duration: 4.5
+  text: C
+- query: snowy peaks sunrise
+  duration: 4.5
+  text: D

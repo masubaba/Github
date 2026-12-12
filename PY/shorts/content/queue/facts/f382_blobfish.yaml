@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Blobfish Isn't Really a Blob 🐟
+description: |-
+  Blobfish facts: in the deep sea it looks like a normal fish. It only turns into a blob when pulled up to low pressure at the surface.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [blobfish, deep sea, ocean animals, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The blobfish isn't really a *blob*.
+  query: deep sea
+- text: It lives deep in the ocean under huge *pressure*.
+  query: dark ocean
+- text: Down there, it looks like a fairly normal *fish*.
+  query: deep sea fish
+- text: Pulled to the surface, its body *sags*.
+  query: fish
+- text: It was once voted the world's *ugliest* animal.
+  query: ocean floor
+- text: Not ugly. Just out of *place*. Follow for more.
+  query: ocean

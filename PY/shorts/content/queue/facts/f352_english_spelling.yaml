@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why English Spelling Is So Weird ✍️
+description: |-
+  Why English spelling makes no sense: printing froze spellings while pronunciation was still shifting, and some words got letters to look like Latin.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [english, spelling, language facts, words, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is English spelling so *weird*?
+  query: dictionary
+- text: Printing came to England in the *1470s*.
+  query: printing press
+- text: Spellings started to *freeze* in place.
+  query: old book
+- text: But pronunciation kept *changing* for centuries.
+  query: people talking
+- text: Some words got silent letters to look like *Latin*.
+  query: latin text
+- text: That's why 'debt' has a silent *b*.
+  query: writing
+- text: Follow for more *language* facts.
+  query: books

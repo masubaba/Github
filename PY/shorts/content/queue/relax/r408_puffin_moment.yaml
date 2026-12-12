@@ -1,0 +1,28 @@
+mode: relax
+title: Which Puffin Moment Is the Cutest? 🐦
+label: which puffin moment is the cutest?
+description: |-
+  A puffin up close, with fish, flying or on the cliffs. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [puffins, birds, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: puffin
+  duration: 5
+  text: up close
+- query: puffin fish
+  duration: 5
+  text: with fish
+- query: puffin flying
+  duration: 5
+  text: flying
+- query: puffins cliff
+  duration: 5
+  text: on the cliffs

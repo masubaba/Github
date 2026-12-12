@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Greenhouse to Get Lost In 🌿
+label: Pick a greenhouse to get lost in
+description: |-
+  Glass greenhouse, botanical greenhouse, flower greenhouse or green plants. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [greenhouse, plants, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: glass greenhouse
+  duration: 4.5
+  text: A
+- query: botanical garden greenhouse
+  duration: 4.5
+  text: B
+- query: greenhouse flowers
+  duration: 4.5
+  text: C
+- query: greenhouse plants
+  duration: 4.5
+  text: D

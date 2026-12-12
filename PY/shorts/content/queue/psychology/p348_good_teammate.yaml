@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Great Teammate
+description: |-
+  Great teammates make everyone better. Common signs you're one of them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [teamwork, work, collaboration, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean teal
+scenes:
+- text: Signs you're a
+  highlight: great teammate
+- text: 1. You share credit easily
+- text: 2. You admit when you're wrong
+- text: 3. You help without being asked
+- text: 4. You speak up when something's off
+- text: 5. People trust you with hard tasks

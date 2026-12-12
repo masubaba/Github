@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Fresh Bread 🥖
+label: Pick a fresh bread
+description: |-
+  Baguette, sourdough, croissant or braided bread. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bread, bakery, baking, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: baguette
+  duration: 4.5
+  text: A
+- query: sourdough bread
+  duration: 4.5
+  text: B
+- query: croissant
+  duration: 4.5
+  text: C
+- query: braided bread
+  duration: 4.5
+  text: D

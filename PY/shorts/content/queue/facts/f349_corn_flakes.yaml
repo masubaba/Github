@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Corn Flakes Started at a Health Retreat 🥣
+description: |-
+  Corn flakes history: the Kellogg brothers created flaked cereal at a Michigan health retreat in the 1890s, partly by accident.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [corn flakes, cereal, food history, inventions, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Breakfast cereal started at a health *retreat*.
+  query: cereal bowl
+- text: The Kellogg brothers worked at one in *Michigan*.
+  query: old building
+- text: They were looking for simple, healthy *food*.
+  query: wheat
+- text: Some cooked wheat was left out by *accident*.
+  query: kitchen
+- text: They rolled it and got thin *flakes*.
+  query: cereal flakes
+- text: Later came the famous *corn* flakes. Follow for more.
+  query: corn flakes

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Highland Cow Is the Cutest? 🐄
+label: which highland cow is the cutest?
+description: |-
+  A highland cow, a fluffy calf, one in the snow or one in the field. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [highland cow, fluffy, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: highland cow
+  duration: 5
+  text: highland cow
+- query: highland calf
+  duration: 5
+  text: fluffy calf
+- query: highland cow snow
+  duration: 5
+  text: in the snow
+- query: highland cattle field
+  duration: 5
+  text: in the field

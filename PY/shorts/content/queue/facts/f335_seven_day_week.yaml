@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Is a Week 7 Days? 📅
+description: |-
+  Why a week has 7 days: ancient Babylonians linked it to the seven bodies they could see moving in the sky, and the names stuck.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [week, calendar, history facts, why, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does a week have *7* days?
+  query: calendar
+- text: Ancient Babylonians saw seven *moving* lights in the sky.
+  query: night sky
+- text: The Sun, the Moon and five *planets*.
+  query: planets
+- text: Many cultures tied each day to one of *them*.
+  query: ancient ruins
+- text: That's why we have *Sunday*, Monday and Saturday.
+  query: sunrise
+- text: Follow for more *history* facts.
+  query: stars

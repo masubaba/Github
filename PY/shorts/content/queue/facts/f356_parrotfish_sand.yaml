@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Some Beaches Are Made of Fish Poop 🏝️
+description: |-
+  Parrotfish eat algae on coral and grind it up, leaving behind fine white sand. They help build some tropical beaches.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [parrotfish, beach, coral reef, ocean facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some white sand beaches are made of fish *poop*.
+  query: white sand beach
+- text: Meet the colorful little *parrotfish*.
+  query: parrotfish
+- text: It bites coral to eat the *algae* on it.
+  query: coral reef
+- text: It grinds the coral into fine *sand*.
+  query: parrotfish coral
+- text: Big ones can make *hundreds* of kilograms a year.
+  query: tropical sand
+- text: Still want to *lie* on it? Follow for more.
+  query: tropical beach

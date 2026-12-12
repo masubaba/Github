@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cactus to Keep 🌵
+label: Pick a cactus to keep
+description: |-
+  Desert cactus, cactus flower, potted cactus or cactus at sunset. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cactus, plants, desert, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: desert cactus
+  duration: 4.5
+  text: A
+- query: cactus flower
+  duration: 4.5
+  text: B
+- query: potted cactus
+  duration: 4.5
+  text: C
+- query: cactus sunset
+  duration: 4.5
+  text: D

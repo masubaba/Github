@@ -1,0 +1,28 @@
+mode: relax
+title: Which Sheep Is the Fluffiest? 🐑
+label: which sheep is the fluffiest?
+description: |-
+  A fluffy sheep, a lamb, a flock in the field or a sheep in the snow. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [sheep, fluffy, farm animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: fluffy sheep
+  duration: 5
+  text: fluffy
+- query: lamb
+  duration: 5
+  text: lamb
+- query: sheep field
+  duration: 5
+  text: the flock
+- query: sheep snow
+  duration: 5
+  text: snowy sheep

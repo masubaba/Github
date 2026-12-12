@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Some People Never Apologize
+description: |-
+  Research found refusing to apologize can give people a short-term boost in feelings of power and self-worth.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [apology, ego, relationships, communication, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: grey sea calm
+scenes:
+- text: Why some people
+  highlight: never apologize
+- text: 1. Apologizing can feel like losing
+- text: 2. Refusing can feel powerful
+- text: 3. A study found it gave a short-term boost
+- text: 4. But it can damage relationships
+- text: A real apology takes strength

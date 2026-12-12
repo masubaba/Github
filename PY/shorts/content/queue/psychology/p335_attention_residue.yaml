@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Switching Tasks Leaves You Foggy
+description: |-
+  Attention residue: research suggests part of your mind stays on the last task after you switch, lowering focus on the next one.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [attention residue, focus, productivity, multitasking, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why switching tasks
+  highlight: leaves you foggy
+- text: This is called attention residue
+- text: 1. You switch from email to a big project
+- text: 2. Part of your mind stays on the email
+- text: 3. So you focus worse on the project
+- text: Finish or park a task before switching

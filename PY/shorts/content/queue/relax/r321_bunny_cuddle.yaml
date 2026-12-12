@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bunny to Cuddle 🐰
+label: Pick a bunny to cuddle
+description: |-
+  White bunny, lop-eared bunny, baby bunny or a bunny in the grass. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bunny, rabbits, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: white rabbit
+  duration: 4.5
+  text: A
+- query: lop rabbit
+  duration: 4.5
+  text: B
+- query: baby bunny
+  duration: 4.5
+  text: C
+- query: rabbit grass
+  duration: 4.5
+  text: D

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Crows Can Solve Puzzles Like Kids 🐦‍⬛
+description: |-
+  Crow intelligence: New Caledonian crows craft hooked tools, crows pass water displacement tests and they gather around dead crows to learn about danger.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [crows, smart animals, birds, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Crows are some of the *smartest* animals alive.
+  query: crow
+- text: New Caledonian crows bend twigs into *hooks*.
+  query: crow branch
+- text: In tests, crows drop stones in water to raise the *level*.
+  query: water glass
+- text: That way, they can reach floating *food*.
+  query: crow closeup
+- text: They gather around dead crows to learn about *danger*.
+  query: crows flying
+- text: Never underestimate a *crow*. Follow for more.
+  query: crow sky

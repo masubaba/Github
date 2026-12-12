@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Hedgehog Facts You Didn't Know 🦔
+description: |-
+  Hedgehog facts: thousands of hollow spines, rolling into a ball, a strange habit called self-anointing and winter hibernation.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hedgehog, cute animals, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Hedgehogs are *weirder* than you think.
+  query: hedgehog
+- text: They have *thousands* of spines.
+  query: hedgehog closeup
+- text: Each spine is *hollow* inside.
+  query: hedgehog grass
+- text: They roll into a *spiky* ball when scared.
+  query: hedgehog ball
+- text: They sometimes lick foam onto their spines. It's called *self-anointing*.
+  query: hedgehog cute
+- text: Many *hibernate* through winter. Follow for more.
+  query: autumn leaves

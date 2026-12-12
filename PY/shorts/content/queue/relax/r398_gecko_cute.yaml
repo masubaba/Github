@@ -1,0 +1,28 @@
+mode: relax
+title: Which Gecko Is the Cutest? 🦎
+label: which gecko is the cutest?
+description: |-
+  Leopard gecko, crested gecko, a gecko up close or a baby gecko. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [gecko, reptiles, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: leopard gecko
+  duration: 5
+  text: leopard gecko
+- query: crested gecko
+  duration: 5
+  text: crested gecko
+- query: gecko closeup
+  duration: 5
+  text: up close
+- query: baby gecko
+  duration: 5
+  text: baby gecko

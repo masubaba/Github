@@ -1,0 +1,28 @@
+mode: relax
+title: Which Color Mix Is the Most Satisfying? 🎨
+label: which color mix is most satisfying?
+description: |-
+  Paint mixing, paint pouring, paint swirls or acrylic pour. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [satisfying, paint, art, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: paint mixing
+  duration: 5
+  text: mixing
+- query: colorful paint pouring
+  duration: 5
+  text: pouring
+- query: paint swirl
+  duration: 5
+  text: swirls
+- query: acrylic pour
+  duration: 5
+  text: acrylic pour

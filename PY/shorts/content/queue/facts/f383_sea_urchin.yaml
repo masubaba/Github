@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Sea Urchins Have No Brain 🌊
+description: |-
+  Sea urchin facts: no brain, moving spines, hundreds of tiny tube feet, a five-part jaw and some that may live over 100 years.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sea urchin, ocean animals, weird animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sea urchins have no *brain*.
+  query: sea urchin
+- text: Their spines can actually *move* around.
+  query: sea urchin closeup
+- text: They walk on hundreds of tiny *tube feet*.
+  query: ocean floor
+- text: Their mouth has *five* teeth working together.
+  query: sea urchin underwater
+- text: Some may live for over *100* years.
+  query: coral reef
+- text: Follow for more *ocean* facts.
+  query: ocean rocks

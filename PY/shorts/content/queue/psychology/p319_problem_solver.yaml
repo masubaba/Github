@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Natural Problem Solver
+description: |-
+  Problem solvers share some common habits. Signs you might be one.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [problem solving, critical thinking, mindset, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean calm
+scenes:
+- text: Signs you're a natural
+  highlight: problem solver
+- text: 1. You ask 'why' before 'how'
+- text: 2. You break big problems into small parts
+- text: 3. You stay calm when plans fail
+- text: 4. You look for more than one answer
+- text: 5. Mistakes make you curious, not ashamed

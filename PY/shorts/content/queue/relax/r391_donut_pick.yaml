@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Donut 🍩
+label: Pick a donut
+description: |-
+  Glazed, chocolate, sprinkles or strawberry. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [donuts, dessert, sweet treats, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: glazed donut
+  duration: 4.5
+  text: A
+- query: chocolate donut
+  duration: 4.5
+  text: B
+- query: sprinkle donut
+  duration: 4.5
+  text: C
+- query: strawberry donut
+  duration: 4.5
+  text: D

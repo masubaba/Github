@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Working Out With Someone Helps
+description: |-
+  The Köhler effect: studies found people often try harder when teamed with a slightly stronger partner.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [kohler effect, exercise, motivation, teamwork, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach run
+scenes:
+- text: Why working out
+  highlight: with someone helps
+- text: This is called the Köhler effect
+- text: 1. Pair with someone a bit stronger
+- text: 2. You don't want to let them down
+- text: 3. Studies found people tried harder
+- text: Find a partner who pushes you a little

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Butterfly Color Is the Prettiest? 🦋
+label: which butterfly is the prettiest?
+description: |-
+  Blue, orange, white or yellow. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [butterflies, nature, colors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: blue butterfly
+  duration: 5
+  text: blue
+- query: monarch butterfly
+  duration: 5
+  text: orange
+- query: white butterfly
+  duration: 5
+  text: white
+- query: yellow butterfly
+  duration: 5
+  text: yellow

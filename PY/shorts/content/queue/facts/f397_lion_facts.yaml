@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Lions Sleep Most of the Day 🦁
+description: |-
+  Lion facts: they can rest up to 20 hours a day, they're the only truly social big cats, females do most of the hunting and a roar can carry about 8 km.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lion, big cats, animal facts, africa, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Lions can rest up to *20 hours* a day.
+  query: lion sleeping
+- text: They're the most *social* big cats.
+  query: lion pride
+- text: They live in groups called *prides*.
+  query: lions
+- text: Females do most of the *hunting*.
+  query: lioness
+- text: A lion's roar can carry about *8 km*.
+  query: lion roaring
+- text: Follow for more *animal* facts.
+  query: savanna sunset

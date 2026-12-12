@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Giant's Causeway Isn't Made by Giants 🪨
+description: |-
+  Giant's Causeway facts: about 40,000 basalt columns in Northern Ireland formed by cooling lava, and the legend of Finn McCool.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [giants causeway, ireland, geology, travel facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These stones almost look *man-made*.
+  query: giants causeway
+- text: There are about *40,000* stone columns.
+  query: basalt columns
+- text: Many of them have *six* sides.
+  query: hexagon stones
+- text: They formed when ancient lava *cooled* and cracked.
+  query: lava
+- text: Legend says a giant built them to cross the *sea*.
+  query: sea cliffs
+- text: Follow for more *amazing* places.
+  query: northern ireland

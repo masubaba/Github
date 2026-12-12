@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 7 Is the World's Favorite Number
+description: |-
+  In a large online survey, 7 was the most popular favorite number. Asked to pick a 'random' number, many people choose 7 too.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [favorite number, numbers, fun psychology, random, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: starry sea night
+scenes:
+- text: Why 7 is the world's
+  highlight: favorite number
+- text: 1. A big online survey asked people
+- text: 2. 7 came out as the top favorite
+- text: 3. It feels special but not too round
+- text: 4. Many pick 7 when asked for a 'random' number
+- text: Did you pick 7 too?

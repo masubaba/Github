@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Good Decision Maker
+description: |-
+  Good decision makers share some habits. Common signs, based on decision research.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [decision making, critical thinking, mindset, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean clear
+scenes:
+- text: Signs you're a good
+  highlight: decision maker
+- text: 1. You consider more than one option
+- text: 2. You look for info that proves you wrong
+- text: 3. You don't decide while very upset
+- text: 4. You learn from past choices
+- text: 5. You accept that no choice is perfect

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bubble Tea 🧋
+label: Pick a bubble tea
+description: |-
+  Classic milk tea, taro, matcha or mango. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bubble tea, boba, drinks, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bubble tea
+  duration: 4.5
+  text: A
+- query: taro milk tea
+  duration: 4.5
+  text: B
+- query: matcha drink
+  duration: 4.5
+  text: C
+- query: mango drink
+  duration: 4.5
+  text: D

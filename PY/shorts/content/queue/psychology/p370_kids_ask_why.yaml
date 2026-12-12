@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Kids Ask 'Why?' So Much
+description: |-
+  Research suggests young children can ask dozens of questions an hour, and they're often truly seeking explanations.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [child development, curiosity, kids, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: bright sea morning
+scenes:
+- text: Why kids ask
+  highlight: '''why?'' so much'
+- text: 1. Young kids can ask dozens of questions an hour
+- text: 2. Many are 'why' and 'how' questions
+- text: 3. Studies suggest they want real answers
+- text: 4. They often ask again if the answer is weak
+- text: Curiosity is how they learn

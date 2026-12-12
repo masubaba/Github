@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Cheetahs Can't Roar. They Chirp 🐆
+description: |-
+  Cheetah facts: they chirp instead of roar, their claws grip like running spikes, their tail steers like a rudder and they need rest after a sprint.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cheetah, big cats, animal facts, speed, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cheetahs can't roar. They *chirp*.
+  query: cheetah
+- text: Their claws grip the ground like running *spikes*.
+  query: cheetah running
+- text: Their long tail helps them *steer*.
+  query: cheetah tail
+- text: A sprint leaves them *exhausted*.
+  query: cheetah resting
+- text: They often need to rest before *eating*.
+  query: cheetah savanna
+- text: Follow for more *animal* facts.
+  query: cheetah closeup

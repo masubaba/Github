@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: You Can See Bias in Others, Not Yourself
+description: |-
+  The bias blind spot: research found people rate themselves as less biased than the average person.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [bias blind spot, cognitive bias, self awareness, thinking, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: grey ocean calm
+scenes:
+- text: You can see bias
+  highlight: in others, not yourself
+- text: This is called the bias blind spot
+- text: 1. We spot biases in others easily
+- text: 2. We think we see things clearly
+- text: 3. Most people rate themselves less biased
+- text: Being smart doesn't make you immune

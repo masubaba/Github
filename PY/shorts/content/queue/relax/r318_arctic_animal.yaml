@@ -1,0 +1,28 @@
+mode: relax
+title: Which Arctic Animal Is the Cutest? ❄️
+label: which arctic animal is the cutest?
+description: |-
+  Arctic fox, seal pup, polar bear or snowy owl. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [arctic animals, cute animals, winter, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: arctic fox
+  duration: 5
+  text: arctic fox
+- query: seal pup
+  duration: 5
+  text: seal pup
+- query: polar bear
+  duration: 5
+  text: polar bear
+- query: snowy owl
+  duration: 5
+  text: snowy owl

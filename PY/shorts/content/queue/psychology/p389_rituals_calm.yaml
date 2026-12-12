@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Rituals Calm Your Nerves
+description: |-
+  Research suggests performing a short ritual before a stressful task can reduce anxiety and improve performance.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [rituals, anxiety, performance, athletes, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why rituals
+  highlight: calm your nerves
+- text: 1. Athletes often have pre-game rituals
+- text: 2. Studies suggest rituals can reduce anxiety
+- text: 3. They give a sense of control
+- text: 4. Even simple ones can help
+- text: Create your own pre-stress ritual

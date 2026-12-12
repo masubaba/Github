@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Spot for Morning Yoga 🧘
+label: Pick a spot for morning yoga
+description: |-
+  On the beach, on a mountain, in a garden or at sunrise. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [yoga, morning, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: beach yoga
+  duration: 4.5
+  text: A
+- query: mountain yoga
+  duration: 4.5
+  text: B
+- query: garden yoga
+  duration: 4.5
+  text: C
+- query: sunrise yoga
+  duration: 4.5
+  text: D

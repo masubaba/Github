@@ -1,0 +1,28 @@
+mode: relax
+title: Which Horse Is the Most Beautiful? 🐴
+label: which horse is the most beautiful?
+description: |-
+  White, black, brown or spotted. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [horses, animals, beautiful animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: white horse
+  duration: 5
+  text: white
+- query: black horse
+  duration: 5
+  text: black
+- query: brown horse
+  duration: 5
+  text: brown
+- query: spotted horse
+  duration: 5
+  text: spotted

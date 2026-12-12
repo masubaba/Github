@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Sushi Started as a Way to Preserve Fish 🍣
+description: |-
+  Sushi history: early sushi used fermented rice to preserve fish, and nigiri became fast food in Edo-era Tokyo.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sushi, food history, japan, food facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sushi started as a way to *preserve* fish.
+  query: sushi
+- text: Fish was packed in rice and left to *ferment*.
+  query: rice
+- text: Early on, the rice was often thrown *away*.
+  query: fish
+- text: Later, people began eating the rice *too*.
+  query: sushi rice
+- text: Nigiri became *fast food* in old Tokyo.
+  query: nigiri
+- text: Sushi fan? *Comment* your favorite.
+  query: sushi platter

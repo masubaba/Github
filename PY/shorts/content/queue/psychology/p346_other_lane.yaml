@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why the Other Lane Always Seems Faster 🚗
+description: |-
+  Research suggests drivers often think the next lane is faster because being passed sticks in memory more than passing.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [traffic, perception, bias, driving, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea road
+scenes:
+- text: Why the other lane
+  highlight: seems faster
+- text: 1. Being passed is very noticeable
+- text: 2. Passing others feels quick and forgettable
+- text: 3. Research suggests this tricks drivers
+- text: 4. Lanes are often closer in speed than we think
+- text: Switching lanes rarely saves much time

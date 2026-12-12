@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Oldest Surviving Film Is 2 Seconds Long 🎬
+description: |-
+  Film history: the 1888 Roundhay Garden Scene lasts about 2 seconds, and the Lumière brothers held a famous public screening in 1895.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [film history, movies, history facts, cinema, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: One of the oldest films is just *2 seconds* long.
+  query: film reel
+- text: It was filmed in a garden in *1888*.
+  query: garden
+- text: In 1895, the Lumière brothers screened films for a paying *audience*.
+  query: old cinema
+- text: One showed a train arriving at a *station*.
+  query: old train
+- text: Stories of people running away are likely a *myth*.
+  query: cinema audience
+- text: Follow for more *film* history.
+  query: movie theater

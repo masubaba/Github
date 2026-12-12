@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Tapir Babies Look Like Watermelons 🍉
+description: |-
+  Tapir facts: a flexible snout like a short trunk, closest relatives are horses and rhinos, and babies covered in stripes and spots.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tapir, weird animals, baby animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Meet the tapir, a truly *ancient* animal.
+  query: tapir
+- text: Its flexible snout works like a short *trunk*.
+  query: tapir closeup
+- text: Its closest relatives are *horses* and rhinos.
+  query: rhino
+- text: Baby tapirs are covered in *stripes* and spots.
+  query: baby tapir
+- text: People say they look like little *watermelons*.
+  query: watermelon
+- text: Follow for more *weird* animals.
+  query: rainforest

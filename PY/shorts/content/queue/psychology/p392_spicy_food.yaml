@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Love Food That Hurts 🌶️
+description: |-
+  Benign masochism: researcher Paul Rozin suggested people enjoy safe 'threats' like spicy food because the body reacts but the mind knows it's safe.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [spicy food, benign masochism, food psychology, pain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: red sunset sea
+scenes:
+- text: Why we love
+  highlight: food that hurts
+- text: 1. Spicy food triggers a pain response
+- text: 2. Your body thinks it's in danger
+- text: 3. Your mind knows it's safe
+- text: 4. Researchers call it benign masochism
+- text: Same reason we like sad movies

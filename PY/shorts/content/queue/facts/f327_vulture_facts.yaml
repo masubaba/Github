@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Vultures Are Nature's Cleanup Crew 🦅
+description: |-
+  Vulture facts: super-strong stomach acid, how they help stop disease from spreading and some surprising ways they stay cool.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [vultures, birds, animal facts, ecosystem, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Vultures are nature's *cleanup* crew.
+  query: vulture
+- text: Their stomach acid is *extremely* strong.
+  query: vulture closeup
+- text: It kills many dangerous *germs*.
+  query: vultures
+- text: By eating remains, they help stop *disease* from spreading.
+  query: savanna
+- text: Some even cool off by peeing on their *legs*.
+  query: vulture flying
+- text: Gross but *important*. Follow for more.
+  query: sky birds

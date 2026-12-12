@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Smoke That Thunders 💦
+description: |-
+  Victoria Falls facts: about 1.7 km wide, spray seen from far away and a local name that means 'The Smoke That Thunders'.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [victoria falls, waterfall, africa, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Victoria Falls is about *1.7 km* wide.
+  query: victoria falls
+- text: It sits between *Zambia* and Zimbabwe.
+  query: waterfall aerial
+- text: Its spray can be seen from far *away*.
+  query: waterfall mist
+- text: Its local name means 'The Smoke That *Thunders*'.
+  query: waterfall rainbow
+- text: In the dry season, people swim near the *edge*.
+  query: waterfall pool
+- text: Would you *dare*? Comment below.
+  query: big waterfall

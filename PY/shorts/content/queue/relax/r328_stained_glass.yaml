@@ -1,0 +1,28 @@
+mode: relax
+title: Which Stained Glass Is the Prettiest? 🪟
+label: which stained glass is the prettiest?
+description: |-
+  Four kinds of colorful glass and light. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [stained glass, colors, art, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: stained glass
+  duration: 5
+  text: classic
+- query: stained glass window
+  duration: 5
+  text: window
+- query: church window light
+  duration: 5
+  text: light
+- query: colorful glass
+  duration: 5
+  text: colorful

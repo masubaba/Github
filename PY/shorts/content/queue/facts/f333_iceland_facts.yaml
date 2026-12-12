@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Iceland Facts That Sound Made Up 🇮🇸
+description: |-
+  Iceland facts: no standing army, almost all electricity from renewables and an island slowly splitting between two tectonic plates.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [iceland, travel facts, geography, country facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Iceland facts that sound *made up*.
+  query: iceland
+- text: Iceland has no standing *army*.
+  query: iceland town
+- text: Almost all its electricity comes from *renewable* sources.
+  query: geothermal
+- text: Hot water from the ground heats most *homes*.
+  query: hot spring
+- text: It sits on two tectonic plates slowly pulling *apart*.
+  query: iceland rift
+- text: Would you visit? *Comment* below.
+  query: iceland waterfall

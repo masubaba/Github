@@ -1,0 +1,28 @@
+mode: relax
+title: Which Frog Is the Cutest? 🐸
+label: which frog is the cutest?
+description: |-
+  Tree frog, frog on a leaf, colorful frog or a frog in the rain. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [frogs, cute animals, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: tree frog
+  duration: 5
+  text: tree frog
+- query: frog leaf
+  duration: 5
+  text: on a leaf
+- query: poison dart frog
+  duration: 5
+  text: colorful
+- query: frog rain
+  duration: 5
+  text: in the rain

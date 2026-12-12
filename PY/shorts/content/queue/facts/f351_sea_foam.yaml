@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What Is Sea Foam Made Of? 🌊
+description: |-
+  Sea foam forms when waves churn seawater full of dissolved organic matter from algae and plankton, which acts a bit like soap.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sea foam, ocean, science explained, beach, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: What is sea foam actually *made* of?
+  query: sea foam
+- text: Seawater contains tiny bits of *algae* and plankton.
+  query: ocean water
+- text: These act a little like *soap*.
+  query: bubbles
+- text: When waves churn the water, *bubbles* form.
+  query: waves beach
+- text: Those bubbles pile up as *foam*.
+  query: foam beach
+- text: It's usually harmless, but some foam can *irritate*.
+  query: beach
+- text: Follow for more *ocean* facts.
+  query: ocean waves

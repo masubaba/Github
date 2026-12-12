@@ -1,0 +1,28 @@
+mode: relax
+title: Which Hamster Moment Is the Cutest? 🐹
+label: which hamster moment is the cutest?
+description: |-
+  Snacking, sleeping, running or tiny hands. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [hamster, cute animals, pets, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: hamster eating
+  duration: 5
+  text: snacking
+- query: hamster sleeping
+  duration: 5
+  text: sleeping
+- query: hamster wheel
+  duration: 5
+  text: running
+- query: hamster hands
+  duration: 5
+  text: tiny hands

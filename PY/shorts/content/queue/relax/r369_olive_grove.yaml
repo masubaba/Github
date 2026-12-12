@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick an Olive Grove 🫒
+label: Pick an olive grove
+description: |-
+  Old olive trees, the harvest, a sunset grove or a Greek hillside. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [olive trees, mediterranean, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: olive trees
+  duration: 4.5
+  text: A
+- query: olive harvest
+  duration: 4.5
+  text: B
+- query: olive grove sunset
+  duration: 4.5
+  text: C
+- query: greece olive trees
+  duration: 4.5
+  text: D

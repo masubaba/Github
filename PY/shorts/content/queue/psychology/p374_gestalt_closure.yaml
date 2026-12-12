@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Your Brain Completes Unfinished Shapes
+description: |-
+  The Gestalt principle of closure: the brain fills in gaps to see complete shapes, which is why simple logos still work.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gestalt, perception, brain, design, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea sky
+scenes:
+- text: Why your brain completes
+  highlight: unfinished shapes
+- text: 1. You see a circle with gaps
+- text: 2. Your brain still sees a circle
+- text: 3. It fills in what's missing
+- text: 4. Logos and designs use this trick
+- text: Your brain loves to finish the picture

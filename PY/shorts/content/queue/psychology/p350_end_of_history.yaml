@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: You'll Change More Than You Think
+description: |-
+  The end-of-history illusion: research found people of all ages expect to change less in the future than they actually do.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [end of history illusion, personal growth, change, future self, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea horizon
+scenes:
+- text: You'll change more
+  highlight: than you think
+- text: This is called the end-of-history illusion
+- text: 1. We see how much we've changed
+- text: 2. But we think we're done changing
+- text: 3. Research suggests we keep changing
+- text: Don't let today decide forever

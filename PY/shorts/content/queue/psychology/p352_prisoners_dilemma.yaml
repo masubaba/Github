@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Cooperating Is Smarter Than It Looks
+description: |-
+  The prisoner's dilemma: in repeated games, simple cooperative strategies like tit-for-tat often do very well.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [prisoners dilemma, game theory, cooperation, trust, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean teal
+scenes:
+- text: Why cooperating is
+  highlight: smarter than it looks
+- text: 1. Two players can cooperate or betray
+- text: 2. Betraying can win one round
+- text: 3. But in repeated games, trust pays off
+- text: 4. 'Tit-for-tat' did famously well
+- text: Be kind first, but not a pushover

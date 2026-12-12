@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pigeons Are Smarter Than You Think 🕊️
+description: |-
+  Pigeon facts: amazing homing skills, war heroes that carried messages and a WWII project to use pigeons to guide missiles.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pigeons, birds, animal facts, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Pigeons are *smarter* than you think.
+  query: pigeon
+- text: They can find their way *home* from far away.
+  query: pigeons flying
+- text: In wars, they carried important *messages*.
+  query: old letter
+- text: Some even received *medals* for bravery.
+  query: medal
+- text: In WWII, scientists trained pigeons to guide *missiles*.
+  query: pigeon closeup
+- text: Respect the *pigeon*. Follow for more.
+  query: city pigeons

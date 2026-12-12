@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Pelican's Pouch Holds More Than Its Stomach 🐦
+description: |-
+  Pelican facts: a stretchy throat pouch that can hold around 11 liters of water, and brown pelicans that dive from the sky.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pelican, birds, ocean, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: A pelican's pouch holds more than its *stomach*.
+  query: pelican
+- text: Some can scoop up about *11 liters* of water.
+  query: pelican water
+- text: They drain the water, then swallow the *fish*.
+  query: pelican fish
+- text: Brown pelicans dive *headfirst* from the air.
+  query: pelican diving
+- text: Pelicans have been around for *millions* of years.
+  query: pelicans flying
+- text: Follow for more *bird* facts.
+  query: pelican beach

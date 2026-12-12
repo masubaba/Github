@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Flamingos Stand on One Leg 🦩
+description: |-
+  Flamingo facts: standing on one leg may save energy, they eat upside down, and chicks are born grey and fed a red 'crop milk' by both parents.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [flamingo, birds, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do flamingos stand on one *leg*?
+  query: flamingo
+- text: Scientists think it may save *energy*.
+  query: flamingo one leg
+- text: They eat with their heads *upside down*.
+  query: flamingo feeding
+- text: Flamingo chicks are born *grey*.
+  query: flamingo chick
+- text: Both parents feed them a red 'crop *milk*'.
+  query: flamingo family
+- text: Follow for more *bird* facts.
+  query: flamingos lake

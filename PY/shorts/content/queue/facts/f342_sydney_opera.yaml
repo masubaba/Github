@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Sydney Opera House Went Way Over Budget 🇦🇺
+description: |-
+  Sydney Opera House facts: a design competition winner, a budget that grew more than 14 times, over a million roof tiles and an architect who never saw it finished.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sydney opera house, australia, architecture, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Sydney Opera House almost didn't *happen*.
+  query: sydney opera house
+- text: Danish architect Jørn Utzon won a design *competition*.
+  query: architecture
+- text: It was supposed to cost about *7 million* dollars.
+  query: construction
+- text: It ended up costing over *100 million*.
+  query: sydney harbour
+- text: Its roof has over one million *tiles*.
+  query: white tiles
+- text: Utzon left early and never saw it *finished* in person.
+  query: sydney night
+- text: Follow for more *landmark* facts.
+  query: sydney

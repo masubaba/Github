@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Kilimanjaro Has Many Climates in One Climb 🏔️
+description: |-
+  Kilimanjaro facts: Africa's highest mountain at about 5,895 m, a dormant volcano, the world's tallest freestanding mountain and several climate zones.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [kilimanjaro, africa, mountains, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Kilimanjaro is Africa's *highest* mountain.
+  query: kilimanjaro
+- text: It's about *5,895 meters* tall.
+  query: mountain peak
+- text: It is actually a *dormant* volcano.
+  query: volcano
+- text: Climbers pass through farms, *rainforest* and desert-like zones.
+  query: rainforest
+- text: At the top, there's snow and *ice*.
+  query: snowy summit
+- text: Would you climb it? *Comment* below.
+  query: kilimanjaro sunrise

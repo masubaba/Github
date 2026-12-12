@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cupcake 🧁
+label: Pick a cupcake
+description: |-
+  Chocolate, strawberry, vanilla or red velvet. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cupcakes, baking, dessert, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: chocolate cupcake
+  duration: 4.5
+  text: A
+- query: strawberry cupcake
+  duration: 4.5
+  text: B
+- query: vanilla cupcake
+  duration: 4.5
+  text: C
+- query: red velvet cupcake
+  duration: 4.5
+  text: D

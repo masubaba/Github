@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Your Appendix Might Not Be Useless 🫀
+description: |-
+  The appendix may not be useless. Some scientists think it stores helpful gut bacteria and supports the immune system.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [appendix, human body, body facts, gut health, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your appendix might not be *useless*.
+  query: human body
+- text: For years, people thought it had no *purpose*.
+  query: old anatomy
+- text: Some scientists now think it stores helpful *bacteria*.
+  query: bacteria
+- text: It may help refill your gut after *illness*.
+  query: gut
+- text: It may also support the *immune* system.
+  query: doctor
+- text: Your body is *smarter* than you think. Follow for more.
+  query: body anatomy

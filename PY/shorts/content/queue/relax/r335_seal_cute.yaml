@@ -1,0 +1,28 @@
+mode: relax
+title: Which Seal Is the Cutest? 🦭
+label: which seal is the cutest?
+description: |-
+  Seal pup, harbor seal, sea lion or a sleepy seal. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [seals, ocean animals, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: seal pup
+  duration: 5
+  text: seal pup
+- query: harbor seal
+  duration: 5
+  text: harbor seal
+- query: sea lion
+  duration: 5
+  text: sea lion
+- query: seal sleeping
+  duration: 5
+  text: sleepy seal

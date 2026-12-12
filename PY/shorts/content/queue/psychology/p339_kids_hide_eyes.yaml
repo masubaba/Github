@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Kids Hide by Covering Their Eyes 🙈
+description: |-
+  A study found many young children believe that if they can't see your eyes, you can't see them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [child psychology, kids, development, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: soft pastel sea
+scenes:
+- text: Why kids hide by
+  highlight: covering their eyes
+- text: 1. Kids cover their eyes and feel hidden
+- text: 2. A study asked them why
+- text: 3. Many thought you need eye contact to 'see' someone
+- text: 4. If eyes don't meet, they feel invisible
+- text: It's actually kind of logical

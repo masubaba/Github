@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Great Ideas Come in the Shower 🚿
+description: |-
+  Research suggests mildly engaging activities let the mind wander, which can help new ideas surface.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [creativity, ideas, mind wandering, shower thoughts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: rain sea calm
+scenes:
+- text: Why great ideas come
+  highlight: in the shower
+- text: 1. The shower is mildly engaging
+- text: 2. Your mind is free to wander
+- text: 3. Wandering minds connect ideas
+- text: 4. Research links this to insight
+- text: Take breaks that let your mind drift

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Does 'x' Mean the Unknown in Math? ✖️
+description: |-
+  Why x is the unknown: René Descartes used x, y and z for unknowns in his 1637 work, and the habit spread.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [math, algebra, history facts, descartes, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does *x* mean the unknown in math?
+  query: math equation
+- text: You can thank René *Descartes*.
+  query: old book
+- text: In *1637*, he published a famous math work.
+  query: vintage paper
+- text: He used letters near the start of the alphabet for *knowns*.
+  query: blackboard
+- text: And *x*, y and z for unknowns.
+  query: math
+- text: The habit *stuck*. Follow for more.
+  query: chalkboard

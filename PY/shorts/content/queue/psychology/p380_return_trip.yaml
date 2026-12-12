@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why the Trip Home Feels Shorter
+description: |-
+  The return trip effect: research found return journeys often feel shorter than the trip out, even when they're the same length.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [return trip effect, time perception, travel, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset road sea
+scenes:
+- text: Why the trip home
+  highlight: feels shorter
+- text: This is called the return trip effect
+- text: 1. The trip out often feels long
+- text: 2. So we expect the way back to drag too
+- text: 3. It ends up feeling shorter than expected
+- text: Expectations shape how time feels

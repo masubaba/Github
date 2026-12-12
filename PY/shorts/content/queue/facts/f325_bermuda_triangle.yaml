@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Truth About the Bermuda Triangle 🔺
+description: |-
+  The Bermuda Triangle facts: experts say it isn't more dangerous than other busy ocean areas. Weather and heavy traffic explain most losses.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bermuda triangle, myths, ocean, mysteries, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Is the Bermuda Triangle *cursed*?
+  query: ocean storm
+- text: Experts say it's no more *dangerous* than other busy seas.
+  query: ocean
+- text: It has very *heavy* ship and plane traffic.
+  query: ship
+- text: Sudden storms are *common* there.
+  query: storm clouds sea
+- text: More traffic means more *accidents*, not a curse.
+  query: sea waves
+- text: Is the mystery *solved*? Comment below.
+  query: ocean aerial

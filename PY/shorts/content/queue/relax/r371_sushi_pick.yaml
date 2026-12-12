@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Sushi Plate 🍣
+label: Pick a sushi plate
+description: |-
+  Salmon nigiri, sushi rolls, a sushi platter or sashimi. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sushi, japanese food, food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: salmon nigiri
+  duration: 4.5
+  text: A
+- query: sushi rolls
+  duration: 4.5
+  text: B
+- query: sushi platter
+  duration: 4.5
+  text: C
+- query: sashimi
+  duration: 4.5
+  text: D

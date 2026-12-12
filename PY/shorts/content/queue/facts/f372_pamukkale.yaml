@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pamukkale Means 'Cotton Castle' 🇹🇷
+description: |-
+  Pamukkale facts: white travertine terraces in Turkey formed by mineral-rich hot springs, next to the ancient city of Hierapolis.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pamukkale, turkey, travel facts, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This isn't snow. It's *Pamukkale*.
+  query: pamukkale
+- text: The name means '*cotton castle*' in Turkish.
+  query: white terraces
+- text: Hot springs carry *calcium-rich* water down the hill.
+  query: hot springs
+- text: The minerals harden into white *terraces*.
+  query: travertine pools
+- text: An ancient city called *Hierapolis* sits above it.
+  query: ancient ruins
+- text: Visitors often walk *barefoot*. Follow for more.
+  query: turkey

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Lake That Turns Animals to Stone 🦩
+description: |-
+  Lake Natron facts: a very salty, alkaline lake in Tanzania that can preserve dead animals, and a key breeding ground for lesser flamingos.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lake natron, tanzania, flamingos, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This lake can *preserve* dead animals.
+  query: red lake
+- text: Lake Natron in Tanzania is extremely *alkaline*.
+  query: lake natron
+- text: Animals that die there can become *calcified*.
+  query: salt crust
+- text: Tiny microbes can turn the water *red*.
+  query: red water
+- text: Yet it's a key breeding ground for *flamingos*.
+  query: flamingos
+- text: Follow for more *amazing* places.
+  query: africa lake

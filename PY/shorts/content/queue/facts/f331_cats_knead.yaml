@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do Cats Knead? 🐾
+description: |-
+  Why cats knead: a habit from kittenhood linked to nursing, a sign of comfort, and scent glands in their paws.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cats, cat behavior, pets, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do cats *knead* you?
+  query: cat kneading
+- text: Kittens knead their mothers while *nursing*.
+  query: kittens
+- text: Many cats keep the habit as *adults*.
+  query: cat blanket
+- text: It often means they feel *safe* and content.
+  query: cat relaxed
+- text: Their paws have scent glands, so they may be *marking* you.
+  query: cat paws
+- text: Basically, you've been *claimed*. Follow for more.
+  query: cat sleeping

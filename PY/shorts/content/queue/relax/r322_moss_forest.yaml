@@ -1,0 +1,28 @@
+mode: relax
+title: Which Mossy Place Would You Explore? 🌿
+label: which mossy place would you explore?
+description: |-
+  A moss forest, a mossy stream, mossy trees or a mossy path. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [moss, forest, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: moss forest
+  duration: 5
+  text: moss forest
+- query: mossy rocks stream
+  duration: 5
+  text: mossy stream
+- query: moss trees
+  duration: 5
+  text: mossy trees
+- query: moss path
+  duration: 5
+  text: mossy path

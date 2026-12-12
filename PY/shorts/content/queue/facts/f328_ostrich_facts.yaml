@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Ostriches Don't Bury Their Heads in Sand 🐦
+description: |-
+  Ostrich facts: the largest living bird, the biggest eggs, eyes bigger than their brain and the head-in-sand myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ostrich, birds, animal facts, myths, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ostriches don't bury their heads in *sand*.
+  query: ostrich
+- text: They lower their heads to check their *eggs*.
+  query: ostrich nest
+- text: They're the largest living *birds*.
+  query: ostrich running
+- text: They lay the biggest eggs of any living *bird*.
+  query: ostrich egg
+- text: Each eye is bigger than its *brain*.
+  query: ostrich head
+- text: Follow for more *bird* facts.
+  query: savanna

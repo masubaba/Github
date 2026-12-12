@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Tiny House to Live In 🏡
+label: Pick a tiny house to live in
+description: |-
+  In the forest, on the beach, in the mountains or in the snow. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [tiny house, dream home, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tiny house forest
+  duration: 4.5
+  text: A
+- query: tiny house beach
+  duration: 4.5
+  text: B
+- query: tiny house mountains
+  duration: 4.5
+  text: C
+- query: tiny house snow
+  duration: 4.5
+  text: D

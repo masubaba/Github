@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Iguazu Falls Is Made of Hundreds of Waterfalls 💦
+description: |-
+  Iguazu Falls facts: about 275 individual falls on the Argentina-Brazil border, and the giant U-shaped Devil's Throat.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [iguazu falls, waterfall, brazil, argentina, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This isn't one waterfall. It's *hundreds*.
+  query: iguazu falls
+- text: Iguazu Falls has about *275* separate falls.
+  query: waterfalls
+- text: It sits on the border of *Argentina* and Brazil.
+  query: rainforest
+- text: The biggest part is called the *Devil's Throat*.
+  query: waterfall mist
+- text: 'Legend says a visitor said: ''Poor *Niagara*.'''
+  query: big waterfall
+- text: Follow for more *amazing* places.
+  query: waterfall rainbow

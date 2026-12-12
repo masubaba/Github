@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Treetop Walk 🌳
+label: Pick a treetop walk
+description: |-
+  A canopy walkway, a rope bridge, a forest bridge or a path above the trees. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [forest, adventure, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: canopy walkway
+  duration: 4.5
+  text: A
+- query: rope bridge jungle
+  duration: 4.5
+  text: B
+- query: suspension bridge forest
+  duration: 4.5
+  text: C
+- query: treetop path
+  duration: 4.5
+  text: D

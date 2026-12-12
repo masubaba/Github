@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Vague Tasks Get Put Off
+description: |-
+  Research suggests people procrastinate more on tasks that feel abstract, and less when the steps are concrete.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [procrastination, productivity, tasks, habits, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why vague tasks
+  highlight: get put off
+- text: 1. 'Work on project' feels abstract
+- text: 2. Abstract tasks are easier to delay
+- text: 3. Concrete steps feel doable
+- text: 4. 'Write 3 sentences' is easy to start
+- text: Make the next step tiny and clear

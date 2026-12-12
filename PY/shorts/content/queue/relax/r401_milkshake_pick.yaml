@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Milkshake 🥤
+label: Pick a milkshake
+description: |-
+  Chocolate, strawberry, vanilla or cookies and cream. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [milkshake, dessert, drinks, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: chocolate milkshake
+  duration: 4.5
+  text: A
+- query: strawberry milkshake
+  duration: 4.5
+  text: B
+- query: vanilla milkshake
+  duration: 4.5
+  text: C
+- query: oreo milkshake
+  duration: 4.5
+  text: D

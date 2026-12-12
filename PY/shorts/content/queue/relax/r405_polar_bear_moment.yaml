@@ -1,0 +1,28 @@
+mode: relax
+title: Which Polar Bear Moment Is the Cutest? 🐻‍❄️
+label: which polar bear moment is cutest?
+description: |-
+  A cub playing, a nap, a swim or mom with her cub. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [polar bear, cute animals, arctic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: polar bear cub playing
+  duration: 5
+  text: playing
+- query: polar bear sleeping
+  duration: 5
+  text: nap time
+- query: polar bear swimming
+  duration: 5
+  text: swimming
+- query: polar bear mother cub
+  duration: 5
+  text: mom and cub

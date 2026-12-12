@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Island Looks Like Another Planet 🌳
+description: |-
+  Socotra facts: an island where about a third of the plants grow nowhere else, including the umbrella-shaped dragon's blood tree.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [socotra, islands, trees, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This island looks like another *planet*.
+  query: alien landscape
+- text: It's an island called *Socotra*, part of Yemen.
+  query: island
+- text: About a third of its plants grow nowhere *else*.
+  query: strange trees
+- text: The dragon's blood tree looks like an *umbrella*.
+  query: umbrella tree
+- text: Its sap is a deep *red* color.
+  query: red resin
+- text: Follow for more *amazing* places.
+  query: desert island

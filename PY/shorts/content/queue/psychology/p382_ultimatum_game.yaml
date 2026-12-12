@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why People Reject Free Money
+description: |-
+  The ultimatum game: studies show many people reject unfair offers, even if it means getting nothing.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ultimatum game, fairness, economics, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea calm
+scenes:
+- text: Why people reject
+  highlight: free money
+- text: 1. One person splits $10 with another
+- text: 2. If rejected, both get nothing
+- text: 3. Many reject offers like $2
+- text: 4. Fairness matters more than logic says
+- text: We'd rather punish unfairness than profit

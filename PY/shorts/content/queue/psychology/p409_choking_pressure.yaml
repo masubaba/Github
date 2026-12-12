@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Choke Under Pressure
+description: |-
+  Research suggests pressure can make people overthink skills that usually run on autopilot, which can hurt performance.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [choking under pressure, performance, anxiety, sports psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea calm
+scenes:
+- text: Why you choke
+  highlight: under pressure
+- text: 1. Practiced skills run on autopilot
+- text: 2. Pressure makes you watch every move
+- text: 3. Overthinking can disrupt the skill
+- text: 4. Worry also uses up working memory
+- text: Focus on the goal, not every step

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Hidden Lagoon 🏝️
+label: Pick a hidden lagoon
+description: |-
+  A turquoise lagoon, a lagoon in a cave, a palm lagoon or one from above. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [lagoon, tropical, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: turquoise lagoon
+  duration: 4.5
+  text: A
+- query: cave lagoon
+  duration: 4.5
+  text: B
+- query: palm lagoon
+  duration: 4.5
+  text: C
+- query: lagoon aerial
+  duration: 4.5
+  text: D

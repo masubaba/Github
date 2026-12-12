@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Ads Work on You More Than You Think
+description: |-
+  The third-person effect: people tend to believe media and ads influence others more than themselves.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [third-person effect, advertising, media, bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm night sea
+scenes:
+- text: You think ads only
+  highlight: work on others
+- text: This is called the third-person effect
+- text: 1. We think others are easily influenced
+- text: 2. We believe we see through it
+- text: 3. But we're more affected than we think
+- text: Everyone thinks they're the exception

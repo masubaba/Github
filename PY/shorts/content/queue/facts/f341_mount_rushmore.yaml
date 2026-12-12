@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Mount Rushmore Facts You Didn't Know 🗿
+description: |-
+  Mount Rushmore facts: 14 years of carving, about 400 workers, a face that had to be moved and a hidden room behind Lincoln's head.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mount rushmore, history facts, usa, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Mount Rushmore facts you didn't *know*.
+  query: mount rushmore
+- text: Carving took about *14 years*.
+  query: mountain carving
+- text: Around *400* people worked on it.
+  query: rock cliff
+- text: Jefferson was first carved on the *other* side.
+  query: granite
+- text: The rock cracked, so they blasted it off and *restarted*.
+  query: rock blasting
+- text: A small hidden room sits behind *Lincoln's* head.
+  query: stone door
+- text: Follow for more *history* facts.
+  query: south dakota

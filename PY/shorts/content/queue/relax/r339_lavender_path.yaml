@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Lavender Field to Walk Through 💜
+label: Pick a lavender field to walk through
+description: |-
+  At sunset, long rows, with bees or in Provence. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [lavender, flowers, summer, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: lavender field sunset
+  duration: 4.5
+  text: A
+- query: lavender rows
+  duration: 4.5
+  text: B
+- query: lavender bees
+  duration: 4.5
+  text: C
+- query: provence lavender
+  duration: 4.5
+  text: D

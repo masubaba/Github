@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Galápagos Islands Are Like Nowhere Else 🐢
+description: |-
+  Galápagos facts: islands named after tortoises, Darwin's 1835 visit, and marine iguanas, the only lizards that feed in the sea.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [galapagos, islands, animals, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Galápagos are like *nowhere* else.
+  query: galapagos
+- text: They're named after an old Spanish word for *tortoise*.
+  query: giant tortoise
+- text: Charles Darwin visited them in *1835*.
+  query: island
+- text: Marine iguanas there dive into the sea to *eat*.
+  query: marine iguana
+- text: No other lizards feed in the *ocean*.
+  query: iguana rocks
+- text: Follow for more *island* facts.
+  query: galapagos beach

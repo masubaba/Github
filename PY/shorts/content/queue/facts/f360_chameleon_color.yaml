@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Chameleons Really Change Color 🦎
+description: |-
+  Chameleon facts: color changes come from tiny crystals in their skin, mainly to communicate and control temperature, plus eyes that move separately.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [chameleon, reptiles, animal facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How do chameleons *change* color?
+  query: chameleon
+- text: Their skin has layers of tiny *crystals*.
+  query: chameleon skin
+- text: Shifting them changes how light *reflects*.
+  query: colorful chameleon
+- text: They change color mostly to *communicate*.
+  query: chameleon branch
+- text: It also helps them warm up or *cool* down.
+  query: chameleon sun
+- text: And each eye can move on its *own*.
+  query: chameleon eye
+- text: Follow for more *animal* facts.
+  query: lizard

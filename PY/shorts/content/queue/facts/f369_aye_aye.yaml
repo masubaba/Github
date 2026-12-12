@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Lemur Hunts by Tapping on Trees 🌳
+description: |-
+  Aye-aye facts: a Madagascar lemur that taps on wood with a long thin finger, listens for grubs, then digs them out.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [aye aye, lemur, madagascar, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This strange lemur is called the *aye-aye*.
+  query: lemur
+- text: It lives only in *Madagascar*.
+  query: madagascar
+- text: It taps on trees with a long, thin *finger*.
+  query: tree bark
+- text: Then it listens for grubs *inside*.
+  query: night forest
+- text: It chews a hole and pulls them *out*.
+  query: forest night
+- text: Follow for more *weird* animals.
+  query: jungle night

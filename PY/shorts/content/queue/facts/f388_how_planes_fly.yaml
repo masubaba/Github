@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Do Heavy Planes Stay in the Air? ✈️
+description: |-
+  How planes fly: wings are shaped and tilted to push air downward and create lower pressure on top, producing lift.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [airplanes, physics, science explained, flight, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How does a huge plane stay in the *air*?
+  query: airplane
+- text: It's all about the *wings*.
+  query: airplane wing
+- text: Wings are shaped and tilted to push air *down*.
+  query: plane takeoff
+- text: Air pressure on top of the wing is *lower*.
+  query: clouds
+- text: Together, that creates an upward force called *lift*.
+  query: plane sky
+- text: Engines keep it moving fast *enough*.
+  query: jet engine
+- text: Follow for more *simple* science.
+  query: airplane sunset

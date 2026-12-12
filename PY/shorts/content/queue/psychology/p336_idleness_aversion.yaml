@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We're Happier When We're Busy
+description: |-
+  Research suggests people tend to avoid idleness, and those kept busy often report feeling happier than those left waiting.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [idleness, happiness, busy, motivation, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean calm
+scenes:
+- text: Why we're happier
+  highlight: when we're busy
+- text: 1. People tend to avoid doing nothing
+- text: 2. But they need a reason to stay busy
+- text: 3. In a study, busy people felt happier
+- text: 4. Idle minds can feel restless
+- text: Busy is good. Overloaded is not

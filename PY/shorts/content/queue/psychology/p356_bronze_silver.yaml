@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Bronze Medalists Look Happier Than Silver 🥉
+description: |-
+  A study of Olympic athletes found bronze medalists often looked happier than silver medalists, because of what they compared themselves to.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [counterfactual thinking, olympics, happiness, comparison, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea sunset
+scenes:
+- text: Why bronze can feel
+  highlight: better than silver
+- text: 1. Researchers studied Olympic medalists' faces
+- text: '2. Silver thinks: ''I almost won gold'''
+- text: '3. Bronze thinks: ''I almost got nothing'''
+- text: 4. So bronze often looked happier
+- text: Happiness depends on what you compare to

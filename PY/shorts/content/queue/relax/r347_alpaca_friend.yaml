@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick an Alpaca Friend 🦙
+label: Pick an alpaca friend
+description: |-
+  An alpaca, a llama, a baby alpaca or alpacas in a field. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [alpaca, llama, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: alpaca
+  duration: 4.5
+  text: A
+- query: llama
+  duration: 4.5
+  text: B
+- query: baby alpaca
+  duration: 4.5
+  text: C
+- query: alpaca field
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Jump on the Bandwagon 🎺
+description: |-
+  The bandwagon effect: the more people adopt an idea or trend, the more likely others are to follow it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [bandwagon effect, trends, social influence, bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea sunset
+scenes:
+- text: Why we jump on
+  highlight: the bandwagon
+- text: 1. A trend gets popular
+- text: 2. Popular feels safe and right
+- text: 3. So even more people join
+- text: 4. Then it spreads even faster
+- text: 'Ask: would I like it if no one else did?'

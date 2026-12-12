@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Do Spoilers Really Ruin Stories?
+description: |-
+  One study found spoiled stories were enjoyed slightly more, but later research has found mixed results.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [spoilers, movies, stories, enjoyment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea calm
+scenes:
+- text: Do spoilers really
+  highlight: ruin stories?
+- text: 1. One study gave people spoiled stories
+- text: 2. Many enjoyed them a little more
+- text: 3. Knowing the end can make it easier to follow
+- text: 4. Later studies found mixed results
+- text: A good story survives a spoiler

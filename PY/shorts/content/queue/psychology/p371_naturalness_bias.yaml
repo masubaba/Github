@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Natural' Feels Safer
+description: |-
+  Research suggests people often prefer things labeled natural, even when a natural option isn't actually safer or better.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [natural, bias, marketing, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: green sea calm
+scenes:
+- text: Why 'natural'
+  highlight: feels safer
+- text: 1. 'Natural' sounds pure and safe
+- text: 2. Studies show people prefer it strongly
+- text: 3. Even when it's not safer or better
+- text: 4. Marketers know this well
+- text: Check the facts, not just the label

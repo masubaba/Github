@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why One Story Moves Us More Than Millions
+description: |-
+  The identifiable victim effect: studies found people gave more to help one named child than in response to large statistics.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [identifiable victim, empathy, charity, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: soft sunset sea
+scenes:
+- text: Why one story moves
+  highlight: us more than millions
+- text: 1. One named child gets more help
+- text: 2. Millions in need can feel abstract
+- text: 3. A face and a name create empathy
+- text: 4. Big numbers can make us feel helpless
+- text: 'Remember: every number is a person'

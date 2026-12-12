@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Death Valley Facts That Sound Unreal 🔥
+description: |-
+  Death Valley facts: the officially recognized hottest air temperature on record, the lowest point in North America and rocks that slide on their own.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [death valley, desert, usa, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Death Valley facts that sound *unreal*.
+  query: death valley
+- text: 'It holds the official record for hottest air: *56.7°C*.'
+  query: desert heat
+- text: It has the lowest point in North *America*.
+  query: salt flats
+- text: Some rocks there *slide* across the ground.
+  query: desert rocks
+- text: Thin ice and wind push them *slowly*.
+  query: desert ice
+- text: Follow for more *amazing* places.
+  query: desert road

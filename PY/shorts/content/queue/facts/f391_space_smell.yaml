@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: What Does Space Smell Like? 🚀
+description: |-
+  Astronauts say space has a smell. After spacewalks, they describe it like seared steak, hot metal or welding fumes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [space, astronauts, space facts, nasa, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Believe it or not, space has a *smell*.
+  query: space station
+- text: Astronauts notice it after *spacewalks*.
+  query: astronaut spacewalk
+- text: It clings to their suits and *gear*.
+  query: astronaut suit
+- text: Some describe it like seared *steak*.
+  query: steak
+- text: Others say hot metal or welding *fumes*.
+  query: welding sparks
+- text: Would you want to *smell* it? Comment below.
+  query: earth from space

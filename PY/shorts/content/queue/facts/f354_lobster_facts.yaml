@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Lobster Facts That Sound Made Up 🦞
+description: |-
+  Lobster facts: blue lobsters are very rare, lobsters sense taste with hairs on their legs and lobster was once seen as cheap food.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lobster, ocean animals, seafood, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Lobster facts that sound *made up*.
+  query: lobster
+- text: Blue lobsters are *extremely* rare.
+  query: blue lobster
+- text: Some estimates say about one in *two million*.
+  query: ocean floor
+- text: Lobsters can sense taste with hairs on their *legs*.
+  query: lobster underwater
+- text: In colonial America, lobster was so common it seemed *cheap*.
+  query: beach rocks
+- text: Now it's a *luxury*. Follow for more.
+  query: lobster dinner

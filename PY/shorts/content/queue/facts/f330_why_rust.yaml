@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Does Metal Rust? 🔩
+description: |-
+  Why metal rusts: iron reacts with oxygen and water. Why stainless steel resists it and why Mars is red.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [rust, chemistry, science explained, mars, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does old metal turn to *rust*?
+  query: rusty metal
+- text: Iron reacts with *oxygen* and water.
+  query: rust closeup
+- text: That creates *iron oxide*, also called rust.
+  query: rusty chain
+- text: Stainless steel contains a metal called *chromium*.
+  query: stainless steel
+- text: It forms a thin layer that blocks *rust*.
+  query: kitchen steel
+- text: Mars looks red because of rusty *dust*.
+  query: mars
+- text: Follow for more *simple* science.
+  query: old car rust

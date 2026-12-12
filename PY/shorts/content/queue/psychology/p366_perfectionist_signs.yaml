@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Perfectionist
+description: |-
+  Perfectionism can look like high standards but feel exhausting. Common signs, in general terms.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [perfectionism, anxiety, productivity, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm white sea
+scenes:
+- text: Signs you're a
+  highlight: perfectionist
+- text: 1. 'Good enough' never feels good enough
+- text: 2. You struggle to start in case it's not perfect
+- text: 3. One small mistake ruins the whole thing
+- text: 4. Praise doesn't stay with you
+- text: 5. You rarely feel finished

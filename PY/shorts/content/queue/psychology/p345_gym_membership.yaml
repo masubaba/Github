@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Pay for Gyms We Don't Use
+description: |-
+  A study of gym members found many paid more per visit on monthly plans than a pay-per-visit option would have cost.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gym, overconfidence, money psychology, habits, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach calm
+scenes:
+- text: Why we pay for gyms
+  highlight: we don't use
+- text: 1. We sign up imagining our future selves
+- text: 2. We expect to go often
+- text: 3. Many went far less than planned
+- text: 4. Some paid more than single visits cost
+- text: Plan for the real you, not the ideal you

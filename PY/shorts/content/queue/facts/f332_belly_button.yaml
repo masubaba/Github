@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Your Belly Button Is a Tiny Ecosystem
+description: |-
+  Belly button facts: it's a scar from the umbilical cord, most people have an 'innie', and a study found hundreds of bacteria species living there.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [belly button, human body, body facts, bacteria, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your belly button is actually a *scar*.
+  query: baby
+- text: It's left from the *umbilical* cord.
+  query: newborn
+- text: Most people have an *innie*.
+  query: beach
+- text: Scientists studied the *bacteria* living in belly buttons.
+  query: microscope
+- text: They found *hundreds* of different species.
+  query: bacteria
+- text: Go wash it. *Follow* for more.
+  query: shower

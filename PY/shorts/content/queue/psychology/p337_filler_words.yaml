@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Say 'Um' and 'Uh'
+description: |-
+  Research suggests 'uh' and 'um' aren't just mistakes. They can signal to listeners that a pause is coming.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [filler words, communication, speech, public speaking, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm blue sea
+scenes:
+- text: Why we say
+  highlight: '''um'' and ''uh'''
+- text: 1. Fillers show up in many languages
+- text: 2. They can signal that a pause is coming
+- text: 3. Research suggests 'um' hints at a longer pause
+- text: 4. Listeners often use them as cues
+- text: A few 'ums' are perfectly normal

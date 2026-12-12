@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Experience Can Make You Miss Easy Answers
+description: |-
+  The Einstellung effect: a classic water-jar study found people kept using a complex method even when a simpler one was available.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [einstellung effect, problem solving, creativity, thinking, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why experience can make
+  highlight: you miss easy answers
+- text: This is called the Einstellung effect
+- text: 1. People learned a complicated method
+- text: 2. Then a simpler problem appeared
+- text: 3. Many kept using the hard way
+- text: 'Ask: is there an easier way here?'

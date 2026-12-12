@@ -1,0 +1,28 @@
+mode: relax
+title: Which Penguin Moment Is the Cutest? 🐧
+label: which penguin moment is the cutest?
+description: |-
+  Walking, a fluffy chick, sliding or swimming. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [penguins, cute animals, antarctica, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: penguins walking
+  duration: 5
+  text: walking
+- query: penguin chick
+  duration: 5
+  text: fluffy chick
+- query: penguin sliding
+  duration: 5
+  text: sliding
+- query: penguin swimming
+  duration: 5
+  text: swimming

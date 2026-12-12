@@ -1,0 +1,28 @@
+mode: relax
+title: Which Turtle Is the Cutest? 🐢
+label: which turtle is the cutest?
+description: |-
+  A baby turtle, a tortoise, a sea turtle or one sunbathing. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [turtles, cute animals, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: baby turtle
+  duration: 5
+  text: baby turtle
+- query: tortoise
+  duration: 5
+  text: tortoise
+- query: sea turtle swimming
+  duration: 5
+  text: sea turtle
+- query: turtle sunbathing
+  duration: 5
+  text: sunbathing

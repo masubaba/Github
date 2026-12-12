@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Auction Winners Often Lose
+description: |-
+  The winner's curse: in auctions, the winning bid often overestimates an item's value, so winners can end up overpaying.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [winners curse, auctions, money psychology, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean calm
+scenes:
+- text: Why auction winners
+  highlight: often lose
+- text: This is called the winner's curse
+- text: 1. Everyone guesses the item's value
+- text: 2. The highest guess wins
+- text: 3. The highest guess is often too high
+- text: Set your limit before bidding starts

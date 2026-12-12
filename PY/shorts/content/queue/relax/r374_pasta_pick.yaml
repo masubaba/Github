@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Pasta Dish 🍝
+label: Pick a pasta dish
+description: |-
+  Spaghetti, lasagna, carbonara or pesto. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pasta, italian food, comfort food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: spaghetti
+  duration: 4.5
+  text: A
+- query: lasagna
+  duration: 4.5
+  text: B
+- query: carbonara
+  duration: 4.5
+  text: C
+- query: pesto pasta
+  duration: 4.5
+  text: D

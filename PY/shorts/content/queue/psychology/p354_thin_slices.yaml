@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: People Judge You in Seconds
+description: |-
+  Thin-slicing: studies found people's ratings from very short clips often matched ratings made after much longer exposure.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [first impressions, thin slicing, social psychology, body language, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset sea calm
+scenes:
+- text: People judge you
+  highlight: in seconds
+- text: 1. Researchers showed short silent clips
+- text: 2. Some were only a few seconds long
+- text: 3. Quick ratings matched longer ones
+- text: 4. We form impressions very fast
+- text: First impressions start before you speak

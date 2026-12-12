@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Frisbee Started With Pie Tins 🥏
+description: |-
+  Frisbee history: students tossed pie tins from the Frisbie Pie Company, and Wham-O later named its plastic flying disc the Frisbee.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [frisbee, inventions, history facts, toys, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Frisbee started with *pie* tins.
+  query: frisbee
+- text: A Connecticut bakery was called the *Frisbie* Pie Company.
+  query: pie
+- text: College students tossed the empty *tins*.
+  query: college campus
+- text: Walter Morrison later made a *plastic* flying disc.
+  query: flying disc
+- text: Wham-O named it the *Frisbee* in 1958.
+  query: frisbee park
+- text: Follow for more *toy* history.
+  query: frisbee beach

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How Many Friends Can You Really Have?
+description: |-
+  Dunbar's number: anthropologist Robin Dunbar suggested people can maintain about 150 stable relationships. Other researchers debate the exact figure.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [dunbars number, friendship, relationships, social brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea pastel
+scenes:
+- text: How many friends can
+  highlight: you really have?
+- text: 1. Robin Dunbar suggested about 150
+- text: 2. About 5 very close people
+- text: 3. Around 15 good friends
+- text: 4. Other researchers debate the numbers
+- text: Quality beats quantity

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Yawn Is the Cutest? 🥱
+label: which yawn is the cutest?
+description: |-
+  A puppy, a kitten, a lion or a seal. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [yawning, cute animals, sleepy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: puppy yawning
+  duration: 5
+  text: puppy
+- query: kitten yawning
+  duration: 5
+  text: kitten
+- query: lion yawning
+  duration: 5
+  text: lion
+- query: seal yawning
+  duration: 5
+  text: seal

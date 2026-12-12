@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Dragonflies Are Older Than Dinosaurs 🪰
+description: |-
+  Dragonfly facts: giant relatives 300 million years ago, eyes with thousands of lenses, four independent wings and years spent underwater.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dragonfly, insects, animal facts, prehistoric, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Dragonflies are older than the *dinosaurs*.
+  query: dragonfly
+- text: Their ancient relatives had *70 cm* wingspans.
+  query: prehistoric forest
+- text: Their eyes have up to *30,000* tiny lenses.
+  query: dragonfly eyes
+- text: Each of their four wings can move *independently*.
+  query: dragonfly flying
+- text: Most of their life is spent *underwater* as young nymphs.
+  query: pond
+- text: Follow for more *insect* facts.
+  query: dragonfly lake

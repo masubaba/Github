@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: On Mercury, a Day Is Longer Than a Year ☿️
+description: |-
+  Mercury facts: a solar day lasts about 176 Earth days, a year lasts 88, huge temperature swings and ice hiding in dark craters.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mercury, planets, space facts, solar system, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Mercury is the *smallest* planet.
+  query: planet
+- text: It circles the Sun in just *88* days.
+  query: sun
+- text: But sunrise to sunrise takes about *176* Earth days.
+  query: sunrise space
+- text: So one day there lasts *two* of its years.
+  query: solar system
+- text: Days can hit about *430°C*. Nights fall near *-180°C*.
+  query: hot surface
+- text: Yet there may be *ice* in its dark craters.
+  query: craters
+- text: Follow for more *space* facts.
+  query: space stars

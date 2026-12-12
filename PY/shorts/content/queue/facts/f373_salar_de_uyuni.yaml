@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The World's Largest Mirror 🪞
+description: |-
+  Salar de Uyuni facts: the world's largest salt flat in Bolivia turns into a giant mirror after rain and helps calibrate satellites.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [salar de uyuni, bolivia, salt flat, travel facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This is the world's largest *mirror*.
+  query: salt flat mirror
+- text: Salar de Uyuni is the biggest salt flat on *Earth*.
+  query: salt flat
+- text: It covers over *10,000* square kilometers.
+  query: salt flat aerial
+- text: After rain, it reflects the sky *perfectly*.
+  query: sky reflection
+- text: It's so flat it's used to calibrate *satellites*.
+  query: satellite
+- text: Follow for more *amazing* places.
+  query: bolivia

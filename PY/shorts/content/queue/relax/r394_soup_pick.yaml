@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Warm Soup 🍲
+label: Pick a warm soup
+description: |-
+  Tomato, chicken noodle, pumpkin or lentil. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [soup, comfort food, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tomato soup
+  duration: 4.5
+  text: A
+- query: chicken noodle soup
+  duration: 4.5
+  text: B
+- query: pumpkin soup
+  duration: 4.5
+  text: C
+- query: lentil soup
+  duration: 4.5
+  text: D

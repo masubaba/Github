@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Antelope Canyon Was Carved by Floods 🏜️
+description: |-
+  Antelope Canyon facts: a slot canyon in Arizona shaped by flash floods, famous light beams and guided tours on Navajo land.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [antelope canyon, arizona, canyon, travel facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This canyon was carved by *water*.
+  query: antelope canyon
+- text: Flash floods wore away the *sandstone*.
+  query: sandstone
+- text: That created smooth, wavy *walls*.
+  query: slot canyon
+- text: At midday, beams of *light* shine down.
+  query: light beam canyon
+- text: It's on Navajo land, so visits are *guided*.
+  query: arizona desert
+- text: Follow for more *amazing* places.
+  query: canyon

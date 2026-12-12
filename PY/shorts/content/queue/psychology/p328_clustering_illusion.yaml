@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Random Things Look Like Patterns
+description: |-
+  The clustering illusion: random events naturally form clusters, and our brains read them as meaningful patterns.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [clustering illusion, randomness, bias, patterns, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea stars
+scenes:
+- text: Why random things
+  highlight: look like patterns
+- text: 1. Random events often come in clusters
+- text: 2. Like three bad things in one day
+- text: 3. Our brains see meaning in them
+- text: 4. Usually it's just chance
+- text: Randomness is clumpier than you think

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You See Games When You Close Your Eyes
+description: |-
+  The Tetris effect: after playing a game for hours, people often see its shapes or patterns as they fall asleep.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [tetris effect, brain, gaming, sleep, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky sea
+scenes:
+- text: 'The Tetris effect:'
+  highlight: why you still see the game
+- text: 1. You play a game for hours
+- text: 2. Then you see its shapes as you fall asleep
+- text: 3. Studies of Tetris players found this
+- text: 4. Your brain keeps replaying what you practiced
+- text: It's a normal part of learning

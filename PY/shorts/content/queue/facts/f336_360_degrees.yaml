@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Does a Circle Have 360 Degrees? ⭕
+description: |-
+  Why 360 degrees: ancient Babylonians counted in base 60, a year is roughly 360 days and 360 divides evenly in many ways.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [360 degrees, math facts, history facts, circles, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does a circle have *360* degrees?
+  query: circle
+- text: It likely comes from ancient *Babylon*.
+  query: ancient
+- text: They counted in groups of *60*.
+  query: numbers
+- text: A year is roughly *360* days.
+  query: sun orbit
+- text: And 360 can be divided evenly in *many* ways.
+  query: pie chart
+- text: Math *history* is cool. Follow for more.
+  query: geometry

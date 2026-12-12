@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Trust GPS Even When It's Wrong
+description: |-
+  Automation bias: people tend to over-trust automated systems, sometimes ignoring clear signs that something is off.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [automation bias, technology, gps, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea road
+scenes:
+- text: Why we trust GPS
+  highlight: even when it's wrong
+- text: This is called automation bias
+- text: 1. Machines seem objective and precise
+- text: 2. So we stop double-checking
+- text: 3. Some drivers followed GPS into lakes
+- text: Use tools, but keep your own judgment

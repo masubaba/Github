@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Your Best Ideas Come Later
+description: |-
+  The creative cliff illusion: research found people expect their ideas to run out, but persisting often leads to more original ones.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [creativity, ideas, persistence, brainstorming, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean calm
+scenes:
+- text: Your best ideas
+  highlight: come later
+- text: 1. We think ideas dry up fast
+- text: 2. So we stop brainstorming too early
+- text: 3. Research suggests later ideas can be better
+- text: 4. The obvious ideas come first
+- text: Push past the first few ideas

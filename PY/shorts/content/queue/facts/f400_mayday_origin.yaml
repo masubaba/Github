@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Pilots Say 'Mayday' 🆘
+description: |-
+  Mayday comes from the French 'm'aidez', meaning 'help me'. It was chosen in 1923 because it's easy to understand over the radio.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mayday, aviation, words, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do pilots shout '*Mayday*'?
+  query: airplane cockpit
+- text: It comes from the French '*m'aidez*'.
+  query: france
+- text: It basically means 'help *me*'.
+  query: radio
+- text: It was chosen in *1923* in London.
+  query: vintage plane
+- text: It's easy to understand over noisy *radio*.
+  query: pilot
+- text: It's said three times in a *row*. Follow for more.
+  query: airplane sky

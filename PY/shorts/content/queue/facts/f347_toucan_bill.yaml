@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Toucan's Bill Works Like an Air Conditioner 🦜
+description: |-
+  Toucan facts: a huge but light bill, and a study showing it helps toucans release body heat.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [toucan, birds, rainforest, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: A toucan's huge bill is surprisingly *light*.
+  query: toucan
+- text: Inside, it's built like a *honeycomb*.
+  query: toucan closeup
+- text: Scientists found it also helps release body *heat*.
+  query: rainforest
+- text: Blood flow to the bill can *increase* to cool down.
+  query: toucan branch
+- text: It's basically a built-in *air conditioner*.
+  query: jungle
+- text: Follow for more *bird* facts.
+  query: toucan flying

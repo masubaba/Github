@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Tortoises Can't Leave Their Shells 🐢
+description: |-
+  Tortoise facts: the shell is part of the skeleton, giant tortoises live very long and Jonathan, believed to have hatched around 1832.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tortoise, reptiles, animal facts, longevity, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: A tortoise can't *leave* its shell.
+  query: tortoise
+- text: The shell is part of its *skeleton*.
+  query: tortoise shell
+- text: It's joined to its *ribs* and spine.
+  query: tortoise walking
+- text: Giant tortoises can live over *100* years.
+  query: giant tortoise
+- text: Jonathan is believed to have hatched around *1832*.
+  query: old tortoise
+- text: Slow and *steady*. Follow for more.
+  query: tortoise grass

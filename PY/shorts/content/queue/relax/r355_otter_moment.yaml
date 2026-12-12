@@ -1,0 +1,28 @@
+mode: relax
+title: Which Otter Moment Is the Cutest? 🦦
+label: which otter moment is the cutest?
+description: |-
+  Holding hands, swimming, snacking or a baby otter. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [otters, cute animals, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: otters holding hands
+  duration: 5
+  text: holding hands
+- query: otter swimming
+  duration: 5
+  text: swimming
+- query: otter eating
+  duration: 5
+  text: snacking
+- query: baby otter
+  duration: 5
+  text: baby otter

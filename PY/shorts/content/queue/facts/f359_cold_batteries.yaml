@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Your Phone Dies Faster in the Cold ❄️
+description: |-
+  Why batteries drain in the cold: chemical reactions inside lithium-ion batteries slow down. Warming the phone often brings the charge back.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [battery, phone, winter, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does your phone die faster in the *cold*?
+  query: phone snow
+- text: Batteries make power through *chemical* reactions.
+  query: battery
+- text: Cold temperatures *slow* those reactions.
+  query: snow
+- text: So the battery can't deliver power as *easily*.
+  query: phone battery
+- text: Warming it up often brings the charge *back*.
+  query: pocket
+- text: Keep it in an inside *pocket*. Follow for more.
+  query: winter street

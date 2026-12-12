@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Wombats Have Backward Pouches 🐾
+description: |-
+  Wombat facts: their pouch faces backward so dirt stays out while digging, a tough rear plate blocks burrows and their poop is cube-shaped.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [wombat, australia, weird animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Wombat mothers have *backward*-facing pouches.
+  query: wombat
+- text: That keeps dirt out while they *dig*.
+  query: wombat digging
+- text: Their rear end is a tough *plate*.
+  query: wombat walking
+- text: They can use it to block their *burrows*.
+  query: burrow
+- text: And yes, their poop is shaped like *cubes*.
+  query: wombat closeup
+- text: Follow for more *weird* animals.
+  query: australia bush

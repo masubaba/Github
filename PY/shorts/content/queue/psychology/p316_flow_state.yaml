@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How to Get Into a Flow State
+description: |-
+  Flow is a state of deep focus described by psychologist Mihaly Csikszentmihalyi. Common conditions that help it happen.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [flow state, focus, productivity, deep work, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: flowing sea waves
+scenes:
+- text: How to get into
+  highlight: a flow state
+- text: 1. Pick a task that's hard but doable
+- text: 2. Have a clear goal
+- text: 3. Get quick feedback on progress
+- text: 4. Remove distractions
+- text: Time flies when you're in flow

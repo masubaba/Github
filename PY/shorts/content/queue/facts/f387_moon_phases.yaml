@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Does the Moon Change Shape? 🌗
+description: |-
+  Moon phases explained: the Moon reflects sunlight, and as it orbits Earth we see different amounts of its lit side. It's not Earth's shadow.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [moon phases, moon, space facts, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does the Moon change *shape*?
+  query: moon
+- text: The Moon doesn't make its own *light*.
+  query: full moon
+- text: It reflects light from the *Sun*.
+  query: sun
+- text: As it orbits, we see different parts of its *lit* side.
+  query: moon phases
+- text: A full cycle takes about *29.5* days.
+  query: crescent moon
+- text: It's not Earth's *shadow*. Follow for more.
+  query: night sky moon

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Bison Almost Disappeared. Then Came Back 🦬
+description: |-
+  Bison facts: North America's largest land mammal, fast runners and a comeback from fewer than 1,000 animals in the late 1800s.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bison, wildlife, conservation, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Bison are North America's largest land *mammals*.
+  query: bison
+- text: Despite their size, they can run about *55 km/h*.
+  query: bison running
+- text: Millions once roamed the *plains*.
+  query: great plains
+- text: By the late 1800s, fewer than *1,000* were left.
+  query: prairie
+- text: Today there are *hundreds* of thousands again.
+  query: bison herd
+- text: A true *comeback*. Follow for more.
+  query: bison snow

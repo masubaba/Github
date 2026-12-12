@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Blossom Tree 🌸
+label: Pick a blossom tree
+description: |-
+  Cherry, magnolia, apple or almond blossoms. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [blossoms, spring, flowers, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cherry blossom tree
+  duration: 4.5
+  text: A
+- query: magnolia tree
+  duration: 4.5
+  text: B
+- query: apple blossom
+  duration: 4.5
+  text: C
+- query: almond blossom
+  duration: 4.5
+  text: D

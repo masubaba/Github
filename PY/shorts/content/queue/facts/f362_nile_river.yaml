@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Nile Flows North 🌍
+description: |-
+  Nile facts: one of the world's longest rivers, it flows north, passes through about 11 countries and powered ancient Egypt with its yearly floods.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [nile river, egypt, africa, geography facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Nile is one of the *longest* rivers on Earth.
+  query: nile river
+- text: Unlike many big rivers, it flows *north*.
+  query: river aerial
+- text: It passes through about *11* countries.
+  query: africa landscape
+- text: Its yearly floods made ancient Egypt's land *fertile*.
+  query: egypt farmland
+- text: A huge dam stopped those floods in the *1970s*.
+  query: dam
+- text: Follow for more *geography* facts.
+  query: egypt

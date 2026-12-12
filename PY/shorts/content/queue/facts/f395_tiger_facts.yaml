@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Tigers Have Striped Skin Too 🐅
+description: |-
+  Tiger facts: their skin is striped as well as their fur, every pattern is unique, they love water and they're the largest wild cats.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tiger, big cats, animal facts, wildlife, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Tigers have *striped* skin, not just striped fur.
+  query: tiger
+- text: No two tigers have the same *pattern*.
+  query: tiger closeup
+- text: Unlike many cats, tigers *love* water.
+  query: tiger swimming
+- text: They're also very strong *swimmers*.
+  query: tiger water
+- text: Tigers are the largest wild *cats* on Earth.
+  query: tiger walking
+- text: Follow for more *animal* facts.
+  query: tiger forest

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cookie 🍪
+label: Pick a cookie
+description: |-
+  Chocolate chip, oatmeal, sugar cookies or cookies with milk. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cookies, baking, sweet treats, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: chocolate chip cookies
+  duration: 4.5
+  text: A
+- query: oatmeal cookies
+  duration: 4.5
+  text: B
+- query: sugar cookies
+  duration: 4.5
+  text: C
+- query: cookies milk
+  duration: 4.5
+  text: D

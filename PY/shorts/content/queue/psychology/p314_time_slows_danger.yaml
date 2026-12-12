@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Time Seems to Slow Down in Scary Moments
+description: |-
+  A free-fall study suggested time doesn't really slow down in danger. Our brains store denser memories, so it feels longer afterward.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [time perception, fear, memory, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea calm
+scenes:
+- text: Why time seems to slow
+  highlight: in scary moments
+- text: 1. People in a free-fall study were tested
+- text: 2. They didn't see faster than normal
+- text: 3. But they recalled the fall as longer
+- text: 4. Fear makes memories richer and denser
+- text: So it feels slower when you look back

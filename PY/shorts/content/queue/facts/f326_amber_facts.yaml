@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Amber Can Trap Life for Millions of Years 🟠
+description: |-
+  Amber facts: fossilized tree resin that preserves insects for millions of years, and a feathered dinosaur tail found in amber.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [amber, fossils, dinosaurs, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Amber is fossilized tree *resin*.
+  query: amber
+- text: Sticky resin can trap tiny *insects*.
+  query: tree resin
+- text: Some amber is tens of millions of years *old*.
+  query: amber insect
+- text: Scientists even found a feathered dinosaur *tail* in amber.
+  query: dinosaur
+- text: But DNA likely can't *survive* that long.
+  query: laboratory
+- text: So no real *Jurassic Park*. Follow for more.
+  query: jungle

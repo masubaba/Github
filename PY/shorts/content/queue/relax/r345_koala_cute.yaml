@@ -1,0 +1,28 @@
+mode: relax
+title: Which Koala Moment Is the Cutest? 🐨
+label: which koala moment is the cutest?
+description: |-
+  Sleeping, eating, a baby koala or hugging a tree. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [koala, cute animals, australia, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: koala sleeping
+  duration: 5
+  text: sleeping
+- query: koala eating
+  duration: 5
+  text: eating
+- query: baby koala
+  duration: 5
+  text: baby koala
+- query: koala tree
+  duration: 5
+  text: tree hug

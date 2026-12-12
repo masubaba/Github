@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do Clocks Go Clockwise? 🕰️
+description: |-
+  Why clocks turn clockwise: early clocks copied sundials, whose shadows move that way in the Northern Hemisphere.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [clocks, history facts, sundial, why, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do clocks go *clockwise*?
+  query: clock
+- text: Before clocks, people used *sundials*.
+  query: sundial
+- text: In the Northern Hemisphere, the shadow moves *left to right*.
+  query: sundial shadow
+- text: Early clock makers *copied* that direction.
+  query: old clock
+- text: If clocks came from the south, they might turn the *other* way.
+  query: clock gears
+- text: Follow for more *history* facts.
+  query: clock tower

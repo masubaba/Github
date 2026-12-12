@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Taco 🌮
+label: Pick a taco
+description: |-
+  Beef, chicken, fish or veggie. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [tacos, mexican food, food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: beef tacos
+  duration: 4.5
+  text: A
+- query: chicken tacos
+  duration: 4.5
+  text: B
+- query: fish tacos
+  duration: 4.5
+  text: C
+- query: vegetable tacos
+  duration: 4.5
+  text: D

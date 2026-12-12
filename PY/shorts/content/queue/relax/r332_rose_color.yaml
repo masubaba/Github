@@ -1,0 +1,28 @@
+mode: relax
+title: Which Rose Color Is the Prettiest? 🌹
+label: which rose color is the prettiest?
+description: |-
+  Red, pink, white or yellow roses. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [roses, flowers, romantic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: red roses
+  duration: 5
+  text: red
+- query: pink roses
+  duration: 5
+  text: pink
+- query: white roses
+  duration: 5
+  text: white
+- query: yellow roses
+  duration: 5
+  text: yellow

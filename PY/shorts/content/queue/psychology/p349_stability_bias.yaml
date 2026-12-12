@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Think You'll Remember It Later
+description: |-
+  Stability bias: research found people often predict they'll remember things later as well as they do now, so they study less.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [memory, study tips, stability bias, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea blue
+scenes:
+- text: Why you think you'll
+  highlight: remember it later
+- text: 1. Right now, it feels easy to remember
+- text: 2. We assume it'll feel that way later
+- text: 3. But memory fades faster than expected
+- text: 4. So we skip reviewing
+- text: Write it down. Future you will thank you

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Deep Talks Go Better Than You Expect
+description: |-
+  Research found people expect deep conversations with strangers to be more awkward than they really are, and enjoy them more than predicted.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [deep conversations, connection, small talk, relationships, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean dusk
+scenes:
+- text: Deep talks go better
+  highlight: than you expect
+- text: 1. We fear deep talks will feel awkward
+- text: 2. Studies found they were less awkward
+- text: 3. People enjoyed them more than predicted
+- text: 4. Others want to connect too
+- text: Ask one real question this week

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Knights' Armor Wasn't as Heavy as You Think 🛡️
+description: |-
+  Knight armor facts: a full suit of plate armor often weighed about 15 to 25 kg, spread across the body, so knights could move, run and mount horses.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [knights, medieval, armor, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Knights' armor wasn't as heavy as you *think*.
+  query: knight armor
+- text: A full suit often weighed about *15 to 25 kg*.
+  query: medieval armor
+- text: The weight was spread across the whole *body*.
+  query: knight
+- text: Knights could run, roll and climb onto horses *themselves*.
+  query: horse knight
+- text: The idea of cranes lifting them is a *myth*.
+  query: castle
+- text: Follow for more *history* facts.
+  query: medieval castle

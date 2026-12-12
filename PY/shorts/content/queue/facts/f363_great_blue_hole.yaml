@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Great Blue Hole Was Once a Dry Cave 🔵
+description: |-
+  The Great Blue Hole in Belize: about 300 meters wide and 125 meters deep, formed as a cave when sea levels were much lower during the Ice Age.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [great blue hole, belize, ocean, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This giant blue circle is in *Belize*.
+  query: great blue hole
+- text: It's about *300 meters* wide.
+  query: ocean aerial
+- text: And roughly *125 meters* deep.
+  query: deep blue water
+- text: It was once a *dry* cave system.
+  query: cave
+- text: When the Ice Age ended, rising seas *flooded* it.
+  query: ocean waves
+- text: Stalactites still hang *inside*. Follow for more.
+  query: underwater cave

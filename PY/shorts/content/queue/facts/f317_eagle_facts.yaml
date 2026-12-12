@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Bald Eagle Isn't Bald 🦅
+description: |-
+  Eagle facts: incredible eyesight, the biggest bird nests ever recorded and why the bald eagle got its name.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eagle, bald eagle, birds, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The bald eagle isn't *bald*.
+  query: bald eagle
+- text: Its name comes from an old word for *white*.
+  query: eagle head
+- text: Eagles can spot prey from very far *away*.
+  query: eagle flying
+- text: Their sight is several times *sharper* than ours.
+  query: eagle eye
+- text: Bald eagles build some of the largest bird *nests* ever recorded.
+  query: eagle nest
+- text: Follow for more *bird* facts.
+  query: eagle soaring

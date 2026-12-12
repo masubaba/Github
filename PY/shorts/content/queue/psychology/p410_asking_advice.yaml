@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Asking for Advice Makes You Look Smarter
+description: |-
+  Research found that asking for advice can make people seem more competent, not less, especially on hard tasks.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [advice, confidence, communication, work, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea teal
+scenes:
+- text: Asking for advice
+  highlight: makes you look smarter
+- text: 1. We fear asking makes us look weak
+- text: 2. Research found the opposite
+- text: 3. Advice seekers seemed more competent
+- text: 4. People like being asked for help
+- text: Ask. It shows confidence

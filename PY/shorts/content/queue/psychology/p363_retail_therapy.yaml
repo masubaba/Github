@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Does Retail Therapy Actually Work? 🛍️
+description: |-
+  Research suggests shopping can briefly lift sadness by restoring a sense of control. But overspending can make things worse.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [retail therapy, shopping, mood, money psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: soft pink sea
+scenes:
+- text: Does retail therapy
+  highlight: actually work?
+- text: 1. Sadness can feel like losing control
+- text: 2. Choosing things restores some control
+- text: 3. Studies found it can briefly ease sadness
+- text: 4. But debt and regret can follow
+- text: Browse, fill the cart, wait a day

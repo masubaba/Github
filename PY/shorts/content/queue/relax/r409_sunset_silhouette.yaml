@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Sunset Silhouette 🌅
+label: Pick a sunset silhouette
+description: |-
+  A tree, a giraffe, a city or a sailboat. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sunset, silhouette, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tree silhouette sunset
+  duration: 4.5
+  text: A
+- query: giraffe silhouette sunset
+  duration: 4.5
+  text: B
+- query: city silhouette sunset
+  duration: 4.5
+  text: C
+- query: sailboat silhouette sunset
+  duration: 4.5
+  text: D

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Platypus Has No Stomach 🦆
+description: |-
+  Platypus facts: no stomach, milk that seeps through the skin since they have no nipples, and they close their eyes and ears underwater.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [platypus, weird animals, australia, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The platypus has no *stomach*.
+  query: platypus
+- text: Food goes almost straight to its *intestines*.
+  query: platypus swimming
+- text: Platypus mothers have no *nipples*.
+  query: platypus closeup
+- text: Milk seeps through their *skin* instead.
+  query: river australia
+- text: Underwater, it closes its eyes and *ears*.
+  query: underwater river
+- text: It hunts using sensors in its *bill*.
+  query: platypus water
+- text: Follow for more *weird* animals.
+  query: australia

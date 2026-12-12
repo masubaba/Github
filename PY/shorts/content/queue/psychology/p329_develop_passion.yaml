@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Passion Isn't Just Found. It's Built
+description: |-
+  Research suggests people who believe passions can be developed stay more open to new interests than those who think passions are fixed.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [passion, growth mindset, motivation, purpose, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach calm
+scenes:
+- text: Passion isn't just found.
+  highlight: It's built
+- text: 1. 'Find your passion' assumes it's hidden
+- text: 2. Studies suggest passions can develop
+- text: 3. Believing that keeps you open to new things
+- text: 4. Interest grows as skills grow
+- text: Try things long enough to like them

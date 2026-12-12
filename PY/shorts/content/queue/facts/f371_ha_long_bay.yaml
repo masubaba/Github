@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Ha Long Bay Means 'Descending Dragon' 🐉
+description: |-
+  Ha Long Bay facts: around 1,600 limestone islands in Vietnam, a UNESCO World Heritage Site and a name tied to a dragon legend.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ha long bay, vietnam, travel facts, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ha Long Bay means '*descending* dragon'.
+  query: ha long bay
+- text: You can find it in northern *Vietnam*.
+  query: vietnam
+- text: It has around *1,600* limestone islands.
+  query: limestone islands
+- text: Legend says dragons formed them to *protect* the land.
+  query: dragon boat
+- text: It's a UNESCO World *Heritage* Site.
+  query: bay aerial
+- text: Would you sail there? *Comment* below.
+  query: boat bay

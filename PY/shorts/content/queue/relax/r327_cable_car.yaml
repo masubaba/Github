@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cable Car Ride 🚡
+label: Pick a cable car ride
+description: |-
+  Over the mountains, over the snow, a gondola or at sunset. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cable car, mountains, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cable car mountains
+  duration: 4.5
+  text: A
+- query: cable car snow
+  duration: 4.5
+  text: B
+- query: gondola lift
+  duration: 4.5
+  text: C
+- query: cable car sunset
+  duration: 4.5
+  text: D

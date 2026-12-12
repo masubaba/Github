@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Samurai Facts You Didn't Learn in School ⚔️
+description: |-
+  Samurai facts: early samurai were mainly mounted archers, they carried two swords, an African man named Yasuke served Oda Nobunaga, and the class ended in the 1870s.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [samurai, japan, history facts, warriors, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Samurai facts you didn't learn in *school*.
+  query: samurai
+- text: Early samurai were mainly mounted *archers*.
+  query: archery horse
+- text: Later, they often carried *two* swords.
+  query: katana
+- text: An African man named *Yasuke* served warlord Oda Nobunaga.
+  query: japanese castle
+- text: The samurai class was ended in the *1870s*.
+  query: old japan
+- text: Follow for more *history* facts.
+  query: japanese temple

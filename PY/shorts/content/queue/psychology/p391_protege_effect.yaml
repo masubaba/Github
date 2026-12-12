@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Teach It to Learn It 📚
+description: |-
+  The protégé effect: research found people who expected to teach material learned it better than those expecting a test.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [protege effect, learning, study tips, teaching, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea blue
+scenes:
+- text: Teach it
+  highlight: to learn it
+- text: This is called the protégé effect
+- text: 1. Some learners expected to teach it
+- text: 2. Others expected a test
+- text: 3. Future 'teachers' remembered more
+- text: Explain it to a friend, or a wall

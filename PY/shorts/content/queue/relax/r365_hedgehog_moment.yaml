@@ -1,0 +1,28 @@
+mode: relax
+title: Which Hedgehog Moment Is the Cutest? 🦔
+label: which hedgehog moment is the cutest?
+description: |-
+  Curled up, eating, a baby hedgehog or in the leaves. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [hedgehog, cute animals, pets, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: hedgehog ball
+  duration: 5
+  text: curled up
+- query: hedgehog eating
+  duration: 5
+  text: snack time
+- query: baby hedgehog
+  duration: 5
+  text: baby
+- query: hedgehog leaves
+  duration: 5
+  text: in the leaves

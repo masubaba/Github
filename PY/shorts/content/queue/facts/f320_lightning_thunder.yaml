@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why You See Lightning Before Thunder ⚡
+description: |-
+  Why lightning comes before thunder: light is far faster than sound. Count the seconds and divide by 3 to estimate the distance in km.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lightning, thunder, science explained, weather, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do you see lightning *before* thunder?
+  query: lightning
+- text: Light travels about *300,000 km* per second.
+  query: lightning storm
+- text: Sound covers only about *343 meters* per second.
+  query: storm clouds
+- text: So the flash reaches you almost *instantly*.
+  query: lightning night
+- text: Count the seconds until the *thunder*.
+  query: thunderstorm
+- text: Divide by three to get the distance in *km*.
+  query: storm city
+- text: Follow for more *simple* science.
+  query: rain clouds

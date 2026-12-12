@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Rewatch Our Favorite Shows
+description: |-
+  Research suggests familiar shows feel comforting because they're predictable, easy to follow and can feel like old friends.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [rewatching, tv shows, comfort, nostalgia, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: cozy night sea
+scenes:
+- text: Why we rewatch
+  highlight: our favorite shows
+- text: 1. You already know how it ends
+- text: 2. That makes it relaxing, not stressful
+- text: 3. Familiar characters can feel like friends
+- text: 4. You notice details you missed before
+- text: Comfort shows are a kind of rest

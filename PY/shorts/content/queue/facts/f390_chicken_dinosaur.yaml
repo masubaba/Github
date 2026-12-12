@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Chickens Are Living Dinosaurs 🐔
+description: |-
+  Chicken facts: birds are living dinosaurs, a protein study linked T. rex closely to birds like chickens, and chickens far outnumber people.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [chickens, dinosaurs, birds, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Chickens are basically living *dinosaurs*.
+  query: chicken
+- text: All birds come from a group of *dinosaurs*.
+  query: dinosaur
+- text: A protein study linked *T. rex* closely to birds.
+  query: t rex
+- text: Chickens and ostriches were among its closest *matches*.
+  query: ostrich
+- text: There are *billions* of chickens on Earth.
+  query: chickens farm
+- text: That's way more than *humans*. Follow for more.
+  query: rooster

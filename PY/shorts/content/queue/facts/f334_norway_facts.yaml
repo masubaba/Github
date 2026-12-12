@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Norway Made Salmon Sushi Popular 🇳🇴
+description: |-
+  Norway facts: a 1980s Norwegian campaign helped make salmon sushi popular in Japan, the midnight sun and the Arctic seed vault.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [norway, travel facts, sushi, country facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Salmon sushi got a big boost from *Norway*.
+  query: salmon sushi
+- text: In the 1980s, Norway promoted its salmon in *Japan*.
+  query: salmon
+- text: Salmon sushi then became hugely *popular*.
+  query: sushi
+- text: In northern Norway, summer brings the *midnight* sun.
+  query: midnight sun
+- text: A huge Arctic vault stores *seeds* from around the world.
+  query: arctic mountains
+- text: Follow for more *country* facts.
+  query: norway fjord

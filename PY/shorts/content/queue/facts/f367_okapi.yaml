@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Animal Looks Like a Zebra but Isn't 🦓
+description: |-
+  Okapi facts: striped legs like a zebra, but its closest relative is the giraffe. A long tongue and a rainforest home in Central Africa.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [okapi, weird animals, giraffe, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This animal has zebra stripes but isn't a *zebra*.
+  query: okapi
+- text: This shy animal is called an *okapi*.
+  query: okapi forest
+- text: Its closest living relative is the *giraffe*.
+  query: giraffe
+- text: Its long tongue can reach its own *ears*.
+  query: okapi closeup
+- text: It lives in the rainforests of *Central Africa*.
+  query: rainforest
+- text: Follow for more *weird* animals.
+  query: jungle

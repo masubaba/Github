@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: You Forget Most of What You Learn. Unless...
+description: |-
+  Ebbinghaus's forgetting curve: memory drops quickly after learning, but reviewing at intervals slows the drop.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [forgetting curve, memory, study tips, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea blue
+scenes:
+- text: Why you forget
+  highlight: what you learn
+- text: 1. In the 1880s, Ebbinghaus tested his memory
+- text: 2. Memory dropped fast in the first days
+- text: 3. Each review slowed the forgetting
+- text: 4. Short reviews beat one long session
+- text: Review today, tomorrow, next week

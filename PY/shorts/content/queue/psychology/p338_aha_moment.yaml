@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Aha!' Moments Feel So Good 💡
+description: |-
+  Research suggests solutions that arrive as sudden insight are often more likely to be correct than people expect.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [aha moment, insight, creativity, problem solving, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea light
+scenes:
+- text: Why 'aha!' moments
+  highlight: feel so good
+- text: 1. You're stuck, then the answer pops in
+- text: 2. Your brain was working in the background
+- text: 3. Studies suggest 'aha' answers are often right
+- text: 4. That rush feels like a reward
+- text: Take breaks when you're stuck

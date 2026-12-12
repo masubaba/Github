@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Bubble Wrap Was Meant to Be Wallpaper 🫧
+description: |-
+  Bubble wrap history: invented in 1957 as textured wallpaper, it flopped, then found success protecting packages.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bubble wrap, inventions, history facts, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Bubble wrap was meant to be *wallpaper*.
+  query: bubble wrap
+- text: Two inventors created it in *1957*.
+  query: vintage room
+- text: But the textured wallpaper didn't *sell*.
+  query: wallpaper
+- text: They also tried it as greenhouse *insulation*.
+  query: greenhouse
+- text: Then it took off for protecting *packages*.
+  query: package
+- text: Now go pop *one*. Follow for more.
+  query: popping bubbles

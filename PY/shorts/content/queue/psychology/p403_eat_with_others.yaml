@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Eat More With Friends 🍕
+description: |-
+  Research suggests people often eat more in groups than alone, especially with friends and family.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [eating, food psychology, social eating, habits, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: warm sunset sea
+scenes:
+- text: Why you eat more
+  highlight: with friends
+- text: 1. Meals with others tend to last longer
+- text: 2. We copy each other's eating pace
+- text: 3. Studies suggest we eat more in groups
+- text: 4. Especially with friends and family
+- text: Enjoy it, just notice it

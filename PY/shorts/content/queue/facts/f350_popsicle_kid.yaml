@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: An 11-Year-Old Invented the Popsicle 🍭
+description: |-
+  Popsicle history: in 1905, young Frank Epperson left a drink with a stick outside overnight, and later patented the idea in 1924.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [popsicle, inventions, food history, kids, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The popsicle was invented by a *kid*.
+  query: popsicle
+- text: In 1905, Frank Epperson was about *11*.
+  query: child
+- text: He left a drink with a stirring stick *outside*.
+  query: cold night
+- text: By morning, it was *frozen* solid.
+  query: ice
+- text: He patented the idea in *1924*.
+  query: ice pops
+- text: Never ignore a kid's *idea*. Follow for more.
+  query: summer popsicle

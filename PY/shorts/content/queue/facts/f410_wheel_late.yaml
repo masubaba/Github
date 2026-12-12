@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Wheel Was Invented Surprisingly Late ☸️
+description: |-
+  Wheel history: humans made boats and sewing needles long before the wheel, which appeared around 5,500 years ago.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [wheel, inventions, ancient history, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The wheel came *surprisingly* late.
+  query: wooden wheel
+- text: Humans had boats and sewing needles *first*.
+  query: ancient boat
+- text: Wheels appeared around *5,500* years ago.
+  query: ancient ruins
+- text: Early wheels may have been used for *pottery*.
+  query: pottery wheel
+- text: One of the oldest wooden wheels was found in *Slovenia*.
+  query: old wheel
+- text: Follow for more *history* facts.
+  query: cart wheel

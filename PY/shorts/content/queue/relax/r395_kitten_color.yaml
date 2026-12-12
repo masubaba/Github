@@ -1,0 +1,28 @@
+mode: relax
+title: Which Kitten Color Is the Cutest? 🐱
+label: which kitten color is the cutest?
+description: |-
+  Orange, black, white or grey. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [kittens, cute animals, cats, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: orange kitten
+  duration: 5
+  text: orange
+- query: black kitten
+  duration: 5
+  text: black
+- query: white kitten
+  duration: 5
+  text: white
+- query: grey kitten
+  duration: 5
+  text: grey

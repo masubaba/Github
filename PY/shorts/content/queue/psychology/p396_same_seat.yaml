@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Always Sit in the Same Seat
+description: |-
+  People tend to return to the same seats, in classes and at home. Familiar spots can feel safer and save decisions.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [habits, territory, routine, human behavior, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea pastel
+scenes:
+- text: Why you always sit
+  highlight: in the same seat
+- text: 1. Students often keep the same seat
+- text: 2. Even when seats aren't assigned
+- text: 3. Familiar spots feel safer
+- text: 4. It saves a tiny decision
+- text: Try a new seat and see how it feels

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Mushroom Is the Cutest? 🍄
+label: which mushroom is the cutest?
+description: |-
+  Red mushroom, tiny mushrooms, forest mushrooms or a mushroom in the moss. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [mushrooms, forest, cottagecore, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: red mushroom
+  duration: 5
+  text: red one
+- query: tiny mushrooms
+  duration: 5
+  text: tiny ones
+- query: mushroom forest
+  duration: 5
+  text: forest ones
+- query: mushroom moss
+  duration: 5
+  text: mossy one

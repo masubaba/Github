@@ -1,0 +1,28 @@
+mode: relax
+title: Which Monkey Is the Cutest? 🐒
+label: which monkey is the cutest?
+description: |-
+  A baby monkey, a capuchin, a snow monkey or a lemur. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [monkeys, cute animals, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: baby monkey
+  duration: 5
+  text: baby monkey
+- query: capuchin monkey
+  duration: 5
+  text: capuchin
+- query: snow monkey
+  duration: 5
+  text: snow monkey
+- query: lemur
+  duration: 5
+  text: lemur

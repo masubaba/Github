@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Some Moths Have No Mouth 🦋
+description: |-
+  Moth facts: adult luna moths can't eat and live about a week, some moths drink tears and there are far more moth species than butterflies.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [moths, insects, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some moths have no *mouth* at all.
+  query: luna moth
+- text: Adult luna moths can't eat, so they live about a *week*.
+  query: moth night
+- text: Luna moths are known for their pale *green* wings.
+  query: green moth
+- text: Some moths drink the *tears* of sleeping birds.
+  query: moth closeup
+- text: There are far more moth species than *butterfly* species.
+  query: butterfly
+- text: Moths deserve more *love*. Follow for more.
+  query: moth wings

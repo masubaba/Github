@@ -1,0 +1,28 @@
+mode: relax
+title: Which Squirrel Moment Is the Cutest? 🐿️
+label: which squirrel moment is the cutest?
+description: |-
+  Eating, jumping, a red squirrel or a squirrel in the snow. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [squirrels, cute animals, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: squirrel eating
+  duration: 5
+  text: snack time
+- query: squirrel jumping
+  duration: 5
+  text: the jump
+- query: red squirrel
+  duration: 5
+  text: red squirrel
+- query: squirrel snow
+  duration: 5
+  text: snow day

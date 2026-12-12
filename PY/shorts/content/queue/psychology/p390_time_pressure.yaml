@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Rushing Kills Creativity
+description: |-
+  Research on workplaces found people were usually less creative on days with extreme time pressure.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [creativity, time pressure, productivity, work, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean slow
+scenes:
+- text: Why rushing
+  highlight: kills creativity
+- text: 1. Deadlines can boost speed
+- text: 2. But extreme pressure often hurts creativity
+- text: 3. Workers had fewer new ideas on rushed days
+- text: 4. Creativity needs space to explore
+- text: Protect some unhurried time

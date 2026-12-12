@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Do Couples Start to Look Alike?
+description: |-
+  A large study found couples don't grow more alike over time. They often look a bit similar from the start.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [couples, relationships, myths, attraction, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset sea
+scenes:
+- text: Do couples start
+  highlight: to look alike?
+- text: 1. People say long-term couples look alike
+- text: 2. A large study compared photos over time
+- text: 3. Faces didn't grow more alike
+- text: 4. Couples were often similar from the start
+- text: We tend to choose people like us

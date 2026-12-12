@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Open Offices Can Make People Talk Less
+description: |-
+  A study found that after moving to open offices, face-to-face interaction dropped sharply while digital messages went up.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [open office, work, communication, productivity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: grey sea calm
+scenes:
+- text: Open offices can make
+  highlight: people talk less
+- text: 1. Open offices aim to boost talking
+- text: 2. One study tracked workers before and after
+- text: 3. Face-to-face talk dropped sharply
+- text: 4. Emails and messages went up
+- text: People need privacy to connect

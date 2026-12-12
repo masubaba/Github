@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Fluffy Dog 🐕
+label: Pick a fluffy dog
+description: |-
+  Samoyed, Pomeranian, husky or golden retriever. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [dogs, fluffy dogs, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: samoyed
+  duration: 4.5
+  text: A
+- query: pomeranian
+  duration: 4.5
+  text: B
+- query: husky
+  duration: 4.5
+  text: C
+- query: golden retriever
+  duration: 4.5
+  text: D

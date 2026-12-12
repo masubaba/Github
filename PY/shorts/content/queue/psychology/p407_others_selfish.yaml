@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: People Aren't as Selfish as You Think
+description: |-
+  Research suggests people often overestimate how much others act out of self-interest.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [human nature, trust, cynicism, kindness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea sunrise
+scenes:
+- text: People aren't as selfish
+  highlight: as you think
+- text: 1. We expect others to act for themselves
+- text: 2. Research suggests we overestimate this
+- text: 3. Many people act from fairness and care
+- text: 4. Cynicism can make us miss kindness
+- text: Expect a little more good

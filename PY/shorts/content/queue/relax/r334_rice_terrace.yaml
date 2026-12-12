@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Rice Terrace View 🌾
+label: Pick a rice terrace view
+description: |-
+  Green terraces, misty terraces, terraces at sunset or terraces with water. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [rice terraces, travel, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rice terraces
+  duration: 4.5
+  text: A
+- query: rice terraces mist
+  duration: 4.5
+  text: B
+- query: rice terraces sunset
+  duration: 4.5
+  text: C
+- query: rice field water
+  duration: 4.5
+  text: D

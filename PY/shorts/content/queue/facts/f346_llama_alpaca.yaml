@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Llamas Work as Bodyguards for Sheep 🦙
+description: |-
+  Llama and alpaca facts: llamas guard sheep from predators, both are related to camels, and they hum to communicate.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [llama, alpaca, farm animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some farmers use llamas as *bodyguards*.
+  query: llama
+- text: They protect sheep from foxes and *coyotes*.
+  query: sheep field
+- text: Llamas and alpacas are related to *camels*.
+  query: camel
+- text: Alpacas are mostly raised for their soft *fleece*.
+  query: alpaca
+- text: Both often *hum* to communicate.
+  query: alpaca closeup
+- text: Llama or *alpaca*? Comment below.
+  query: llama mountains

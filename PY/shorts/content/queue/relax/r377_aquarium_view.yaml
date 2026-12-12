@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick an Aquarium to Visit 🐠
+label: Pick an aquarium to visit
+description: |-
+  An underwater tunnel, a jellyfish tank, a shark tank or a coral tank. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [aquarium, ocean, fish, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: aquarium tunnel
+  duration: 4.5
+  text: A
+- query: jellyfish aquarium
+  duration: 4.5
+  text: B
+- query: shark aquarium
+  duration: 4.5
+  text: C
+- query: coral aquarium
+  duration: 4.5
+  text: D

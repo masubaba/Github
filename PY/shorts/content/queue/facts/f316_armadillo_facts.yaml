@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Armadillo Facts That Sound Made Up
+description: |-
+  Armadillo facts: nine-banded armadillos usually have identical quadruplets, only one kind can roll into a full ball and they can walk underwater.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [armadillo, weird animals, animal facts, wildlife, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Armadillo facts that sound *made up*.
+  query: armadillo
+- text: Nine-banded armadillos usually have identical *quadruplets*.
+  query: armadillo babies
+- text: Only one kind can roll into a full *ball*.
+  query: armadillo ball
+- text: They can hold their breath for about *six* minutes.
+  query: pond
+- text: Some even walk along the bottom of *streams*.
+  query: stream
+- text: Follow for more *weird* animals.
+  query: armadillo walking

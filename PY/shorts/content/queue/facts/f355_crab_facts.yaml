@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do Crabs Walk Sideways? 🦀
+description: |-
+  Crab facts: why most crabs walk sideways, the Japanese spider crab's huge leg span and Christmas Island's red crab migration.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [crabs, ocean animals, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do most crabs walk *sideways*?
+  query: crab
+- text: Their legs bend in a way that makes sideways *faster*.
+  query: crab beach
+- text: Some crabs can walk *forward* too.
+  query: crab walking
+- text: The Japanese spider crab can span almost *4 meters*.
+  query: spider crab
+- text: On Christmas Island, *millions* of red crabs migrate each year.
+  query: red crabs
+- text: Follow for more *ocean* facts.
+  query: crab sand

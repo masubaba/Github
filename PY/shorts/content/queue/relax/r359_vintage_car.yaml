@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Vintage Car for a Road Trip 🚗
+label: Pick a vintage car for a road trip
+description: |-
+  A classic on a country road, a convertible, a retro van or a car by the beach. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [vintage cars, road trip, retro, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: vintage car road
+  duration: 4.5
+  text: A
+- query: classic convertible
+  duration: 4.5
+  text: B
+- query: retro van
+  duration: 4.5
+  text: C
+- query: vintage car beach
+  duration: 4.5
+  text: D

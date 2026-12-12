@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Grand Canyon Is Older Than You Think 🏜️
+description: |-
+  Grand Canyon facts: carved by the Colorado River over millions of years, about 446 km long, up to 1.8 km deep, with rocks nearly 2 billion years old.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [grand canyon, usa, geology, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Grand Canyon is *mind-blowingly* old.
+  query: grand canyon
+- text: The Colorado River carved it over *millions* of years.
+  query: colorado river
+- text: It's about *446 km* long.
+  query: canyon aerial
+- text: In places, it's about *1.8 km* deep.
+  query: canyon cliffs
+- text: Some rocks at the bottom are nearly *2 billion* years old.
+  query: canyon rocks
+- text: Would you hike it? *Comment* below.
+  query: canyon sunset

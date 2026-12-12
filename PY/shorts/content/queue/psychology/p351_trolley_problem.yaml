@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Would You Pull the Lever? 🚃
+description: |-
+  The trolley problem is a famous thought experiment. Research shows people answer differently depending on small changes in the story.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [trolley problem, moral psychology, ethics, thought experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: grey sea calm
+scenes:
+- text: Would you
+  highlight: pull the lever?
+- text: 1. A trolley will hit five people
+- text: 2. Pulling a lever sends it toward one
+- text: 3. Most people say they'd pull it
+- text: 4. Pushing someone instead feels very different
+- text: Our morals depend on how it's framed

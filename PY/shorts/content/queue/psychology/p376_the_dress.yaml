@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why People Saw The Dress Differently 👗
+description: |-
+  The 2015 dress photo split people between blue-black and white-gold. Research suggests it depended on assumptions about the lighting.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [the dress, perception, colors, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: blue sea gold sunset
+scenes:
+- text: Why people saw
+  highlight: the dress differently
+- text: 1. In 2015, one photo split the internet
+- text: 2. Blue and black, or white and gold?
+- text: 3. Brains guessed the lighting differently
+- text: 4. That changed the colors people saw
+- text: Your brain interprets, not just records

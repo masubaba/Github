@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Is a Marathon 42.195 km? 🏃
+description: |-
+  Why a marathon is 42.195 km: the 1908 London Olympics route ran from Windsor Castle to the royal box, and that distance later became standard.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [marathon, running, olympics, sports facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is a marathon exactly *42.195 km*?
+  query: marathon runners
+- text: Early marathons had *different* lengths.
+  query: running race
+- text: In 1908, London hosted the *Olympics*.
+  query: london
+- text: The route started at *Windsor Castle*.
+  query: windsor castle
+- text: It ended in front of the *royal* box.
+  query: stadium
+- text: That distance later became the *standard*.
+  query: finish line
+- text: Follow for more *sports* facts.
+  query: runner

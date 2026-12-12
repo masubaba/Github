@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Fox Friend 🦊
+label: Pick a fox friend
+description: |-
+  Red fox, fennec fox, fox cub or a fox in the snow. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [fox, cute animals, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: red fox
+  duration: 4.5
+  text: A
+- query: fennec fox
+  duration: 4.5
+  text: B
+- query: fox cub
+  duration: 4.5
+  text: C
+- query: fox snow
+  duration: 4.5
+  text: D

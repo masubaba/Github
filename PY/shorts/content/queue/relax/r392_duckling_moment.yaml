@@ -1,0 +1,28 @@
+mode: relax
+title: Which Duckling Moment Is the Cutest? 🐥
+label: which duckling moment is the cutest?
+description: |-
+  Swimming, walking, following mom or napping. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [ducklings, cute animals, baby animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: duckling swimming
+  duration: 5
+  text: swimming
+- query: duckling walking
+  duration: 5
+  text: walking
+- query: ducklings following mother
+  duration: 5
+  text: following mom
+- query: duckling sleeping
+  duration: 5
+  text: napping

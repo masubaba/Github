@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Should You Change Your Test Answer?
+description: |-
+  The first-instinct fallacy: research found that when students change answers, they more often go from wrong to right.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [test taking, study tips, first instinct, exams, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm blue sea
+scenes:
+- text: Should you change
+  highlight: your test answer?
+- text: '1. Many say: ''Trust your first instinct'''
+- text: 2. Research found changes often went wrong to right
+- text: 3. We remember bad changes more
+- text: 4. So the myth survives
+- text: If you have a good reason, change it

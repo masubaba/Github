@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Only Mammal Covered in Scales 🦔
+description: |-
+  Pangolin facts: the only mammals with scales, made of keratin like your nails, no teeth, a very long tongue and rolling into a ball for defense.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pangolin, weird animals, wildlife, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Pangolins are the only mammals covered in *scales*.
+  query: pangolin
+- text: The scales are made of *keratin*, like your nails.
+  query: pangolin closeup
+- text: They have no *teeth* at all.
+  query: pangolin walking
+- text: Their long tongue slurps up *ants* and termites.
+  query: ants
+- text: When scared, they roll into a tight *ball*.
+  query: pangolin ball
+- text: Sadly, they're often *trafficked*. Follow for more.
+  query: forest

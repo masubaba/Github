@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bowl of Noodles 🍜
+label: Pick a bowl of noodles
+description: |-
+  Ramen, udon, pho or noodle soup. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [noodles, ramen, comfort food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ramen
+  duration: 4.5
+  text: A
+- query: udon
+  duration: 4.5
+  text: B
+- query: pho
+  duration: 4.5
+  text: C
+- query: noodle soup
+  duration: 4.5
+  text: D

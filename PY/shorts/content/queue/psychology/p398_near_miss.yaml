@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Almost Winning' Keeps You Playing
+description: |-
+  Research suggests near-misses in games of chance activate reward-related brain areas and can make people want to keep playing.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [near miss, gambling, games, motivation, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea lights
+scenes:
+- text: Why 'almost winning'
+  highlight: keeps you playing
+- text: 1. Two cherries and a lemon
+- text: 2. It feels like you almost won
+- text: 3. Research suggests the brain reacts like a win
+- text: 4. So you want to try again
+- text: A near-miss is still a miss

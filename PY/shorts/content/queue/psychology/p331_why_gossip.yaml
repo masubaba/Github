@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Everyone Gossips (And It's Not All Bad)
+description: |-
+  One study estimated people spend about 52 minutes a day gossiping, and most of it was neutral, not mean.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gossip, social psychology, communication, friendship, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea pastel
+scenes:
+- text: Why everyone gossips
+  highlight: (it's not all bad)
+- text: 1. One study tracked everyday conversations
+- text: 2. People gossiped about 52 minutes a day
+- text: 3. Most of it was neutral, not mean
+- text: 4. It helps us learn who to trust
+- text: Gossip is how humans share social news

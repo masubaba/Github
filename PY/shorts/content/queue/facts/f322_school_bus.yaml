@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Are School Buses Yellow? 🚌
+description: |-
+  Why school buses are yellow: a 1939 conference chose a yellow-orange shade that's easy to spot, even from the corner of your eye.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [school bus, colors, history facts, why, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why are school buses *yellow*?
+  query: school bus
+- text: In 1939, experts met to set *standards*.
+  query: old bus
+- text: They picked a bright *yellow-orange* shade.
+  query: yellow bus
+- text: It's easy to spot, even from the corner of your *eye*.
+  query: bus road
+- text: Black letters stand out clearly on *yellow*.
+  query: yellow
+- text: Follow for more everyday *mysteries*.
+  query: street

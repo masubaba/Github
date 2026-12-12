@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Sunflower Spot 🌻
+label: Pick a sunflower spot
+description: |-
+  Sunflowers at sunset, up close, with bees or under a blue sky. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sunflowers, summer, flowers, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: sunflower field sunset
+  duration: 4.5
+  text: A
+- query: sunflower closeup
+  duration: 4.5
+  text: B
+- query: sunflower bee
+  duration: 4.5
+  text: C
+- query: sunflower field sky
+  duration: 4.5
+  text: D

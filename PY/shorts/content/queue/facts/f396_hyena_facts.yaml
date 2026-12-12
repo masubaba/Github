@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Hyenas Are Closer to Cats Than Dogs 🐾
+description: |-
+  Hyena facts: they're more closely related to cats than dogs, spotted hyena females are larger and in charge, and their 'laugh' is a social signal.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hyena, animal facts, africa, wildlife, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Hyenas look like dogs but are closer to *cats*.
+  query: hyena
+- text: In spotted hyena groups, females are in *charge*.
+  query: hyena group
+- text: Females are usually *bigger* than males.
+  query: hyena closeup
+- text: Their 'laugh' is actually a social *signal*.
+  query: hyena savanna
+- text: Their jaws can crush *bones*.
+  query: hyena eating
+- text: Follow for more *animal* facts.
+  query: savanna

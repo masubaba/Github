@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Both Sides Think the News Is Biased
+description: |-
+  The hostile media effect: in studies, people on opposite sides saw the same neutral coverage as biased against their side.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [hostile media effect, news, bias, media, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: grey sea clouds
+scenes:
+- text: Why both sides think
+  highlight: the news is biased
+- text: 1. Two groups watched the same news report
+- text: 2. Each side saw bias against itself
+- text: 3. Strong views change what we notice
+- text: 4. Neutral can look unfair to both sides
+- text: Ask how the other side sees it

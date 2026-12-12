@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Touchscreens Don't Work With Gloves 📱
+description: |-
+  How touchscreens work: most phones sense the tiny electrical charge in your finger, which is why regular gloves block them.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [touchscreen, technology, smartphone, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why don't touchscreens work with *gloves*?
+  query: gloves phone
+- text: Most phone screens sense tiny electrical *charges*.
+  query: smartphone
+- text: Your finger conducts a bit of *electricity*.
+  query: finger touch
+- text: Regular gloves *block* that connection.
+  query: winter gloves
+- text: Special gloves have *conductive* fingertips.
+  query: hand phone
+- text: Even a *sausage* can work as a stylus.
+  query: sausage
+- text: Follow for more *tech* facts.
+  query: phone screen

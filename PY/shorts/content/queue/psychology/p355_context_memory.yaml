@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Study Where You'll Be Tested 🤿
+description: |-
+  Context-dependent memory: a classic study found divers recalled words better in the same setting where they learned them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [memory, study tips, context dependent memory, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: underwater blue light
+scenes:
+- text: Why place matters
+  highlight: for memory
+- text: 1. Divers learned words underwater or on land
+- text: 2. They recalled better in the same place
+- text: 3. Your surroundings become memory cues
+- text: 4. Smells and music can work as cues too
+- text: Recreate your study setting when you can

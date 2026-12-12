@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Komodo Dragon Is a Real Dragon 🐉
+description: |-
+  Komodo dragon facts: the largest living lizard, up to about 3 meters, venom glands, huge meals and a home on a few Indonesian islands.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [komodo dragon, reptiles, indonesia, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Real dragons *exist*. Kind of.
+  query: komodo dragon
+- text: Komodo dragons are the largest living *lizards*.
+  query: komodo dragon walking
+- text: They can grow to about *3 meters* long.
+  query: lizard
+- text: Scientists found they have *venom* glands.
+  query: komodo closeup
+- text: They can eat up to *80%* of their body weight at once.
+  query: komodo eating
+- text: They live on just a few *Indonesian* islands.
+  query: indonesia island
+- text: Follow for more *animal* facts.
+  query: reptile

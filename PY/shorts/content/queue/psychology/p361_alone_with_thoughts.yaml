@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Sitting Alone With Your Thoughts Is Hard
+description: |-
+  A study found many people chose to give themselves a mild shock rather than sit alone with their thoughts for 15 minutes.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [thinking, boredom, mindfulness, study, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea grey
+scenes:
+- text: Why sitting with your
+  highlight: thoughts is so hard
+- text: 1. People sat alone for 15 minutes
+- text: 2. No phone, nothing to do
+- text: 3. Many chose a mild shock over boredom
+- text: 4. Our minds crave something to do
+- text: Practice short moments of stillness

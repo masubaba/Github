@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: We Judge Ourselves by Intentions, Others by Actions
+description: |-
+  Research suggests people credit themselves for good intentions but judge others mainly by what they actually do.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [bias, self perception, judgment, relationships, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea dusk
+scenes:
+- text: We judge ourselves by intentions,
+  highlight: others by actions
+- text: 1. 'I meant to call you back'
+- text: 2. We count that as kindness
+- text: 3. When others don't call, we see only that
+- text: 4. Their intentions are invisible to us
+- text: Give others the same credit you give yourself

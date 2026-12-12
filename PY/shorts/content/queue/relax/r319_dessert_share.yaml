@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Dessert to Share 🍰
+label: Pick a dessert to share
+description: |-
+  Cheesecake, chocolate cake, tiramisu or fruit tart. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [dessert, cake, sweet treats, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cheesecake
+  duration: 4.5
+  text: A
+- query: chocolate cake
+  duration: 4.5
+  text: B
+- query: tiramisu
+  duration: 4.5
+  text: C
+- query: fruit tart
+  duration: 4.5
+  text: D

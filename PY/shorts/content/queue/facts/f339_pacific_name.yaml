@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Is It Called the Pacific Ocean? 🌊
+description: |-
+  The Pacific Ocean got its name from Magellan in 1520, who called it the 'peaceful sea' after calm waters. It's the largest ocean on Earth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pacific ocean, ocean, geography, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is it called the *Pacific* Ocean?
+  query: pacific ocean
+- text: In 1520, Magellan sailed into *calm* waters.
+  query: sailing ship
+- text: He called it the *peaceful* sea.
+  query: calm ocean
+- text: It's not always peaceful. It has huge *storms*.
+  query: ocean storm
+- text: It's also bigger than all Earth's land *combined*.
+  query: earth from space
+- text: Follow for more *ocean* facts.
+  query: ocean waves

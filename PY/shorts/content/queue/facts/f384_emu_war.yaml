@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Australia Lost a War Against Emus 🐦
+description: |-
+  The Great Emu War of 1932: Australian soldiers with machine guns tried to cut emu numbers in Western Australia. The emus mostly won.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [emu war, australia, history facts, weird history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Australia once fought a war against *emus*.
+  query: emu
+- text: In 1932, emus were damaging *farms*.
+  query: wheat field
+- text: Soldiers arrived with *machine guns*.
+  query: australia outback
+- text: The emus scattered and proved hard to *hit*.
+  query: emus running
+- text: The operation was pulled back. The emus mostly *won*.
+  query: emu closeup
+- text: Follow for more *weird* history.
+  query: australia

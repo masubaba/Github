@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Uluru Facts You Didn't Know 🇦🇺
+description: |-
+  Uluru facts: a huge sandstone rock in central Australia, sacred to the Anangu people, closed to climbing since 2019, and it seems to glow at sunset.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [uluru, australia, landmarks, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This giant rock is called *Uluru*.
+  query: uluru
+- text: It rises about *348 meters* above the desert.
+  query: australia desert
+- text: It's sacred to the local *Anangu* people.
+  query: red rock
+- text: Climbing it has been banned since *2019*.
+  query: uluru path
+- text: At sunset, it seems to *glow* red.
+  query: uluru sunset
+- text: Follow for more *landmark* facts.
+  query: outback

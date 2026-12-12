@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: A Breathing Trick Studied for Calm
+description: |-
+  A Stanford study found 5 minutes of daily 'cyclic sighing' improved mood in that study.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [breathing, calm, stress relief, cyclic sighing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea sunrise
+scenes:
+- text: A breathing trick
+  highlight: studied for calm
+- text: 1. Breathe in through your nose
+- text: 2. Take a second short breath in
+- text: 3. Breathe out slowly through your mouth
+- text: 4. Repeat for about 5 minutes
+- text: A study linked it to better mood

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: What Does YKK on Your Zipper Mean? 🤐
+description: |-
+  YKK on zippers stands for Yoshida Kogyo Kabushikikaisha, a Japanese company that makes a huge share of the world's zippers.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ykk, zipper, brand facts, japan, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Check your zipper. Does it say *YKK*?
+  query: zipper
+- text: It stands for *Yoshida Kogyo Kabushikikaisha*.
+  query: jacket zipper
+- text: It's a *Japanese* company founded in 1934.
+  query: japan
+- text: It makes a huge share of the world's *zippers*.
+  query: factory
+- text: You probably own *dozens* right now.
+  query: clothes
+- text: Go check. *Follow* for more.
+  query: bag zipper

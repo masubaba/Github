@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Sailors Once Mistook Manatees for Mermaids 🧜
+description: |-
+  Manatee facts: gentle sea cows related to elephants, Columbus's 'mermaid' sighting and why they need warm water.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [manatee, ocean animals, mermaids, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sailors once mistook manatees for *mermaids*.
+  query: manatee
+- text: Columbus wrote that 'mermaids' weren't as pretty as *painted*.
+  query: old ship
+- text: Manatees are also called *sea cows*.
+  query: manatee swimming
+- text: Elephants are among their closest living *relatives*.
+  query: elephant
+- text: They need *warm* water to survive.
+  query: clear water
+- text: Follow for more *ocean* facts.
+  query: manatee underwater

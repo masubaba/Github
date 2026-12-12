@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs of a Toxic Workplace
+description: |-
+  A workplace can affect your wellbeing. Common warning signs of an unhealthy work environment.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [toxic workplace, work, career, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea grey
+scenes:
+- text: Signs of a
+  highlight: toxic workplace
+- text: 1. Mistakes are punished, not discussed
+- text: 2. Gossip spreads faster than information
+- text: 3. Rest is treated like laziness
+- text: 4. People are afraid to speak up
+- text: 5. Good people keep leaving

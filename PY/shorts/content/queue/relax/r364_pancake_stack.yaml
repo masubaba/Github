@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Pancake Stack 🥞
+label: Pick a pancake stack
+description: |-
+  With berries, with syrup, crepes or waffles. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pancakes, breakfast, food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: pancakes berries
+  duration: 4.5
+  text: A
+- query: pancakes syrup
+  duration: 4.5
+  text: B
+- query: crepes
+  duration: 4.5
+  text: C
+- query: waffles
+  duration: 4.5
+  text: D

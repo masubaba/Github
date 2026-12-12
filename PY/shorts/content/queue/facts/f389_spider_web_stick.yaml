@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Don't Spiders Stick to Their Own Webs? 🕸️
+description: |-
+  Why spiders don't get stuck: many webs have non-sticky threads they walk on, and their hairy legs touch the sticky silk only lightly.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [spiders, spider web, science explained, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why don't spiders stick to their own *webs*?
+  query: spider web
+- text: Not every thread in a web is *sticky*.
+  query: spider web closeup
+- text: Spiders often walk on the *non-sticky* lines.
+  query: spider
+- text: Their legs are covered in tiny *hairs*.
+  query: spider legs
+- text: That means less contact with the sticky *silk*.
+  query: web dew
+- text: Follow for more *animal* facts.
+  query: spider web morning

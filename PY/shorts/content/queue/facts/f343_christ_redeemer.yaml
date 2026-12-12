@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Christ the Redeemer Gets Hit by Lightning 🇧🇷
+description: |-
+  Christ the Redeemer facts: completed in 1931, about 30 meters tall, covered in soapstone tiles and often struck by lightning.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [christ the redeemer, brazil, rio de janeiro, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This statue gets hit by *lightning* often.
+  query: christ the redeemer
+- text: Christ the Redeemer was finished in *1931*.
+  query: rio de janeiro
+- text: The statue is about *30 meters* tall.
+  query: statue
+- text: Its arms stretch about *28 meters* wide.
+  query: rio mountains
+- text: It's covered in thousands of *soapstone* tiles.
+  query: stone mosaic
+- text: Workers sometimes *repair* lightning damage.
+  query: lightning storm
+- text: Follow for more *landmark* facts.
+  query: rio sunset

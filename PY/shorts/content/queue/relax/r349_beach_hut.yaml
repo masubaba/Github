@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Beach Hut 🏖️
+label: Pick a beach hut
+description: |-
+  Colorful huts, a hut at sunset, a cabana or a wooden beach house. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [beach, summer, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: colorful beach huts
+  duration: 4.5
+  text: A
+- query: beach hut sunset
+  duration: 4.5
+  text: B
+- query: beach cabana
+  duration: 4.5
+  text: C
+- query: wooden beach house
+  duration: 4.5
+  text: D

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Goats Are Better Climbers Than You Think 🐐
+description: |-
+  Goat facts: rectangular pupils for wide vision, wild goats climbing near-vertical dams and the legend of a goat herder who found coffee.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [goats, animal facts, farm animals, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Goats are truly *incredible* climbers.
+  query: goat mountain
+- text: Wild goats have been filmed climbing steep *dams*.
+  query: ibex
+- text: Their eye pupils are *rectangular*.
+  query: goat eye
+- text: That gives them a very *wide* view.
+  query: goats field
+- text: A legend says a goat herder found coffee after his goats ate the *berries*.
+  query: coffee beans
+- text: Follow for more *animal* facts.
+  query: baby goat

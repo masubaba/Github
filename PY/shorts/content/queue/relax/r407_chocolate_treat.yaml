@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Chocolate Treat 🍫
+label: Pick a chocolate treat
+description: |-
+  Truffles, a chocolate bar, a fountain or a brownie. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [chocolate, dessert, sweet treats, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: chocolate truffles
+  duration: 4.5
+  text: A
+- query: chocolate bar
+  duration: 4.5
+  text: B
+- query: chocolate fountain
+  duration: 4.5
+  text: C
+- query: brownie
+  duration: 4.5
+  text: D

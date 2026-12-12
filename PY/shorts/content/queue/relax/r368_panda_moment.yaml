@@ -1,0 +1,28 @@
+mode: relax
+title: Which Panda Moment Is the Cutest? 🐼
+label: which panda moment is the cutest?
+description: |-
+  Eating bamboo, rolling, a baby panda or a nap. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [panda, cute animals, china, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: panda eating bamboo
+  duration: 5
+  text: snacking
+- query: panda rolling
+  duration: 5
+  text: rolling
+- query: baby panda
+  duration: 5
+  text: baby panda
+- query: panda sleeping
+  duration: 5
+  text: nap time

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: You Mostly Breathe Through One Nostril 👃
+description: |-
+  The nasal cycle: one nostril is usually more open than the other, and they switch every few hours without you noticing.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [nose, human body, body facts, breathing, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You mostly breathe through *one* nostril.
+  query: breathing
+- text: One side is usually more *open*.
+  query: face closeup
+- text: Every few hours, the sides *switch*.
+  query: clock
+- text: It's called the *nasal cycle*.
+  query: person relaxing
+- text: Try it now. Which side is more *open*?
+  query: deep breath
+- text: Follow for more *body* facts.
+  query: nature breathing

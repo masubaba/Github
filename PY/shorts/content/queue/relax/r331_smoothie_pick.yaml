@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Smoothie 🥤
+label: Pick a smoothie
+description: |-
+  Strawberry, mango, green or mixed berry. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [smoothie, healthy food, fruit, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: strawberry smoothie
+  duration: 4.5
+  text: A
+- query: mango smoothie
+  duration: 4.5
+  text: B
+- query: green smoothie
+  duration: 4.5
+  text: C
+- query: berry smoothie
+  duration: 4.5
+  text: D

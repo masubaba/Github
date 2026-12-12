@@ -1,0 +1,28 @@
+mode: relax
+title: Which Swan Is the Most Graceful? 🦢
+label: which swan is the most graceful?
+description: |-
+  A white swan, a black swan, a swan family or swans in the mist. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [swans, birds, elegant, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: white swan
+  duration: 5
+  text: white swan
+- query: black swan
+  duration: 5
+  text: black swan
+- query: swan family
+  duration: 5
+  text: swan family
+- query: swans mist
+  duration: 5
+  text: in the mist

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Beavers Are Nature's Engineers 🦫
+description: |-
+  Beaver facts: orange iron-rich teeth, dams that create wetlands, and a beaver dam in Canada so big it shows up on satellite images.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [beavers, animal facts, nature, wildlife, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Beavers are basically nature's *engineers*.
+  query: beaver
+- text: Their teeth are orange because of *iron*.
+  query: beaver closeup
+- text: Their dams create ponds that help other *wildlife*.
+  query: beaver dam
+- text: One dam in Canada is about *850 meters* long.
+  query: river forest
+- text: It's big enough to see in *satellite* images.
+  query: aerial forest
+- text: Follow for more *animal* facts.
+  query: beaver swimming

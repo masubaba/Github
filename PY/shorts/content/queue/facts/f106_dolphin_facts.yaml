@@ -1,3 +1,4 @@
+priority: 20  # sesi düzeltilip yeniden yüklenecek
 mode: info
 style: fast_facts
 title: Dolphins Have Names 🐬

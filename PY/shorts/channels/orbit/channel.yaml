@@ -1,0 +1,10 @@
+# Orbit Mindset — İngilizce, motivasyon + uzay. config.yaml üstüne yazılır.
+name: Orbit Mindset
+config:
+  auto:
+    per_run: 3
+    rotation: ["motivation", "space", "discipline", "perspective"]
+    upload: true
+    publish_at: ""
+    daily_limit: 6
+    delete_after_upload: true

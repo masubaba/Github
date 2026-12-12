@@ -77,7 +77,8 @@ def _next_publish_at(hhmm: str) -> str | None:
 
 def _delete_output(out: Path, log) -> None:
     """Yüklemesi doğrulanan videonun output/<ad> klasörünü siler (yalnızca output altında)."""
-    out_root = (ROOT / "output").resolve()
+    from . import common
+    out_root = common.OUTPUT.resolve()
     d = Path(out).resolve().parent
     if d.parent == out_root:
         shutil.rmtree(d, ignore_errors=True)
@@ -155,7 +156,7 @@ def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
         key = f.relative_to(ROOT).as_posix()
         errs = validate.check(f, cfg)
         if errs:  # bozuk senaryo üretilmez, ayrı klasöre alınır
-            bad = ROOT / "content" / "invalid" / t / f.name
+            bad = QUEUE.parent / "invalid" / t / f.name
             bad.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(f), str(bad))
             log(f"  ! {f.name} geçersiz, content/invalid klasörüne alındı: {'; '.join(errs)}")

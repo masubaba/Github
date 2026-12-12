@@ -98,9 +98,18 @@ def cmd_set_key(service: str) -> int:
     return 0
 
 
+def _config(a) -> dict:
+    cfg = load_config(a.config)
+    if a.channel:
+        from shorts import channel
+        cfg = channel.apply(a.channel, cfg)
+    return cfg
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="YouTube Shorts üretici")
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
+    ap.add_argument("--channel", help="Ek kanal (channels/<ad>); boşsa Calmtime")
     sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("check")
     b = sp.add_parser("build")
@@ -117,7 +126,7 @@ def main() -> int:
     vo.add_argument("--profile", help="Sadece bu profil (ya da 'hype_facts_' gibi bir önek)")
     au = sp.add_parser("auto", help="Kuyruktan sıradaki senaryoyu üret ve yükle")
     au.add_argument("--count", type=int, help="Kaç video (varsayılan: config auto.per_run)")
-    au.add_argument("--topic", choices=["relax", "facts", "psychology"])
+    au.add_argument("--topic")
     au.add_argument("--no-upload", action="store_true")
     sp.add_parser("queue", help="Kuyruk durumunu göster")
     an = sp.add_parser("analyze", help="Referans YouTube videosunu tarz için incele (video sonra silinir)")
@@ -136,7 +145,7 @@ def main() -> int:
         return 0
     if a.cmd in ("auto", "queue"):
         from shorts import auto
-        cfg = load_config(a.config)
+        cfg = _config(a)
         if a.cmd == "queue":
             for k, v in auto.queue_status(cfg["auto"]["rotation"]).items():
                 print(f"  {k}: {v} senaryo")
@@ -149,7 +158,7 @@ def main() -> int:
         return 0
     if a.cmd == "set-key":
         return cmd_set_key(a.service)
-    cfg = load_config(a.config)
+    cfg = _config(a)
     if a.cmd == "check":
         return cmd_check(cfg)
     if a.cmd == "voices":

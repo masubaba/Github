@@ -63,7 +63,8 @@ def import_music(src: Path, apply: bool, log=print) -> int:
 
 
 def category_for(script: dict) -> str:
-    if script.get("music_category") in CATEGORIES:
+    mc = script.get("music_category")
+    if mc and (mc in CATEGORIES or (MUSIC_DIR / mc).is_dir()):
         return script["music_category"]
     path = Path(script.get("_path", ""))
     for part in reversed(path.parts):

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Orbit Is Just Falling Forward 🛰️
+description: |-
+  The space station is constantly falling toward Earth, but it moves sideways so fast that it keeps missing. That's an orbit.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [orbit, failure, resilience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The space station is falling *right now*.
+  query: space station
+- text: It's always falling toward *Earth*.
+  query: earth from space
+- text: But it moves forward so fast, it keeps *missing*.
+  query: orbit
+- text: That's what an *orbit* is.
+  query: satellite
+- text: You'll fall too. That's *fine*.
+  query: man running
+- text: Just keep moving *forward* while you fall.
+  query: running sunrise

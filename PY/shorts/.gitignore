@@ -17,3 +17,7 @@ assets/music/*
 !assets/music/manifest.yaml
 logs/
 analysis/
+channels/*/credentials/*
+channels/*/output/
+channels/*/cache/
+channels/*/logs/auto.lock

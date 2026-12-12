@@ -1,4 +1,4 @@
-# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
+﻿# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
 # sadece buradaki varsayılanları ve content/ altındaki senaryoları değiştir.
 
 channel:
@@ -32,7 +32,6 @@ subtitles:
 
 tts:
   engine: "piper"               # piper | sapi  (piper yoksa otomatik sapi'ye düşer)
-  piper_exe: "tools/piper/piper.exe"
   piper_model: "tools/voices/tr_TR-dfki-medium.onnx"
   length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
   sapi_voice: ""                # boş = sistem varsayılanı

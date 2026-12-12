@@ -1,4 +1,4 @@
-"""YouTube Shorts üretim hattı.
+﻿"""YouTube Shorts üretim hattı.
 
 Kullanım:
   python main.py check                        # ortamı kontrol et
@@ -26,7 +26,7 @@ def cmd_check(cfg: dict) -> int:
         p = shutil.which(b)
         print(f"[{'OK' if p else 'YOK'}] {b}: {p or '-'}")
         ok &= bool(p)
-    print(f"[{'OK' if tts.piper_available(cfg['tts']) else 'YOK'}] Piper: {resolve(cfg['tts']['piper_exe'])} (yoksa Windows SAPI kullanılır)")
+    print(f"[{'OK' if tts.piper_available(cfg['tts']) else 'YOK'}] Piper: {resolve(cfg['tts']['piper_model'])} (yoksa Windows SAPI kullanılır)")
     print(f"[{'OK' if env('PEXELS_API_KEY') else 'YOK'}] PEXELS_API_KEY (yoksa düz renk arka plan)")
     sec = resolve(env("YOUTUBE_CLIENT_SECRETS", "credentials/client_secret.json"))
     print(f"[{'OK' if sec.exists() else 'YOK'}] YouTube OAuth: {sec}")

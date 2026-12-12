@@ -34,7 +34,7 @@ Not: Doğrulanmamış (test modundaki) Google projelerinden API ile yüklenen vi
 
 ## Piper (Türkçe yerel ses)
 
-`tools\piper\piper.exe` ve `tools\voices\tr_TR-dfki-medium.onnx` (+ `.onnx.json`) yoksa Windows SAPI sesi kullanılır (bu makinede yalnızca İngilizce ses var).
+Piper, `piper-tts` paketiyle çalışır. Ses modeli: `tools\voices\tr_TR-dfki-medium.onnx` (+ `.onnx.json`, huggingface.co/rhasspy/piper-voices). Başka bir ses için `config.yaml` → `piper_model` değiştir. Model yoksa Windows SAPI sesi kullanılır (bu makinede yalnızca İngilizce ses var).
 
 ## Remotion (isteğe bağlı)
 

@@ -77,7 +77,7 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         "-map", "0:v:0", "-map", "1:a:0",
         "-vf", ",".join(filters), "-af", "apad,aresample=48000", "-ac", "2",
         "-t", f"{dur:.3f}",
-        "-c:v", "libx264", "-preset", v["preset"], "-crf", str(v["crf"]), "-r", str(fps),
+        "-c:v", "libx264", "-preset", v["preset"], "-crf", str(v["crf"]), "-maxrate", v.get("maxrate", "8M"), "-bufsize", v.get("bufsize", "16M"), "-r", str(fps),
         "-c:a", "aac", "-b:a", "160k", out,
     )
     log(f"  sahne {i + 1}: {dur:.1f} sn, ses={engine}, arka plan={source or 'düz renk'}")

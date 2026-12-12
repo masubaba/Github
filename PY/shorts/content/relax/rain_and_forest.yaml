@@ -1,0 +1,20 @@
+# Konu 1: Rahatlatıcı (konuşmasız). Seslendirme yok, müzik zorunlu (assets\music).
+# query: görüntü araması (İngilizce). duration: saniye. text: isteğe bağlı kısa yazı.
+mode: relax
+title: "1 Minute of Calm 🌧️ Rain, Forest & Ocean"
+description: "Take a short break. Calm visuals and soft music to help you relax."
+tags: ["relaxing", "calm", "satisfying", "asmr", "relaxing video", "stress relief"]
+# music: "assets/music/calm.mp3"   # belirli bir parça istersen
+scenes:
+  - query: "rain window"
+    duration: 8
+    text: "Take a deep breath..."
+  - query: "forest stream"
+    duration: 8
+  - query: "kinetic sand"
+    duration: 7
+  - query: "ocean waves aerial"
+    duration: 8
+  - query: "candle flame"
+    duration: 7
+    text: "You deserve a break."

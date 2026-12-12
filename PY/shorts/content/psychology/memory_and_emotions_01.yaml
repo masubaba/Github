@@ -1,0 +1,18 @@
+# Konu 3: Psikoloji bilgileri (İngilizce seslendirme + altyazı).
+# Kurallar: araştırmayla desteklenen bilgiler; "can", "may", "studies suggest" gibi ölçülü dil;
+# teşhis/tedavi tavsiyesi yok; abartılı "beynini hackle" tarzı iddialar yok.
+mode: info
+title: "3 Psychology Facts About Your Mind"
+description: "Research-backed psychology facts in under a minute. This is general information, not medical advice."
+tags: ["psychology", "psychology facts", "mind", "mental health", "learning"]
+scenes:
+  - text: "Three psychology facts about your mind."
+    query: "thinking person"
+  - text: "Studying in short sessions spread over days usually beats cramming. This is called the spacing effect."
+    query: "studying notebook"
+  - text: "Putting a feeling into words, like saying I feel anxious, can make it feel a little less intense."
+    query: "journal writing"
+  - text: "In some studies, students who wrote about their worries before an exam performed better."
+    query: "exam desk"
+  - text: "Follow for more psychology facts."
+    query: "calm sunset"

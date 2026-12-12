@@ -1,6 +1,7 @@
 # Örnek senaryo. Her sahne: seslendirilecek metin + Pexels arama sorgusu (İngilizce daha iyi sonuç verir).
 # Konu fark etmez: yeni bir dosya kopyala, metinleri değiştir.
-mode: info              # info = seslendirmeli bilgi videosu
+mode: info
+voice: tr               # Türkçe ses (varsayılan İngilizce)
 title: "Bilmediğin 3 ilginç bilgi"
 description: "Kısa ve ilginç bilgiler."
 tags: ["bilgi", "ilginç"]

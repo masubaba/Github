@@ -2,9 +2,9 @@
 # sadece buradaki varsayılanları ve content/ altındaki senaryoları değiştir.
 
 channel:
-  name: "Kanalım"              # açıklama sonuna eklenir
-  language: "tr"
-  default_tags: ["shorts"]
+  name: "Calmtime Shorts"
+  language: "en"
+  default_tags: ["shorts", "calmtime"]
   description_footer: "#Shorts"
   category_id: "22"             # 22 = People & Blogs, 27 = Education, 28 = Science & Tech, 24 = Entertainment
   privacy: "private"            # private | unlisted | public  (varsayılan: private)
@@ -32,7 +32,10 @@ subtitles:
 
 tts:
   engine: "piper"               # piper | sapi  (piper yoksa otomatik sapi'ye düşer)
-  piper_model: "tools/voices/tr_TR-dfki-medium.onnx"
+  default_voice: "en"           # senaryoda 'voice: tr' yazarak değiştirilebilir
+  voices:                       # Piper ses modelleri (huggingface.co/rhasspy/piper-voices)
+    en: "tools/voices/en_US-lessac-medium.onnx"
+    tr: "tools/voices/tr_TR-dfki-medium.onnx"
   length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
   sapi_voice: ""                # boş = sistem varsayılanı
 

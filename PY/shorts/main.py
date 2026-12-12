@@ -28,7 +28,10 @@ def cmd_check(cfg: dict) -> int:
         p = shutil.which(b)
         print(f"[{'OK' if p else 'YOK'}] {b}: {p or '-'}")
         ok &= bool(p)
-    print(f"[{'OK' if tts.piper_available(cfg['tts']) else 'YOK'}] Piper: {resolve(cfg['tts']['piper_model'])} (yoksa Windows SAPI kullanılır)")
+    for name, model in (cfg["tts"].get("voices") or {}).items():
+        t = dict(cfg["tts"], voice=name)
+        mark = " (varsayılan)" if name == cfg["tts"].get("default_voice") else ""
+        print(f"[{'OK' if tts.piper_available(t) else 'YOK'}] Piper sesi '{name}'{mark}: {model} (yoksa Windows SAPI)")
     print(f"[{'OK' if env('PEXELS_API_KEY') else 'YOK'}] PEXELS_API_KEY")
     pk = env("PIXABAY_API_KEY")
     pk_state = "YOK" if not pk else ("OK" if re.fullmatch(r"\d+-[0-9a-fA-F]+", pk) else "HATALI")

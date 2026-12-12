@@ -1,4 +1,4 @@
-﻿"""Senaryodan 9:16 dikey video üretimi (ffmpeg)."""
+"""Senaryodan 9:16 dikey video üretimi (ffmpeg)."""
 from __future__ import annotations
 
 import random
@@ -106,6 +106,7 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     work = OUTPUT / name / "parts"
     work.mkdir(parents=True, exist_ok=True)
 
+    cfg = {**cfg, "tts": {**cfg["tts"], "voice": script.get("voice")}}
     track = _pick_music(script)
     if mode == "relax" and not track:
         raise FileNotFoundError(

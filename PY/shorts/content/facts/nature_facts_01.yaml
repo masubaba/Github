@@ -1,0 +1,17 @@
+# Konu 2: İlginç bilgiler (İngilizce seslendirme + altyazı).
+# Kural: sadece doğrulanabilir bilgiler; emin olmadığın şeyi yazma.
+mode: info
+title: "3 Facts That Sound Fake (But Are True)"
+description: "Quick, surprising facts about nature. Follow for more!"
+tags: ["facts", "fun facts", "did you know", "nature", "science"]
+scenes:
+  - text: "These facts sound fake, but they're true."
+    query: "surprised face"
+  - text: "An octopus has three hearts and blue blood."
+    query: "octopus"
+  - text: "Honey that is sealed and stored properly can stay edible for a very long time."
+    query: "honey dripping"
+  - text: "On Venus, one day is longer than one year."
+    query: "planet space"
+  - text: "Follow for more facts like these."
+    query: "starry night sky"

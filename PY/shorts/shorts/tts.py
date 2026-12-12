@@ -14,9 +14,20 @@ def _load_voice(model: str):
     return PiperVoice.load(model)
 
 
+def model_path(cfg: dict) -> Path:
+    """Senaryodaki 'voice' (en/tr...) ya da varsayılan sesin model yolu."""
+    voices = cfg.get("voices") or {}
+    name = cfg.get("voice") or cfg.get("default_voice")
+    if name and name in voices:
+        return resolve(voices[name])
+    if name and voices:
+        raise ValueError(f"Bilinmeyen ses: {name} (config.yaml > tts.voices: {', '.join(voices)})")
+    return resolve(cfg["piper_model"])
+
+
 def _piper(text: str, out: Path, cfg: dict) -> None:
     from piper_tts import SynthesisConfig
-    voice = _load_voice(str(resolve(cfg["piper_model"])))
+    voice = _load_voice(str(model_path(cfg)))
     syn = SynthesisConfig(length_scale=float(cfg.get("length_scale", 1.0)))
     with wave.open(str(out), "wb") as wf:
         voice.synthesize_wav(text, wf, syn_config=syn)
@@ -41,7 +52,7 @@ def piper_available(cfg: dict) -> bool:
         import piper_tts  # noqa: F401
     except ImportError:
         return False
-    return resolve(cfg["piper_model"]).exists()
+    return model_path(cfg).exists()
 
 
 def synthesize(text: str, out: Path, cfg: dict) -> str:

@@ -12,7 +12,7 @@ tags: [hucurat suresi, takva, eşitlik, ayet, kuran, ayet meali, islam, huzur, s
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: earth from space
+  shared_query: earth from space landscape no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

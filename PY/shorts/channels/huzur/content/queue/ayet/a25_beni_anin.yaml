@@ -12,7 +12,7 @@ tags: [bakara suresi, zikir, şükür, ayet, kuran, ayet meali, islam, huzur, sh
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: clouds moving sky
+  shared_query: clouds moving sky landscape no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

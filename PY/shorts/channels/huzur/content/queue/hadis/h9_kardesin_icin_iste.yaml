@@ -12,7 +12,7 @@ tags: [kardeşlik, iman, hadis, hadis-i şerif, peygamberimiz, islam, huzur, sho
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: sunset field
+  shared_query: sunset field landscape no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

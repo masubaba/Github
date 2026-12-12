@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: Yarım Hurmayla Bile Olsa
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Yarım hurmayla bile olsa ateşten korunun."
+  (Kaynak: Buhârî, 1417)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sadaka, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: dates fruit no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Az da olsa
+  highlight: ver
+- text: Yarım hurmayla bile olsa ateşten korunun.
+- text: — Buhârî, 1417

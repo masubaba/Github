@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: '"Rabbim, Beni Zalimlerden Kurtar"'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Beni zalimler güruhundan kurtar."
+  (Kasas Suresi, 21)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz musa, zulüm, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sunrise desert landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Haksızlığa
+  highlight: uğradıysan
+- text: Rabbim! Beni zalimler güruhundan kurtar.
+- text: — Kasas Suresi, 21

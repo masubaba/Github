@@ -12,7 +12,7 @@ tags: [zaman, sağlık, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shor
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: hourglass sand
+  shared_query: hourglass sand no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

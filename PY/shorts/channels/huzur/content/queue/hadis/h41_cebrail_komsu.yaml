@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Cebrail Komşuyu O Kadar Tavsiye Etti ki…
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Cebrail bana komşuyu o kadar tavsiye etti ki, onu mirasçı kılacak sandım."
+  (Kaynak: Buhârî, 6015)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [komşu, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: houses street evening landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Komşun
+  highlight: ne kadar önemli?
+- text: Cebrail bana komşuyu o kadar tavsiye etti
+- text: ki, onu mirasçı kılacak sandım.
+- text: — Buhârî, 6015

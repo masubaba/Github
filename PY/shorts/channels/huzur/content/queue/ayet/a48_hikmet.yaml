@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Kime Hikmet Verilirse…
+description: |-
+  "Allah hikmeti dilediğine verir. Kime hikmet verilirse, ona pek çok hayır verilmiş demektir. Ancak akıl sahipleri düşünüp ibret alırlar."
+  (Bakara Suresi, 269)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [bakara suresi, hikmet, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: old library light landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Hikmet
+  highlight: en büyük hazine
+- text: Allah hikmeti dilediğine verir.
+- text: Kime hikmet verilirse, ona pek çok hayır verilmiş demektir.
+- text: Ancak akıl sahipleri düşünüp ibret alırlar.
+- text: — Bakara Suresi, 269

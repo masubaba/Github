@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Allah Rahmetini Yüz Parçaya Böldü
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Allah rahmeti yüz parça kıldı. Doksan dokuzunu yanında tuttu, bir parçasını yeryüzüne indirdi. Yaratılmışlar birbirlerine o bir parça ile merhamet eder."
+  (Kaynak: Buhârî, 6000)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [rahmet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: horse foal meadow no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Yüzde biri
+  highlight: bu kadarsa…
+- text: Allah rahmeti yüz parça kıldı.
+- text: Doksan dokuzunu yanında tuttu,
+- text: bir parçasını yeryüzüne indirdi.
+- text: Yaratılmışlar birbirlerine o bir parça ile merhamet eder.
+- text: — Buhârî, 6000

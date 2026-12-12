@@ -13,7 +13,7 @@ tags: [tahrim suresi, tevbe, dua, kurandaki dualar, rabbena, islam, huzur, short
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: lanterns night
+  shared_query: lanterns night no people
   label: DUA
   accent: '0xE9C46A'
   numbered: false

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"İşittik, İtaat Ettik, Affına Sığındık"'
+description: |-
+  Kur'an'dan bir dua:
+  "İşittik, itaat ettik. Ey Rabbimiz, affına sığındık! Dönüş sanadır."
+  (Bakara Suresi, 285)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [amenerrasulu, bakara suresi, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night sky lanterns no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bakara'nın
+  highlight: son ayetlerinden
+- text: İşittik, itaat ettik.
+- text: Ey Rabbimiz, affına sığındık! Dönüş sanadır.
+- text: — Bakara Suresi, 285

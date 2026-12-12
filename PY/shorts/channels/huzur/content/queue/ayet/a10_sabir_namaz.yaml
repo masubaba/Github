@@ -12,7 +12,7 @@ tags: [bakara suresi, sabır, namaz, ayet, kuran, ayet meali, islam, huzur, shor
 music_category: huzur
 ambient: birds
 style_overrides:
-  shared_query: mosque dome sunset
+  shared_query: mosque dome sunset landscape no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

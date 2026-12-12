@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Yeni Bir Eve/Şehre Giderken Okunan Dua
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Beni bereketli bir yere indir. Sen, iskan edenlerin en hayırlısısın."
+  (Mü'minûn Suresi, 29)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz nuh, yeni ev, bereket, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: new home sunlight window landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Yeni bir yere
+  highlight: taşınıyorsan
+- text: Rabbim! Beni bereketli bir yere indir.
+- text: Sen, iskan edenlerin en hayırlısısın.
+- text: — Mü'minûn Suresi, 29

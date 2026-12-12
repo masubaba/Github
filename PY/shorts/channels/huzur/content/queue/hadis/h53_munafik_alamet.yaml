@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Münafığın 3 Alameti
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Münafığın alameti üçtür: Konuşunca yalan söyler, söz verince sözünde durmaz, kendisine bir şey emanet edilince hıyanet eder."
+  (Kaynak: Buhârî, 6095)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dürüstlük, emanet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: dark clouds storm landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bu üç şeyden
+  highlight: uzak dur
+- text: 'Münafığın alameti üçtür: Konuşunca yalan'
+- text: söyler, söz verince sözünde durmaz,
+- text: kendisine bir şey emanet edilince hıyanet eder.
+- text: — Buhârî, 6095

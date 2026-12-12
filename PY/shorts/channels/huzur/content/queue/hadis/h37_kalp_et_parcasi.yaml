@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: 'Bedendeki O Et Parçası: Kalp'
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Dikkat edin! Bedende bir et parçası vardır. O düzelirse bütün beden düzelir, o bozulursa bütün beden bozulur. Dikkat edin, o kalptir."
+  (Kaynak: Buhârî, 52)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kalp, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: heartbeat light abstract landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bedende
+  highlight: bir et parçası var
+- text: Dikkat edin!
+- text: Bedende bir et parçası vardır.
+- text: O düzelirse bütün beden düzelir,
+- text: o bozulursa bütün beden bozulur.
+- text: Dikkat edin, o kalptir.
+- text: — Buhârî, 52

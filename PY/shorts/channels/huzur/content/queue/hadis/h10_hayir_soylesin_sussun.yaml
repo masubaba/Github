@@ -12,7 +12,7 @@ tags: [dil, söz, ahlak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, sho
 music_category: huzur
 ambient: birds
 style_overrides:
-  shared_query: quiet forest
+  shared_query: forest aerial no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Öfkesini Yutanları Allah Sever
+description: |-
+  "O takva sahipleri ki, bollukta da darlıkta da Allah için harcarlar; öfkelerini yutarlar ve insanları affederler. Allah da güzel davranışta bulunanları sever."
+  (Âl-i İmrân Suresi, 134)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [ali imran suresi, öfke, affetmek, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: calm water drop no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Öfkeni
+  highlight: yutabiliyor musun?
+- text: O takva sahipleri ki, bollukta da darlıkta da Allah için
+- text: harcarlar; öfkelerini yutarlar ve insanları affederler.
+- text: Allah da güzel davranışta bulunanları sever.
+- text: — Âl-i İmrân Suresi, 134

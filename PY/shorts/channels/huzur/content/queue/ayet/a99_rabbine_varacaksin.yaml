@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Ey İnsan, Sonunda O'na Varacaksın
+description: |-
+  "Ey insan! Şüphe yok ki sen Rabbine karşı çaba üstüne çaba göstermektesin; sonunda O'na varacaksın."
+  (İnşikâk Suresi, 6)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [inşikak suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: long road horizon landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bu yorgunluk
+  highlight: nereye?
+- text: Ey insan!
+- text: Şüphe yok ki sen Rabbine karşı çaba üstüne çaba
+- text: göstermektesin; sonunda O'na varacaksın.
+- text: — İnşikâk Suresi, 6

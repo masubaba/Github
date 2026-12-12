@@ -12,7 +12,7 @@ tags: [nahl suresi, şükür, nimet, ayet, kuran, ayet meali, islam, huzur, shor
 music_category: huzur
 ambient: water
 style_overrides:
-  shared_query: waterfall forest
+  shared_query: waterfall forest landscape no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

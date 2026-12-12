@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: '"Üzerimize Sabır Yağdır"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Üzerimize sabır yağdır."
+  (Bakara Suresi, 250)
+
+  Hz. Dâvûd'un da bulunduğu müminlerin Câlût'a karşı yaptığı duadır.
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [sabır, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rain clouds light landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Sabır
+  highlight: yağmur gibi
+- text: Ey Rabbimiz! Üzerimize sabır yağdır.
+- text: — Bakara Suresi, 250

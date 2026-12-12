@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Allah Bize Yeter, O Ne Güzel Vekildir"'
+description: |-
+  Kur'an'dan bir dua:
+  "Allah bize yeter. O ne güzel vekildir!"
+  (Âl-i İmrân Suresi, 173)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hasbunallah, tevekkül, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mountain fortress clouds landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Korkutulduğunda
+  highlight: bunu söyle
+- text: Allah bize yeter.
+- text: O ne güzel vekildir!
+- text: — Âl-i İmrân Suresi, 173

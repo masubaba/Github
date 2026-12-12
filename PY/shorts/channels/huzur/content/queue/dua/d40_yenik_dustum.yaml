@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: 'Hz. Nuh''un Kısa Duası: "Yenik Düştüm, Yardım Et"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ben yenik düştüm, bana yardım et!"
+  (Kamer Suresi, 10)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz nuh, yardım, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: ocean storm waves landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Gücün
+  highlight: kalmadıysa
+- text: Ben yenik düştüm, bana yardım et!
+- text: — Kamer Suresi, 10

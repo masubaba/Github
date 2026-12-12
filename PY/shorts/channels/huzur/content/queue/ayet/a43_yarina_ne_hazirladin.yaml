@@ -12,7 +12,7 @@ tags: [haşr suresi, ahiret, muhasebe, ayet, kuran, ayet meali, islam, huzur, sh
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: clock sunset
+  shared_query: clock sunset no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

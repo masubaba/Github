@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Güzel Söz Sadakadır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Güzel söz sadakadır. Namaza giderken atılan her adım sadakadır. Yoldan eziyet veren bir şeyi kaldırmak da sadakadır."
+  (Kaynak: Buhârî, 2989)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sadaka, güzel söz, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: cobblestone street morning landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Para olmadan
+  highlight: sadaka
+- text: Güzel söz sadakadır.
+- text: Namaza giderken atılan her adım sadakadır.
+- text: Yoldan eziyet veren bir şeyi kaldırmak da sadakadır.
+- text: — Buhârî, 2989

@@ -1,0 +1,29 @@
+mode: text
+style: psych_list
+title: Kur'an'da Bal Arısı 🐝
+description: |-
+  "Rabbin bal arısına: Dağlardan, ağaçlardan ve insanların yaptıkları çardaklardan kendine evler (kovanlar) edin. Sonra meyvelerin her birinden ye ve Rabbinin sana kolaylaştırdığı yaylım yollarına gir, diye ilham etti. Onların karınlarından renkleri çeşitli bir şerbet (bal) çıkar ki, onda insanlar için şifa vardır. Elbette bunda düşünen bir kavim için büyük bir ibret vardır."
+  (Nahl Suresi, 68-69)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [nahl suresi, arı, bal, tefekkür, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: honey bee flower no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bal arısına
+  highlight: ne ilham edildi?
+- text: 'Rabbin bal arısına: Dağlardan, ağaçlardan ve insanların'
+- text: yaptıkları çardaklardan kendine evler (kovanlar) edin.
+- text: Sonra meyvelerin her birinden ye ve Rabbinin sana
+- text: kolaylaştırdığı yaylım yollarına gir, diye ilham etti.
+- text: Onların karınlarından renkleri çeşitli bir şerbet (bal)
+- text: çıkar ki, onda insanlar için şifa vardır.
+- text: Elbette bunda düşünen bir kavim için büyük bir ibret vardır.
+- text: — Nahl Suresi, 68-69

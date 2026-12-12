@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: '"Kıyamet Günü Bizi Rezil Etme"'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Bize, peygamberlerin vasıtasıyla vadettiklerini de ikram et ve kıyamet gününde bizi rezil-rüsvay etme; şüphesiz sen vadinden caymazsın."
+  (Âl-i İmrân Suresi, 194)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [ahiret, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: dawn clouds landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: O gün
+  highlight: mahcup olmamak
+- text: Rabbimiz! Bize, peygamberlerin vasıtasıyla vadettiklerini de
+- text: ikram et ve kıyamet gününde bizi rezil-rüsvay etme;
+- text: şüphesiz sen vadinden caymazsın.
+- text: — Âl-i İmrân Suresi, 194

@@ -12,7 +12,7 @@ tags: [yardım, iyilik, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shor
 music_category: huzur
 ambient: water
 style_overrides:
-  shared_query: bridge over river
+  shared_query: bridge over river landscape no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

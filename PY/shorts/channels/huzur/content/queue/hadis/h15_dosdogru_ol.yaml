@@ -14,7 +14,7 @@ tags: [istikamet, iman, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shor
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: straight road sunrise
+  shared_query: straight road sunrise landscape no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

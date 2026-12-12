@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Rabbim, Beni Yalnız Bırakma"'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Beni yalnız bırakma! Sen, varislerin en hayırlısısın."
+  (Enbiyâ Suresi, 89)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz zekeriyya, yalnızlık, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: lone tree field sunset landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Yalnız
+  highlight: hissediyorsan
+- text: Rabbim! Beni yalnız bırakma!
+- text: Sen, varislerin en hayırlısısın.
+- text: — Enbiyâ Suresi, 89

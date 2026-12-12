@@ -13,7 +13,7 @@ tags: [hz yusuf, hüsnühatime, dua, kurandaki dualar, rabbena, islam, huzur, sh
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: sky clouds sunset
+  shared_query: sky clouds sunset landscape no people
   label: DUA
   accent: '0xE9C46A'
   numbered: false

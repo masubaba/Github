@@ -12,7 +12,7 @@ tags: [bakara suresi, sabır, inna lillahi, ayet, kuran, ayet meali, islam, huzu
 music_category: huzur
 ambient: rain
 style_overrides:
-  shared_query: rain lake
+  shared_query: rain lake landscape no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

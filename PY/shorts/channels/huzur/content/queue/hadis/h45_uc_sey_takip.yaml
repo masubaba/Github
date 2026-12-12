@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Ölüyü Üç Şey Takip Eder
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Ölüyü üç şey takip eder; ikisi geri döner, biri onunla kalır. Ailesi, malı ve ameli takip eder. Ailesi ve malı döner, ameli kalır."
+  (Kaynak: Buhârî, 6514)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [ahiret, amel, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: cemetery cypress trees landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kabre
+  highlight: ne gelir?
+- text: Ölüyü üç şey takip
+- text: eder; ikisi geri döner,
+- text: biri onunla kalır.
+- text: Ailesi, malı ve ameli takip eder.
+- text: Ailesi ve malı döner, ameli kalır.
+- text: — Buhârî, 6514

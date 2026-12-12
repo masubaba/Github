@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Komşusu Kendisinden Emin Olmayan
+description: |-
+  Peygamberimiz (s.a.v.) üç kez şöyle buyurdu:
+  "Allah'a yemin ederim, iman etmiş olmaz! Kim, ey Allah'ın Resulü? diye soruldu. Komşusu, kötülüklerinden emin olmayan kimse, buyurdu."
+  (Kaynak: Buhârî, 6016)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [komşu, iman, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: apartment windows night landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Komşun senden
+  highlight: emin mi?
+- text: Allah'a yemin ederim, iman etmiş olmaz!
+- text: Kim, ey Allah'ın Resulü? diye soruldu.
+- text: Komşusu, kötülüklerinden emin olmayan kimse, buyurdu.
+- text: — Buhârî, 6016

@@ -14,7 +14,7 @@ tags: [sofra adabı, besmele, hadis, hadis-i şerif, peygamberimiz, islam, huzur
 music_category: huzur
 ambient: birds
 style_overrides:
-  shared_query: bread olives table
+  shared_query: bread olives table no people
   label: HADİS
   accent: '0xE9C46A'
   numbered: false

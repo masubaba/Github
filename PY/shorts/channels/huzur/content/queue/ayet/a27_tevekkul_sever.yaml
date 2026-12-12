@@ -12,7 +12,7 @@ tags: [ali imran suresi, tevekkül, ayet, kuran, ayet meali, islam, huzur, short
 music_category: huzur
 ambient: wind
 style_overrides:
-  shared_query: eagle sky mountains
+  shared_query: eagle sky mountains no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

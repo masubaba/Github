@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Cennet Sana Ayakkabı Bağından Daha Yakın
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Cennet her birinize ayakkabısının bağından daha yakındır. Cehennem de öyledir."
+  (Kaynak: Buhârî, 6488)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [cennet, amel, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: garden path landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Cennet
+  highlight: ne kadar yakın?
+- text: Cennet her birinize ayakkabısının bağından daha yakındır.
+- text: Cehennem de öyledir.
+- text: — Buhârî, 6488

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: İhlâs Suresi'nin Anlamı
+description: |-
+  "De ki: O, Allah birdir. Allah sameddir. O, doğurmamış ve doğmamıştır. Onun hiçbir dengi yoktur."
+  (İhlâs Suresi, 1-4)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [ihlas suresi, tevhid, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night sky crescent moon landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Allah'ı
+  highlight: anlatan sure
+- text: 'De ki: O, Allah birdir. Allah sameddir.'
+- text: O, doğurmamış ve doğmamıştır.
+- text: Onun hiçbir dengi yoktur.
+- text: — İhlâs Suresi, 1-4

@@ -12,7 +12,7 @@ tags: [talak suresi, tevekkül, rızık, ayet, kuran, ayet meali, islam, huzur, 
 music_category: huzur
 ambient: birds
 style_overrides:
-  shared_query: forest path light
+  shared_query: forest path light landscape no people
   label: AYET
   accent: '0xE9C46A'
   numbered: false

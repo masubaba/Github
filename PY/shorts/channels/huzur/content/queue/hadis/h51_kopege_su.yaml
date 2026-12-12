@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Susuz Bir Köpeğe Su Veren Adam
+description: |-
+  Peygamberimiz (s.a.v.) şu olayı anlattı:
+  "Bir adam susuz bir köpeği görünce kuyuya inip mestine su doldurdu ve köpeğe içirdi. Allah ondan razı oldu ve onu bağışladı."
+  (Kaynak: Buhârî, 6009)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [merhamet, hayvan sevgisi, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: dog drinking water no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Küçük bir iyilik
+  highlight: büyük bir mükâfat
+- text: Bir adam susuz bir köpeği görünce kuyuya inip
+- text: mestine su doldurdu ve köpeğe içirdi.
+- text: Allah ondan razı oldu ve onu bağışladı.
+- text: — Buhârî, 6009

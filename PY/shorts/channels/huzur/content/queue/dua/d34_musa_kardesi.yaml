@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Hz. Musa'nın Kardeşi İçin Duası
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbim, beni ve kardeşimi bağışla, bizi rahmetine kabul et. Zira sen merhametlilerin en merhametlisisin!"
+  (A'râf Suresi, 151)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz musa, kardeş, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: two trees hill landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kardeşin için
+  highlight: dua et
+- text: Ey Rabbim, beni ve kardeşimi
+- text: bağışla, bizi rahmetine kabul et.
+- text: Zira sen merhametlilerin en merhametlisisin!
+- text: — A'râf Suresi, 151

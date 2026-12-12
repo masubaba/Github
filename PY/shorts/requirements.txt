@@ -1,9 +1,6 @@
-requests
+﻿requests
 python-dotenv
 PyYAML
 google-api-python-client
 google-auth-oauthlib
 google-auth-httplib2
-# Mevcut .venv MSYS2 Python ile kurulu; google-auth>=2.46 cryptography (Rust derlemesi) istiyor.
-# Resmi CPython'a geçilirse bu sabitleme kaldırılabilir.
-google-auth<2.46

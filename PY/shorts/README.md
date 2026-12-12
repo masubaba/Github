@@ -1,4 +1,4 @@
-# YouTube Shorts üretici
+﻿# YouTube Shorts üretici
 
 Senaryo (YAML) → seslendirme (Piper / Windows SAPI) → stok video (Pexels) → 9:16 video (ffmpeg, altyazılı) → YouTube'a **private** yükleme.
 Tüm araçlar ücretsiz. Kanal konusundan bağımsızdır.
@@ -7,11 +7,11 @@ Tüm araçlar ücretsiz. Kanal konusundan bağımsızdır.
 
 ```powershell
 cd C:\WORKS\PY\shorts
-C:\WORKS\.venv\bin\python.exe -m pip install -r requirements.txt
+C:\WORKS\.venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env      # sonra anahtarları doldur
-C:\WORKS\.venv\bin\python.exe main.py check
-C:\WORKS\.venv\bin\python.exe main.py build content\ornek.yaml
-C:\WORKS\.venv\bin\python.exe main.py build content\ornek.yaml --upload
+C:\WORKS\.venv\Scripts\python.exe main.py check
+C:\WORKS\.venv\Scripts\python.exe main.py build content\ornek.yaml
+C:\WORKS\.venv\Scripts\python.exe main.py build content\ornek.yaml --upload
 ```
 
 Çıktı: `output\<isim>\<isim>.mp4`
@@ -40,6 +40,6 @@ Not: Doğrulanmamış (test modundaki) Google projelerinden API ile yüklenen vi
 
 Daha süslü animasyonlu şablonlar istenirse ayrı bir Remotion (Node.js) projesi eklenebilir; ffmpeg hattı ondan bağımsız çalışır.
 
-## Not: Python
+## Python
 
-`C:\WORKS\.venv` MSYS2 Python ile oluşturulmuş. Saf Python paketleri çalışıyor, ama derlenmiş paketler (cryptography, onnxruntime, numpy vb.) için tekerlek yok. Bu yüzden `google-auth<2.46` sabitlendi. İleride resmi CPython'a geçmek önerilir.
+`C:\WORKS\.venv` resmi Python 3.14 ile oluşturuldu (3.15'te Piper'ın ihtiyaç duyduğu onnxruntime henüz yok). Eski MSYS2 ortamı `C:\WORKS\.venv-msys2-yedek` olarak duruyor; sorun çıkmazsa silinebilir.

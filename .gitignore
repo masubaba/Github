@@ -364,3 +364,4 @@ FodyWeavers.xsd
 # Python sanal ortamı (git'te tutulmaz)
 .venv/
 
+.venv-msys2-yedek/

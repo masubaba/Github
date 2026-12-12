@@ -1,0 +1,14 @@
+# Örnek senaryo. Her sahne: seslendirilecek metin + Pexels arama sorgusu (İngilizce daha iyi sonuç verir).
+# Konu fark etmez: yeni bir dosya kopyala, metinleri değiştir.
+title: "Bilmediğin 3 ilginç bilgi"
+description: "Kısa ve ilginç bilgiler."
+tags: ["bilgi", "ilginç"]
+scenes:
+  - text: "Ahtapotların üç kalbi vardır."
+    query: "octopus underwater"
+  - text: "Bal doğru saklanırsa binlerce yıl bozulmaz."
+    query: "honey jar"
+  - text: "Bir bulut ortalama beş yüz ton ağırlığındadır."
+    query: "clouds sky timelapse"
+  - text: "Daha fazlası için takipte kal!"
+    query: "city night aerial"

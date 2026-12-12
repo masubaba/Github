@@ -1,0 +1,72 @@
+"""Ortak yardımcılar: yapılandırma, yollar, ffmpeg çağrıları."""
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+import yaml
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parent.parent
+OUTPUT = ROOT / "output"
+CACHE = ROOT / "cache"
+
+load_dotenv(ROOT / ".env")
+
+
+def load_config(path: str | Path | None = None) -> dict:
+    with open(path or ROOT / "config.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def load_script(path: str | Path) -> dict:
+    with open(path, encoding="utf-8") as f:
+        data = yaml.safe_load(f)
+    if not data.get("scenes"):
+        raise ValueError(f"{path}: 'scenes' listesi boş")
+    return data
+
+
+def resolve(p: str | Path) -> Path:
+    p = Path(p)
+    return p if p.is_absolute() else ROOT / p
+
+
+def env(name: str, default: str | None = None) -> str | None:
+    val = os.getenv(name, default)
+    if val and val.startswith("buraya_"):
+        return None  # yer tutucu: ayarlanmamış say
+    return val
+
+
+def need_binary(name: str) -> str:
+    exe = shutil.which(name)
+    if not exe:
+        raise RuntimeError(f"'{name}' PATH'te bulunamadı. ffmpeg kurulu mu?")
+    return exe
+
+
+def run(cmd: list[str]) -> None:
+    proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if proc.returncode != 0:
+        raise RuntimeError(f"Komut başarısız ({proc.returncode}): {' '.join(map(str, cmd))}\n{proc.stderr[-2000:]}")
+
+
+def ffmpeg(*args: str) -> None:
+    run([need_binary("ffmpeg"), "-hide_banner", "-loglevel", "error", "-y", *map(str, args)])
+
+
+def duration(path: str | Path) -> float:
+    out = subprocess.run(
+        [need_binary("ffprobe"), "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)],
+        capture_output=True, text=True, check=True,
+    ).stdout
+    return float(json.loads(out)["format"]["duration"])
+
+
+def ff_path(p: str | Path) -> str:
+    """ffmpeg filtre içinde kullanılacak Windows yolu (C\\:/...)."""
+    return str(Path(p).resolve()).replace("\\", "/").replace(":", "\\:")

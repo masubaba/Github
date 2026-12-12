@@ -1,0 +1,12 @@
+# Gizli bilgiler
+.env
+credentials/*
+!credentials/README.md
+client_secret*.json
+token*.json
+
+# Üretilen dosyalar
+output/
+cache/
+tools/
+__pycache__/

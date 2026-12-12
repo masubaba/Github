@@ -1,0 +1,43 @@
+# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
+# sadece buradaki varsayılanları ve content/ altındaki senaryoları değiştir.
+
+channel:
+  name: "Kanalım"              # açıklama sonuna eklenir
+  language: "tr"
+  default_tags: ["shorts"]
+  description_footer: "#Shorts"
+  category_id: "22"             # 22 = People & Blogs, 27 = Education, 28 = Science & Tech, 24 = Entertainment
+  privacy: "private"            # private | unlisted | public  (varsayılan: private)
+  made_for_kids: false
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  crf: 20
+  preset: "medium"
+  scene_padding: 0.35           # her sahnenin sonuna eklenecek sessizlik (sn)
+  background_color: "0x111111"  # Pexels yoksa düz arka plan
+  music_volume: 0.12            # assets/music içinde mp3 varsa rastgele biri eklenir (0 = kapalı)
+
+subtitles:
+  enabled: true
+  font: "C:/Windows/Fonts/arialbd.ttf"
+  size: 64
+  color: "white"
+  border_color: "black"
+  border_width: 5
+  max_chars_per_line: 22
+  y: "h*0.70"                   # ffmpeg ifadesi; dikey konum
+
+tts:
+  engine: "piper"               # piper | sapi  (piper yoksa otomatik sapi'ye düşer)
+  piper_exe: "tools/piper/piper.exe"
+  piper_model: "tools/voices/tr_TR-dfki-medium.onnx"
+  length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
+  sapi_voice: ""                # boş = sistem varsayılanı
+
+pexels:
+  orientation: "portrait"
+  size: "medium"                # large | medium | small
+  per_page: 8

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Power of FREE: Why Free Feels So Good'
+description: |-
+  The zero-price effect: research found people overreact to free offers, choosing free items even when a cheap option is a better deal.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [free, zero price effect, marketing psychology, money, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden beach waves
+scenes:
+- text: Why FREE
+  highlight: is so powerful
+- text: This is the zero-price effect
+- text: 1. Cheap vs free changes our choices
+- text: 2. People picked the free chocolate
+- text: 3. Even when the cheap one was a better deal
+- text: Free isn't always the best deal

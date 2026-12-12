@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Fire Facts You Never Learned 🔥
+description: |-
+  Fire facts: the fire triangle, why blue flames are hotter and why flames are round in space.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fire, science facts, physics, chemistry, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Fire is *weirder* than you think.
+  query: fire
+- text: 'Fire needs three things: heat, fuel and *oxygen*.'
+  query: campfire
+- text: Remove one and the fire goes *out*.
+  query: candle smoke
+- text: '*Blue* flames are usually hotter than orange ones.'
+  query: blue flame
+- text: In space, flames form round *balls*.
+  query: space
+- text: That's because hot air can't *rise* without gravity.
+  query: candle
+- text: Follow for more *science* facts like this.
+  query: fireplace

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Ancient Wonder Would You Visit? 🏛️
+label: which wonder would you visit?
+description: |-
+  The pyramids, the Colosseum, Machu Picchu or the Great Wall. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [travel, wonders, history, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: pyramids giza
+  duration: 5
+  text: pyramids
+- query: colosseum
+  duration: 5
+  text: colosseum
+- query: machu picchu
+  duration: 5
+  text: machu picchu
+- query: great wall china
+  duration: 5
+  text: great wall

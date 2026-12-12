@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Helping Others Can Help You
+description: |-
+  Research links volunteering and helping others with better mood and wellbeing.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [helping others, volunteering, kindness, wellbeing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset beach
+scenes:
+- text: Helping others
+  highlight: helps you too
+- text: 1. Helping can shift focus off your worries
+- text: 2. Volunteering is linked to better wellbeing
+- text: 3. It can make you feel more connected
+- text: 4. Small help counts too
+- text: Who can you help this week?

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Staircase to Climb 🪜
+label: Pick a staircase to climb
+description: |-
+  Spiral stairs, garden steps, forest steps or beach stairs. Where do they lead?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [stairs, aesthetic, architecture, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: spiral staircase
+  duration: 4.5
+  text: A
+- query: garden stairs
+  duration: 4.5
+  text: B
+- query: stone steps forest
+  duration: 4.5
+  text: C
+- query: beach stairs
+  duration: 4.5
+  text: D

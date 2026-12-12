@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Dinosaur Facts Your Teachers Got Wrong 🦖
+description: |-
+  Dinosaur facts: many had feathers, they lived on every continent and T. rex's short arms were surprisingly strong.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dinosaurs, t rex, prehistoric, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Dinosaurs looked *different* than in old movies.
+  query: dinosaur
+- text: Many dinosaurs were actually covered in *feathers*.
+  query: feathers
+- text: Dinosaurs lived on every continent, even *Antarctica*.
+  query: antarctica
+- text: T. rex arms were short, but *strong*.
+  query: t rex
+- text: Some long-necked dinosaurs were over *30 meters* long.
+  query: dinosaur skeleton
+- text: Which dinosaur is your *favorite*? Comment below.
+  query: fossil

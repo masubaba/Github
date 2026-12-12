@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Weirdest Animal Defenses 🦨
+description: |-
+  Strange animal defenses: opossums playing dead, hagfish slime, bombardier beetles and sea cucumbers that throw out their organs.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [animal defenses, weird animals, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Animals have the *weirdest* ways to survive.
+  query: kinetic sand cutting
+- text: Opossums can *play dead* when threatened.
+  query: opossum
+- text: Hagfish release clouds of *slime* in seconds.
+  query: satisfying slime
+- text: Bombardier beetles spray *boiling-hot* chemicals.
+  query: beetle
+- text: Pufferfish *inflate* into spiky balls.
+  query: pufferfish
+- text: Some sea cucumbers push out their *organs* to escape.
+  query: sea cucumber
+- text: Which one is the *weirdest*? Comment below.
+  query: ocean floor

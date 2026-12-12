@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Cozy Mug ☕
+label: Pick your cozy mug
+description: |-
+  Coffee, tea by the snow, hot chocolate or a mug with a book. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cozy, hot drinks, hygge, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: coffee mug
+  duration: 4.5
+  text: A
+- query: tea mug snow
+  duration: 4.5
+  text: B
+- query: hot chocolate marshmallow
+  duration: 4.5
+  text: C
+- query: mug book
+  duration: 4.5
+  text: D

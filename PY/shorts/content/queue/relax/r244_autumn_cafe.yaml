@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick an Autumn Café 🍂
+label: Pick an autumn café
+description: |-
+  Warm drinks and falling leaves. Which autumn café would you pick?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [autumn, cafe, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: autumn cafe street
+  duration: 4.5
+  text: A
+- query: cafe window autumn
+  duration: 4.5
+  text: B
+- query: pumpkin latte
+  duration: 4.5
+  text: C
+- query: cafe terrace leaves
+  duration: 4.5
+  text: D

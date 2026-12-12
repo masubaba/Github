@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Otters Are Even Cuter Than You Think 🦦
+description: |-
+  Otter facts: the densest fur of any animal, rock tools and a skin pocket for storing their favorite rock.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [otters, sea otter, cute animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Otters are *even* cuter than you think.
+  query: sea otter
+- text: Sea otters have the *densest* fur of any animal.
+  query: otter fur
+- text: Up to around *a million* hairs in a square inch.
+  query: otter closeup
+- text: They use *rocks* to crack open shellfish.
+  query: otter eating
+- text: They keep a favorite rock in a skin *pocket*.
+  query: otter floating
+- text: Tag someone who *loves* otters.
+  query: otters playing

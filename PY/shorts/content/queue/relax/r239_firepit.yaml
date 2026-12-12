@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Firepit to Sit Around 🔥
+label: Pick a firepit to sit around
+description: |-
+  Backyard, beach, snow or forest firepit. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [firepit, campfire, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: backyard firepit
+  duration: 4.5
+  text: A
+- query: beach firepit
+  duration: 4.5
+  text: B
+- query: snow firepit
+  duration: 4.5
+  text: C
+- query: forest campfire
+  duration: 4.5
+  text: D

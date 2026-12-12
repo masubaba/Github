@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Most People Think They're Above-Average Drivers
+description: |-
+  The overconfidence effect: in a famous study, most drivers rated themselves above average, which can't all be true.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [overconfidence, cognitive bias, driving, self awareness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: road sunset ocean
+scenes:
+- text: Most people think they're
+  highlight: above average
+- text: This is the overconfidence effect
+- text: 1. Most drivers rated themselves above average
+- text: 2. That's mathematically impossible
+- text: 3. We often overrate our skills
+- text: Stay humble and keep learning

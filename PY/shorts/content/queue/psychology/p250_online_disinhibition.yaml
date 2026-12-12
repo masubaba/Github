@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why People Act Differently Online
+description: |-
+  The online disinhibition effect: people may say things online they'd never say in person.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [online behavior, social media, internet, psychology facts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night city calm sea
+scenes:
+- text: Why people act
+  highlight: differently online
+- text: This is the online disinhibition effect
+- text: 1. Screens make us feel less seen
+- text: 2. We don't see others' reactions
+- text: 3. So people say things they wouldn't in person
+- text: Type like they're in front of you

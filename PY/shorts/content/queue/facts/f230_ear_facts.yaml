@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Weird Facts About Your Ears 👂
+description: |-
+  Ear facts: ears get longer with age, earwax cleans itself, cotton swabs push wax in and your ears still hear while you sleep.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ears, human body, hearing, body facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your ears are *weirder* than you think.
+  query: ear
+- text: Studies show ears get slightly *longer* with age.
+  query: old man
+- text: Earwax helps *clean* and protect your ears.
+  query: kinetic sand
+- text: Cotton swabs can push wax *deeper*.
+  query: cotton swabs
+- text: Your ears keep *hearing* while you sleep.
+  query: sleeping
+- text: Your brain just *filters* most sounds out.
+  query: brain
+- text: Follow for more *body* facts.
+  query: satisfying slime

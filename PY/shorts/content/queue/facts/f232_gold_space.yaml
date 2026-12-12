@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Gold Came From Exploding Stars ✨
+description: |-
+  Why gold is valuable: it's rare, doesn't rust and much of it may have formed in collisions of neutron stars.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [gold, space facts, science facts, chemistry, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The gold in your jewelry may have come from *space*.
+  query: gold jewelry
+- text: Much of it likely formed when *neutron stars* collided.
+  query: star explosion
+- text: Scientists saw such a collision make heavy metals in *2017*.
+  query: telescope
+- text: Gold doesn't *rust* or tarnish.
+  query: gold coins
+- text: It's soft and easy to *shape*.
+  query: gold leaf
+- text: And it's *rare*, which makes it valuable.
+  query: gold bars
+- text: Mind *blown*? Follow for more.
+  query: galaxy

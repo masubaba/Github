@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Egg Facts That Will Surprise You 🥚
+description: |-
+  Egg facts: brown vs white eggs, the float test for freshness, the spin test for boiled eggs and thousands of tiny pores in the shell.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eggs, kitchen tips, food facts, cooking, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Egg facts you'll *actually* use.
+  query: eggs
+- text: Brown and white eggs are basically the *same* inside.
+  query: brown eggs
+- text: Shell color depends on the hen's *breed*.
+  query: chicken
+- text: Fresh eggs *sink* in water. Older ones can float.
+  query: egg water
+- text: A boiled egg spins *smoothly*. A raw one wobbles.
+  query: egg spinning
+- text: An eggshell has *thousands* of tiny pores.
+  query: egg macro
+- text: How do *you* like your eggs? Comment below.
+  query: fried egg

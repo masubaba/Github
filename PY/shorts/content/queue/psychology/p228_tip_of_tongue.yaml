@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Words Get Stuck on the Tip of Your Tongue
+description: |-
+  Tip-of-the-tongue moments are common. You know the word, but can't reach it. Here's why it happens.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [tip of the tongue, memory, language, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why words get stuck
+  highlight: on your tongue
+- text: 1. You know the word but can't say it
+- text: 2. You may recall the first letter
+- text: 3. It happens to almost everyone
+- text: 4. The word often pops up later
+- text: Stop trying, and it usually comes back

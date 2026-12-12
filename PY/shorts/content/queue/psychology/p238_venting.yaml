@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Does Venting Anger Actually Help?
+description: |-
+  A well-known study found venting anger by hitting a punching bag didn't reduce anger. Calming down worked better.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [anger, venting, emotions, psychology myths, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea calm
+scenes:
+- text: Does venting anger
+  highlight: really help?
+- text: 1. Many think hitting things releases anger
+- text: 2. A study tested it with a punching bag
+- text: 3. Venting kept anger high
+- text: 4. Calming activities helped more
+- text: Breathe first, talk later

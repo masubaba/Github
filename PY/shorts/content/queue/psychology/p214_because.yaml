@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Power of the Word 'Because'
+description: |-
+  A classic study found people were more likely to let someone skip a copier line when they gave a reason, even a weak one.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [because, persuasion, influence, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon calm
+scenes:
+- text: The power of
+  highlight: '''because'''
+- text: 1. People asked to cut a copier line
+- text: 2. 'May I use it?' got fewer yeses
+- text: 3. Adding 'because I'm in a rush' got more
+- text: 4. Even 'because I need copies' worked
+- text: Reasons matter, even small ones

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Lake Facts That Sound Unreal 🏞️
+description: |-
+  Lake facts: Lake Baikal's depth and age, the Caspian Sea being a lake and Australia's bright pink Lake Hillier.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lakes, geography facts, nature, earth facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Lake facts that sound *unreal*.
+  query: lake
+- text: Russia's Lake Baikal is the *deepest* lake on Earth.
+  query: lake baikal
+- text: It's also one of the *oldest*, about 25 million years.
+  query: frozen lake
+- text: It holds about *a fifth* of Earth's unfrozen surface fresh water.
+  query: clear water
+- text: The Caspian Sea is actually the *largest* lake.
+  query: sea shore
+- text: Australia's Lake Hillier is bright *pink*.
+  query: pink lake
+- text: Which lake would you *visit*? Comment below.
+  query: mountain lake

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why $9.99 Feels So Much Cheaper Than $10
+description: |-
+  The left-digit effect: we focus on the first digit of a price, so $9.99 can feel much cheaper than $10.00.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [pricing, left digit effect, shopping psychology, money, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea waves sunset
+scenes:
+- text: Why $9.99 feels
+  highlight: so much cheaper
+- text: This is called the left-digit effect
+- text: 1. We read prices from left to right
+- text: 2. The first digit sticks most
+- text: 3. So $9.99 feels closer to $9
+- text: Round prices up in your head

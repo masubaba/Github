@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Do Giant Steel Ships Float? 🚢
+description: |-
+  Why huge steel ships float: displacement, Archimedes' principle and the air inside the hull.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ships, physics, science explained, archimedes, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How does a giant *steel* ship float?
+  query: cargo ship
+- text: A ship pushes *water* out of the way.
+  query: ship ocean
+- text: The water pushes *back* up on it.
+  query: waves
+- text: If it pushes away enough water, it *floats*.
+  query: ship harbor
+- text: Its hollow hull is mostly *air*.
+  query: ship hull
+- text: This idea goes back to *Archimedes*.
+  query: ancient greek
+- text: Mind *blown*? Follow for more.
+  query: ship sunset

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Berry Is Your Favorite? 🍓
+label: which berry is your favorite?
+description: |-
+  Strawberries, blueberries, raspberries or blackberries. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [berries, fruit, summer, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: strawberries
+  duration: 5
+  text: strawberries
+- query: blueberries
+  duration: 5
+  text: blueberries
+- query: raspberries
+  duration: 5
+  text: raspberries
+- query: blackberries
+  duration: 5
+  text: blackberries

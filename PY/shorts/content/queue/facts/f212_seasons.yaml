@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do We Have Seasons? 🌍
+description: |-
+  Why Earth has seasons: it's the tilt of Earth's axis, not distance from the Sun. Earth is actually closest to the Sun in January.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [seasons, earth, science explained, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do we have *seasons*? Most people get this wrong.
+  query: seasons
+- text: It's *not* about distance from the Sun.
+  query: sun
+- text: Earth is actually *closest* to the Sun in January.
+  query: winter snow
+- text: Seasons happen because Earth is *tilted*.
+  query: earth from space
+- text: Its axis leans about *23.4* degrees.
+  query: globe
+- text: The half tilted toward the Sun gets *summer*.
+  query: summer field
+- text: Now you know. *Follow* for more.
+  query: autumn leaves

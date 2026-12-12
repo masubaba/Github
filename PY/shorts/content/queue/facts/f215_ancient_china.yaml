@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Ancient Chinese Inventions You Use Every Day 🏮
+description: |-
+  Ancient China facts: paper, the compass, gunpowder and printing, plus the Terracotta Army and the secret of silk.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ancient china, inventions, history facts, china, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You use *ancient Chinese* inventions every day.
+  query: chinese lanterns
+- text: '*Paper* was developed in China about 2,000 years ago.'
+  query: paper
+- text: So were the *compass* and gunpowder.
+  query: compass
+- text: Early *printing* also came from China.
+  query: old book
+- text: The Terracotta Army has around *8,000* clay soldiers.
+  query: terracotta army
+- text: China kept *silk* making secret for centuries.
+  query: silk
+- text: Which invention *matters* most? Comment below.
+  query: great wall

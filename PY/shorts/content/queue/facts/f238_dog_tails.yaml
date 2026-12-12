@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What Your Dog's Tail Is Really Saying 🐕
+description: |-
+  Dog tail wagging facts: not always happy, wag direction may matter and what different wags can mean.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dogs, dog behavior, dog facts, pets, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: A wagging tail *doesn't* always mean happy.
+  query: dog wagging
+- text: Dogs wag to *communicate* many feelings.
+  query: dog
+- text: A study found wags may lean *right* for good feelings.
+  query: happy dog
+- text: And lean *left* when something feels off.
+  query: dog looking
+- text: A stiff, high wag can signal *tension*.
+  query: dog alert
+- text: Watch the *whole* body, not just the tail.
+  query: dogs playing
+- text: What does *your* dog do? Comment below.
+  query: puppy

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Trees Are Amazing 🌳
+description: |-
+  Tree facts: big trees drink huge amounts of water, rings show age, baobabs store water and the dragon blood tree bleeds red sap.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [trees, nature facts, plants, earth facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Trees are *way* more amazing than you think.
+  query: big tree
+- text: A large tree can pull up *hundreds* of liters of water a day.
+  query: forest
+- text: Tree rings can show how *old* a tree is.
+  query: tree rings
+- text: They can even reveal past *droughts*.
+  query: dry land
+- text: Baobab trees store water in their *trunks*.
+  query: baobab tree
+- text: The dragon blood tree has *red* sap.
+  query: dragon tree
+- text: Hug a tree today. *Follow* for more.
+  query: forest sunlight

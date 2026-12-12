@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Garden Gate Would You Open? 🚪
+label: Which garden gate would you open?
+description: |-
+  Wooden gate, iron gate, flower arch or stone arch. Which one leads you in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [garden, secret garden, cottagecore, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: wooden gate garden
+  duration: 4.5
+  text: A
+- query: iron gate
+  duration: 4.5
+  text: B
+- query: flower arch
+  duration: 4.5
+  text: C
+- query: stone arch
+  duration: 4.5
+  text: D

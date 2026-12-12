@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Asch Experiment: Would You Follow the Crowd?'
+description: |-
+  Asch's conformity studies: people sometimes gave obviously wrong answers to match the group.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [asch experiment, conformity, peer pressure, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea clouds
+scenes:
+- text: Would you follow
+  highlight: the crowd?
+- text: 1. People compared simple line lengths
+- text: 2. Actors in the group gave wrong answers
+- text: 3. Many people went along at least once
+- text: 4. One ally made it easier to disagree
+- text: Your view matters, even if you're alone

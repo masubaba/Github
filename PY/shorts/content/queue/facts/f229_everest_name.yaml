@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Mount Everest Wasn't Its Name ⛰️
+description: |-
+  How Mount Everest got its name: George Everest, the local names Chomolungma and Sagarmatha, and how he said his name.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mount everest, history facts, geography, names, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Mount Everest *wasn't* its original name.
+  query: mount everest
+- text: In 1865, it was named after surveyor *George Everest*.
+  query: old map
+- text: He may never have even *seen* the mountain.
+  query: himalaya
+- text: In Tibetan, it's called *Chomolungma*.
+  query: tibet
+- text: In Nepali, it's called *Sagarmatha*.
+  query: nepal
+- text: And he pronounced his name *Eve-rest*.
+  query: snow peak
+- text: Follow for more *history* facts.
+  query: mountains

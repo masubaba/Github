@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Watch Fireworks? 🎆
+label: Where would you watch fireworks?
+description: |-
+  Over a river, a beach, a rooftop or a mountain. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [fireworks, celebration, night, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: fireworks river
+  duration: 4.5
+  text: A
+- query: fireworks beach
+  duration: 4.5
+  text: B
+- query: fireworks rooftop
+  duration: 4.5
+  text: C
+- query: fireworks mountain
+  duration: 4.5
+  text: D

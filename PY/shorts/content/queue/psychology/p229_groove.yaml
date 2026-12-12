@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Some Songs Make You Want to Dance
+description: |-
+  Research on 'groove' suggests a medium amount of rhythmic surprise makes music feel most danceable.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [music, dance, rhythm, music psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset beach waves
+scenes:
+- text: Why some songs make you
+  highlight: want to dance
+- text: 1. Some beats pull your body to move
+- text: 2. Researchers call this feeling groove
+- text: 3. A bit of rhythmic surprise feels best
+- text: 4. Too simple or too complex feels flat
+- text: What song makes you dance?

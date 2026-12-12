@@ -1,0 +1,28 @@
+mode: relax
+title: Which Desert Color Is the Most Beautiful? 🏜️
+label: which desert color is best?
+description: |-
+  Red rocks, white sand, golden dunes or black lava. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [desert, landscapes, colors, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: red rock desert
+  duration: 5
+  text: red rocks
+- query: white sand desert
+  duration: 5
+  text: white sand
+- query: golden sand dunes
+  duration: 5
+  text: golden dunes
+- query: lava field
+  duration: 5
+  text: black lava

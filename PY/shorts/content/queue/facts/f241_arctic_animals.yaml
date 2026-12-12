@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Arctic Animal Facts That Sound Fake 🐋
+description: |-
+  Arctic animal facts: the narwhal's tusk is a tooth, walruses use tusks to climb, and polar bears and penguins never meet in the wild.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [arctic animals, narwhal, walrus, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Arctic animals are *stranger* than you think.
+  query: arctic
+- text: A narwhal's tusk is actually a giant *tooth*.
+  query: narwhal
+- text: It can grow over *two meters* long.
+  query: arctic ocean
+- text: Walruses use their tusks to *pull* themselves onto ice.
+  query: walrus
+- text: Polar bears and penguins *never* meet in the wild.
+  query: polar bear
+- text: Polar bears live in the north. Penguins live mostly in the *south*.
+  query: penguins
+- text: Which arctic animal is your *favorite*? Comment below.
+  query: snow ice

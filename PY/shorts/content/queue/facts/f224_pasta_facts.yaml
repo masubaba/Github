@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Pasta Facts Every Pasta Lover Should Know 🍝
+description: |-
+  Pasta facts: hundreds of shapes, what spaghetti means, how much pasta Italians eat and the Marco Polo myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pasta, italian food, food facts, cooking, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Pasta lovers, you *need* to know this.
+  query: pasta
+- text: There are *hundreds* of pasta shapes.
+  query: pasta shapes
+- text: '*Spaghetti* means little strings in Italian.'
+  query: spaghetti
+- text: Italians eat over *20 kg* of pasta per person a year.
+  query: italian kitchen
+- text: Marco Polo did *not* bring pasta to Italy.
+  query: italy
+- text: Pasta was already eaten there *before* his trip.
+  query: pasta cooking
+- text: What's your *favorite* pasta? Comment below.
+  query: pasta plate

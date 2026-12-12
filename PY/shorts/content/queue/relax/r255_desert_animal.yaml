@@ -1,0 +1,28 @@
+mode: relax
+title: Which Desert Animal Is the Cutest? 🦊
+label: which desert animal is cutest?
+description: |-
+  Fennec fox, camel, meerkat or desert tortoise. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [desert animals, cute animals, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: fennec fox
+  duration: 5
+  text: fennec fox
+- query: camel
+  duration: 5
+  text: camel
+- query: meerkat
+  duration: 5
+  text: meerkat
+- query: tortoise
+  duration: 5
+  text: tortoise

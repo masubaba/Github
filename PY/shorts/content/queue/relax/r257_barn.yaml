@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Barn in the Countryside 🏚️
+label: Pick a barn in the countryside
+description: |-
+  A red barn, a snowy barn, a sunset barn or an autumn barn. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [barn, countryside, farm life, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: red barn field
+  duration: 4.5
+  text: A
+- query: barn snow
+  duration: 4.5
+  text: B
+- query: barn sunset
+  duration: 4.5
+  text: C
+- query: barn autumn
+  duration: 4.5
+  text: D

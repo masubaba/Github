@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Uncertainty Is More Stressful Than Bad News
+description: |-
+  A study found people were more stressed when a shock was uncertain than when it was certain.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [uncertainty, stress, anxiety, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: foggy sea calm
+scenes:
+- text: Why not knowing
+  highlight: is so stressful
+- text: 1. In a study, people faced possible mild shocks
+- text: 2. Stress was highest when it was uncertain
+- text: 3. Knowing for sure was less stressful
+- text: 4. Our brains crave predictability
+- text: Focus on what you know right now

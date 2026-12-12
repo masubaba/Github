@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Curiosity Makes You Remember More
+description: |-
+  Research suggests being curious can boost memory, even for unrelated information learned at the same time.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [curiosity, memory, learning, study tips, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: starry ocean night
+scenes:
+- text: Curiosity makes you
+  highlight: remember more
+- text: 1. Curious brains are ready to learn
+- text: 2. A study found curiosity boosted memory
+- text: 3. Even for random facts seen at the same time
+- text: 4. Questions can spark curiosity
+- text: Ask 'why' before you study

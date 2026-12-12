@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Lyrics Make Studying Harder
+description: |-
+  The irrelevant speech effect: background speech and lyrics can disrupt reading and memory tasks.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [study music, study tips, focus, memory, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake sunrise
+scenes:
+- text: Why lyrics make
+  highlight: studying harder
+- text: This is the irrelevant speech effect
+- text: 1. Your brain processes words automatically
+- text: 2. Lyrics compete with what you're reading
+- text: 3. That can hurt memory and focus
+- text: Try instrumental music for studying

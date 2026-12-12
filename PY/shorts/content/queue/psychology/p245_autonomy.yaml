@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Love Making Our Own Choices
+description: |-
+  Self-determination theory suggests people thrive with autonomy, competence and connection.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self determination theory, motivation, autonomy, work, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea calm
+scenes:
+- text: Why we need
+  highlight: to choose for ourselves
+- text: 1. People thrive with a sense of choice
+- text: 2. Feeling capable matters too
+- text: 3. So does feeling connected
+- text: 4. Research links these to motivation
+- text: Choice makes effort feel lighter

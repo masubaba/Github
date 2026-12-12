@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Longest Mountain Range Is Underwater 🏔️
+description: |-
+  Mountain facts: the mid-ocean ridge, the Andes, why the Alps exist and why K2 is so deadly.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mountains, geography facts, earth facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The longest mountain range on Earth is *underwater*.
+  query: ocean
+- text: The mid-ocean ridge runs about *65,000 km*.
+  query: deep sea
+- text: On land, the *Andes* are the longest range.
+  query: andes
+- text: The Alps rose as *Africa* pushed into Europe.
+  query: alps
+- text: '*K2* is far deadlier to climb than Everest.'
+  query: k2 mountain
+- text: Which mountain would you *climb*? Comment below.
+  query: mountain peak

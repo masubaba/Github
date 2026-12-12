@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Snail Facts That Are Surprisingly Cool 🐌
+description: |-
+  Snail facts: slime that lets them crawl over sharp edges, being both male and female, and giant land snails.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [snail, animal facts, nature, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Snails are *cooler* than you think.
+  query: snail
+- text: Their slime lets them crawl over *sharp* edges.
+  query: snail macro
+- text: Garden snails are *both* male and female.
+  query: garden snail
+- text: Giant African land snails can reach about *20 cm*.
+  query: giant snail
+- text: Their shells grow *with* them.
+  query: snail shell
+- text: Slow but *amazing*. Follow for more.
+  query: snail leaf

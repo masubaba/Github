@@ -1,0 +1,28 @@
+mode: relax
+title: Which Seashell Is the Prettiest? 🐚
+label: which seashell is prettiest?
+description: |-
+  Spiral shell, conch, scallop or sand dollar. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [seashells, beach, ocean, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: seashell
+  duration: 5
+  text: spiral shell
+- query: conch shell
+  duration: 5
+  text: conch
+- query: scallop shell
+  duration: 5
+  text: scallop
+- query: sand dollar
+  duration: 5
+  text: sand dollar

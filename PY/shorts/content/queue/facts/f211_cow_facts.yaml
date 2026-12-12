@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Cow Facts You Didn't Know 🐄
+description: |-
+  Cow facts: one stomach with four chambers, hours of chewing cud each day and how much milk a dairy cow gives.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cow facts, cows, farm animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cows are *weirder* than you think.
+  query: cow
+- text: A cow's stomach has *four* chambers.
+  query: cows field
+- text: Cows bring food back up to chew it *again*.
+  query: cow eating
+- text: Farmers call this habit *chewing cud*.
+  query: cow closeup
+- text: They can spend around *eight hours* a day doing it.
+  query: cows grazing
+- text: A dairy cow can give *dozens* of liters of milk a day.
+  query: milk
+- text: Do you prefer *milk* or plant milk? Comment below.
+  query: farm

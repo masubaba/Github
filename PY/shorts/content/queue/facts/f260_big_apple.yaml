@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Is New York Called the Big Apple? 🍎
+description: |-
+  Where the Big Apple nickname came from: 1920s horse racing, a sportswriter and a 1970s tourism campaign.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [new york, big apple, history facts, nyc, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is New York called the *Big Apple*?
+  query: new york
+- text: The name spread through *horse racing* in the 1920s.
+  query: horse racing
+- text: A sportswriter, *John J. Fitz Gerald*, made it popular.
+  query: old newspaper
+- text: 'Big races in New York were the *big apple*: the top prize.'
+  query: racetrack
+- text: In the *1970s*, the city used it for tourism.
+  query: times square
+- text: Have you visited *NYC*? Comment below.
+  query: new york skyline

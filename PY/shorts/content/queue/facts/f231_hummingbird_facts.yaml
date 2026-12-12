@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Hummingbirds Live in Fast Forward 🐦
+description: |-
+  Hummingbird facts: hearts beating over 1,000 times a minute, nightly torpor and how much they need to eat.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hummingbird, birds, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Hummingbirds live life in *fast forward*.
+  query: hummingbird
+- text: Their hearts can beat over *1,000* times a minute.
+  query: hummingbird flying
+- text: They need to eat *many* times every hour.
+  query: hummingbird flower
+- text: At night, they can enter a deep sleep called *torpor*.
+  query: night
+- text: Their body cools and their heart *slows* way down.
+  query: bird sleeping
+- text: Tiny but *mighty*. Follow for more.
+  query: hummingbird closeup

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Everyday Inventions Made by Women 💡
+description: |-
+  Inventions by women: windshield wipers, the dishwasher, Kevlar, the car heater and a key early programming tool.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [inventions, women in history, history facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These everyday inventions were made by *women*.
+  query: lightbulb
+- text: '*Mary Anderson* patented windshield wipers in 1903.'
+  query: car rain
+- text: Josephine Cochrane invented a *dishwasher* in 1886.
+  query: dishwasher
+- text: Chemist Stephanie Kwolek invented *Kevlar* in 1965.
+  query: fabric
+- text: Margaret Wilcox patented an early *car heater*.
+  query: old car
+- text: Grace Hopper built one of the first *compilers*.
+  query: computer code
+- text: Which one *surprised* you? Comment below.
+  query: satisfying cutting

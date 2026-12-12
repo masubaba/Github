@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Stories Change Minds More Than Facts
+description: |-
+  Research suggests that getting absorbed in a story can shift beliefs more than a list of facts.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [storytelling, persuasion, communication, psychology facts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky calm sea
+scenes:
+- text: Why stories beat
+  highlight: facts
+- text: 1. Stories pull us into another world
+- text: 2. We feel instead of argue
+- text: 3. That can lower our defenses
+- text: 4. Stories are also easier to remember
+- text: Tell a story, then share the fact

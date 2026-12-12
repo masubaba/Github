@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Cuttlefish Are Ocean Geniuses 🦑
+description: |-
+  Cuttlefish facts: W-shaped pupils, color-changing skin despite likely color blindness, jet propulsion and passing a self-control test.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cuttlefish, squid, smart animals, ocean facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cuttlefish might be the *smartest* weird animal.
+  query: cuttlefish
+- text: 'Look closely: they have *W-shaped* pupils.'
+  query: cuttlefish eye
+- text: They change color in a *flash*.
+  query: cuttlefish colors
+- text: But scientists think they may be *colorblind*.
+  query: underwater
+- text: Cuttlefish passed a version of the *marshmallow* test.
+  query: shrimp
+- text: They waited for better food *later*.
+  query: reef
+- text: Ocean *geniuses*. Follow for more.
+  query: squid

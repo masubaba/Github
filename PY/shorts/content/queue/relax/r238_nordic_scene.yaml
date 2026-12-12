@@ -1,0 +1,28 @@
+mode: relax
+title: Which Nordic Scene Is Your Vibe? 🇳🇴
+label: which nordic scene is you?
+description: |-
+  Fjords, northern lights, red cabins or glaciers. Pick your Nordic vibe.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [nordic, scandinavia, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: fjord
+  duration: 5
+  text: fjords
+- query: northern lights norway
+  duration: 5
+  text: northern lights
+- query: red cabins norway
+  duration: 5
+  text: red cabins
+- query: glacier
+  duration: 5
+  text: glaciers

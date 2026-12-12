@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Potato Facts That Changed History 🥔
+description: |-
+  Potato facts: first farmed in the Andes, thousands of varieties in Peru, the Irish famine and potatoes grown in space.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [potato, food history, food facts, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The potato has a *wild* history.
+  query: potatoes
+- text: It was first farmed in the *Andes* thousands of years ago.
+  query: andes
+- text: Peru has *thousands* of potato varieties.
+  query: colorful potatoes
+- text: A potato disease led to the Irish famine in the *1840s*.
+  query: ireland
+- text: In 1995, potatoes were grown in *space*.
+  query: space shuttle
+- text: Fries, mash or *baked*? Comment below.
+  query: french fries

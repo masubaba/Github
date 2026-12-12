@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do Cats Love Boxes? 📦
+description: |-
+  Why cats love boxes: hiding helps cats cope with stress, and a study found shelter cats with boxes adapted faster.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cats, cat behavior, science explained, cat facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do cats *love* boxes so much?
+  query: cat box
+- text: Cats like small spaces where they feel *hidden*.
+  query: cat hiding
+- text: Hiding helps them feel *safe*.
+  query: cat
+- text: A study found shelter cats with boxes *settled* faster.
+  query: cat sleeping
+- text: Boxes may also keep them *warm*.
+  query: cat cozy
+- text: Does your cat *love* boxes? Comment below.
+  query: cute cat

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Baby Bird Is the Cutest? 🐣
+label: which baby bird is cutest?
+description: |-
+  Owl chick, penguin chick, duckling or baby robin. Pick the cutest.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [baby birds, cute animals, wholesome, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: owl chick
+  duration: 5
+  text: owl chick
+- query: penguin chick
+  duration: 5
+  text: penguin chick
+- query: duckling
+  duration: 5
+  text: duckling
+- query: baby bird nest
+  duration: 5
+  text: baby robin

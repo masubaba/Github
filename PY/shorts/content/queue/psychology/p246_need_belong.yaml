@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Humans Need to Belong
+description: |-
+  Researchers argue the need to belong is a basic human motivation, shaping how we think and feel.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [belonging, connection, loneliness, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: friends beach sunset
+scenes:
+- text: Why humans
+  highlight: need to belong
+- text: 1. Belonging is a basic human need
+- text: 2. Our ancestors survived in groups
+- text: 3. Being left out can feel painful
+- text: 4. Even small groups can meet this need
+- text: Find your people

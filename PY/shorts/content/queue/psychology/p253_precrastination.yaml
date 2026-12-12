@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Precrastination: Doing Things Too Early'
+description: |-
+  Precrastination: in studies, people often chose to start a task sooner, even when it meant more effort.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [precrastination, productivity, habits, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning calm sea
+scenes:
+- text: The opposite of
+  highlight: procrastination
+- text: This is called precrastination
+- text: 1. People carried a bucket to a finish line
+- text: 2. Many picked up the closer bucket first
+- text: 3. Even though it meant carrying it longer
+- text: Finishing early isn't always smarter

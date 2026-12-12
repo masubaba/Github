@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pencil and Pen Facts You Didn't Know ✏️
+description: |-
+  Stationery facts: pencils contain no lead, people once erased with bread, and the modern ballpoint pen's 1930s origin.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pencils, school, history facts, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your pencil *doesn't* contain lead.
+  query: pencils
+- text: It's actually *graphite* mixed with clay.
+  query: pencil drawing
+- text: Before rubber erasers, people used *bread* to erase.
+  query: bread
+- text: The modern ballpoint pen was patented by *László Bíró*.
+  query: pen
+- text: That was in the late *1930s*.
+  query: old notebook
+- text: Pen or *pencil*? Comment below.
+  query: writing

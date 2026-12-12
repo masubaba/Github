@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're Doing Too Much
+description: |-
+  Common signs you may be overcommitted, and a gentle reminder to slow down.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [burnout, overcommitted, self care, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea sunset
+scenes:
+- text: Signs you're
+  highlight: doing too much
+- text: 1. Your calendar has no empty space
+- text: 2. You're always rushing
+- text: 3. Hobbies feel like chores
+- text: 4. You can't remember your last real break
+- text: 5. You say yes before thinking

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cherry Blossom Spot 🌸
+label: Pick a cherry blossom spot
+description: |-
+  Park, river, temple or street. Where would you see the cherry blossoms?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cherry blossom, spring, japan aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cherry blossom park
+  duration: 4.5
+  text: A
+- query: cherry blossom river
+  duration: 4.5
+  text: B
+- query: cherry blossom temple
+  duration: 4.5
+  text: C
+- query: cherry blossom street
+  duration: 4.5
+  text: D

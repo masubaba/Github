@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Bad News Spreads Faster
+description: |-
+  Research suggests negative headlines and words can get more clicks. Here's why our brains lean toward bad news.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [negativity bias, news, social media, media psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: stormy sea clouds
+scenes:
+- text: Why bad news
+  highlight: spreads faster
+- text: 1. Our brains pay extra attention to threats
+- text: 2. Negative headlines often get more clicks
+- text: 3. So more negative news gets made
+- text: 4. The world can feel worse than it is
+- text: Balance your feed with good news

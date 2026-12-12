@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Starfish Aren't Even Fish ⭐
+description: |-
+  Sea star facts: not fish, no blood, regrowing arms, eating with their stomach outside their body and eyes on their arms.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [starfish, sea star, ocean facts, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: 'Here''s a surprise: starfish *aren''t* even fish.'
+  query: starfish
+- text: Scientists prefer the name *sea star*.
+  query: sea star
+- text: They have *no* blood. They pump seawater instead.
+  query: tide pool
+- text: Many can *regrow* lost arms.
+  query: starfish beach
+- text: They can push their stomach *out* to eat.
+  query: sea star underwater
+- text: They have a tiny *eye* at the tip of each arm.
+  query: starfish closeup
+- text: Which one is the *weirdest*? Comment below.
+  query: ocean floor

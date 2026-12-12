@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do We Have Wisdom Teeth? 🦷
+description: |-
+  Why humans have wisdom teeth: our ancestors had bigger jaws, many modern jaws are smaller and some people never get them at all.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [wisdom teeth, evolution, teeth, human body, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do we even have *wisdom teeth*?
+  query: teeth
+- text: Our ancestors had *bigger* jaws.
+  query: skull
+- text: They needed extra molars for *tough* food.
+  query: raw food
+- text: Many modern jaws are *smaller*.
+  query: smile
+- text: So wisdom teeth often don't have *room*.
+  query: dentist
+- text: Some people never get them at *all*.
+  query: toothbrush
+- text: Did you get yours *removed*? Comment below.
+  query: satisfying slime

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Turkey Facts That Sound Made Up 🇹🇷
+description: |-
+  Facts about Turkey: Göbekli Tepe, the underground cities of Cappadocia, Hagia Sophia, the real Saint Nicholas and the tulip's journey to Europe.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [turkey, history facts, travel facts, ancient history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Turkey facts that sound *made up*. All true.
+  query: istanbul
+- text: Göbekli Tepe is over *11,000* years old.
+  query: ancient stones
+- text: That's thousands of years *older* than Stonehenge.
+  query: stonehenge
+- text: Cappadocia has whole cities built *underground*.
+  query: cappadocia
+- text: Hagia Sophia was finished in *537 AD*.
+  query: hagia sophia
+- text: The real Saint Nicholas lived in *Myra*, in today's Turkey.
+  query: old church
+- text: Tulips reached Europe through the *Ottoman Empire*.
+  query: tulips
+- text: Have you been to *Turkey*? Comment below.
+  query: istanbul sunset

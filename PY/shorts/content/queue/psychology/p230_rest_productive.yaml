@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Rest Is Productive
+description: |-
+  Your brain stays active during rest. Research suggests downtime supports memory, reflection and creativity.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [rest, productivity, burnout, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: hammock beach calm
+scenes:
+- text: Why rest is
+  highlight: productive
+- text: 1. Your brain stays busy when you rest
+- text: 2. Downtime helps you process memories
+- text: 3. Ideas often come when you stop pushing
+- text: 4. Rest helps you work better later
+- text: Rest without guilt today

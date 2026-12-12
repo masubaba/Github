@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Learned Helplessness, and How People Bounce Back
+description: |-
+  Learned helplessness: repeated lack of control can make people stop trying. Later research shows hope and control can be learned too.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [learned helplessness, resilience, motivation, hope, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise after storm sea
+scenes:
+- text: When you feel like
+  highlight: nothing works
+- text: This idea is called learned helplessness
+- text: 1. Repeated failure can make us stop trying
+- text: 2. Even when things could change
+- text: 3. Later research says control can be learned too
+- text: Small wins rebuild a sense of control

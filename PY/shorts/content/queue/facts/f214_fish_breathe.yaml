@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: How Do Fish Breathe Underwater? 🐟
+description: |-
+  How fish breathe: gills pull oxygen from water, and some fish can even breathe air.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fish, gills, science explained, ocean, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How do fish *breathe* underwater?
+  query: fish swimming
+- text: Water has *oxygen* dissolved in it.
+  query: water bubbles
+- text: Fish pass water over their *gills*.
+  query: fish closeup
+- text: Gills pull out the oxygen and *release* waste gas.
+  query: underwater
+- text: Some fish, like lungfish, can breathe *air*.
+  query: swamp
+- text: Nature always finds a *way*. Follow for more.
+  query: coral reef

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Countryside Ride 🚲
+label: Choose your countryside ride
+description: |-
+  Bicycle, horse, train or vintage car. How would you ride through the countryside?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [countryside, slow travel, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bicycle countryside
+  duration: 4.5
+  text: A
+- query: horse riding field
+  duration: 4.5
+  text: B
+- query: train fields
+  duration: 4.5
+  text: C
+- query: vintage car road
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What Makes a Good Apology
+description: |-
+  Research on apologies found that taking responsibility and offering to fix things are among the most important parts.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [apology, relationships, communication, conflict, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset calm
+scenes:
+- text: What makes
+  highlight: a good apology
+- text: 1. Take clear responsibility
+- text: 2. Offer to make it right
+- text: 3. Say what you did wrong
+- text: 4. Skip the 'but'
+- text: '''I''m sorry, but'' isn''t an apology'

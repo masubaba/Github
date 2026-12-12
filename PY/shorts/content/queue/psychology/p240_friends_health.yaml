@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Friends Are Good for Your Health
+description: |-
+  Large research reviews link strong social connections with better health and longer life.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [friendship, loneliness, health, social connection, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach friends sunset
+scenes:
+- text: Why friends are good
+  highlight: for your health
+- text: 1. Social ties are linked to longer life
+- text: 2. Big reviews found a strong connection
+- text: 3. Loneliness is linked to worse health
+- text: 4. Even a few close friends matter
+- text: Call a friend today

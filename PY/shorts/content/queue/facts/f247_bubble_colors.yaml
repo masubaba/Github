@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Soap Bubbles Have Rainbow Colors? 🫧
+description: |-
+  Why bubbles shimmer with color: thin-film interference and why the colors swirl and change before a bubble pops.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bubbles, science explained, physics, light, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do soap bubbles shine with *rainbow* colors?
+  query: soap bubbles
+- text: A bubble's skin is *incredibly* thin.
+  query: bubble macro
+- text: Light bounces off its *inner* and outer surfaces.
+  query: light rays
+- text: These reflections *mix* and make colors.
+  query: rainbow colors
+- text: As the film gets thinner, the colors *shift*.
+  query: bubble swirl
+- text: Right before it pops, it can look *dark*.
+  query: bubble pop
+- text: Follow for more *simple* science.
+  query: bubbles

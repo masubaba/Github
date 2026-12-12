@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Ocean Floor 🐚
+label: Pick your ocean floor
+description: |-
+  Sand ripples, starfish, sea grass or coral. Which ocean floor would you explore?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [ocean floor, underwater, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: sand ripples underwater
+  duration: 4.5
+  text: A
+- query: starfish ocean floor
+  duration: 4.5
+  text: B
+- query: sea grass
+  duration: 4.5
+  text: C
+- query: coral floor
+  duration: 4.5
+  text: D

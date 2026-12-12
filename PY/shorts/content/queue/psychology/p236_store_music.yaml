@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How Store Music Changes What You Buy
+description: |-
+  A classic study found French wine sold more when French music played, and German wine sold more with German music.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [shopping psychology, music, marketing, behavior, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour beach
+scenes:
+- text: Store music changes
+  highlight: what you buy
+- text: 1. A store played French or German music
+- text: 2. French wine sold more with French music
+- text: 3. German wine sold more with German music
+- text: 4. Most shoppers didn't notice the music
+- text: Background details shape choices

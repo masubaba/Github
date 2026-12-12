@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're a Great Communicator
+description: |-
+  Good communication is a skill. Common habits of people who communicate well.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [communication, social skills, relationships, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Signs you're a
+  highlight: great communicator
+- text: 1. You ask before you assume
+- text: 2. You check that you understood
+- text: 3. You say what you mean, kindly
+- text: 4. You stay calm in tense talks
+- text: 5. You listen more than you talk

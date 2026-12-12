@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Weirdest Weather on Earth 🌪️
+description: |-
+  Strange weather: ball lightning, fire tornadoes, red rain from desert dust and rare animal rain from waterspouts.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [weird weather, weather facts, nature, storms, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The *weirdest* weather on Earth is real.
+  query: storm
+- text: '*Ball lightning* is a rare glowing sphere during storms.'
+  query: lightning
+- text: Big wildfires can create *fire tornadoes*.
+  query: wildfire
+- text: Desert dust can make rain look *red*.
+  query: red sky
+- text: Waterspouts have rarely dropped *fish* from the sky.
+  query: waterspout
+- text: Which one would *scare* you most? Comment below.
+  query: dark clouds

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Uranus and Neptune Are Weirder Than You Think 🔵
+description: |-
+  Ice giant facts: Uranus smells like rotten eggs, Neptune was found with math, its year lasts 165 Earth years and Uranus is the coldest planet.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [uranus, neptune, planets, space facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Uranus and Neptune are the *weirdest* planets.
+  query: neptune
+- text: Uranus's clouds would smell like *rotten eggs*.
+  query: uranus
+- text: Neptune was found using *math* before anyone saw it.
+  query: math formula
+- text: One year on Neptune is about *165* Earth years.
+  query: planet orbit
+- text: It finished its first orbit since discovery in *2011*.
+  query: telescope
+- text: Uranus has the *coldest* atmosphere of any planet.
+  query: ice
+- text: Follow for more *space* facts.
+  query: galaxy

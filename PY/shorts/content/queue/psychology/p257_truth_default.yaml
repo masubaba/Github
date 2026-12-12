@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Believe People by Default
+description: |-
+  Truth-default theory: people tend to assume others are telling the truth unless something triggers suspicion.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [trust, lying, communication, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean clouds
+scenes:
+- text: Why we believe
+  highlight: people by default
+- text: 1. Most people assume others are honest
+- text: 2. Researchers call it the truth default
+- text: 3. It makes daily life work smoothly
+- text: 4. Most of the time, people are honest
+- text: Trust, but verify what matters

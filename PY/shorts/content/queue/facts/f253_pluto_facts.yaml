@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Pluto Facts You Didn't Know 💜
+description: |-
+  Pluto facts: losing planet status in 2006, its heart-shaped glacier, a 248-year orbit and its huge moon Charon.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pluto, space facts, dwarf planet, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Poor Pluto. Here's what you *didn't* know.
+  query: planet
+- text: It was reclassified as a *dwarf planet* in 2006.
+  query: solar system
+- text: NASA's New Horizons flew past it in *2015*.
+  query: spacecraft
+- text: It found a giant *heart-shaped* glacier.
+  query: ice
+- text: One Pluto year lasts about *248* Earth years.
+  query: stars
+- text: Its moon Charon is about *half* its size.
+  query: moon
+- text: Is Pluto a *planet* to you? Comment below.
+  query: galaxy

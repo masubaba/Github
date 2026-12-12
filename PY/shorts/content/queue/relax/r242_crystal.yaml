@@ -1,0 +1,28 @@
+mode: relax
+title: Which Crystal Is the Prettiest? 💎
+label: which crystal is prettiest?
+description: |-
+  Amethyst, quartz, emerald or sapphire. Pick your favorite.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [crystals, gems, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: amethyst
+  duration: 5
+  text: amethyst
+- query: quartz crystal
+  duration: 5
+  text: quartz
+- query: emerald gem
+  duration: 5
+  text: emerald
+- query: sapphire
+  duration: 5
+  text: sapphire

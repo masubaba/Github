@@ -1,0 +1,28 @@
+mode: relax
+title: Which Big Cat Is Your Favorite? 🐅
+label: which big cat is your favorite?
+description: |-
+  Lion, tiger, leopard or snow leopard. Pick your favorite.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [big cats, wildlife, animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: lion
+  duration: 5
+  text: lion
+- query: tiger
+  duration: 5
+  text: tiger
+- query: leopard
+  duration: 5
+  text: leopard
+- query: snow leopard
+  duration: 5
+  text: snow leopard

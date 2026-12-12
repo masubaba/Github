@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Is Blood Red? (Some Animals' Isn't) 🩸
+description: |-
+  Why our blood is red, and the animals with blue and even green blood.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [blood, science explained, animal facts, biology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is blood *red*? And why isn't it always?
+  query: satisfying paint mixing
+- text: Our blood carries *hemoglobin*, which contains iron.
+  query: red cells
+- text: Iron bound to oxygen gives it a *red* color.
+  query: red
+- text: Octopuses and many crabs use *copper* instead.
+  query: octopus
+- text: That makes their blood *blue*.
+  query: blue water
+- text: Some lizards in New Guinea have *green* blood.
+  query: green lizard
+- text: Which color is the *coolest*? Comment below.
+  query: satisfying slime

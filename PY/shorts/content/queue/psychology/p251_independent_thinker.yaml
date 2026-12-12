@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You're an Independent Thinker
+description: |-
+  Independent thinkers question, research and change their minds with evidence. Common signs.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [independent thinker, critical thinking, personality, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: lone tree sea sunset
+scenes:
+- text: Signs you're an
+  highlight: independent thinker
+- text: 1. You question popular opinions
+- text: 2. You're okay disagreeing politely
+- text: 3. You check facts before sharing
+- text: 4. You change your mind with good evidence
+- text: 5. You enjoy your own company

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do You Get Sleepy After Eating? 😴
+description: |-
+  Why you feel sleepy after meals: the afternoon body clock dip, big meals and the turkey tryptophan myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [food coma, sleep, science explained, human body, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do you feel *sleepy* after eating?
+  query: sleepy
+- text: Your body clock naturally *dips* in the early afternoon.
+  query: clock
+- text: Big meals can make that dip feel *stronger*.
+  query: big meal
+- text: Turkey isn't to blame. That's mostly a *myth*.
+  query: roast turkey
+- text: It has about as much tryptophan as other *meats*.
+  query: chicken
+- text: Smaller meals may help you stay *alert*.
+  query: salad
+- text: Do you get *food comas*? Comment below.
+  query: sleeping

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How Habits Work in Your Brain
+description: |-
+  Habits form through repeated cues, actions and rewards. Understanding the loop can help you change it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [habits, habit loop, behavior change, self improvement, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning calm sea
+scenes:
+- text: How habits
+  highlight: really work
+- text: 1. A cue triggers the habit
+- text: 2. You do the routine
+- text: 3. You get a reward
+- text: 4. Repeat it enough and it becomes automatic
+- text: Change the routine, keep the reward

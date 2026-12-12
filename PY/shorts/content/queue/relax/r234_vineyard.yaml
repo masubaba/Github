@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Vineyard View 🍇
+label: Pick a vineyard view
+description: |-
+  Tuscany, sunset, rolling hills or autumn vines. Pick your view.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [vineyard, countryside, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: vineyard tuscany
+  duration: 4.5
+  text: A
+- query: vineyard sunset
+  duration: 4.5
+  text: B
+- query: vineyard hills
+  duration: 4.5
+  text: C
+- query: vineyard autumn
+  duration: 4.5
+  text: D

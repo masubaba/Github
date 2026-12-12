@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Panda Facts You Didn't Know 🐼
+description: |-
+  Panda facts: tiny newborns, a 'thumb' that isn't a thumb, a diet almost entirely of bamboo and their improved conservation status.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [panda, giant panda, animal facts, china, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Pandas are *weirder* than you think.
+  query: panda
+- text: A newborn panda is about *1/900th* of its mother's weight.
+  query: baby panda
+- text: Pandas have a *thumb-like* wrist bone for gripping bamboo.
+  query: panda eating
+- text: Around *99%* of their diet is bamboo.
+  query: bamboo
+- text: In 2016, they moved from endangered to *vulnerable*.
+  query: panda tree
+- text: Conservation *works*. Follow for more.
+  query: pandas playing

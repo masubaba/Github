@@ -1,0 +1,28 @@
+mode: relax
+title: Which Forest Animal Are You? 🦊
+label: which forest animal are you?
+description: |-
+  Deer, fox, bear or owl. Which one are you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [forest animals, personality, wildlife, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: deer forest
+  duration: 5
+  text: deer
+- query: fox forest
+  duration: 5
+  text: fox
+- query: bear forest
+  duration: 5
+  text: bear
+- query: owl forest
+  duration: 5
+  text: owl

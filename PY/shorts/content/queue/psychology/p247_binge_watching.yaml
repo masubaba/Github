@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why It's So Hard to Stop at One Episode
+description: |-
+  Why we binge-watch: cliffhangers, autoplay and our brain's pull to see how stories end.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [binge watching, netflix, habits, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night calm ocean
+scenes:
+- text: Why it's hard to stop
+  highlight: at one episode
+- text: 1. Cliffhangers leave stories unfinished
+- text: 2. Our brains want to know what happens
+- text: 3. Autoplay removes the stopping point
+- text: 4. One more feels small every time
+- text: Turn off autoplay tonight

@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: Say 'I Don't' Instead of 'I Can't'
+description: |-
+  A study found people who said 'I don't' instead of 'I can't' resisted temptation more often.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self control, habits, language, willpower, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea waves
+scenes:
+- text: Say 'I don't'
+  highlight: not 'I can't'
+- text: 1. 'I can't eat that' sounds like a rule
+- text: 2. 'I don't eat that' sounds like who you are
+- text: 3. In a study, 'I don't' helped people resist
+- text: Use words that match who you want to be

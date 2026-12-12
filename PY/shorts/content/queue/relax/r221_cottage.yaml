@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cottage to Live In 🏡
+label: Pick a cottage to live in
+description: |-
+  Riverside, stone, thatched or flower cottage. Which one would you live in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cottage, cottagecore, countryside, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: riverside cottage
+  duration: 4.5
+  text: A
+- query: stone cottage
+  duration: 4.5
+  text: B
+- query: thatched cottage
+  duration: 4.5
+  text: C
+- query: cottage flowers
+  duration: 4.5
+  text: D

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Mountain Animal Are You? 🐐
+label: which mountain animal are you?
+description: |-
+  Mountain goat, ibex, marmot or eagle. Which one are you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [mountain animals, wildlife, personality, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: mountain goat
+  duration: 5
+  text: mountain goat
+- query: ibex
+  duration: 5
+  text: ibex
+- query: marmot
+  duration: 5
+  text: marmot
+- query: eagle mountains
+  duration: 5
+  text: eagle

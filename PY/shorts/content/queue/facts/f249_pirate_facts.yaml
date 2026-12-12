@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Pirate Myths vs Reality 🏴‍☠️
+description: |-
+  Pirate facts: walking the plank was rare, buried treasure was mostly a myth, pirates voted for captains and Blackbeard's end in 1718.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pirates, history facts, myths, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Most of what you know about pirates is *wrong*.
+  query: pirate ship
+- text: Walking the plank was *rare*.
+  query: old ship
+- text: Buried treasure was *mostly* a myth.
+  query: treasure chest
+- text: Many pirate crews *voted* for their captain.
+  query: sailing ship
+- text: They even had written *rules* for the crew.
+  query: old paper
+- text: Blackbeard was killed in battle in *1718*.
+  query: sea storm
+- text: Would you be a *pirate*? Comment below.
+  query: ocean

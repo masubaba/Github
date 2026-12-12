@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Courtyard to Rest In 🏛️
+label: Pick a courtyard to rest in
+description: |-
+  Spanish, Moroccan, Italian or Japanese courtyard. Pick your quiet spot.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [courtyard, architecture, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: spanish courtyard
+  duration: 4.5
+  text: A
+- query: moroccan riad
+  duration: 4.5
+  text: B
+- query: italian courtyard
+  duration: 4.5
+  text: C
+- query: japanese courtyard
+  duration: 4.5
+  text: D

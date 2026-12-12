@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: People Want to Help You More Than You Think
+description: |-
+  Studies found people underestimate how likely others are to say yes when asked for help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [asking for help, kindness, social psychology, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise calm sea
+scenes:
+- text: People want to help
+  highlight: more than you think
+- text: 1. In studies, people asked strangers for help
+- text: 2. They guessed most would say no
+- text: 3. Far more said yes than expected
+- text: 4. Saying no feels awkward to most people
+- text: Just ask

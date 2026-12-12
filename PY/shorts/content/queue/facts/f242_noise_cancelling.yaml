@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Noise-Cancelling Headphones Work 🎧
+description: |-
+  How noise cancelling works: microphones, anti-noise sound waves and why steady sounds are easiest to cancel.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [headphones, noise cancelling, technology, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How do noise-cancelling headphones *erase* sound?
+  query: headphones
+- text: Tiny microphones *listen* to the noise around you.
+  query: microphone
+- text: Then they play an *opposite* sound wave.
+  query: sound waves
+- text: The two waves *cancel* each other out.
+  query: water ripples
+- text: Steady sounds, like engines, are *easiest* to cancel.
+  query: airplane
+- text: Sudden sounds are much *harder*.
+  query: city traffic
+- text: Science you *wear*. Follow for more.
+  query: music

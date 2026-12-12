@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Kindness Is Contagious
+description: |-
+  A study found that generosity can spread from person to person, inspiring others to be kind too.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [kindness, generosity, social psychology, positivity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset sea
+scenes:
+- text: Why kindness
+  highlight: is contagious
+- text: 1. People who receive kindness often pass it on
+- text: 2. A study found generosity spread across groups
+- text: 3. One act can reach people you never meet
+- text: 4. Small acts count
+- text: Start a chain today

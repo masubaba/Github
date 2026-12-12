@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Train Ride View 🚂
+label: Pick a train ride view
+description: |-
+  Stone viaducts, mountain railways, coastal tracks or snowy trains. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [train, railway, scenic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: train viaduct
+  duration: 4.5
+  text: A
+- query: mountain railway
+  duration: 4.5
+  text: B
+- query: coastal train
+  duration: 4.5
+  text: C
+- query: snow train
+  duration: 4.5
+  text: D

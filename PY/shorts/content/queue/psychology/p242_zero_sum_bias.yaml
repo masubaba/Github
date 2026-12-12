@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Zero-Sum Thinking: Why We Think Someone Must Lose'
+description: |-
+  Zero-sum bias: we often assume one person's gain is another's loss, even when everyone can win.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [zero sum, cognitive bias, competition, mindset, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean horizon
+scenes:
+- text: Why we think
+  highlight: someone must lose
+- text: This is called zero-sum bias
+- text: 1. We see life as a fixed pie
+- text: 2. Their win feels like our loss
+- text: 3. But many things can grow for everyone
+- text: Someone else's success isn't your failure

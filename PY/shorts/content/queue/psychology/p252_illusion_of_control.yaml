@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Illusion of Control
+description: |-
+  The illusion of control: people often believe they can influence outcomes that are actually random.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [illusion of control, luck, cognitive bias, gambling, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: dice ocean calm
+scenes:
+- text: Why we think we
+  highlight: control luck
+- text: This is called the illusion of control
+- text: 1. People throw dice harder for high numbers
+- text: 2. Picking your own lottery ticket feels luckier
+- text: 3. But chance doesn't care
+- text: Focus on what you can control

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Earthquake Facts That Will Shake You 🌍
+description: |-
+  Earthquake facts: thousands happen every day, the strongest ever recorded and why exact earthquakes can't be predicted.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [earthquakes, earth facts, geology, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The ground is *shaking* right now, somewhere.
+  query: earth
+- text: Thousands of earthquakes happen every *day*.
+  query: seismograph
+- text: Most are too small to *feel*.
+  query: satisfying sand
+- text: The strongest ever recorded hit *Chile* in 1960.
+  query: chile
+- text: It measured about *9.5* on the magnitude scale.
+  query: cracked ground
+- text: Scientists still can't predict the exact *day* of a quake.
+  query: city
+- text: Have you ever felt one? *Comment* below.
+  query: mountains

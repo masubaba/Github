@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Asteroid Facts That Are Scary and Cool ☄️
+description: |-
+  Asteroid facts: the dinosaur-killing asteroid, the mostly empty asteroid belt and NASA's DART mission that changed an asteroid's orbit.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [asteroids, space facts, nasa, dinosaurs, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Asteroids are *scary* and amazing.
+  query: asteroid
+- text: The dinosaur-ending asteroid was about *10 km* wide.
+  query: meteor impact
+- text: The asteroid belt is mostly *empty* space.
+  query: space
+- text: Spacecraft fly through it *without* hitting anything.
+  query: spacecraft
+- text: In 2022, NASA *crashed* a spacecraft into an asteroid.
+  query: rocket
+- text: It actually *changed* the asteroid's orbit.
+  query: stars
+- text: Earth's *defense* system. Follow for more.
+  query: earth from space

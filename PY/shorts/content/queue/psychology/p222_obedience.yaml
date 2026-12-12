@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Milgram Experiment: Why People Obey'
+description: |-
+  Milgram's obedience studies suggested many people follow authority even against their conscience. What it teaches us.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [milgram experiment, obedience, authority, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: dark clouds sea
+scenes:
+- text: Why people
+  highlight: obey authority
+- text: 1. People were told to give 'shocks' to a learner
+- text: 2. The shocks were fake, but they didn't know
+- text: 3. Many kept going when told to continue
+- text: 4. Authority can override our judgment
+- text: It's okay to question orders

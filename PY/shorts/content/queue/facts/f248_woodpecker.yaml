@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: How Do Woodpeckers Not Get Headaches? 🐦
+description: |-
+  How woodpeckers survive constant pecking: small brains, fast short hits and new research that challenges the shock-absorber idea.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [woodpecker, birds, science explained, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Woodpeckers hit trees *thousands* of times a day.
+  query: woodpecker
+- text: So why don't they get *hurt*?
+  query: woodpecker tree
+- text: People thought their skulls worked like *shock absorbers*.
+  query: bird skull
+- text: A 2022 study suggests their heads act more like stiff *hammers*.
+  query: hammer
+- text: Their small brains may handle the hits *better*.
+  query: bird closeup
+- text: Nature's *jackhammer*. Follow for more.
+  query: forest

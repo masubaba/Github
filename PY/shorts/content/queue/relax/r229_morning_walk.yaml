@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Morning Walk 🚶
+label: Pick your morning walk
+description: |-
+  Beach, forest, city park or mountain trail. Where would you walk this morning?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [morning walk, morning routine, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: beach morning walk
+  duration: 4.5
+  text: A
+- query: forest morning
+  duration: 4.5
+  text: B
+- query: city park morning
+  duration: 4.5
+  text: C
+- query: mountain trail morning
+  duration: 4.5
+  text: D

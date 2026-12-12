@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Birds Don't Fall Off Branches When They Sleep 🐦
+description: |-
+  How perching birds sleep on branches without falling: a tendon locking system in their feet.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [birds, bird facts, science explained, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why don't birds *fall* off branches while sleeping?
+  query: bird branch
+- text: Their feet have a special *locking* system.
+  query: bird feet
+- text: When they bend their legs, tendons *pull* the toes closed.
+  query: bird perching
+- text: The grip stays tight *without* effort.
+  query: sleeping bird
+- text: So they can sleep *safely* all night.
+  query: birds night
+- text: Nature's *seatbelt*. Follow for more.
+  query: bird tree

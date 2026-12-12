@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Recency Bias: Why the Latest Thing Feels Most Important'
+description: |-
+  Recency bias: we give recent events more weight than older ones when we judge and decide.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [recency bias, decision making, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon sunset
+scenes:
+- text: Why the latest thing
+  highlight: feels most important
+- text: This is called recency bias
+- text: 1. Recent events feel more important
+- text: 2. One bad day can outweigh a good month
+- text: 3. It can skew how we judge people
+- text: Look at the whole picture, not the last moment

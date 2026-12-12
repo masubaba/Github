@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Bananas Are Weirder Than You Think 🍌
+description: |-
+  Banana facts: they're slightly radioactive, most are clones, the banana people ate before the 1950s and why banana plants aren't trees.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bananas, fruit facts, food facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Bananas are *weirder* than you think.
+  query: bananas
+- text: They're *slightly* radioactive, but totally safe.
+  query: banana
+- text: Most bananas we buy are *clones* of one variety.
+  query: banana plantation
+- text: A different banana was popular *before* the 1950s.
+  query: old market
+- text: A disease *wiped* most of it out.
+  query: banana leaves
+- text: Banana plants aren't trees. They're giant *herbs*.
+  query: banana tree
+- text: Do you eat a banana *daily*? Comment below.
+  query: banana split

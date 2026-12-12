@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Garden Tea Spot 🫖
+label: Pick a garden tea spot
+description: |-
+  Garden tea, picnic tea, rose garden or greenhouse table. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [tea party, garden, cottagecore, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: garden tea
+  duration: 4.5
+  text: A
+- query: tea picnic
+  duration: 4.5
+  text: B
+- query: rose garden table
+  duration: 4.5
+  text: C
+- query: greenhouse table
+  duration: 4.5
+  text: D

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Bird Is the Prettiest? 🦚
+label: which bird is prettiest?
+description: |-
+  Peacock, kingfisher, flamingo or blue jay. Pick the prettiest.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [birds, colorful birds, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: peacock
+  duration: 5
+  text: peacock
+- query: kingfisher
+  duration: 5
+  text: kingfisher
+- query: flamingo
+  duration: 5
+  text: flamingo
+- query: blue jay
+  duration: 5
+  text: blue jay

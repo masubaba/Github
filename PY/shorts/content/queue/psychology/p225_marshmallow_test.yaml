@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What the Marshmallow Test Really Showed
+description: |-
+  The marshmallow test on delayed gratification: later studies found a smaller effect and showed family background matters.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [marshmallow test, self control, delayed gratification, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset sea
+scenes:
+- text: The marshmallow test
+  highlight: isn't what you think
+- text: 1. Kids could eat one treat now or two later
+- text: 2. Early studies linked waiting to later success
+- text: 3. Newer studies found a smaller link
+- text: 4. Background and trust mattered too
+- text: Self-control depends on the situation

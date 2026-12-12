@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Guilt vs Shame: The Difference Matters'
+description: |-
+  Research suggests guilt focuses on what you did, while shame focuses on who you are. Guilt tends to be more helpful.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [guilt, shame, emotions, self compassion, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake morning
+scenes:
+- text: Guilt and shame
+  highlight: aren't the same
+- text: '1. Guilt says: ''I did something bad'''
+- text: '2. Shame says: ''I am bad'''
+- text: 3. Guilt often leads to making things right
+- text: 4. Shame often leads to hiding
+- text: You are not your mistakes

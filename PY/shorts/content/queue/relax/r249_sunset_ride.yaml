@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Sunset Ride 🌅
+label: Choose your sunset ride
+description: |-
+  Horse on the beach, bike, boat or train. How would you ride into the sunset?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sunset, ride, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: horse beach sunset
+  duration: 4.5
+  text: A
+- query: bike sunset
+  duration: 4.5
+  text: B
+- query: boat sunset
+  duration: 4.5
+  text: C
+- query: train sunset
+  duration: 4.5
+  text: D

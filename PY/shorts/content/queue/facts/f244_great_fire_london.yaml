@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Great Fire of London Started in a Bakery 🔥
+description: |-
+  Great Fire of London facts: it began in a bakery in 1666, burned about 13,000 houses and led to Wren's new St Paul's Cathedral.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [great fire of london, london, history facts, england, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: A huge part of London burned because of a *bakery*.
+  query: fire
+- text: In *1666*, a fire started on Pudding Lane.
+  query: old street
+- text: It burned for about *four* days.
+  query: flames
+- text: Around *13,000* houses were destroyed.
+  query: ruins
+- text: Old St Paul's Cathedral was *destroyed* too.
+  query: cathedral
+- text: Christopher Wren designed the *new* one we see today.
+  query: st pauls london
+- text: Follow for more *history* facts.
+  query: london

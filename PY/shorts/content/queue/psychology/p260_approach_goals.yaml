@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Do' Goals Beat 'Don't' Goals
+description: |-
+  Research suggests goals framed as moving toward something can feel better than goals framed as avoiding something.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [goals, motivation, mindset, self improvement, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach waves
+scenes:
+- text: Why 'do' goals
+  highlight: beat 'don't' goals
+- text: 1. 'Don't fail' focuses on fear
+- text: 2. 'Do your best' focuses on growth
+- text: 3. Approach goals are linked to better wellbeing
+- text: 4. Avoid goals can feel more stressful
+- text: Rewrite one goal as something to move toward

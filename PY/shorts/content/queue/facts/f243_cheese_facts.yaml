@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Cheese Facts You Didn't Know 🧀
+description: |-
+  Cheese facts: why Swiss cheese has holes, the oldest cheese ever found and an English festival where people chase cheese down a hill.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cheese, food facts, food history, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cheese facts you *didn't* know.
+  query: cheese
+- text: Swiss cheese holes come from gas made by *bacteria*.
+  query: swiss cheese
+- text: The oldest known cheese is about *3,600* years old.
+  query: ancient
+- text: It was found with *mummies* in China.
+  query: desert
+- text: In England, people race *down a hill* chasing a cheese wheel.
+  query: steep hill
+- text: What's your *favorite* cheese? Comment below.
+  query: cheese board

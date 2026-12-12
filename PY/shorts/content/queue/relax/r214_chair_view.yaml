@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Chair With a View 🪑
+label: Pick a chair with a view
+description: |-
+  A dock, a beach, a garden or a mountain. Where would you sit all afternoon?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [views, relax, slow living, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: chair dock lake
+  duration: 4.5
+  text: A
+- query: beach chair
+  duration: 4.5
+  text: B
+- query: garden chair
+  duration: 4.5
+  text: C
+- query: chair mountain view
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Love Sad Music
+description: |-
+  Why sad songs can feel good: comfort, nostalgia and feeling understood. What research suggests.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sad music, music psychology, emotions, comfort, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: rainy night sea
+scenes:
+- text: Why sad songs
+  highlight: feel good
+- text: 1. Sad songs can feel comforting
+- text: 2. They make us feel understood
+- text: 3. They can bring back meaningful memories
+- text: 4. We feel the emotion safely
+- text: What's your go-to sad song?

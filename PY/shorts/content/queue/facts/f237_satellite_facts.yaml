@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Satellite Facts That Sound Unreal 🛰️
+description: |-
+  Satellite facts: Sputnik in 1957, thousands of active satellites today, space junk and our biggest natural satellite.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [satellites, space facts, technology, space junk, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: There's a traffic jam *above* your head.
+  query: satellite
+- text: The first satellite, *Sputnik*, launched in 1957.
+  query: rocket launch
+- text: Today, *thousands* of satellites circle Earth.
+  query: earth orbit
+- text: Tens of thousands of pieces of *space junk* are tracked.
+  query: space debris
+- text: Some can be seen *moving* across the night sky.
+  query: night sky
+- text: Our biggest natural satellite? The *Moon*.
+  query: moon
+- text: Have you seen one *pass* by? Comment below.
+  query: stars

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Gravity Facts That Will Mess With Your Head 🌍
+description: |-
+  Gravity facts: you weigh slightly less at the equator, astronauts aren't in zero gravity, and a hammer and feather fall together on the Moon.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [gravity, physics, space facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Gravity is *weirder* than you think.
+  query: falling apple
+- text: You weigh *slightly* less at the equator.
+  query: beach
+- text: Astronauts on the ISS still feel about *90%* of Earth's gravity.
+  query: space station
+- text: They float because they're always *falling* around Earth.
+  query: astronaut floating
+- text: On the Moon, a hammer and feather fell at the *same* speed.
+  query: feather
+- text: There's no air to *slow* the feather down.
+  query: moon surface
+- text: Follow for more *physics* facts like this.
+  query: planet earth

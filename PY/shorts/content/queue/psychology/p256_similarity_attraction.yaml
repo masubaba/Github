@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Like People Who Are Like Us
+description: |-
+  Similarity-attraction: research shows people tend to like others who share their attitudes and interests.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [similarity, attraction, friendship, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach friends calm
+scenes:
+- text: Why we like people
+  highlight: who are like us
+- text: 1. Shared interests make talking easy
+- text: 2. Similar views feel validating
+- text: 3. Studies link similarity to liking
+- text: 4. But differences can help us grow
+- text: Find common ground first

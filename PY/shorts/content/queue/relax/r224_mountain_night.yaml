@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Night in the Mountains 🏔️
+label: Pick a night in the mountains
+description: |-
+  A starry hut, a campfire, a glowing town or moonlit peaks. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [mountains, night, camping, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: mountain hut stars
+  duration: 4.5
+  text: A
+- query: campfire mountains
+  duration: 4.5
+  text: B
+- query: mountain town night
+  duration: 4.5
+  text: C
+- query: mountain moon
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Contrast Effect: Why Everything Is Relative'
+description: |-
+  The contrast effect: we judge things by comparing them to what we just saw, from water temperature to prices.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [contrast effect, perception, marketing psychology, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea evening
+scenes:
+- text: Why everything
+  highlight: is relative
+- text: This is called the contrast effect
+- text: 1. Lukewarm water feels hot after cold water
+- text: 2. A price feels cheap after a pricier one
+- text: 3. Agents may show a worse house first
+- text: Judge things on their own, not by comparison

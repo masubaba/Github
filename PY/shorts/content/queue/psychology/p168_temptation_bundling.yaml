@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Temptation Bundling: Make Hard Habits Fun'
+description: |-
+  Temptation bundling: a study found people went to the gym more when they could only enjoy a favorite audiobook there.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [temptation bundling, habits, motivation, productivity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach waves
+scenes:
+- text: Make hard habits
+  highlight: fun
+- text: This is called temptation bundling
+- text: 1. Pair something you love with a must-do
+- text: 2. Like a podcast only while working out
+- text: 3. In a study, gym visits went up
+- text: What will you pair today?

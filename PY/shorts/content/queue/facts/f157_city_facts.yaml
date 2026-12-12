@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: City Facts That Sound Made Up 🏙️
+description: |-
+  City facts: the highest seat of government, the northernmost capital, Bangkok's long name and the city that's sinking.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cities, geography facts, travel facts, world facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: City facts that sound *made up*.
+  query: city skyline
+- text: Bolivia's government sits in *La Paz*, over 3,600 meters high.
+  query: la paz
+- text: Iceland's *Reykjavik* is the world's northernmost capital.
+  query: reykjavik
+- text: Bangkok's full name is one of the *longest* place names.
+  query: bangkok
+- text: Parts of Mexico City sink by *tens of centimeters* a year.
+  query: mexico city
+- text: Which city do you *live* in? Comment below.
+  query: city night

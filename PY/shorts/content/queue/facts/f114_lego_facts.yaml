@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: LEGO Facts That Sound Fake 🧱
+description: |-
+  LEGO facts: old bricks still fit new ones, six bricks have hundreds of millions of combinations and LEGO makes huge numbers of tiny tires.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lego, lego facts, toys, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: LEGO facts that sound *fake*. They're real.
+  query: lego
+- text: LEGO bricks from *1958* still fit with new ones.
+  query: lego bricks
+- text: Six 2x4 bricks can be combined over *900 million* ways.
+  query: lego build
+- text: LEGO makes *hundreds of millions* of tiny tires a year.
+  query: toy car
+- text: That has made it one of the *biggest* tire makers by count.
+  query: tires
+- text: Have you *stepped* on one? Comment below.
+  query: lego pieces

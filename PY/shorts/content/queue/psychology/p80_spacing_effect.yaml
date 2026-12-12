@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Best Way to Study, According to Science 📚
+description: |-
+  The spacing effect: studying in short sessions spread over time beats cramming for long-term memory.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [study tips, spacing effect, learning, memory, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm morning beach
+scenes:
+- text: Stop cramming.
+  highlight: space it out
+- text: This is called the spacing effect
+- text: 1. Short sessions over days beat one long session
+- text: 2. Cramming fades fast
+- text: 3. Reviewing just before you forget works best
+- text: Study a little every day

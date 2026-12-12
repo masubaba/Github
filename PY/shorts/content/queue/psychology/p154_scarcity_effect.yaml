@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why 'Only 2 Left' Makes You Want It
+description: |-
+  The scarcity effect: in a classic study, cookies from a nearly empty jar were rated as more desirable.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [scarcity effect, marketing psychology, shopping, persuasion, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean waves
+scenes:
+- text: Why 'only 2 left'
+  highlight: makes you want it
+- text: This is called the scarcity effect
+- text: 1. Cookies were put in two jars
+- text: 2. One jar had 10, the other had 2
+- text: 3. People rated the scarce ones as better
+- text: 'Ask: do I want it, or fear missing it?'

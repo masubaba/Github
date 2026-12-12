@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Reciprocity Rule: Why Free Samples Work'
+description: |-
+  The reciprocity principle: when someone gives us something, we often feel a pull to give something back.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [reciprocity, influence, persuasion, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean waves
+scenes:
+- text: Why we feel we must
+  highlight: give something back
+- text: This is the reciprocity principle
+- text: 1. Getting a gift makes us want to return it
+- text: 2. That's why stores give free samples
+- text: 3. Small favors build trust over time
+- text: Give first, without expecting anything

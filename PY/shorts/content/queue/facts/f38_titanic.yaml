@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Titanic Facts You Probably Didn't Know 🚢
+description: |-
+  Key facts about the Titanic: how long it took to sink, the lifeboat problem and when the wreck was finally found.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [titanic, history facts, ships, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Titanic sank in *1912*. Here's what most people miss.
+  query: old ship ocean
+- text: It took about *two hours and forty minutes* to sink.
+  query: iceberg
+- text: It carried around *2,200* people on board.
+  query: ship deck
+- text: But its lifeboats had room for only about *1,200*.
+  query: lifeboat
+- text: More than *1,500* people lost their lives.
+  query: dark ocean
+- text: The ship was about *269 meters* long.
+  query: large ship
+- text: The wreck stayed hidden until *1985*.
+  query: deep sea
+- text: It lies nearly *4 kilometers* below the surface.
+  query: underwater dark
+- text: Follow for more *history* facts.
+  query: ocean waves night

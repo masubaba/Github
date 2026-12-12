@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Castle Would You Live In? 🏰
+label: Which castle would you live in?
+description: |-
+  Snowy, lakeside, cliffside or forest castles. Which one is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [castle, fairytale, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: castle snow
+  duration: 4.5
+  text: A
+- query: castle lake
+  duration: 4.5
+  text: B
+- query: castle cliff
+  duration: 4.5
+  text: C
+- query: castle forest
+  duration: 4.5
+  text: D

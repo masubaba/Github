@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Can Your Abilities Really Grow?
+description: |-
+  What research on mindset suggests: seeing skills as something you can build may help you keep going after setbacks.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [growth mindset, learning, motivation, self improvement, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean waves
+scenes:
+- text: Your skills
+  highlight: can grow
+- text: 1. The brain keeps changing as you learn
+- text: 2. Practice builds new connections
+- text: 3. Seeing skills as growable may help you persist
+- text: 4. Mistakes are part of how learning works
+- text: Say 'not yet' instead of 'I can't'

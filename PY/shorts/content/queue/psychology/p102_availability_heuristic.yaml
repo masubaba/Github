@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Plane Crashes Feel More Dangerous Than Car Rides
+description: |-
+  The availability heuristic: we judge how likely something is by how easily examples come to mind.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [availability heuristic, cognitive bias, fear, risk, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: airplane clouds sunset
+scenes:
+- text: Why we fear
+  highlight: the wrong things
+- text: This is called the availability heuristic
+- text: 1. Vivid news stories stick in our minds
+- text: 2. So those events feel more common
+- text: 3. Rare dangers can feel bigger than daily ones
+- text: Check the numbers, not the headlines

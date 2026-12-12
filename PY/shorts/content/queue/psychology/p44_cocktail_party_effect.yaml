@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Hear Your Name in a Noisy Room
+description: |-
+  The cocktail party effect: your brain can pick out your name or a familiar voice in a noisy room.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [cocktail party effect, attention, brain facts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean waves
+scenes:
+- text: Why you hear your name
+  highlight: in a noisy room
+- text: This is called the cocktail party effect
+- text: 1. Your brain filters out most background noise
+- text: 2. But it still listens for what matters
+- text: 3. Your own name can cut through the noise
+- text: Your brain is always quietly listening

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Owl Facts That Sound Made Up 🦉
+description: |-
+  Owl facts: lopsided ears, swallowing prey whole, owls that live underground and a group called a parliament.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [owl facts, owls, birds, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Owls are *stranger* than they look.
+  query: owl
+- text: Many owls have one ear *higher* than the other.
+  query: owl closeup
+- text: It helps them pinpoint *sounds* in the dark.
+  query: owl night
+- text: Owls often swallow small prey *whole*.
+  query: owl flying
+- text: Later, they cough up the bones in a *pellet*.
+  query: forest floor
+- text: Burrowing owls live in holes in the *ground*.
+  query: burrowing owl
+- text: A group of owls is called a *parliament*.
+  query: owls
+- text: Which owl fact was *new*? Comment below.
+  query: snowy owl

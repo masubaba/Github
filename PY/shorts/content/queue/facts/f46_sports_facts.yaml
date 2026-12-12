@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Sports Facts That Sound Made Up 🏅
+description: |-
+  Weird sports facts: Olympic gold medals, tug of war at the Olympics, golf on the Moon and basketball's peach baskets.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sports facts, olympics, sports history, random facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sports facts that sound *fake*. Wait for the Moon one.
+  query: stadium
+- text: Olympic gold medals are mostly made of *silver*.
+  query: gold medal
+- text: Tug of war was once an *Olympic* sport.
+  query: tug of war
+- text: The first basketball hoops were *peach baskets*.
+  query: basketball
+- text: Volleyball was first called *mintonette*.
+  query: volleyball
+- text: The marathon's odd *42.195 km* distance came from the 1908 Olympics.
+  query: marathon runners
+- text: In 1971, an astronaut hit *golf balls* on the Moon.
+  query: golf ball
+- text: Which sport do you *play*? Comment below.
+  query: satisfying cutting

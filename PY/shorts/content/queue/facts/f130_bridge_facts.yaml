@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Bridge Facts That Will Surprise You 🌉
+description: |-
+  Bridge facts: the Golden Gate's real color, the longest bridge in the world and the longest suspension span.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bridges, engineering, architecture, world records, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Bridge facts most people *don't* know.
+  query: bridge
+- text: The Golden Gate Bridge's color is called *International Orange*.
+  query: golden gate bridge
+- text: When it opened in *1937*, it had the longest main span.
+  query: san francisco
+- text: Today, Turkey's *1915 Canakkale Bridge* holds that record.
+  query: suspension bridge
+- text: The longest bridge overall is in *China*, at about 164 km.
+  query: long bridge
+- text: Which bridge have you *crossed*? Comment below.
+  query: bridge night

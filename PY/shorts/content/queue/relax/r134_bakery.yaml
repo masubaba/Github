@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Bakery Would You Walk Into? 🥐
+label: Which bakery would you walk into?
+description: |-
+  Fresh bread, pastries, croissants or cupcakes. Pick your bakery.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bakery, pastry, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bread bakery
+  duration: 4.5
+  text: A
+- query: pastry shop
+  duration: 4.5
+  text: B
+- query: croissants
+  duration: 4.5
+  text: C
+- query: cupcakes
+  duration: 4.5
+  text: D

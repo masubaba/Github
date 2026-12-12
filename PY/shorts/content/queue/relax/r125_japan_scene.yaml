@@ -1,0 +1,28 @@
+mode: relax
+title: Which Japanese Scene Is Your Vibe? 🌸
+label: which japan scene is your vibe?
+description: |-
+  Cherry blossoms, temples, bamboo forests or Kyoto streets. Pick your vibe.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [japan, japan aesthetic, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: cherry blossom japan
+  duration: 5
+  text: cherry blossoms
+- query: japanese temple
+  duration: 5
+  text: temple
+- query: bamboo forest
+  duration: 5
+  text: bamboo forest
+- query: kyoto street
+  duration: 5
+  text: kyoto street

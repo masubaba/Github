@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Ants and Termites Are Genius Builders 🐜
+description: |-
+  Insect builder facts: ants carry many times their weight, leafcutter ants farm fungus, honey ants store food in their bodies and termite mounds inspired buildings.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ants, termites, insect facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These tiny insects are *genius* builders.
+  query: ants
+- text: Ants can carry many times their own *body weight*.
+  query: ant carrying leaf
+- text: Leafcutter ants *farm* fungus for food.
+  query: leafcutter ants
+- text: Honey ants store food inside their own *bodies*.
+  query: ant macro
+- text: Termite mounds stay cool with natural *air flow*.
+  query: termite mound
+- text: That idea inspired a cool *building* in Zimbabwe.
+  query: modern building
+- text: Nature is the best *engineer*. Follow for more.
+  query: ant colony

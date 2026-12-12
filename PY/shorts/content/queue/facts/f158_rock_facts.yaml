@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Rocks Are Older Than You Can Imagine 🪨
+description: |-
+  Geology facts: 4-billion-year-old rocks, even older crystals, floating rocks and continents moving as fast as your nails grow.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [geology, rocks, earth facts, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some rocks are almost as old as *Earth* itself.
+  query: rocks
+- text: Canada has rocks over *4 billion* years old.
+  query: canada rocks
+- text: Tiny zircon crystals are about *4.4 billion* years old.
+  query: crystals
+- text: '*Pumice* is a rock that can float on water.'
+  query: pumice stone
+- text: Continents drift about as fast as your *fingernails* grow.
+  query: world map
+- text: 'Once, they were joined in one supercontinent: *Pangaea*.'
+  query: earth from space
+- text: Follow for more *Earth* facts.
+  query: mountains

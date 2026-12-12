@@ -1,0 +1,30 @@
+priority: 10
+not_before: "2026-12-27"
+mode: relax
+title: Which New Year's Eve Is Yours? 🎆
+label: which new year's eve is yours?
+description: |-
+  Big city fireworks, a quiet cabin, a beach or a snowy night. How would you spend New Year's Eve?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [new year, new years eve, fireworks, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: fireworks city
+  duration: 5
+  text: city fireworks
+- query: cabin night snow
+  duration: 5
+  text: quiet cabin
+- query: beach fireworks
+  duration: 5
+  text: beach party
+- query: snowy night
+  duration: 5
+  text: snowy night in

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Countryside Would You Retire To? 🏡
+label: Which countryside would you retire to?
+description: |-
+  Tuscany, England, Provence or the Swiss Alps. Pick your quiet life.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [countryside, slow living, europe, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tuscany
+  duration: 4.5
+  text: A
+- query: english countryside
+  duration: 4.5
+  text: B
+- query: provence lavender
+  duration: 4.5
+  text: C
+- query: swiss alps meadow
+  duration: 4.5
+  text: D

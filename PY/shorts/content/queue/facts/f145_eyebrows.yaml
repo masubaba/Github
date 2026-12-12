@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Do Humans Have Eyebrows? 🤨
+description: |-
+  Why we have eyebrows: keeping sweat and rain out of our eyes, showing emotions and helping people recognize our faces.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eyebrows, human body, science explained, evolution, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do humans even *have* eyebrows?
+  query: face closeup
+- text: They help keep *sweat* and rain out of your eyes.
+  query: rain face
+- text: They're key for showing *emotions*.
+  query: expressions
+- text: Surprise, anger, worry, all use your *brows*.
+  query: surprised face
+- text: In one study, faces were harder to recognize *without* eyebrows.
+  query: portrait
+- text: Can you raise *one* eyebrow? Comment below.
+  query: satisfying slime

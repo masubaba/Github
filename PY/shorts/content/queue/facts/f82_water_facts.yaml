@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Water Facts You Never Thought About 💧
+description: |-
+  Water facts: why ice floats, how much of Earth is water, how little is fresh, and why water boils at lower temperatures on mountains.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [water facts, earth facts, science facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You drink it daily, but water is *strange*.
+  query: water splash
+- text: Water *expands* when it freezes. That's why ice floats.
+  query: ice cubes water
+- text: About *71%* of Earth's surface is covered by water.
+  query: ocean aerial
+- text: Only about *3%* of it is fresh water.
+  query: river
+- text: And most of that is locked away in *ice*.
+  query: glacier
+- text: On top of Everest, water boils at only about *70 degrees*.
+  query: boiling water
+- text: Your water may hold molecules that *dinosaurs* once drank.
+  query: water drop
+- text: Drink some water now. *Follow* for more.
+  query: glass water

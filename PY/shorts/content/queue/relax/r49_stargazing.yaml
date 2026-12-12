@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Watch the Stars? ✨
+label: Where would you watch the stars?
+description: |-
+  Perfect stargazing spots. Which one would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [stars, stargazing, night sky, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: desert night stars
+  duration: 4.5
+  text: A
+- query: mountain stars
+  duration: 4.5
+  text: B
+- query: beach night stars
+  duration: 4.5
+  text: C
+- query: field night sky
+  duration: 4.5
+  text: D

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Light Feels the Coziest? 🕯️
+label: which light feels coziest?
+description: |-
+  Candles, fairy lights, fireplace glow or lanterns. Pick your cozy light.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [cozy, fairy lights, candles, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: candles dark
+  duration: 5
+  text: candles
+- query: fairy lights
+  duration: 5
+  text: fairy lights
+- query: fireplace glow
+  duration: 5
+  text: fireplace
+- query: lanterns night
+  duration: 5
+  text: lanterns

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 5 Signs of Healthy Self-Esteem
+description: |-
+  Healthy self-esteem isn't arrogance. These are common signs of a steady, healthy sense of self-worth.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self esteem, confidence, self worth, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean sunrise
+scenes:
+- text: 5 Signs of
+  highlight: healthy self-esteem
+- text: 1. You can say no without guilt
+- text: 2. You don't need constant approval
+- text: 3. You can accept a compliment
+- text: 4. Mistakes don't define you
+- text: 5. Others' success doesn't threaten you

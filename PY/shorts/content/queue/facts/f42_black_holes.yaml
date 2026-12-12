@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Black Holes Explained in 30 Seconds 🕳️
+description: |-
+  Black hole facts: event horizons, the first black hole image, time slowing down and the monster at the center of our galaxy.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [black hole, space facts, astronomy, physics, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Black holes are the *scariest* things in the universe.
+  query: black hole
+- text: Their gravity is so strong that *not even light* escapes.
+  query: galaxy space
+- text: The point of no return is called the *event horizon*.
+  query: space dark
+- text: Near a black hole, time *slows down*.
+  query: clock
+- text: Fall in, and you'd be stretched like *spaghetti*.
+  query: satisfying slime
+- text: The first photo of a black hole was released in *2019*.
+  query: telescope
+- text: Our galaxy has one at its *center* too.
+  query: milky way
+- text: It's about *4 million* times heavier than the Sun.
+  query: stars timelapse
+- text: Would you look *inside* one? Comment below.
+  query: nebula

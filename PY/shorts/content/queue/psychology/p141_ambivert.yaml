@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs You Might Be an Ambivert
+description: |-
+  Not fully introvert or extrovert? Many people fall in the middle. Common signs of being an ambivert.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ambivert, introvert, extrovert, personality, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean sunset
+scenes:
+- text: Signs you might be
+  highlight: an ambivert
+- text: 1. You enjoy parties, but need quiet after
+- text: 2. You can talk easily, and listen just as well
+- text: 3. Your energy depends on the situation
+- text: 4. You relate to both introverts and extroverts
+- text: Most people fall somewhere in the middle

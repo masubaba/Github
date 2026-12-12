@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Mushrooms Are Closer to You Than to Plants 🍄
+description: |-
+  Fungi facts: fungi are closer to animals than plants, glowing mushrooms, zombie ant fungus and millions of undiscovered species.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mushrooms, fungi, nature facts, biology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Mushrooms are closer to *you* than to plants.
+  query: mushrooms forest
+- text: Fungi are *more* related to animals than to plants.
+  query: mushroom macro
+- text: Some mushrooms *glow* in the dark.
+  query: glowing mushrooms
+- text: The yeast in your bread is a *fungus*.
+  query: bread baking
+- text: One fungus can *control* ants like zombies.
+  query: ants
+- text: There may be *millions* of fungus species.
+  query: fungi
+- text: Most of them haven't even been *discovered* yet.
+  query: forest floor
+- text: Would you eat a *wild* mushroom? Please don't.
+  query: mushroom

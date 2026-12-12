@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Does the Leaning Tower of Pisa Lean? 🇮🇹
+description: |-
+  Why the Leaning Tower of Pisa leans: soft ground, a 200-year build and how engineers stopped it from falling.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [leaning tower of pisa, italy, engineering, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does the Tower of Pisa *lean*?
+  query: leaning tower pisa
+- text: It was built on *soft*, muddy ground.
+  query: mud
+- text: It started leaning while it was still being *built*.
+  query: pisa
+- text: Construction took about *200* years.
+  query: italy architecture
+- text: Engineers removed soil to *reduce* the lean.
+  query: construction
+- text: Now it's stable and leans about *four* degrees.
+  query: pisa tower
+- text: Have you done the *photo* pose? Comment below.
+  query: italy travel

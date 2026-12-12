@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Sloths Are Slower Than You Think 🦥
+description: |-
+  Sloth facts: algae growing on their fur, a weekly trip down the tree, holding their breath and turning their heads.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sloth, sloth facts, cute animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sloths are even *slower* than you think.
+  query: sloth
+- text: They move so slowly that *algae* grows in their fur.
+  query: sloth tree
+- text: Most climb down only about *once a week* to poop.
+  query: rainforest tree
+- text: Sloths can hold their breath for up to *40 minutes*.
+  query: sloth swimming
+- text: Some can turn their heads about *270 degrees*.
+  query: sloth closeup
+- text: Be honest. Are you a *sloth* on Sundays?
+  query: sloth sleeping

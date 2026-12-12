@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: The Sun Is Not Yellow ☀️ (And Other Sun Facts)
+description: |-
+  Facts about the Sun: its true color, its mass, how many Earths fit inside and why eclipses are a cosmic coincidence.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sun facts, the sun, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Sun isn't yellow. It's actually *white*.
+  query: sun
+- text: It holds about *99.8%* of all the mass in our solar system.
+  query: solar system
+- text: Around *1.3 million* Earths could fit inside it.
+  query: sun surface
+- text: It's about *4.6 billion* years old, roughly halfway through its life.
+  query: sunset clouds
+- text: Its light can take *thousands* of years to escape the core.
+  query: sun rays
+- text: The Sun is about *400* times wider than the Moon.
+  query: solar eclipse
+- text: It's also about *400* times farther away.
+  query: moon
+- text: That's why total eclipses fit so *perfectly*.
+  query: eclipse
+- text: Follow for more *space* facts.
+  query: sunrise from space

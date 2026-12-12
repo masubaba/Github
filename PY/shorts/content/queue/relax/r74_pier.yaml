@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Pier to Sit On 🌊
+label: Pick a pier to sit on
+description: |-
+  Quiet piers and docks for slow evenings. Which one would you sit on?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pier, dock, calm water, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: pier ocean sunset
+  duration: 4.5
+  text: A
+- query: wooden dock lake
+  duration: 4.5
+  text: B
+- query: pier fog
+  duration: 4.5
+  text: C
+- query: pier night lights
+  duration: 4.5
+  text: D

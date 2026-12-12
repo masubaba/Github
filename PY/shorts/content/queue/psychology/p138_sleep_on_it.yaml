@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Should Sleep On It 😴
+description: |-
+  Research suggests sleep can help the brain organize memories and sometimes find solutions to problems.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sleep, problem solving, decision making, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky calm sea
+scenes:
+- text: Why you should
+  highlight: sleep on it
+- text: 1. Sleep helps your brain sort memories
+- text: 2. One study found sleep helped people spot a hidden rule
+- text: 3. Emotions often feel calmer next morning
+- text: 4. Big choices can look clearer after rest
+- text: Don't decide when you're exhausted

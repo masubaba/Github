@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Self-Compassion: Talk to Yourself Like a Friend'
+description: |-
+  Research on self-compassion suggests that treating yourself kindly can help you bounce back from setbacks.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self compassion, self love, resilience, mindset, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach calm
+scenes:
+- text: Talk to yourself
+  highlight: like a friend
+- text: 1. We're often harder on ourselves than others
+- text: 2. Self-compassion means treating yourself kindly
+- text: 3. It's linked to bouncing back from failure
+- text: 4. It doesn't mean giving up on goals
+- text: 'Ask: what would I tell a friend?'

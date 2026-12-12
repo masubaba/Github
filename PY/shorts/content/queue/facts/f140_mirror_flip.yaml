@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Do Mirrors Really Flip Left and Right? 🪞
+description: |-
+  Why mirrors seem to flip left and right but not up and down. The real answer: they flip front to back.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mirror, science explained, physics, mind blowing, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do mirrors flip left and right but *not* up and down?
+  query: mirror
+- text: 'Here''s the twist: they *don''t* flip left and right.'
+  query: mirror reflection
+- text: Your left hand stays on the *left* side of the mirror.
+  query: hand
+- text: A mirror actually flips *front* to back.
+  query: glass
+- text: We just imagine turning around to *become* the reflection.
+  query: person mirror
+- text: That's why it *feels* like left and right swapped.
+  query: lake reflection
+- text: Mind *blown*? Follow for more.
+  query: satisfying cutting

@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Facts About Planets That Sound Made Up 🪐
+description: |-
+  Weird planet facts: Uranus spins on its side, Venus is the hottest planet, Neptune has the fastest winds and Pluto is smaller than our Moon.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [planets, solar system, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Our solar system is *stranger* than you think.
+  query: solar system
+- text: Uranus spins almost completely on its *side*.
+  query: uranus planet
+- text: Venus is the *hottest* planet, even though Mercury is closer.
+  query: venus
+- text: Neptune has winds faster than *2,000 km/h*.
+  query: neptune
+- text: Pluto is *smaller* than our own Moon.
+  query: moon
+- text: Mars has Olympus Mons, about *two and a half* times taller than Everest.
+  query: mars surface
+- text: Mercury and Venus have *no* moons at all.
+  query: mercury planet
+- text: Saturn has more known moons than *any* other planet.
+  query: saturn rings
+- text: Earth is the only planet *not* named after a god.
+  query: earth from space
+- text: Which planet is your *favorite*? Comment below.
+  query: galaxy

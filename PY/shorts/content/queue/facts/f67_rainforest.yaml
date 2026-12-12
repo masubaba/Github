@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Rainforest Facts That Will Surprise You 🌳
+description: |-
+  Rainforest facts: half of all species on a small slice of land, the Amazon river's power and the lungs of the Earth myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [rainforest, amazon, nature facts, earth facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Rainforests are *wilder* than you think.
+  query: rainforest
+- text: They cover only about *6%* of land.
+  query: jungle aerial
+- text: But they hold over *half* of all land species.
+  query: tropical birds
+- text: The Amazon spreads across *nine* countries.
+  query: amazon river
+- text: The Amazon River carries about *a fifth* of all river water to the sea.
+  query: river aerial
+- text: One hectare can hold *hundreds* of tree species.
+  query: jungle trees
+- text: Would you explore the *Amazon*? Comment below.
+  query: jungle rain

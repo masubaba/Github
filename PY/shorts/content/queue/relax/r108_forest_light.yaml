@@ -1,0 +1,28 @@
+mode: relax
+title: Which Forest Light Is Most Magical? ✨
+label: which forest light is magical?
+description: |-
+  Morning sunbeams, golden hour, moonlight or fireflies. Pick the magic.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [forest, magical, light, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: sunbeams forest
+  duration: 5
+  text: morning sunbeams
+- query: golden hour forest
+  duration: 5
+  text: golden hour
+- query: moonlight forest
+  duration: 5
+  text: moonlight
+- query: fireflies forest
+  duration: 5
+  text: fireflies

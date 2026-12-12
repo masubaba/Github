@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Island Would You Escape To? 🏝️
+label: Which island would you escape to?
+description: |-
+  Island escapes for a quiet life. Which one is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [island, travel, escape, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tropical island aerial
+  duration: 4.5
+  text: A
+- query: lighthouse island
+  duration: 4.5
+  text: B
+- query: greek island
+  duration: 4.5
+  text: C
+- query: misty island
+  duration: 4.5
+  text: D

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Night Sky Over Water 🌙
+label: Pick a night sky over water
+description: |-
+  Moonlight, stars, auroras or city lights over water. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [night sky, reflection, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: moon reflection lake
+  duration: 4.5
+  text: A
+- query: stars ocean night
+  duration: 4.5
+  text: B
+- query: aurora lake
+  duration: 4.5
+  text: C
+- query: city lights river night
+  duration: 4.5
+  text: D

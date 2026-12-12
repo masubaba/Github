@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Bed Would You Fall Asleep In? 🛏️
+label: Which bed would you fall asleep in?
+description: |-
+  Canopy beds, attic beds and cabin beds. Which one would you sleep in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cozy bed, bedroom, sleep, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: canopy bed
+  duration: 4.5
+  text: A
+- query: attic bedroom
+  duration: 4.5
+  text: B
+- query: bed window rain
+  duration: 4.5
+  text: C
+- query: cabin bed
+  duration: 4.5
+  text: D

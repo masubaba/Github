@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Underwater World 🐠
+label: Pick your underwater world
+description: |-
+  Coral reefs, kelp forests, jellyfish or sea turtles. Which underwater world would you explore?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [underwater, ocean, coral reef, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: coral reef fish
+  duration: 4.5
+  text: A
+- query: kelp forest
+  duration: 4.5
+  text: B
+- query: jellyfish blue
+  duration: 4.5
+  text: C
+- query: sea turtle reef
+  duration: 4.5
+  text: D

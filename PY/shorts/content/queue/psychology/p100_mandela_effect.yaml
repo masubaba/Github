@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Mandela Effect: When Everyone Remembers It Wrong'
+description: |-
+  The Mandela effect: when many people share the same false memory. Famous examples and why it happens.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mandela effect, false memory, memory, mind blowing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky ocean
+scenes:
+- text: When everyone
+  highlight: remembers it wrong
+- text: This is called the Mandela effect
+- text: 1. Many remember 'Luke, I am your father'
+- text: 2. The real line is 'No, I am your father'
+- text: 3. Our brains fill gaps with what feels right
+- text: Your memory is less reliable than it feels

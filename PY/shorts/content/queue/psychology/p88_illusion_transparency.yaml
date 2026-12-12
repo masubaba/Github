@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: People Can't See How Nervous You Are
+description: |-
+  The illusion of transparency: we overestimate how much others can see our nervousness. Good news for public speaking.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [public speaking, nervousness, illusion of transparency, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea sunset calm
+scenes:
+- text: People can't see
+  highlight: how nervous you are
+- text: This is called the illusion of transparency
+- text: 1. We think our nerves are obvious
+- text: 2. Others usually notice much less
+- text: 3. In studies, knowing this helped speakers
+- text: You look calmer than you feel

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Laughter 😂
+description: |-
+  Laughter research: it's contagious, most laughs aren't about jokes, and we laugh far more with other people.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [laughter, humor, social psychology, happiness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach friends sunset
+scenes:
+- text: Facts about
+  highlight: laughter
+- text: 1. Laughter is contagious
+- text: 2. Most laughs aren't about jokes
+- text: 3. We laugh far more with others than alone
+- text: 4. Laughing together can build closeness
+- text: Tag the person who makes you laugh most

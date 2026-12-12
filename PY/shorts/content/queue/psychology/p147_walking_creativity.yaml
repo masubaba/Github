@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Walking Can Make You More Creative 🚶
+description: |-
+  Research found people came up with more creative ideas while walking than while sitting.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [walking, creativity, brain, productivity, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: forest path sunlight
+scenes:
+- text: Walking makes you
+  highlight: more creative
+- text: 1. A study tested people walking vs sitting
+- text: 2. Walkers came up with more creative ideas
+- text: 3. It worked even on a treadmill indoors
+- text: 4. The effect lasted a bit after walking
+- text: Stuck? Take a walk.

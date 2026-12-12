@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Safari Moment 🐘
+label: Pick your safari moment
+description: |-
+  Elephants, giraffes, lions or zebras. Which safari moment would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [safari, wildlife, africa, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: elephants savanna
+  duration: 4.5
+  text: A
+- query: giraffes sunset
+  duration: 4.5
+  text: B
+- query: lions savanna
+  duration: 4.5
+  text: C
+- query: zebras
+  duration: 4.5
+  text: D

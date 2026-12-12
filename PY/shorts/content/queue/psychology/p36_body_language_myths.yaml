@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Body Language Myths You Should Stop Believing
+description: |-
+  What research really says about body language: crossed arms, eye contact and spotting lies.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [body language, lie detection, psychology myths, social skills, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour waves
+scenes:
+- text: Body language myths
+  highlight: you still believe
+- text: 1. Crossed arms don't always mean defensive
+- text: 2. Avoiding eye contact isn't proof of lying
+- text: 3. No single gesture reveals a lie
+- text: 4. People spot lies only a bit above chance
+- text: Context matters more than one signal

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: You Can't Sink in the Dead Sea 🌊
+description: |-
+  Dead Sea facts: the lowest place on land, why you float, why no fish live there and how fast it is shrinking.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dead sea, travel facts, geography, earth facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: In this sea, you basically *can't* sink.
+  query: dead sea
+- text: It's the Dead Sea, the *lowest* place on land.
+  query: dead sea shore
+- text: Its shore is over *400 meters* below sea level.
+  query: desert landscape
+- text: The water is so salty that you *float* easily.
+  query: floating water
+- text: It's too salty for *fish* to live there.
+  query: salt crystals
+- text: And its water level drops about a *meter* a year.
+  query: dry lake
+- text: Would you float in it? *Comment* below.
+  query: sea sunset

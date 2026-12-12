@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Tired Minds Can Be More Creative
+description: |-
+  A study found people solved creative insight problems better at their non-optimal time of day.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [creativity, night owl, morning person, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night ocean calm
+scenes:
+- text: Why tired minds can be
+  highlight: more creative
+- text: 1. When tired, your focus gets looser
+- text: 2. More random thoughts slip through
+- text: 3. That can help with creative ideas
+- text: 4. One study found this at people's 'off' hours
+- text: Save focused work for your best hours

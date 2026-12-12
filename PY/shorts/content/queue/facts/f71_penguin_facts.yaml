@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Penguin Facts You Didn't Learn in School 🐧
+description: |-
+  Penguin facts: penguins near the equator, dads that keep eggs warm all winter, drinking seawater and the fastest swimming penguin.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [penguin facts, penguins, animal facts, antarctica, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Penguins are *tougher* than they look.
+  query: penguins
+- text: Not all penguins live in the cold. Some live near the *equator*.
+  query: galapagos
+- text: Emperor penguin dads hold the egg on their *feet* for about two months.
+  query: emperor penguin
+- text: They do it through the dark Antarctic *winter*.
+  query: antarctica snow
+- text: Penguins can drink *seawater* and get rid of the salt.
+  query: penguin swimming
+- text: Gentoo penguins can swim around *36 km/h*.
+  query: penguin underwater
+- text: Their black and white colors help them *hide* in the water.
+  query: penguin walking
+- text: Which penguin fact was *new*? Follow for more.
+  query: penguin colony

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Camera History Facts That Sound Fake 📸
+description: |-
+  Photography history facts: the first photo took hours, the first selfie was in 1839 and the first digital camera took 23 seconds per photo.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [photography, camera history, history facts, technology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Photography facts that sound *fake*.
+  query: camera
+- text: The oldest surviving photo needed *hours* of exposure.
+  query: old photograph
+- text: The first known selfie was taken in *1839*.
+  query: vintage camera
+- text: The first digital camera was built in *1975*.
+  query: digital camera
+- text: It took about *23 seconds* to save one photo.
+  query: old tape
+- text: And it was only *0.01* megapixels.
+  query: pixels
+- text: How many photos are on *your* phone? Comment below.
+  query: phone camera

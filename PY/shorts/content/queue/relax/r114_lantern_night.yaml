@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Lantern Night 🏮
+label: Pick your lantern night
+description: |-
+  Sky lanterns, river lanterns or lantern streets. Which night would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [lanterns, festival, night aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: sky lanterns
+  duration: 4.5
+  text: A
+- query: lanterns river
+  duration: 4.5
+  text: B
+- query: paper lanterns street
+  duration: 4.5
+  text: C
+- query: lanterns garden night
+  duration: 4.5
+  text: D

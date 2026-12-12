@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: How the Northern Lights Actually Work 🌌
+description: |-
+  Northern lights explained: solar wind, why auroras glow green and red, the southern lights and auroras on other planets.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [northern lights, aurora, science explained, space, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How do the northern lights *actually* work?
+  query: aurora borealis
+- text: The Sun throws out charged particles called *solar wind*.
+  query: sun
+- text: Earth's magnetic field pulls them toward the *poles*.
+  query: earth from space
+- text: When they hit our air, it *glows*.
+  query: northern lights
+- text: The most common *green* glow comes from oxygen.
+  query: green aurora
+- text: Higher up, oxygen can glow *red*.
+  query: red aurora
+- text: 'The south has its own: the *southern lights*.'
+  query: aurora night
+- text: Even Jupiter has its own giant *auroras*.
+  query: jupiter
+- text: Have you seen one in *person*? Comment below.
+  query: snow night sky

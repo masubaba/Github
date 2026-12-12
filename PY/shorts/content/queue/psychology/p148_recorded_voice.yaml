@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Hate Hearing Your Own Voice
+description: |-
+  Why your recorded voice sounds strange: bone conduction makes your voice sound deeper to you than it really is.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [voice, recorded voice, brain, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why you hate
+  highlight: your recorded voice
+- text: 1. You hear your voice through your bones too
+- text: 2. That makes it sound deeper to you
+- text: 3. Recordings only catch the sound in the air
+- text: 4. So the recording feels like a stranger
+- text: Everyone else hears your 'real' voice

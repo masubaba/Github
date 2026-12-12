@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Facts About the Moon You Never Learned in School 🌙
+description: |-
+  Moon facts: it is drifting away from Earth, has moonquakes, always shows us the same side and only 12 people have walked on it.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [moon, moon facts, space, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Moon is doing things you *never* noticed.
+  query: full moon
+- text: It moves about *3.8 cm* farther from Earth every year.
+  query: moon night sky
+- text: We always see the *same side* of the Moon.
+  query: moon closeup
+- text: The Moon has *moonquakes*, like earthquakes.
+  query: moon surface
+- text: Its gravity is about *one sixth* of Earth's.
+  query: astronaut
+- text: Only *12* people have ever walked on it.
+  query: moon landing
+- text: Most scientists think it formed from a *giant* collision.
+  query: planet collision
+- text: Look up tonight and *remember* this. Follow for more.
+  query: moon clouds

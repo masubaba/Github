@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Judge Others Unfairly
+description: |-
+  The fundamental attribution error: we blame others' character for their mistakes but blame the situation for our own.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [attribution error, cognitive bias, empathy, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea evening
+scenes:
+- text: Why we judge others
+  highlight: so unfairly
+- text: This is the fundamental attribution error
+- text: '1. Someone cuts you off: ''they''re rude'''
+- text: '2. You cut someone off: ''I was in a hurry'''
+- text: 3. We forget others have bad days too
+- text: Give others the excuse you'd give yourself

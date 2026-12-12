@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Why Do Leaves Change Color in Autumn? 🍁
+description: |-
+  Why leaves turn yellow, orange and red in autumn: chlorophyll, hidden pigments and the weather that makes the best colors.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [autumn, fall leaves, science explained, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do leaves turn *orange* in autumn?
+  query: autumn leaves
+- text: Leaves are green because of *chlorophyll*.
+  query: green leaves
+- text: In autumn, trees stop making it and it *breaks down*.
+  query: leaf macro
+- text: Yellow and orange were *hiding* there all along.
+  query: yellow leaves
+- text: Reds are made *new* in autumn.
+  query: red leaves
+- text: Sunny days and cool nights make the reds *brighter*.
+  query: autumn forest
+- text: The tree also pulls *nutrients* back before leaves drop.
+  query: falling leaves
+- text: What's your favorite *season*? Comment below.
+  query: autumn park

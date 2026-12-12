@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Volcano Facts That Are Seriously Hot 🌋
+description: |-
+  Volcano facts: how many are active, the loudest eruption ever heard, lava temperature and the largest active volcano on Earth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [volcano, volcano facts, earth facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Volcanoes are *scarier* than you think.
+  query: volcano eruption
+- text: There are about *1,350* potentially active volcanoes on land.
+  query: volcano
+- text: Most volcanic activity happens *underwater*.
+  query: underwater volcano
+- text: Lava can reach over *1,100* degrees Celsius.
+  query: lava flow
+- text: Krakatoa's 1883 eruption was heard nearly *5,000 km* away.
+  query: volcano smoke
+- text: Hawaii's *Mauna Loa* is the largest active volcano on Earth.
+  query: hawaii volcano
+- text: Would you visit an *active* volcano? Comment below.
+  query: lava

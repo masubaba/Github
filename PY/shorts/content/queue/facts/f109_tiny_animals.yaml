@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Tiniest Animals in the World 🐸
+description: |-
+  The world's smallest animals: a frog smaller than a fingernail, the bee hummingbird, pygmy seahorses and tiny shrews.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [smallest animals, tiny animals, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These are the *tiniest* animals on Earth.
+  query: macro
+- text: One frog is only about *8 millimeters* long.
+  query: tiny frog
+- text: The bee hummingbird is about *5 cm* long.
+  query: hummingbird
+- text: Pygmy seahorses are around *2 cm* tall.
+  query: seahorse
+- text: The Etruscan shrew weighs about *two grams*.
+  query: shrew
+- text: That's lighter than a single *penny*.
+  query: coins
+- text: Which one is the *cutest*? Comment below.
+  query: satisfying slime

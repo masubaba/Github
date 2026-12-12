@@ -1,0 +1,28 @@
+mode: relax
+title: Which Moon Would You Stare At? 🌙
+label: which moon would you stare at?
+description: |-
+  Crescent, full, blood moon or moon over the sea. Which one is yours?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [moon, night sky, lunar, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: crescent moon
+  duration: 5
+  text: crescent
+- query: full moon
+  duration: 5
+  text: full moon
+- query: red moon
+  duration: 5
+  text: blood moon
+- query: moon over sea
+  duration: 5
+  text: moon over the sea

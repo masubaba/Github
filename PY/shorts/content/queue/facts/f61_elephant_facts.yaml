@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Elephants Are Smarter Than You Think 🐘
+description: |-
+  Elephant facts: mirror self-recognition, rumbles heard kilometers away, a 22-month pregnancy and a trunk with tens of thousands of muscles.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [elephant facts, elephants, smart animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Elephants are *way* smarter than you think.
+  query: elephant
+- text: Some elephants can recognize themselves in a *mirror*.
+  query: elephant closeup
+- text: They talk with low rumbles that travel *kilometers*.
+  query: elephant herd
+- text: An elephant pregnancy lasts about *22 months*.
+  query: baby elephant
+- text: Their trunk has *tens of thousands* of muscles.
+  query: elephant trunk
+- text: They can use it like a *snorkel* when swimming.
+  query: elephant water
+- text: They often seem to *react* when a herd member dies.
+  query: elephants savanna
+- text: Elephants never forget. Do *you*? Follow for more.
+  query: elephant sunset

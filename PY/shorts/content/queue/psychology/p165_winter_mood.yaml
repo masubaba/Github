@@ -1,0 +1,21 @@
+priority: 10
+mode: text
+style: psych_list
+title: Why Winter Can Affect Your Mood ❄️
+description: |-
+  Shorter days can affect mood and energy for some people. General information, not medical advice. If low mood lasts, talk to a professional.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [winter blues, mood, sunlight, wellbeing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: snow sunrise
+scenes:
+- text: Why winter can
+  highlight: affect your mood
+- text: 1. Shorter days mean less daylight
+- text: 2. Less light can affect sleep and energy
+- text: 3. Many people feel a bit lower in winter
+- text: 4. Morning daylight and movement may help
+- text: If it lasts, talk to a doctor or someone you trust

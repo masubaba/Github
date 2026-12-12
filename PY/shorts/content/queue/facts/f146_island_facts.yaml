@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Island Facts That Sound Fake 🏝️
+description: |-
+  Island facts: Greenland, Indonesia's 17,000 islands, Easter Island statue bodies, Madagascar's unique wildlife and Hawaii's growing islands.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [islands, geography facts, travel facts, world facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Island facts that sound *fake*. All true.
+  query: tropical island
+- text: Greenland is the *largest* island in the world.
+  query: greenland
+- text: Indonesia is made of over *17,000* islands.
+  query: indonesia
+- text: Easter Island heads have *bodies* buried underground.
+  query: easter island
+- text: Most of Madagascar's wildlife lives *nowhere* else.
+  query: lemur
+- text: A new Hawaiian island is slowly *forming* underwater.
+  query: hawaii
+- text: Which island would you *visit*? Comment below.
+  query: island aerial

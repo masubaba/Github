@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose a Bench With a View 🪑
+label: Choose a bench with a view
+description: |-
+  Pick a bench and sit for a while. Which view would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bench, views, slow living, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: park bench autumn
+  duration: 4.5
+  text: A
+- query: bench ocean view
+  duration: 4.5
+  text: B
+- query: bench mountain view
+  duration: 4.5
+  text: C
+- query: bench city view
+  duration: 4.5
+  text: D

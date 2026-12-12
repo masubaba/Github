@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Pompeii Was Frozen in Time 🌋
+description: |-
+  Pompeii facts: the eruption of Vesuvius in 79 AD, the famous plaster casts, ancient graffiti and why Vesuvius is still dangerous.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [pompeii, vesuvius, ancient rome, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This ancient city was *frozen* in time.
+  query: pompeii ruins
+- text: In *79 AD*, Mount Vesuvius erupted.
+  query: volcano eruption
+- text: Ash buried the city of *Pompeii*.
+  query: ash
+- text: The ash preserved streets, homes and even *bread*.
+  query: ancient ruins
+- text: Its walls still show ancient *graffiti*.
+  query: old wall
+- text: Vesuvius last erupted in *1944*.
+  query: vesuvius
+- text: Hundreds of thousands of people live *near* it today.
+  query: naples
+- text: Would you live *near* a volcano? Comment below.
+  query: volcano

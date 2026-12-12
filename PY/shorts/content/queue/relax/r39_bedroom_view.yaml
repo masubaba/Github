@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Bedroom With a View 🛏️
+label: Pick a bedroom with a view
+description: |-
+  Bedrooms with dreamy views. Which one would you sleep in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bedroom, dream home, views, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: bedroom ocean view
+  duration: 4.5
+  text: A
+- query: bedroom forest view
+  duration: 4.5
+  text: B
+- query: bedroom city view
+  duration: 4.5
+  text: C
+- query: bedroom mountain view
+  duration: 4.5
+  text: D

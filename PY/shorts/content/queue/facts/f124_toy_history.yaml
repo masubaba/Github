@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Famous Toys That Started by Accident 🧸
+description: |-
+  Toy history facts: Play-Doh was a wallpaper cleaner, the Slinky was an accident, the Rubik's Cube's quintillions of combinations and Monopoly's real inventor.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [toys, toy history, inventions, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your favorite toys have *strange* origins.
+  query: toys
+- text: Play-Doh started as a *wallpaper* cleaner.
+  query: play dough
+- text: The Slinky was invented after a spring *fell* off a shelf.
+  query: spring toy
+- text: A Rubik's Cube has over *43 quintillion* positions.
+  query: rubiks cube
+- text: Monopoly grew from a game made by a woman named *Lizzie Magie*.
+  query: board game
+- text: Yo-yos were already around in *ancient Greece*.
+  query: yoyo
+- text: What was your favorite *toy*? Comment below.
+  query: satisfying cutting

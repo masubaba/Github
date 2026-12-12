@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Balcony View 🌆
+label: Pick your balcony view
+description: |-
+  Which balcony view would you wake up to every morning?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [balcony, views, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: paris rooftops
+  duration: 4.5
+  text: A
+- query: ocean balcony
+  duration: 4.5
+  text: B
+- query: snowy mountains view
+  duration: 4.5
+  text: C
+- query: city night skyline
+  duration: 4.5
+  text: D

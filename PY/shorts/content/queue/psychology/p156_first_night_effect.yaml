@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Sleep Badly in a New Place
+description: |-
+  The first-night effect: a study found one side of the brain stays more alert during the first night in a new place.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sleep, first night effect, travel, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night calm ocean
+scenes:
+- text: Why you sleep badly
+  highlight: in a new place
+- text: This is called the first-night effect
+- text: 1. One side of your brain stays more alert
+- text: 2. It's like a night watch system
+- text: 3. Unfamiliar sounds wake you more easily
+- text: Bringing familiar things may help

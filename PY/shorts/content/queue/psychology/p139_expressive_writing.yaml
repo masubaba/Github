@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Writing Down Your Feelings Helps
+description: |-
+  Expressive writing: studies suggest writing about thoughts and feelings for a few days can support wellbeing.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [journaling, expressive writing, emotions, wellbeing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake sunset
+scenes:
+- text: Why writing your feelings
+  highlight: helps
+- text: 1. Writing can help you make sense of feelings
+- text: 2. Studies used just 15 to 20 minutes a day
+- text: 3. Many people felt better afterward
+- text: 4. It doesn't need to be pretty
+- text: Try writing for 10 minutes tonight

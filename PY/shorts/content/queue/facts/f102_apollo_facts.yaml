@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Moon Landing Facts You Didn't Know 🚀
+description: |-
+  Apollo 11 and moon landing facts: the tiny computer, the felt-tip pen fix, mirrors still used today and the astronauts' quarantine.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [moon landing, apollo 11, nasa, space history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Moon landing was *crazier* than you think.
+  query: moon
+- text: Apollo 11 landed on the Moon in *1969*.
+  query: moon surface
+- text: Its computer was *weaker* than a modern calculator.
+  query: calculator
+- text: Buzz Aldrin used a *felt-tip pen* to fix a broken switch.
+  query: pen
+- text: Astronauts left *mirrors* on the Moon.
+  query: mirror
+- text: Scientists still bounce *lasers* off them today.
+  query: laser
+- text: After returning, the crew spent about *three weeks* in quarantine.
+  query: astronaut
+- text: Would you go to the *Moon*? Comment below.
+  query: rocket launch

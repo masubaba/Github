@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Panama Canal Lifts Ships Over a Country 🚢
+description: |-
+  Panama Canal facts: lifting ships 26 meters, opened in 1914, the shortcut it creates and its surprising direction.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [panama canal, engineering, geography facts, ships, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ships are *lifted* over a whole country here.
+  query: panama canal
+- text: The Panama Canal is about *80 km* long.
+  query: cargo ship
+- text: Locks raise ships around *26 meters* up.
+  query: canal lock
+- text: After years of hard work, it opened in *1914*.
+  query: old ship
+- text: It saves ships thousands of km around *South America*.
+  query: ocean map
+- text: Its Pacific end is actually *east* of its Atlantic end.
+  query: panama
+- text: Would you sail it? *Comment* below.
+  query: ship sunset

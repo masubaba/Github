@@ -1,0 +1,28 @@
+mode: relax
+title: Which Animal Could You Watch for Hours? 🦦
+label: which animal could you watch for hours?
+description: |-
+  Otters, red pandas, penguins or foxes. Which one could you watch all day?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [cute animals, wholesome, animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: otter
+  duration: 5
+  text: otters
+- query: red panda
+  duration: 5
+  text: red panda
+- query: penguins
+  duration: 5
+  text: penguins
+- query: fox
+  duration: 5
+  text: fox

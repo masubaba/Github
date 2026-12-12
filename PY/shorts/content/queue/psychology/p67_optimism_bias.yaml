@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Optimism Bias: Why We Think It Won''t Happen to Us'
+description: |-
+  Optimism bias: most people believe they are less likely than others to experience bad events.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [optimism bias, cognitive bias, risk, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon sunset
+scenes:
+- text: Why we think
+  highlight: it won't happen to us
+- text: This is called optimism bias
+- text: 1. We think bad things happen to others
+- text: 2. Most people rate themselves above average
+- text: 3. It can keep us hopeful
+- text: 4. But it can also make us skip precautions

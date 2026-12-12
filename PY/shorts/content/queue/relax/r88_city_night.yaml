@@ -1,0 +1,28 @@
+mode: relax
+title: Which City at Night Is Your Favorite? 🌃
+label: which city at night?
+description: |-
+  Paris, Tokyo, New York or Istanbul at night. Which one is your favorite?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [city lights, night city, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: paris night
+  duration: 5
+  text: paris
+- query: tokyo night
+  duration: 5
+  text: tokyo
+- query: new york night
+  duration: 5
+  text: new york
+- query: istanbul night
+  duration: 5
+  text: istanbul

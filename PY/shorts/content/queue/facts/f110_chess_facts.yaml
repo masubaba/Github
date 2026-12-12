@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Chess Facts That Will Blow Your Mind ♟️
+description: |-
+  Chess facts: more possible games than atoms in the universe, chess's origins in India, the queen's history and Deep Blue vs Kasparov.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [chess, chess facts, games, mind blowing, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Chess is *bigger* than the universe. Let me explain.
+  query: chess
+- text: There are more possible chess games than *atoms* in the universe.
+  query: galaxy
+- text: Chess began in *India* about 1,500 years ago.
+  query: india temple
+- text: The queen was once one of the *weakest* pieces.
+  query: chess queen
+- text: In 1997, a computer beat world champion *Kasparov*.
+  query: computer
+- text: Do you play chess? Drop your *rating* below.
+  query: chess board

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What You Say About Others Sticks to You
+description: |-
+  Spontaneous trait transference: studies suggest people link the traits you describe in others back to you.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gossip, reputation, social psychology, communication, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink clouds ocean
+scenes:
+- text: What you say about others
+  highlight: sticks to you
+- text: This is spontaneous trait transference
+- text: 1. You call someone dishonest
+- text: 2. Listeners may link that trait to you
+- text: 3. Praise others and you may seem kinder
+- text: Speak well of people

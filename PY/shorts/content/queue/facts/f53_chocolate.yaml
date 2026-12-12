@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Chocolate Facts You Didn't Know 🍫
+description: |-
+  Sweet chocolate facts: cacao beans as money, white chocolate's secret, why chocolate is dangerous for dogs and where milk chocolate began.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [chocolate, chocolate facts, food facts, dessert, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Chocolate facts you *didn't* know. The last one is important.
+  query: chocolate melting
+- text: The Aztecs used cacao beans as *money*.
+  query: cacao beans
+- text: Most of the world's cocoa grows in *West Africa*.
+  query: cocoa plantation
+- text: Milk chocolate was first made in *Switzerland* in the 1870s.
+  query: swiss alps
+- text: White chocolate has *no* cocoa solids at all.
+  query: white chocolate
+- text: It's made from cocoa *butter*, sugar and milk.
+  query: chocolate pouring
+- text: And chocolate can be *toxic* to dogs.
+  query: dog
+- text: Dark, milk or white? *Comment* your pick.
+  query: chocolate bar

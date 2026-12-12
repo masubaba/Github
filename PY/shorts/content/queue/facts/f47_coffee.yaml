@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Coffee Facts Every Coffee Lover Should Know ☕
+description: |-
+  Coffee facts: beans are seeds of a fruit, caffeine's half-life, which country drinks the most and where coffee came from.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [coffee, coffee facts, caffeine, food facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Coffee drinkers, you *need* to know this.
+  query: coffee pouring
+- text: Coffee beans are actually the *seeds* of a red fruit.
+  query: coffee cherries
+- text: Arabica coffee originally comes from *Ethiopia*.
+  query: coffee plantation
+- text: Caffeine can stay in your body for *hours*.
+  query: coffee cup
+- text: Its half-life is around *five* hours for many people.
+  query: latte art
+- text: So an afternoon coffee can *mess* with your sleep.
+  query: night bedroom
+- text: Finland drinks the *most* coffee per person.
+  query: snow forest
+- text: How many cups do *you* drink a day? Comment below.
+  query: coffee beans

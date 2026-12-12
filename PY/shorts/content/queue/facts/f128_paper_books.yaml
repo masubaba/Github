@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Paper and Book Facts You Didn't Know 📖
+description: |-
+  Book facts: the oldest dated printed book, Gutenberg's press and the paper folding record.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [books, history facts, printing, reading, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Book facts that will *surprise* you.
+  query: old books
+- text: The oldest dated printed book is from *868 AD*.
+  query: ancient scroll
+- text: It's a Buddhist text called the *Diamond Sutra*.
+  query: temple
+- text: Gutenberg's printing press came around *1440*.
+  query: printing press
+- text: You've heard paper can't be folded more than *7* times.
+  query: paper folding
+- text: A student folded one *12* times using a huge sheet.
+  query: paper roll
+- text: What book are you *reading* now? Comment below.
+  query: reading book

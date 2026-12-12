@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Nostalgia Feels So Good
+description: |-
+  Research suggests nostalgia can lift mood and make people feel more connected. Smells and music are strong triggers.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [nostalgia, memories, emotions, happiness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset sea
+scenes:
+- text: Why nostalgia
+  highlight: feels so good
+- text: 1. Nostalgia can lift your mood
+- text: 2. It can make you feel less alone
+- text: 3. Smells trigger some of the strongest memories
+- text: 4. Old songs can bring back whole moments
+- text: What smell takes you back?

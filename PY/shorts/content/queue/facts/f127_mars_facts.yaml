@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Mars Facts You Need to Know 🔴
+description: |-
+  Mars facts: planet-wide dust storms, two tiny moons, a day just longer than ours and lower gravity.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mars, mars facts, space facts, planets, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Could you live on *Mars*? Hear this first.
+  query: mars
+- text: A day on Mars lasts about *24 hours and 37 minutes*.
+  query: mars surface
+- text: Its gravity is only about *38%* of Earth's.
+  query: astronaut
+- text: Dust storms there can cover the *whole* planet.
+  query: dust storm
+- text: 'Mars has two tiny moons: *Phobos* and Deimos.'
+  query: moon space
+- text: Phobos is slowly *spiraling* toward Mars.
+  query: planet
+- text: Would you move to *Mars*? Comment below.
+  query: rocket launch

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Human World Records That Sound Impossible
+description: |-
+  Real human records: the tallest man, the oldest person, the longest hiccups and the longest time without sleep.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [world records, guinness world records, human body, records, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Human records that sound *impossible*. All are real.
+  query: kinetic sand cutting
+- text: The tallest man ever was *2.72 meters* tall.
+  query: tall door
+- text: The oldest verified person lived to *122*.
+  query: old hands
+- text: One man had hiccups for about *68 years*.
+  query: satisfying slime
+- text: A teenager once stayed awake for *11 days* straight.
+  query: alarm clock
+- text: Scientists studied him to learn about *sleep*.
+  query: sleep
+- text: Which record would *you* try? Comment below.
+  query: satisfying cutting

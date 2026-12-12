@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Psychology of Eye Contact 👀
+description: |-
+  What research says about eye contact: how long feels comfortable and how it changes when listening vs speaking.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [eye contact, body language, social skills, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset ocean calm
+scenes:
+- text: The psychology of
+  highlight: eye contact
+- text: 1. Eye contact helps build trust
+- text: 2. One study found about 3 seconds felt best
+- text: 3. We tend to look more while listening
+- text: 4. Too much can feel intense
+- text: Look, glance away, then look again

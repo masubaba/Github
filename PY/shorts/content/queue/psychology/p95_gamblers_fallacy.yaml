@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Gambler''s Fallacy: Why Luck Doesn''t Work Like That'
+description: |-
+  The gambler's fallacy: believing a random event is 'due' after a streak. Why coins and dice have no memory.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gamblers fallacy, probability, cognitive bias, luck, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea horizon
+scenes:
+- text: A coin has
+  highlight: no memory
+- text: This is called the gambler's fallacy
+- text: 1. A coin lands heads five times
+- text: 2. We feel tails is 'due'
+- text: 3. But each flip is still 50/50
+- text: Random events don't balance out on cue

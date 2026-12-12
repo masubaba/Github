@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Sound Facts That Will Surprise You 🔊
+description: |-
+  Sound facts: how fast sound travels, why it's faster in water, why space is silent and what a sonic boom is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sound, physics, science facts, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sound is *stranger* than you think.
+  query: speaker
+- text: In air, sound travels about *343 meters* per second.
+  query: sound waves
+- text: In water, it's over *four* times faster.
+  query: underwater
+- text: In space, there's *no* sound at all.
+  query: space
+- text: Sound needs something to *travel* through.
+  query: galaxy
+- text: A *sonic boom* happens when something outruns its own sound.
+  query: jet
+- text: Blue whale calls are among the *loudest* animal sounds.
+  query: whale
+- text: Follow for more *science* facts.
+  query: satisfying cutting

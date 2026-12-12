@@ -1,0 +1,28 @@
+mode: relax
+title: Which Sea Creature Is Your Vibe? 🐢
+label: which sea creature is your vibe?
+description: |-
+  Sea turtle, dolphins, manta ray or clownfish. Which one matches your vibe?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [sea creatures, ocean, underwater, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: sea turtle
+  duration: 5
+  text: sea turtle
+- query: dolphins swimming
+  duration: 5
+  text: dolphins
+- query: manta ray
+  duration: 5
+  text: manta ray
+- query: clownfish anemone
+  duration: 5
+  text: clownfish

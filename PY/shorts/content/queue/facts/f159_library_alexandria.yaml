@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Truth About the Library of Alexandria 📜
+description: |-
+  The Library of Alexandria: what we know, why one big fire is mostly a myth and how it declined over centuries.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [library of alexandria, ancient history, history facts, egypt, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Library of Alexandria probably *didn't* burn in one night.
+  query: ancient library
+- text: It was one of the *greatest* libraries of the ancient world.
+  query: old scrolls
+- text: Scholars came from far away to *study* there.
+  query: ancient ruins
+- text: Julius Caesar's fire may have *damaged* part of it.
+  query: fire
+- text: But most historians think it *declined* over centuries.
+  query: old books
+- text: Less money and support slowly *emptied* it.
+  query: dust
+- text: Follow for more *history* facts like this.
+  query: alexandria

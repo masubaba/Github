@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Glass House Would You Live In? 🏡
+label: Which glass house would you live in?
+description: |-
+  Glass houses in the forest, snow, lake or mountains. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [glass house, dream home, architecture, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: glass house forest
+  duration: 4.5
+  text: A
+- query: glass house snow
+  duration: 4.5
+  text: B
+- query: glass house lake
+  duration: 4.5
+  text: C
+- query: glass house mountains
+  duration: 4.5
+  text: D

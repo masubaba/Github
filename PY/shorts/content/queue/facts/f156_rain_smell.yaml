@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Does Rain Smell So Good? 🌧️
+description: |-
+  Why rain has a smell: petrichor, geosmin made by soil bacteria and how sensitive human noses are to it.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [petrichor, rain smell, science explained, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does rain smell so *good*?
+  query: rain
+- text: 'That smell has a name: *petrichor*.'
+  query: rain drops ground
+- text: Part of it comes from oils plants release in *dry* weather.
+  query: dry soil
+- text: Another part is *geosmin*, made by soil bacteria.
+  query: soil
+- text: Raindrops launch these scents into the *air*.
+  query: rain puddle
+- text: Our noses can sense geosmin in *tiny* amounts.
+  query: rain forest
+- text: Do you *love* the smell of rain? Comment below.
+  query: rain window

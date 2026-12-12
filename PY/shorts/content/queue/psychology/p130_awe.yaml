@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What Awe Does to Your Mind ✨
+description: |-
+  Research suggests experiencing awe, like looking at a vast sky, can make people feel smaller in a good way and more generous.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [awe, wellbeing, nature, positive psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: starry sky ocean
+scenes:
+- text: What awe does
+  highlight: to your mind
+- text: 1. Awe is the feeling of something vast
+- text: 2. Like stars, mountains or the ocean
+- text: 3. It can make your worries feel smaller
+- text: 4. Studies link it to more generous behavior
+- text: Look up at the sky tonight

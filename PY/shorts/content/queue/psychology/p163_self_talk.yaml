@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Talking to Yourself Can Help
+description: |-
+  Research on self-talk suggests that instructional and encouraging self-talk can support focus and performance.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self talk, focus, motivation, sports psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour sea
+scenes:
+- text: Talking to yourself
+  highlight: can actually help
+- text: 1. Self-talk can guide your focus
+- text: 2. Athletes use it to perform better
+- text: 3. Instructions like 'slow and steady' help
+- text: 4. Encouraging words can boost effort
+- text: Be your own coach

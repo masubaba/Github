@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Ferry Ride ⛴️
+label: Choose your ferry ride
+description: |-
+  Sunset ferries, seagulls and fjords. Which ride would you take?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [ferry, sea travel, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ferry sunset
+  duration: 4.5
+  text: A
+- query: istanbul ferry seagulls
+  duration: 4.5
+  text: B
+- query: ferry fjord
+  duration: 4.5
+  text: C
+- query: ferry island
+  duration: 4.5
+  text: D

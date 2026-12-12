@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Endowment Effect: Why We Overvalue Our Stuff'
+description: |-
+  The endowment effect: in a classic study, people valued a mug more just because it was theirs.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [endowment effect, behavioral economics, decluttering, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean sunrise clouds
+scenes:
+- text: Why your stuff
+  highlight: feels so valuable
+- text: This is called the endowment effect
+- text: 1. People were given a simple mug
+- text: 2. Owners asked much more to sell it
+- text: 3. Than buyers were willing to pay
+- text: Owning something makes it feel worth more

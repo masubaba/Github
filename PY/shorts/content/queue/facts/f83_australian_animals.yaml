@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Australia's Animals Are on Another Level 🦘
+description: |-
+  Weird Australian animal facts: egg-laying mammals, glowing platypus fur, jellybean-sized baby kangaroos and more kangaroos than people.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [australia, australian animals, weird animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Australia's animals are on *another level*.
+  query: kangaroo
+- text: The platypus is a mammal that *lays eggs*.
+  query: platypus
+- text: Male platypuses have a *venomous* spur.
+  query: river australia
+- text: Their fur even *glows* under UV light.
+  query: blue light
+- text: The echidna is the *other* egg-laying mammal.
+  query: echidna
+- text: A newborn kangaroo is about the size of a *jellybean*.
+  query: kangaroo joey
+- text: Australia has more *kangaroos* than people.
+  query: kangaroos field
+- text: Would you visit *Australia*? Comment below.
+  query: australia outback

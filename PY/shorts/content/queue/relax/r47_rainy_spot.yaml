@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Rainy Day Spot ☔
+label: Choose your rainy day spot
+description: |-
+  Where would you spend a rainy day? Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [rainy day, rain, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rain window coffee
+  duration: 4.5
+  text: A
+- query: tent rain
+  duration: 4.5
+  text: B
+- query: car rain night
+  duration: 4.5
+  text: C
+- query: porch rain
+  duration: 4.5
+  text: D

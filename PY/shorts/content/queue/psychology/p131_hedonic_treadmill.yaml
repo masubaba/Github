@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Hedonic Treadmill: Why New Things Stop Making You Happy'
+description: |-
+  The hedonic treadmill: people tend to return to their usual level of happiness after good or bad changes.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [hedonic treadmill, happiness, positive psychology, mindset, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise calm sea
+scenes:
+- text: Why new things stop
+  highlight: making you happy
+- text: This is called the hedonic treadmill
+- text: 1. A new phone feels amazing at first
+- text: 2. Weeks later, it feels normal
+- text: 3. We adapt to good and bad changes
+- text: Gratitude can slow down the treadmill

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: The Statue of Liberty Wasn't Always Green 🗽
+description: |-
+  Statue of Liberty facts: its original copper color, why it turned green, the gift from France and the Eiffel connection.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [statue of liberty, new york, history facts, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Statue of Liberty *wasn't* always green.
+  query: statue of liberty
+- text: It's made of *copper*, so it was once shiny brown.
+  query: copper
+- text: Air and rain slowly turned it *green* over decades.
+  query: new york rain
+- text: That green layer actually *protects* the metal.
+  query: statue liberty closeup
+- text: It was a *gift* from France in 1886.
+  query: france flag
+- text: Gustave *Eiffel* designed its inner frame.
+  query: eiffel tower
+- text: With its base, it's about *93 meters* tall.
+  query: new york harbor
+- text: Have you seen it in *person*? Comment below.
+  query: new york skyline

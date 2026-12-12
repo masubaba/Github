@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Japan Facts That Sound Made Up 🇯🇵
+description: |-
+  Surprising Japan facts: over 14,000 islands, a company founded in 578, cat islands and bullet trains measured in seconds.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [japan, japan facts, travel facts, culture, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Japan facts that sound *fake*. All true.
+  query: tokyo
+- text: Japan is made up of over *14,000* islands.
+  query: japan islands
+- text: A Japanese building company was founded in *578 AD*.
+  query: japanese temple
+- text: Some Japanese islands have more *cats* than people.
+  query: cats
+- text: Bullet train delays are often counted in *seconds*.
+  query: bullet train
+- text: Around *two thirds* of Japan is covered in forest.
+  query: japan forest
+- text: And Mount Fuji is an *active* volcano.
+  query: mount fuji
+- text: Would you visit *Japan*? Comment below.
+  query: cherry blossom japan

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Falling Thing Is Prettiest? 🌸
+label: which falling thing is prettiest?
+description: |-
+  Cherry blossom petals, rose petals, autumn leaves or snowflakes. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [petals, aesthetic, seasons, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: cherry blossom petals falling
+  duration: 5
+  text: cherry petals
+- query: rose petals falling
+  duration: 5
+  text: rose petals
+- query: autumn leaves falling
+  duration: 5
+  text: autumn leaves
+- query: snowflakes falling
+  duration: 5
+  text: snowflakes

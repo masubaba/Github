@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Root for the Underdog
+description: |-
+  The underdog effect: research shows many people prefer to support the team or person less likely to win.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [underdog, sports psychology, motivation, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset sea waves
+scenes:
+- text: Why we root for
+  highlight: the underdog
+- text: 1. Most people cheer for the less likely winner
+- text: 2. Their effort feels more inspiring
+- text: 3. It feels fair to support them
+- text: 4. We often see ourselves in their struggle
+- text: Who's your favorite underdog?

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Night Feels Like You? 🌙
+label: which night feels like you?
+description: |-
+  Full moon, starry sky, rainy night or city lights. Which night is you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [night, moon, night aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: full moon clouds
+  duration: 5
+  text: full moon
+- query: starry night sky
+  duration: 5
+  text: starry night
+- query: rainy night window
+  duration: 5
+  text: rainy night
+- query: city night lights
+  duration: 5
+  text: city night

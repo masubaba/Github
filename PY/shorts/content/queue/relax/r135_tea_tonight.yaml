@@ -1,0 +1,28 @@
+mode: relax
+title: Which Tea Would You Sip Tonight? 🍵
+label: which tea would you sip tonight?
+description: |-
+  Green, chamomile, black or mint tea. What are you sipping tonight?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [tea, cozy night, tea time, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: green tea
+  duration: 5
+  text: green tea
+- query: chamomile tea
+  duration: 5
+  text: chamomile
+- query: black tea
+  duration: 5
+  text: black tea
+- query: mint tea
+  duration: 5
+  text: mint tea

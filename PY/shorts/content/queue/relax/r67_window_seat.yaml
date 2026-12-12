@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Window Seat Would You Choose? 🪟
+label: Which window seat would you choose?
+description: |-
+  Plane, train, café or night bus. Pick your window seat.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [window seat, travel, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: airplane window clouds
+  duration: 4.5
+  text: A
+- query: train window view
+  duration: 4.5
+  text: B
+- query: cafe window rain
+  duration: 4.5
+  text: C
+- query: bus window city night
+  duration: 4.5
+  text: D

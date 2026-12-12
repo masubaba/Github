@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Facts About Your Blood That Sound Fake 🩸
+description: |-
+  Blood facts: how much blood you have, how long red blood cells live, the universal donor and the blue blood myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [blood facts, human body, biology, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your blood is doing *incredible* things right now.
+  query: satisfying paint mixing
+- text: An adult has around *5 liters* of blood.
+  query: water bottle
+- text: A red blood cell lives for about *120 days*.
+  query: red cells
+- text: Blood can travel around your whole body in *under a minute*.
+  query: running
+- text: Your veins look blue, but your blood is *always red*.
+  query: veins hand
+- text: O negative blood can be given to *almost anyone*.
+  query: blood donation
+- text: One donation can help save *several* lives.
+  query: heart hands
+- text: Do you know your *blood type*? Comment below.
+  query: kinetic sand

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Framing Effect: Same Facts, Different Choice'
+description: |-
+  The framing effect: the same information can lead to different choices depending on how it is worded.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [framing effect, decision making, persuasion, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean waves
+scenes:
+- text: Same facts,
+  highlight: different choice
+- text: This is called the framing effect
+- text: 1. '90% survive' sounds better
+- text: 2. Than '10% don't survive'
+- text: 3. It's the same fact, framed differently
+- text: Flip the wording before you decide

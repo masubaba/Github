@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Tech Firsts That Sound Fake 📱
+description: |-
+  Technology history facts: the QWERTY keyboard, the wooden first computer mouse, the first text message and the first iPhone.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tech facts, technology history, computers, phones, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Tech firsts that sound *fake*. All real.
+  query: computer
+- text: The QWERTY layout dates back to the *1870s*.
+  query: typewriter
+- text: The first computer mouse was made of *wood*.
+  query: computer mouse
+- text: The first text message said *Merry Christmas*.
+  query: phone text
+- text: It was sent in *1992*.
+  query: christmas lights
+- text: The first iPhone came out in *2007*.
+  query: smartphone
+- text: What was your first *phone*? Comment below.
+  query: old phone

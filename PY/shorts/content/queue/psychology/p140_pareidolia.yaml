@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You See Faces in Everyday Objects 👀
+description: |-
+  Pareidolia: our brains are so tuned to faces that we see them in clouds, outlets and cars.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [pareidolia, brain, perception, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: clouds sky ocean
+scenes:
+- text: Why you see faces
+  highlight: everywhere
+- text: This is called pareidolia
+- text: 1. Your brain is tuned to spot faces fast
+- text: 2. So it finds them in clouds and outlets
+- text: 3. Missing a real face was riskier than a false one
+- text: Where's the strangest face you've seen?

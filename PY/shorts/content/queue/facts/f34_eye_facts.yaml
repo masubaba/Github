@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Facts About Your Eyes That Will Blow Your Mind 👁️
+description: |-
+  Amazing eye facts: your blind spot, the upside-down image, unique iris patterns and how often you blink.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eye facts, vision, human body, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your eyes are *lying* to you right now.
+  query: eye closeup
+- text: Your eye sees the world *upside down*. Your brain flips it.
+  query: camera lens
+- text: Each eye has a *blind spot* you never notice.
+  query: eye macro
+- text: Your brain *fills it in* so you don't see the gap.
+  query: satisfying paint mixing
+- text: You blink around *15 to 20* times per minute.
+  query: blinking eye
+- text: Your iris pattern is so unique it can *unlock* phones.
+  query: iris scan
+- text: Your pupils can *widen* when you see something interesting.
+  query: pupil dilation
+- text: That small pink fold in your eye corner is a *leftover* eyelid.
+  query: eye
+- text: Did you *blink* while watching this? Follow for more.
+  query: satisfying cutting

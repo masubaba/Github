@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Loneliness
+description: |-
+  Loneliness is common and human. What research suggests about feeling lonely and small ways to feel more connected.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [loneliness, connection, mental wellbeing, social, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: quiet beach evening
+scenes:
+- text: Facts about
+  highlight: feeling lonely
+- text: 1. Loneliness is very common at every age
+- text: 2. You can feel lonely even in a crowd
+- text: 3. Close bonds matter more than many friends
+- text: 4. Small, regular contact can help
+- text: Send one message to someone today

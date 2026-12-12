@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Lighthouse to Live In 🏠
+label: Pick a lighthouse to live in
+description: |-
+  Lighthouses by the sea. Which one would you call home?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [lighthouse, ocean, coastal, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: lighthouse storm
+  duration: 4.5
+  text: A
+- query: lighthouse sunset
+  duration: 4.5
+  text: B
+- query: lighthouse snow
+  duration: 4.5
+  text: C
+- query: lighthouse cliff
+  duration: 4.5
+  text: D

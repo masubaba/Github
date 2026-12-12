@@ -11,6 +11,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import re
 import shutil
 import time
 from datetime import datetime, timedelta
@@ -65,6 +66,18 @@ def _next_publish_at(hhmm: str) -> str | None:
     return t.isoformat(timespec="seconds")
 
 
+def _order_key(f: Path):
+    """Önce 'priority' (büyük olan önce, ör. Noel videoları), sonra doğal sıra (f11 < f100)."""
+    try:
+        head = f.read_text(encoding="utf-8")[:600]
+        m = re.search(r"^priority:\s*(-?\d+)", head, re.M)
+        prio = int(m.group(1)) if m else 0
+    except OSError:
+        prio = 0
+    num = re.search(r"(\d+)", f.stem)
+    return (-prio, int(num.group(1)) if num else 0, f.name)
+
+
 def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Path | None:
     order = topics
     if only:
@@ -73,8 +86,11 @@ def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Pat
         i = topics.index(st["last_topic"])
         order = topics[i + 1:] + topics[: i + 1]
     for t in order:
-        for f in sorted((QUEUE / t).glob("*.yaml")):
+        for f in sorted((QUEUE / t).glob("*.yaml"), key=_order_key):
             key = f.relative_to(ROOT).as_posix()
+            nb = re.search(r'^not_before:\s*"?(\d{4}-\d{2}-\d{2})', f.read_text(encoding="utf-8")[:600], re.M)
+            if nb and nb.group(1) > datetime.now().strftime("%Y-%m-%d"):
+                continue  # tarihi gelmedi (ör. yılbaşı videoları)
             if key in st["built"] and not uploading:
                 continue  # üretilmiş, yükleme bekliyor; yükleme kapalıysa sıradakine geç
             return f

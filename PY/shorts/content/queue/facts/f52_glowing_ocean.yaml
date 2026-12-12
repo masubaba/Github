@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: The Ocean Can Glow in the Dark ✨
+description: |-
+  Bioluminescence explained: why some beaches glow blue at night and why most deep-sea animals make their own light.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bioluminescence, glowing beach, ocean facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some beaches *glow* blue at night. Here's why.
+  query: bioluminescence
+- text: Tiny plankton light up when the water *moves*.
+  query: glowing waves
+- text: Every wave and footstep makes them *flash*.
+  query: night beach
+- text: The light comes from a chemical called *luciferin*.
+  query: blue light water
+- text: Puerto Rico and the Maldives are famous for *glowing* bays.
+  query: tropical beach night
+- text: Deep down, about *three quarters* of animals make their own light.
+  query: deep sea creature
+- text: They use it to hunt, hide or *find* each other.
+  query: jellyfish glowing
+- text: Would you swim in a *glowing* sea? Comment below.
+  query: ocean night

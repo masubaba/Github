@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Why Is the Mona Lisa So Famous? 🖼️
+description: |-
+  Mona Lisa facts: how a theft in 1911 made it world famous, its surprisingly small size and its missing eyebrows.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mona lisa, art history, leonardo da vinci, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Mona Lisa wasn't *always* this famous.
+  query: museum
+- text: Leonardo da Vinci painted it in the *early 1500s*.
+  query: old painting
+- text: In *1911*, it was stolen from the Louvre.
+  query: louvre
+- text: Newspapers everywhere covered the *theft*.
+  query: old newspaper
+- text: It was found about *two years* later.
+  query: paris
+- text: By then, it was *world* famous.
+  query: louvre pyramid
+- text: It's surprisingly *small*, under 80 cm tall.
+  query: picture frame
+- text: And she has *no* visible eyebrows.
+  query: painting closeup
+- text: Have you seen it in *person*? Comment below.
+  query: art gallery

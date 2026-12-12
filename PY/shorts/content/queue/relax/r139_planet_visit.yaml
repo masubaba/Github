@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Planet Would You Visit? 🪐
+label: Which planet would you visit?
+description: |-
+  Pick a world to visit in your dreams.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [space, planets, dreamy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: saturn
+  duration: 4.5
+  text: A
+- query: mars
+  duration: 4.5
+  text: B
+- query: jupiter
+  duration: 4.5
+  text: C
+- query: earth from space
+  duration: 4.5
+  text: D

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How Fast Can Humans Really Run? 🏃
+description: |-
+  Human speed facts: Usain Bolt's records, the marathon record, the sub-two-hour marathon and why humans are great endurance runners.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [running, usain bolt, marathon, sports facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How fast can a human *really* run?
+  query: sprinter
+- text: Usain Bolt ran 100 meters in *9.58* seconds.
+  query: running track
+- text: At top speed, he hit about *44 km/h*.
+  query: stadium
+- text: But humans are best at running *long* distances.
+  query: marathon runners
+- text: The marathon record is just over *two hours*.
+  query: road running
+- text: Eliud Kipchoge ran under two hours in a special *2019* race.
+  query: runner
+- text: What's *your* fastest mile? Comment below.
+  query: running sunset

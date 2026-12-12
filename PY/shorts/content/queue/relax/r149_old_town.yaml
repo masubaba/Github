@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Old Town Street Would You Walk? 🏘️
+label: Which old town street would you walk?
+description: |-
+  Cobblestones, Italian alleys, Greek streets or old towns at night. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [old town, travel, europe, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cobblestone street
+  duration: 4.5
+  text: A
+- query: italian alley
+  duration: 4.5
+  text: B
+- query: greek white street
+  duration: 4.5
+  text: C
+- query: old town night
+  duration: 4.5
+  text: D

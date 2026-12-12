@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Sunrise Hike 🌄
+label: Choose your sunrise hike
+description: |-
+  Mountain, forest, desert or beach. Where would you watch the sunrise?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sunrise, hiking, morning, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: mountain summit sunrise
+  duration: 4.5
+  text: A
+- query: forest sunrise
+  duration: 4.5
+  text: B
+- query: desert sunrise
+  duration: 4.5
+  text: C
+- query: beach sunrise
+  duration: 4.5
+  text: D

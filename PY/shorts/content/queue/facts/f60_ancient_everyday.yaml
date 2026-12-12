@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Everyday Things That Are Older Than You Think
+description: |-
+  Ancient origins of everyday things: chewing gum, dice, shoes, toothpaste and more.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ancient history, history facts, inventions, archaeology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These everyday things are *thousands* of years old.
+  query: ancient ruins
+- text: Chewed birch tar found in Denmark is about *5,700* years old.
+  query: tree bark
+- text: Dice have been around for about *5,000* years.
+  query: dice
+- text: Sandals found in Oregon are around *10,000* years old.
+  query: old sandals
+- text: Ancient Egyptians made an early form of *toothpaste*.
+  query: toothbrush
+- text: Inuit carved *snow goggles* to protect their eyes.
+  query: snow sunlight
+- text: Which one *surprised* you most? Comment below.
+  query: satisfying cutting

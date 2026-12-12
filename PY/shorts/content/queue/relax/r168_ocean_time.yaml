@@ -1,0 +1,28 @@
+mode: relax
+title: What Time Is the Ocean Most Beautiful? 🌊
+label: when is the ocean most beautiful?
+description: |-
+  Sunrise, noon, sunset or midnight. When is the ocean at its best?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [ocean, sea, time of day, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: ocean sunrise
+  duration: 5
+  text: sunrise
+- query: turquoise sea
+  duration: 5
+  text: noon
+- query: sunset waves
+  duration: 5
+  text: sunset
+- query: moon ocean night
+  duration: 5
+  text: midnight

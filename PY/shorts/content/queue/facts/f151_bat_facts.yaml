@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Bats Are Way Cooler Than You Think 🦇
+description: |-
+  Bat facts: the only mammals that truly fly, a fifth of all mammal species, pollinating fruit and why they hang upside down.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bat facts, bats, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Bats are *way* cooler than you think.
+  query: bat
+- text: They're the only mammals that can *truly* fly.
+  query: bat flying
+- text: About *one in five* mammal species is a bat.
+  query: bats cave
+- text: Some bats help pollinate *bananas* and mangoes.
+  query: banana flower
+- text: Small bats can eat *hundreds* of insects in a night.
+  query: night sky
+- text: Hanging upside down helps them take off *fast*.
+  query: bat hanging
+- text: Do bats scare you or *amaze* you? Comment below.
+  query: bats night

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Still Remember That Embarrassing Moment
+description: |-
+  Why embarrassing memories replay in your head: negativity bias, social threat and the truth about who remembers.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [embarrassment, negativity bias, overthinking, memory, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night ocean calm
+scenes:
+- text: Why embarrassing moments
+  highlight: replay at night
+- text: 1. Your brain treats social mistakes as threats
+- text: 2. Bad moments often stick more than good ones
+- text: 3. This is called the negativity bias
+- text: 4. Others have most likely forgotten it
+- text: Almost everyone replays moments like this

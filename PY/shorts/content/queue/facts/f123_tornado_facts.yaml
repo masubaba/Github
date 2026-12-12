@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Tornado Facts That Are Terrifying 🌪️
+description: |-
+  Tornado facts: which country has the most, the fastest winds ever measured and tornadoes on every continent except one.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tornado, weather facts, storms, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Tornado facts that are honestly *terrifying*.
+  query: tornado
+- text: The US gets over *1,000* tornadoes in a typical year.
+  query: storm clouds
+- text: Radar once measured tornado winds near *480 km/h*.
+  query: storm
+- text: Tornadoes have hit every continent except *Antarctica*.
+  query: earth
+- text: Over water, they're called *waterspouts*.
+  query: waterspout
+- text: Stay safe and follow for more *weather* facts.
+  query: lightning storm

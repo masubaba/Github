@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Choice Blindness: You Might Not Know Why You Chose'
+description: |-
+  Choice blindness: in a well-known study, people defended choices they never actually made.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [choice blindness, decision making, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset waves
+scenes:
+- text: You might not know
+  highlight: why you chose
+- text: 1. People picked the more attractive of two faces
+- text: 2. Researchers secretly swapped the photos
+- text: 3. Many didn't notice the switch
+- text: 4. They even explained why they chose it
+- text: Our reasons are often made up afterward

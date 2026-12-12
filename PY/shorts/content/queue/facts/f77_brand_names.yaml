@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Where Famous Brand Names Came From 🏷️
+description: |-
+  Brand name origins: LEGO, Google, Amazon, Nike, Bluetooth, Adidas and Wikipedia.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [brand names, business facts, company history, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You use these brands daily, but do you know their *names*?
+  query: city street
+- text: LEGO comes from Danish *leg godt*, meaning play well.
+  query: lego
+- text: Google comes from *googol*, a 1 with 100 zeros.
+  query: laptop
+- text: Amazon was named after the *largest* river in the world.
+  query: amazon river
+- text: Nike is the Greek goddess of *victory*.
+  query: running shoes
+- text: Bluetooth is named after a *Viking king*.
+  query: viking
+- text: Adidas comes from founder *Adi Dassler*.
+  query: sneakers
+- text: And *wiki* means quick in Hawaiian.
+  query: hawaii
+- text: Which one *surprised* you? Comment below.
+  query: satisfying cutting

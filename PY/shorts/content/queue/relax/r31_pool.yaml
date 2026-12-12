@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Pool Would You Swim In? 🏝️
+label: Which pool would you swim in?
+description: |-
+  Dreamy places to swim. Pick A, B, C or D.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [pool, swimming, travel aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: infinity pool ocean
+  duration: 4.5
+  text: A
+- query: jungle pool
+  duration: 4.5
+  text: B
+- query: cenote
+  duration: 4.5
+  text: C
+- query: mountain lake swimming
+  duration: 4.5
+  text: D

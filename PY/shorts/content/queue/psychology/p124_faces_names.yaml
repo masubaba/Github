@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Remember Faces but Forget Names
+description: |-
+  Why names are harder to remember than faces, and simple tricks that can help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [memory, names, memory tips, social skills, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm waves beach
+scenes:
+- text: Why you forget
+  highlight: names so fast
+- text: 1. Faces carry lots of meaning and detail
+- text: 2. Names are random labels with no clues
+- text: 3. We're often thinking of what to say next
+- text: 'Tip: repeat their name back right away'
+- text: Link the name to something you can picture

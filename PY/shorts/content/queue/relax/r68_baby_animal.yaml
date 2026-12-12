@@ -1,0 +1,28 @@
+mode: relax
+title: Which Baby Animal Would You Cuddle? 🐾
+label: which baby animal would you cuddle?
+description: |-
+  Kitten, puppy, bunny or baby panda. Which one would you cuddle?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [cute animals, baby animals, wholesome, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: kitten
+  duration: 5
+  text: kitten
+- query: puppy
+  duration: 5
+  text: puppy
+- query: bunny
+  duration: 5
+  text: bunny
+- query: panda
+  duration: 5
+  text: panda

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Bridge Would You Cross? 🌉
+label: Which bridge would you cross?
+description: |-
+  Peaceful bridges in nature. Which one would you walk across?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [bridge, nature, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: foggy bridge forest
+  duration: 4.5
+  text: A
+- query: japanese bridge
+  duration: 4.5
+  text: B
+- query: rope bridge jungle
+  duration: 4.5
+  text: C
+- query: stone bridge river
+  duration: 4.5
+  text: D

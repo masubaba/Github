@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: The Great Barrier Reef Can Be Seen From Space 🪸
+description: |-
+  Great Barrier Reef facts: its size, why it can be seen from space, how many fish live there and what coral bleaching is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [great barrier reef, coral reef, ocean facts, australia, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This living thing can be seen from *space*.
+  query: coral reef aerial
+- text: It's the Great Barrier Reef, about *2,300 km* long.
+  query: great barrier reef
+- text: It's made of around *2,900* separate reefs.
+  query: reef aerial
+- text: Coral may look like rock, but it's an *animal*.
+  query: coral closeup
+- text: Over *1,500* fish species live there.
+  query: tropical fish
+- text: When water gets too hot, coral can turn *white*.
+  query: coral bleaching
+- text: Scientists call this coral *bleaching*, and it's a warning sign.
+  query: white coral
+- text: Would you dive here? *Comment* below.
+  query: scuba diving

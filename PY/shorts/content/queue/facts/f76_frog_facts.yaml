@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Frogs Are Weirder Than You Think 🐸
+description: |-
+  Strange amphibian facts: see-through glass frogs, frogs that freeze solid, frogs that drink through their skin and axolotls that regrow limbs.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [frog facts, amphibians, weird animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Frogs are *way* weirder than you think.
+  query: frog
+- text: Glass frogs have *see-through* skin on their bellies.
+  query: glass frog
+- text: Wood frogs can *freeze solid* and thaw back to life.
+  query: frozen ice
+- text: Most frogs don't drink. They absorb water through their *skin*.
+  query: frog water
+- text: Frogs use their *eyeballs* to help push food down.
+  query: frog eyes
+- text: The golden poison frog is one of the most *toxic* animals.
+  query: poison dart frog
+- text: And their amphibian cousin, the axolotl, can *regrow* whole limbs.
+  query: axolotl
+- text: Which one is the *weirdest*? Comment below.
+  query: satisfying slime

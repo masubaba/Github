@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Geography Facts That Sound Wrong But Are True 🗺️
+description: |-
+  Mind-bending geography facts: Russia vs Pluto, Africa's real size, a city on two continents and Alaska's east-west surprise.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [geography facts, maps, countries, world facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Geography facts that sound *wrong* but are true.
+  query: world map
+- text: Russia has *more* surface area than Pluto.
+  query: russia
+- text: Africa is *much bigger* than most maps show.
+  query: africa
+- text: Canada has the *longest* coastline in the world.
+  query: canada coast
+- text: Istanbul sits on *two continents*.
+  query: istanbul bosphorus
+- text: Kazakhstan is the *largest* landlocked country.
+  query: steppe
+- text: Vatican City is the *smallest* country on Earth.
+  query: vatican
+- text: Alaska is the most western *and* eastern US state.
+  query: alaska
+- text: Which one *broke* your brain? Follow for more.
+  query: satisfying sand

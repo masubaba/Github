@@ -1,0 +1,28 @@
+mode: relax
+title: Which Winter Animal Is Your Vibe? 🦊
+label: which winter animal is you?
+description: |-
+  Arctic fox, snowy owl, reindeer or polar bear. Which one is you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [winter animals, arctic, cute animals, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: arctic fox
+  duration: 5
+  text: arctic fox
+- query: snowy owl
+  duration: 5
+  text: snowy owl
+- query: reindeer
+  duration: 5
+  text: reindeer
+- query: polar bear
+  duration: 5
+  text: polar bear

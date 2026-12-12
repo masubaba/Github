@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Rhymes Sound More True
+description: |-
+  The rhyme-as-reason effect: a study found rhyming sayings were judged as more accurate than non-rhyming versions.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [rhyme as reason, persuasion, cognitive bias, language, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea morning
+scenes:
+- text: Why rhymes
+  highlight: sound more true
+- text: This is the rhyme-as-reason effect
+- text: 1. People rated rhyming sayings as more true
+- text: 2. Even with the same meaning
+- text: 3. Rhymes feel easier to process
+- text: Catchy doesn't mean correct

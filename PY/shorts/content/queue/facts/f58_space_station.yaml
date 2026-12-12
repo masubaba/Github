@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Life on the Space Station Is So Weird 🚀
+description: |-
+  International Space Station facts: 16 sunrises a day, its speed, why astronauts grow taller and what happens to tears in space.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [space station, iss, astronaut, space facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Living in space is *weirder* than you think.
+  query: space station
+- text: The ISS circles Earth about every *90 minutes*.
+  query: earth from space
+- text: Astronauts see around *16 sunrises* every day.
+  query: sunrise from space
+- text: The station moves at about *28,000 km/h*.
+  query: earth orbit
+- text: Astronauts can grow a few *centimeters* taller up there.
+  query: astronaut
+- text: Tears don't fall. They form a *bubble* on your eye.
+  query: water droplet
+- text: You can see the ISS from Earth with your *naked eye*.
+  query: night sky stars
+- text: Would you live in *space*? Comment below.
+  query: galaxy

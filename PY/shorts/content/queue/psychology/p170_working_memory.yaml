@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Can't Think When You're Overwhelmed
+description: |-
+  Working memory is limited. Research suggests we can only hold a few things in mind at once.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [working memory, overwhelm, focus, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: quiet beach morning
+scenes:
+- text: Why you can't think
+  highlight: when overwhelmed
+- text: 1. Your mind can hold only a few things at once
+- text: 2. Some research suggests around four
+- text: 3. Too much at once overloads it
+- text: 4. That's when you freeze or forget
+- text: Write it down to free your mind

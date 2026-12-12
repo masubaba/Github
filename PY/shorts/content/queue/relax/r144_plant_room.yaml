@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Plant-Filled Room 🪴
+label: Pick a plant-filled room
+description: |-
+  Rooms full of plants. Which green space would you relax in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [plants, plant room, urban jungle, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: plant room
+  duration: 4.5
+  text: A
+- query: indoor jungle
+  duration: 4.5
+  text: B
+- query: cactus garden
+  duration: 4.5
+  text: C
+- query: herb garden
+  duration: 4.5
+  text: D

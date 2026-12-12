@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Plants Are Way Cooler Than You Think 🌱
+description: |-
+  Surprising plant facts: bamboo growth speed, the oldest trees, a forest that is one organism and the Venus flytrap that counts.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [plant facts, nature facts, trees, botany, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Plants are *way* smarter than they look.
+  query: plant timelapse
+- text: Some bamboo can grow almost *a meter* in one day.
+  query: bamboo
+- text: A bristlecone pine in California is over *4,800* years old.
+  query: old pine tree
+- text: A forest in Utah called *Pando* is one single organism.
+  query: aspen forest
+- text: A Venus flytrap *counts* touches before it snaps shut.
+  query: venus flytrap
+- text: Young sunflowers *follow* the Sun across the sky.
+  query: sunflowers
+- text: The corpse flower smells like *rotting meat*.
+  query: giant flower
+- text: Which plant fact was *new* to you? Comment below.
+  query: satisfying cutting

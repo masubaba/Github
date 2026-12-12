@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Some People Sneeze When They See Sunlight ☀️
+description: |-
+  Sneeze facts: what makes us sneeze, why our eyes close and the photic sneeze reflex that makes some people sneeze in bright light.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sneeze, human body, science explained, body facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some people *sneeze* when they look at the Sun.
+  query: sunlight
+- text: It's called the *photic sneeze* reflex.
+  query: sun rays
+- text: It affects roughly *one in four* people, by some estimates.
+  query: crowd
+- text: Sneezes help clear *irritants* from your nose.
+  query: dust particles
+- text: Your eyes usually close *automatically* when you sneeze.
+  query: eye closeup
+- text: Do *you* sneeze in sunlight? Comment below.
+  query: sunny sky

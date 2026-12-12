@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Snakes Shed Their Skin? 🐍
+description: |-
+  Why snakes shed their skin: growing bodies, removing parasites, cloudy eyes before a shed and skins that come off in one piece.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [snakes, snake shedding, reptiles, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do snakes *shed* their skin?
+  query: snake
+- text: Their skin doesn't *grow* with them.
+  query: snake skin
+- text: So they replace it with a *new* layer.
+  query: snake closeup
+- text: Shedding also helps remove *parasites*.
+  query: snake grass
+- text: Before shedding, their eyes turn *cloudy* blue.
+  query: snake eye
+- text: Healthy snakes often shed in *one* piece.
+  query: shed skin
+- text: Would you *touch* one? Comment below.
+  query: python

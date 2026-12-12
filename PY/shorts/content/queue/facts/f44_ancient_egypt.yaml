@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Ancient Egypt Facts They Didn't Teach You 🏺
+description: |-
+  Fascinating ancient Egypt facts: who really built the pyramids, the white casing stones, mummified cats and the Rosetta Stone.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ancient egypt, pyramids, history facts, egypt, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ancient Egypt was *wilder* than the movies show.
+  query: pyramids egypt
+- text: The pyramids were most likely built by *paid workers*, not slaves.
+  query: pyramid giza
+- text: The Great Pyramid was the *tallest* building for about 3,800 years.
+  query: great pyramid
+- text: It was once covered in smooth, *white* limestone.
+  query: limestone
+- text: Egyptians *mummified* millions of animals, including cats.
+  query: egyptian cat
+- text: Tutankhamun became king at around *nine* years old.
+  query: egypt gold
+- text: Hieroglyphs were decoded thanks to the *Rosetta Stone*.
+  query: hieroglyphs
+- text: Would you visit the *pyramids*? Follow for more.
+  query: desert sunset

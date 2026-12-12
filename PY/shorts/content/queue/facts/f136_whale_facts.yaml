@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Whale Facts That Will Blow You Away 🐋
+description: |-
+  Whale facts: whales came from land animals, humpback songs, the biggest brains, 200-year-old bowheads and whale poop that feeds the ocean.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [whale facts, whales, ocean animals, marine life, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Whales are even more *amazing* than you think.
+  query: whale
+- text: Whales evolved from *land* animals.
+  query: humpback whale
+- text: Their closest living land relatives are *hippos*.
+  query: hippo
+- text: Humpback whale songs *change* over time.
+  query: whale underwater
+- text: Sperm whales have the *largest* brains of any animal.
+  query: sperm whale
+- text: Bowhead whales may live over *200* years.
+  query: arctic ocean
+- text: Whale poop helps *feed* the ocean.
+  query: plankton
+- text: Which fact *shocked* you? Comment below.
+  query: whale tail

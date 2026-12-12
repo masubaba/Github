@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Octopuses Are Basically Aliens 🐙
+description: |-
+  Octopus intelligence facts: neurons in their arms, opening jars, instant camouflage and famous escapes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [octopus, octopus facts, smart animals, sea creatures, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Octopuses might be the *smartest* invertebrates on Earth.
+  query: octopus
+- text: They have around *500 million* neurons.
+  query: octopus swimming
+- text: About *two thirds* of them are in their arms.
+  query: octopus tentacles
+- text: Each arm can *taste* what it touches.
+  query: octopus underwater
+- text: They can learn to *open jars* to get food.
+  query: glass jar
+- text: They change color and texture in *under a second*.
+  query: octopus camouflage
+- text: Some have *escaped* from aquarium tanks.
+  query: aquarium
+- text: Yet most octopuses live only about *one to two* years.
+  query: coral reef
+- text: Would you trust an *octopus*? Follow for more.
+  query: ocean underwater

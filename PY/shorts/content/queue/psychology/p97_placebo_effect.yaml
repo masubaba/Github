@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Placebo Effect Is Weirder Than You Think
+description: |-
+  The placebo effect: expectations can change how we feel. Some studies even found effects when people knew it was a placebo. Not medical advice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [placebo effect, mind body, expectations, science, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean clouds
+scenes:
+- text: Your mind can change
+  highlight: how you feel
+- text: This is called the placebo effect
+- text: 1. A fake pill can make some people feel better
+- text: 2. Expectations shape how we feel
+- text: 3. Some felt better knowing it was fake
+- text: Belief is powerful

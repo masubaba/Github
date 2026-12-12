@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Desert Would You Explore? 🏜️
+label: Which desert would you explore?
+description: |-
+  Dunes, canyons, oases or starry deserts. Pick your adventure.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [desert, adventure, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: sand dunes
+  duration: 4.5
+  text: A
+- query: canyon
+  duration: 4.5
+  text: B
+- query: desert oasis
+  duration: 4.5
+  text: C
+- query: desert night
+  duration: 4.5
+  text: D

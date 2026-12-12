@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Multitasking Doesn't Really Work
+description: |-
+  Research suggests most people don't truly multitask. They switch between tasks, which costs time and focus.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [multitasking, focus, productivity, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning ocean calm
+scenes:
+- text: Multitasking
+  highlight: is a myth
+- text: 1. Your brain mostly switches between tasks
+- text: 2. Each switch costs time and focus
+- text: 3. Errors tend to go up
+- text: 4. It can feel productive but often isn't
+- text: Do one thing at a time

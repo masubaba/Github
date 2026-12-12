@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Polar Bears Aren't Actually White 🐻‍❄️
+description: |-
+  Bear facts: polar bear skin and fur, how fast bears can run, giant pandas and their bamboo diet.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bear facts, polar bear, panda, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Polar bears *aren't* really white.
+  query: polar bear
+- text: Their skin underneath is actually *black*.
+  query: polar bear closeup
+- text: Their fur hairs are *see-through*, not white.
+  query: polar bear snow
+- text: It only looks white because it *scatters* light.
+  query: snow sunlight
+- text: Grizzly bears can run about *55 km/h*.
+  query: grizzly bear
+- text: Giant pandas really are *bears*.
+  query: panda
+- text: A panda can eat over *12 kilograms* of bamboo a day.
+  query: panda eating
+- text: Which bear is your *favorite*? Comment below.
+  query: bear forest

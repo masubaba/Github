@@ -1,0 +1,28 @@
+mode: relax
+title: Which Waterfall Would You Visit? 💦
+label: which waterfall would you visit?
+description: |-
+  Jungle, icy, cliff or forest waterfall. Which one is yours?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [waterfall, nature, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: jungle waterfall
+  duration: 5
+  text: jungle falls
+- query: frozen waterfall
+  duration: 5
+  text: icy falls
+- query: tall cliff waterfall
+  duration: 5
+  text: cliff falls
+- query: small forest waterfall
+  duration: 5
+  text: forest falls

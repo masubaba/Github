@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Spicy Food Feels Hot 🌶️
+description: |-
+  Spicy food facts: capsaicin tricks your heat sensors, birds can't feel the burn, milk works better than water and the hottest pepper.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [spicy food, chili pepper, food science, food facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Spicy food doesn't *burn* you. It tricks you.
+  query: chili peppers
+- text: A chemical called *capsaicin* triggers your heat sensors.
+  query: red chili
+- text: Your brain thinks your mouth is *on fire*.
+  query: fire
+- text: Birds *can't* feel the heat of chili peppers.
+  query: bird eating
+- text: '*Milk* helps more than water to calm the burn.'
+  query: milk
+- text: '*Pepper X* was named the world''s hottest pepper in 2023.'
+  query: hot pepper
+- text: How *spicy* can you handle? Comment below.
+  query: spicy food

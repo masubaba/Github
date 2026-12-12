@@ -1,0 +1,28 @@
+mode: relax
+title: What Kind of Quiet Do You Need? 🤫
+label: what kind of quiet do you need?
+description: |-
+  Snowy silence, an empty beach, a library or a forest morning. Pick your quiet.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [quiet, peaceful, calm, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: snowy forest silence
+  duration: 5
+  text: snowy silence
+- query: empty beach
+  duration: 5
+  text: empty beach
+- query: library quiet
+  duration: 5
+  text: a library
+- query: forest morning mist
+  duration: 5
+  text: forest morning

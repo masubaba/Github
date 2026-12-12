@@ -1,0 +1,28 @@
+mode: relax
+title: Which Light Show Is Most Beautiful? 🎆
+label: which light show is best?
+description: |-
+  Fireworks, northern lights, lightning or city lights. Which is most beautiful?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [fireworks, lights, night sky, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: fireworks
+  duration: 5
+  text: fireworks
+- query: aurora
+  duration: 5
+  text: northern lights
+- query: lightning night
+  duration: 5
+  text: lightning
+- query: city lights night
+  duration: 5
+  text: city lights

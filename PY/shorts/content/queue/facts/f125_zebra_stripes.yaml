@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Zebras Have Stripes? 🦓
+description: |-
+  Why zebras have stripes: what scientists have found about stripes and biting flies, plus unique stripe patterns.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [zebra, zebra stripes, science explained, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do zebras have *stripes*? Scientists tested it.
+  query: zebra
+- text: Every zebra has a *unique* stripe pattern.
+  query: zebra closeup
+- text: One idea was *camouflage*, but evidence is weak.
+  query: zebras savanna
+- text: Researchers put striped *coats* on horses.
+  query: horse
+- text: Biting flies struggled to *land* on the stripes.
+  query: fly macro
+- text: So stripes may help keep flies *away*.
+  query: zebra herd
+- text: Pretty smart, right? *Follow* for more.
+  query: africa sunset

@@ -1,0 +1,21 @@
+priority: 10
+mode: text
+style: psych_list
+title: The Psychology of Gift Giving 🎁
+description: |-
+  What research says about gifts: people often appreciate what they asked for more than surprise gifts.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gift giving, christmas gifts, relationships, psychology facts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset ocean
+scenes:
+- text: The psychology of
+  highlight: gift giving
+- text: 1. Givers love the surprise factor
+- text: 2. But receivers often prefer what they asked for
+- text: 3. Practical gifts tend to be used more
+- text: 4. Experiences can create lasting memories
+- text: When in doubt, just ask

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Decoy Effect: How the Middle Option Tricks You'
+description: |-
+  The decoy effect: adding a less attractive option can push people toward a more expensive choice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [decoy effect, marketing psychology, pricing, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise calm ocean
+scenes:
+- text: How stores make you
+  highlight: pick the bigger one
+- text: This is called the decoy effect
+- text: 1. Small popcorn $3, large $7
+- text: 2. Add a medium for $6.50
+- text: 3. Suddenly the large feels like a deal
+- text: Compare only what you actually need

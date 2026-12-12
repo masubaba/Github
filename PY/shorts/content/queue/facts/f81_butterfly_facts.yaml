@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Butterflies Turn Into Soup Before They Fly 🦋
+description: |-
+  Butterfly and moth facts: caterpillar soup inside the chrysalis, monarch migrations, moths with no mouths and ultraviolet vision.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [butterfly facts, insects, nature facts, metamorphosis, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Before it flies, a caterpillar basically turns into *soup*.
+  query: caterpillar
+- text: Inside the chrysalis, most of its body *breaks down*.
+  query: chrysalis
+- text: Then it *rebuilds* itself into a butterfly.
+  query: butterfly emerging
+- text: Monarch butterflies can migrate up to about *4,800 km*.
+  query: monarch butterfly
+- text: Butterflies can see *ultraviolet* colors we can't.
+  query: butterfly flower
+- text: Some adult moths have *no mouth* at all.
+  query: luna moth
+- text: There are far *more* moth species than butterfly species.
+  query: moth
+- text: Nature is *wild*. Follow for more.
+  query: butterflies

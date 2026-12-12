@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Ocean Waves Are Scarier Than You Think 🌊
+description: |-
+  Wave facts: tsunamis as fast as jets, real rogue waves, the biggest wave ever surfed and what makes most waves.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [waves, ocean facts, tsunami, surfing, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ocean waves are *scarier* than you think.
+  query: big waves
+- text: Most waves are made by *wind*.
+  query: windy sea
+- text: In deep water, tsunamis can travel as fast as a *jet*.
+  query: ocean aerial
+- text: Rogue waves were once thought to be *myths*.
+  query: stormy sea
+- text: In 1995, a platform measured one about *25 meters* high.
+  query: oil platform
+- text: Surfers have ridden waves over *25 meters* in Portugal.
+  query: surfing big wave
+- text: Would you surf *that*? Comment below.
+  query: surfer

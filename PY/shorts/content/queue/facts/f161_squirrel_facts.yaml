@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Squirrels Are Secretly Planting Forests 🐿️
+description: |-
+  Squirrel facts: forgotten nuts become trees, fake burying to fool thieves, glowing flying squirrels and teeth that never stop growing.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [squirrel, squirrel facts, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Squirrels are secretly *planting* forests.
+  query: squirrel
+- text: They bury nuts and *forget* many of them.
+  query: squirrel burying nut
+- text: Those forgotten nuts can grow into *trees*.
+  query: oak sapling
+- text: Some squirrels *fake* bury nuts to fool thieves.
+  query: squirrel eating
+- text: Their front teeth *never* stop growing.
+  query: squirrel closeup
+- text: Some flying squirrels *glow* pink under UV light.
+  query: flying squirrel
+- text: Nature's tiny *gardeners*. Follow for more.
+  query: autumn forest

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Curse of Knowledge: Why Experts Explain Badly'
+description: |-
+  The curse of knowledge: once you know something, it's hard to imagine not knowing it. Shown in a famous song-tapping study.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [curse of knowledge, communication, teaching, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea calm
+scenes:
+- text: Why experts
+  highlight: explain badly
+- text: This is called the curse of knowledge
+- text: 1. People tapped out famous songs
+- text: 2. Tappers guessed listeners would know half
+- text: 3. Listeners got only a tiny fraction
+- text: Explain it like it's someone's first time

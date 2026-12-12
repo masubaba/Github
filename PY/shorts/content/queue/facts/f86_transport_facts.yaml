@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Transport Facts That Sound Fake 🚗
+description: |-
+  Surprising transport facts: the first speeding ticket, traffic lights before cars, how often cars sit parked and the Tour de France distance.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [car facts, transport, history facts, random facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Transport facts that sound *fake*. Watch till the end.
+  query: traffic timelapse
+- text: Traffic lights existed *before* cars.
+  query: traffic light
+- text: The first one was a gas lamp in London in *1868*.
+  query: london street
+- text: The first speeding ticket was for going about *13 km/h*.
+  query: old car
+- text: Most cars sit *parked* about 95% of the time.
+  query: parking lot
+- text: The Tour de France covers about *3,500 km*.
+  query: cycling race
+- text: Car, bike or *walking*? Comment below.
+  query: satisfying cutting

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Bird Would You Be? 🕊️
+label: which bird would you be?
+description: |-
+  Eagle, swan, hummingbird or owl. Which bird would you be?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [birds, nature, personality, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: eagle soaring
+  duration: 5
+  text: eagle
+- query: swan lake
+  duration: 5
+  text: swan
+- query: hummingbird
+  duration: 5
+  text: hummingbird
+- query: owl
+  duration: 5
+  text: owl

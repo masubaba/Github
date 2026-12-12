@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Habits Break When You Change Places
+description: |-
+  Habits are tied to context. Research suggests a new environment can make it easier to change behavior.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [habits, habit change, environment, self improvement, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise calm sea
+scenes:
+- text: Why a new place
+  highlight: can change your habits
+- text: 1. Habits are triggered by your surroundings
+- text: 2. Same room, same cues, same habit
+- text: 3. New places remove old cues
+- text: 4. That's a window for new habits
+- text: Change your space to change your routine

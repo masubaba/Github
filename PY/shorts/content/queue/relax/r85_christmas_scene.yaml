@@ -1,0 +1,29 @@
+priority: 10
+mode: relax
+title: Which Christmas Scene Is Your Vibe? 🎄
+label: which christmas scene is you?
+description: |-
+  Tree lights, snowy streets, fireplace or Christmas market. Pick your holiday vibe.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [christmas, holiday, winter aesthetic, cozy christmas, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: christmas tree lights
+  duration: 5
+  text: tree lights
+- query: snowy street christmas
+  duration: 5
+  text: snowy streets
+- query: christmas fireplace
+  duration: 5
+  text: fireplace
+- query: christmas market
+  duration: 5
+  text: christmas market

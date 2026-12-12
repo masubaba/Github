@@ -1,0 +1,25 @@
+priority: 10
+mode: relax
+style: pick_one
+title: Which Christmas Window Would You Look Through? 🎄
+label: Which christmas window would you look through?
+description: |-
+  Cozy Christmas windows on a winter night. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [christmas, cozy christmas, winter, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: christmas window snow
+  duration: 4.5
+  text: A
+- query: cafe window christmas
+  duration: 4.5
+  text: B
+- query: shop window lights
+  duration: 4.5
+  text: C
+- query: window candles
+  duration: 4.5
+  text: D

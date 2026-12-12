@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: 4 Psychology Tricks for Better Conversations
+description: |-
+  Simple research-informed tips to make conversations flow and help people enjoy talking with you.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [conversation tips, social skills, communication, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset waves beach
+scenes:
+- text: 4 Tricks for
+  highlight: better conversations
+- text: 1. Ask open questions, not yes or no
+- text: 2. Repeat their last few words to keep it going
+- text: 3. Don't fear a short pause
+- text: 4. End on a high note

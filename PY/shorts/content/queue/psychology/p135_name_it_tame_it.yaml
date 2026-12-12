@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Name It to Tame It: Labeling Your Emotions'
+description: |-
+  Research on affect labeling suggests putting feelings into words can help calm strong emotions.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [emotions, affect labeling, emotional regulation, mindfulness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm waves sunset
+scenes:
+- text: Name it
+  highlight: to tame it
+- text: 1. Putting feelings into words can help
+- text: 2. This is called affect labeling
+- text: 3. Studies link it to calmer emotional responses
+- text: '4. Be specific: ''I feel nervous'' not ''I feel bad'''
+- text: What are you feeling right now?

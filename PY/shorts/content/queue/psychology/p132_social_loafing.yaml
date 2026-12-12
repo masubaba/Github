@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Social Loafing: Why Group Projects Feel Unfair'
+description: |-
+  Social loafing: people often put in less effort when working in a group than when working alone.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [social loafing, teamwork, group projects, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean horizon
+scenes:
+- text: Why group projects
+  highlight: feel unfair
+- text: This is called social loafing
+- text: 1. In groups, people often try less
+- text: 2. In rope pulling tests, effort dropped
+- text: 3. Individual effort feels less visible
+- text: Give everyone a clear, personal task

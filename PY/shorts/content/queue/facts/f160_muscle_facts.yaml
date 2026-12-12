@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Muscle Facts You Never Knew 💪
+description: |-
+  Muscle facts: how many muscles you have, the largest one, the jaw's power and why the tongue isn't the strongest muscle.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [muscles, human body, fitness facts, biology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your muscles are *weirder* than you think.
+  query: gym
+- text: You have around *600* muscles in your body.
+  query: anatomy
+- text: Your *glutes* hold the largest muscle.
+  query: running
+- text: Your jaw muscle can bite with *huge* force.
+  query: chewing
+- text: The tongue is *not* the strongest muscle. That's a myth.
+  query: kinetic sand
+- text: Your heart muscle beats *all your life*.
+  query: heart
+- text: Hit the gym today? *Comment* below.
+  query: weights

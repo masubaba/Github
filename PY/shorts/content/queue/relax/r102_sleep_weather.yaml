@@ -1,0 +1,28 @@
+mode: relax
+title: Which Weather Helps You Sleep Best? 💤
+label: which weather helps you sleep?
+description: |-
+  Soft rain, distant thunder, snowfall or a cool breeze. Which one helps you sleep?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [sleep, weather, cozy night, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: rain window night
+  duration: 5
+  text: soft rain
+- query: thunderstorm clouds night
+  duration: 5
+  text: distant thunder
+- query: snowfall night
+  duration: 5
+  text: snowfall
+- query: curtain breeze
+  duration: 5
+  text: cool breeze

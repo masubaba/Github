@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Talking to Strangers Can Make You Happier
+description: |-
+  Research found people who chatted with strangers on their commute felt happier than they expected.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [talking to strangers, happiness, social connection, loneliness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset ocean
+scenes:
+- text: Talking to strangers
+  highlight: can make you happier
+- text: 1. In a study, commuters talked to strangers
+- text: 2. Most expected it to feel awkward
+- text: 3. They ended up feeling happier
+- text: 4. We underestimate how much others enjoy it
+- text: Try one small hello today

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why First Impressions Are So Hard to Change
+description: |-
+  The primacy effect: in a classic study, the order of the same traits changed how people judged someone.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [first impressions, primacy effect, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean morning
+scenes:
+- text: Why first impressions
+  highlight: stick
+- text: This is called the primacy effect
+- text: 1. People heard the same six traits
+- text: 2. Only the order was different
+- text: 3. Positive first meant better impressions
+- text: Start strong, it shapes everything after

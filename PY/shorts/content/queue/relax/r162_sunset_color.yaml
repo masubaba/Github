@@ -1,0 +1,28 @@
+mode: relax
+title: Which Sunset Color Is Your Favorite? 🌇
+label: which sunset color is yours?
+description: |-
+  Orange, pink, purple or red. Which sunset color is your favorite?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [sunset, sky colors, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: orange sunset
+  duration: 5
+  text: orange
+- query: pink sunset
+  duration: 5
+  text: pink
+- query: purple sunset
+  duration: 5
+  text: purple
+- query: red sunset
+  duration: 5
+  text: red

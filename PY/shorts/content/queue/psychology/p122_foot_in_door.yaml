@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Foot-in-the-Door Technique
+description: |-
+  The foot-in-the-door technique: a classic study found people who agreed to a small request were more likely to agree to a bigger one.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [foot in the door, persuasion, influence, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea clouds
+scenes:
+- text: Small yes,
+  highlight: bigger yes
+- text: This is the foot-in-the-door technique
+- text: 1. Ask for something small first
+- text: 2. People who agree want to stay consistent
+- text: 3. So a bigger request gets more yeses
+- text: Notice when small asks keep growing

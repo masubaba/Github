@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Stay Up Late Even When You're Tired
+description: |-
+  Revenge bedtime procrastination: staying up late to get 'me time' after a busy day. Why it happens and one simple fix.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [revenge bedtime procrastination, sleep, procrastination, night routine, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night ocean moon
+scenes:
+- text: Why you stay up late
+  highlight: even when tired
+- text: 1. Busy days leave little time for yourself
+- text: 2. Night feels like the only free time
+- text: 3. So you trade sleep for 'me time'
+- text: 4. Next day, you're tired and it repeats
+- text: Try adding small breaks during the day

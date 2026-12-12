@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Suddenly See It Everywhere
+description: |-
+  The frequency illusion, or Baader-Meinhof phenomenon: once you notice something, you start seeing it everywhere.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [baader meinhof, frequency illusion, cognitive bias, attention, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon clouds
+scenes:
+- text: Why you suddenly see it
+  highlight: everywhere
+- text: This is called the frequency illusion
+- text: 1. You learn a new word or notice a car
+- text: 2. Then you see it everywhere
+- text: 3. It was always there. Your focus changed.
+- text: Your attention shapes your world

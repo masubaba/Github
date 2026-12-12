@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Clock Facts You Never Knew ⏰
+description: |-
+  Time facts: how a second is defined, leap seconds, and why Big Ben is not the name of the tower.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [time facts, clocks, science facts, london, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Clock facts you've *never* thought about.
+  query: clock
+- text: A second is defined by vibrations of *cesium* atoms.
+  query: atom
+- text: Over *9 billion* of them make one second.
+  query: clock gears
+- text: Since 1972, *leap seconds* have been added to clocks.
+  query: stopwatch
+- text: They're planned to be *dropped* by 2035.
+  query: hourglass
+- text: Big Ben is the *bell*, not the tower.
+  query: big ben
+- text: The tower is called the *Elizabeth Tower*.
+  query: london
+- text: Did you know *that* one? Comment below.
+  query: satisfying sand

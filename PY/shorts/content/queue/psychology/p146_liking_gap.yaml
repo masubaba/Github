@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: People Like You More Than You Think
+description: |-
+  The liking gap: studies found people often underestimate how much their conversation partners liked them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [liking gap, social anxiety, conversation, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour beach
+scenes:
+- text: People like you
+  highlight: more than you think
+- text: This is called the liking gap
+- text: 1. After talking, we replay our awkward moments
+- text: 2. So we guess they didn't like us much
+- text: 3. Studies found they liked us more than we thought
+- text: Be kinder to yourself after conversations

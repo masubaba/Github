@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: What Earth Looked Like in the Last Ice Age 🧊
+description: |-
+  Ice age facts: the last glacial peak about 20,000 years ago, sea levels 120 meters lower, a land bridge between Asia and America and blue glacier ice.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ice age, earth history, glaciers, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Earth looked *very* different 20,000 years ago.
+  query: glacier
+- text: Huge ice sheets covered much of *North America* and Europe.
+  query: ice sheet
+- text: Sea levels were about *120 meters* lower.
+  query: coast
+- text: A land bridge connected *Asia* and America.
+  query: tundra
+- text: Glaciers still *move*, like slow rivers of ice.
+  query: glacier river
+- text: Thick glacier ice can look *blue*.
+  query: blue ice
+- text: Would you survive the *ice age*? Comment below.
+  query: snow mountains

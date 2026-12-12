@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Anchoring Effect: How Prices Trick You'
+description: |-
+  The anchoring effect: the first number you see can strongly shape your decisions, from prices to negotiations.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [anchoring effect, cognitive bias, money psychology, marketing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden ocean horizon
+scenes:
+- text: The first number
+  highlight: tricks your brain
+- text: This is called the anchoring effect
+- text: 1. The first number you see sticks
+- text: 2. A high original price makes a sale look better
+- text: 3. First offers shape negotiations
+- text: 'Pause and ask: what is it really worth?'

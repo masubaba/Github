@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Dolphins Have Names 🐬
+description: |-
+  Dolphin facts: signature whistles that work like names, tool use with sponges, orcas being dolphins and pink river dolphins.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dolphin facts, dolphins, ocean animals, smart animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Dolphins call each other by *name*.
+  query: dolphins
+- text: Each dolphin has its own *signature whistle*.
+  query: dolphin swimming
+- text: Others use it to *call* that dolphin.
+  query: dolphins jumping
+- text: Some dolphins use sea sponges as *tools*.
+  query: sea sponge
+- text: Orcas are actually the *largest* dolphins.
+  query: orca
+- text: Dolphins choose *when* to breathe.
+  query: dolphin surface
+- text: And the Amazon has *pink* river dolphins.
+  query: amazon river
+- text: What would your dolphin name *sound* like? Comment below.
+  query: ocean waves

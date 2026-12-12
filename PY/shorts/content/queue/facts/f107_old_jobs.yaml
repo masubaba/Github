@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Jobs That Don't Exist Anymore ⏰
+description: |-
+  Strange jobs from history: human alarm clocks, human computers, lamplighters, bowling pinsetters and royal food tasters.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [history facts, old jobs, weird jobs, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These jobs were *real*, and now they're gone.
+  query: old street
+- text: Knocker-uppers were paid to wake people by tapping *windows*.
+  query: window night
+- text: Before machines, *computers* were people who did math.
+  query: old office
+- text: Lamplighters lit city street lamps *by hand*.
+  query: street lamp
+- text: Pinsetters reset bowling pins *manually*.
+  query: bowling
+- text: Royal food tasters checked meals for *poison*.
+  query: royal feast
+- text: Which old job would *you* take? Comment below.
+  query: satisfying cutting

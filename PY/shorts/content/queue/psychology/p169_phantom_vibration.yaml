@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Feel Your Phone Vibrate When It Didn't
+description: |-
+  Phantom vibrations: many people report feeling their phone buzz when it didn't. Here's why it happens.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [phantom vibration, phone, brain, technology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean waves
+scenes:
+- text: Felt your phone buzz
+  highlight: when it didn't?
+- text: This is called phantom vibration
+- text: 1. Many phone users report it
+- text: 2. Your brain expects the buzz
+- text: 3. So it reads small feelings as a vibration
+- text: Your brain is predicting, not imagining

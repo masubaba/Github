@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Hindsight Bias: ''I Knew It All Along'''
+description: |-
+  Hindsight bias: after something happens, we feel like we saw it coming all along.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [hindsight bias, cognitive bias, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean clouds morning
+scenes:
+- text: Why you think
+  highlight: you knew it all along
+- text: This is called hindsight bias
+- text: 1. After an event, it feels obvious
+- text: 2. We forget how unsure we really were
+- text: 3. It can make us judge past choices harshly
+- text: You did your best with what you knew

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Every Rainbow Is Actually a Circle 🌈
+description: |-
+  Rainbow facts: how rainbows form, why they are really full circles, double rainbows and why no two people see the same one.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [rainbow, science explained, weather facts, light, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Every rainbow is actually a full *circle*.
+  query: rainbow
+- text: Sunlight bends and reflects inside *raindrops*.
+  query: rain drops sun
+- text: To see one, the Sun must be *behind* you.
+  query: sunlight
+- text: The ground usually hides the *bottom* half.
+  query: rainbow field
+- text: From a plane, you can sometimes see the *whole* circle.
+  query: airplane window clouds
+- text: In a double rainbow, the second one's colors are *reversed*.
+  query: double rainbow
+- text: No two people see the *exact* same rainbow.
+  query: rainbow sky
+- text: When did you last see one? *Comment* below.
+  query: rain clouds sun

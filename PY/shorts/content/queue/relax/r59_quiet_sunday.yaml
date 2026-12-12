@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Spend a Quiet Sunday? 🌤️
+label: Where would you spend a quiet Sunday?
+description: |-
+  Slow Sunday plans. Which one sounds perfect to you?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sunday, slow living, weekend, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: picnic park
+  duration: 4.5
+  text: A
+- query: cafe book
+  duration: 4.5
+  text: B
+- query: beach walk
+  duration: 4.5
+  text: C
+- query: lake fishing
+  duration: 4.5
+  text: D

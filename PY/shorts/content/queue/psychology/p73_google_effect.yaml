@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Google Effect: Is the Internet Changing Your Memory?'
+description: |-
+  The Google effect: studies suggest we're less likely to remember information we know we can look up later.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [google effect, digital amnesia, memory, technology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon calm
+scenes:
+- text: Why you forget
+  highlight: what you can google
+- text: This is called the Google effect
+- text: 1. We remember less if we can look it up
+- text: 2. We remember where to find it instead
+- text: 3. Our brain treats the internet like storage
+- text: Write important things down by hand

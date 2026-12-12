@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Path Would You Take? 🚶
+label: Which path would you take?
+description: |-
+  Forest, beach, mountain or snowy path. Pick the one you'd walk.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [walking, nature path, peaceful, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: forest path
+  duration: 4.5
+  text: A
+- query: beach path
+  duration: 4.5
+  text: B
+- query: mountain trail
+  duration: 4.5
+  text: C
+- query: snowy path
+  duration: 4.5
+  text: D

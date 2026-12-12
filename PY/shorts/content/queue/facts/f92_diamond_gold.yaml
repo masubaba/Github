@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Diamond and Gold Facts That Sound Fake 💎
+description: |-
+  Diamond and gold facts: diamonds and pencils are the same element, diamonds can burn and all the gold ever mined could fit in one cube.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [diamonds, gold, science facts, random facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Diamonds and gold are *weirder* than you think.
+  query: diamond
+- text: Diamonds are made of *carbon*, just like pencil lead.
+  query: pencil
+- text: That means diamonds can actually *burn*.
+  query: fire
+- text: Many diamonds are over *a billion* years old.
+  query: gemstone
+- text: All gold ever mined could fit in a cube about *22 meters* wide.
+  query: gold bars
+- text: Gold is so soft you can *eat* it as thin leaf.
+  query: gold leaf
+- text: Diamonds or gold? *Comment* below.
+  query: jewelry

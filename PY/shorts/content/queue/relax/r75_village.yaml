@@ -1,0 +1,28 @@
+mode: relax
+title: Which Little Village Would You Live In? 🏡
+label: which village would you live in?
+description: |-
+  Alpine, seaside, English or Japanese village. Where would you live?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [village, slow living, cottagecore, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: alpine village
+  duration: 5
+  text: alpine
+- query: seaside village
+  duration: 5
+  text: seaside
+- query: english village
+  duration: 5
+  text: english countryside
+- query: japanese village
+  duration: 5
+  text: japanese

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Crave Junk Food When Stressed
+description: |-
+  Why stress can change what we want to eat, and simple ideas that may help. General information, not medical advice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [stress eating, cravings, stress, food psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea waves
+scenes:
+- text: Why stress makes you
+  highlight: crave junk food
+- text: 1. Stress can change appetite
+- text: 2. Comfort foods can feel soothing for a moment
+- text: 3. Tired brains find self-control harder
+- text: 4. Habits can link stress with snacks
+- text: Try a short walk before reaching for a snack

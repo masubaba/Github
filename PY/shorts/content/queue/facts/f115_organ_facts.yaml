@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Your Organs Can Do Amazing Things 🫀
+description: |-
+  Organ facts: your liver can regrow, you can live with one kidney, your lungs' huge surface area and your long small intestine.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [human body, organs, biology, body facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your organs are *tougher* than you think.
+  query: satisfying paint mixing
+- text: Your liver can *regrow* after part of it is removed.
+  query: liver
+- text: You can live a normal life with just *one* kidney.
+  query: kinetic sand
+- text: Your lungs' inner surface is about the size of *half a tennis court*.
+  query: tennis court
+- text: Your small intestine is about *6 meters* long.
+  query: rope
+- text: Your skin is constantly *renewing* itself.
+  query: skin
+- text: Which fact *shocked* you? Comment below.
+  query: satisfying slime

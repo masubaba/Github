@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Eat More From Bigger Packages
+description: |-
+  Unit bias: people tend to see one unit or portion as the right amount, whatever its size.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [unit bias, eating habits, portion size, behavioral psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea evening
+scenes:
+- text: Why you eat more
+  highlight: from bigger packages
+- text: This is called unit bias
+- text: 1. We see 'one portion' as the right amount
+- text: 2. Bigger plates, bigger portions
+- text: 3. In a study, a bigger spoon meant more snacks
+- text: Use smaller plates and bowls

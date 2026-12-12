@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Ancient Greece Facts They Didn't Teach You 🏛️
+description: |-
+  Ancient Greece facts: the first Olympics, naked athletes, Socrates never writing anything and the Antikythera mechanism.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ancient greece, history facts, greek history, olympics, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ancient Greece was *stranger* than you think.
+  query: greek ruins
+- text: The first recorded Olympics were in *776 BC*.
+  query: olympia
+- text: Olympic athletes back then competed completely *naked*.
+  query: greek statue
+- text: '*Socrates* never wrote down his ideas.'
+  query: marble statue
+- text: We know him mostly through his student *Plato*.
+  query: old books
+- text: Greeks built a gear device to *predict* eclipses.
+  query: gears
+- text: It's called the *Antikythera mechanism*.
+  query: ancient bronze
+- text: Which era would *you* live in? Comment below.
+  query: acropolis

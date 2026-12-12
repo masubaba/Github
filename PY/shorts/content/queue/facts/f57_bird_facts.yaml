@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Birds Are Smarter Than You Think 🐦
+description: |-
+  Bird facts: crows remember faces, birds are living dinosaurs, flamingos get pink from food and woodpeckers have wraparound tongues.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bird facts, birds, animal facts, crows, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Birds are *way* smarter than you think.
+  query: bird flying
+- text: Crows can remember human faces and hold *grudges*.
+  query: crow
+- text: Scientists say birds are living *dinosaurs*.
+  query: chicken
+- text: Flamingos turn pink from the *food* they eat.
+  query: flamingo
+- text: A woodpecker's tongue wraps *around* its skull.
+  query: woodpecker
+- text: Emperor penguins can dive over *500 meters* deep.
+  query: emperor penguin
+- text: A kiwi's egg can be about *a fifth* of its body weight.
+  query: bird egg
+- text: Never make a *crow* angry. Follow for more.
+  query: crow flying

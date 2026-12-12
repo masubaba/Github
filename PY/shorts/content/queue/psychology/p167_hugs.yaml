@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What a Hug Does to Your Mind 🤗
+description: |-
+  Research suggests hugs and social support may help buffer stress. General information, not medical advice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [hugs, touch, stress, relationships, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset beach
+scenes:
+- text: What a hug
+  highlight: does to you
+- text: 1. Hugs can help you feel safe
+- text: 2. Social touch may help buffer stress
+- text: 3. One study linked more hugs to milder colds
+- text: 4. Feeling supported matters
+- text: Hug someone today

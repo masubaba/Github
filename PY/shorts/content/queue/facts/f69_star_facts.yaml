@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: When You Look at Stars, You See the Past ✨
+description: |-
+  Star facts: why starlight is old, how far a light year is, the nearest star and Betelgeuse's future explosion.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [stars, space facts, astronomy, night sky, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: When you look at the stars, you're seeing the *past*.
+  query: night sky stars
+- text: Their light took *years* to reach your eyes.
+  query: stars timelapse
+- text: A light year is about *9.5 trillion* kilometers.
+  query: galaxy
+- text: The nearest star after the Sun is over *4* light years away.
+  query: star field
+- text: The North Star *isn't* the brightest star. Sirius is.
+  query: polaris
+- text: Betelgeuse is expected to *explode* one day.
+  query: red star
+- text: There may be more stars than *grains of sand* on Earth.
+  query: sand beach
+- text: Go outside tonight and *look up*. Follow for more.
+  query: milky way

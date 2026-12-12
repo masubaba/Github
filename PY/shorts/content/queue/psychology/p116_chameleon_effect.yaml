@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Chameleon Effect: Why We Copy Each Other'
+description: |-
+  The chameleon effect: people unconsciously mimic others' gestures, and studies suggest it can increase liking.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [chameleon effect, mirroring, body language, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour sea
+scenes:
+- text: Why we copy
+  highlight: each other
+- text: This is called the chameleon effect
+- text: 1. We copy others' gestures without noticing
+- text: 2. Like touching your face when they do
+- text: 3. In a study, mimicry increased liking
+- text: Connection often shows in small copies

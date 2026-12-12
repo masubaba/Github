@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Venice Is Built on a Forest 🛶
+description: |-
+  Fascinating facts about Venice: the city stands on wooden piles, spreads across over 100 islands and has around 400 bridges.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [venice, italy, travel facts, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Venice is built on a *forest*. Let me explain.
+  query: venice canal
+- text: The city stands on countless *wooden piles*.
+  query: venice
+- text: They were driven deep into the *mud* centuries ago.
+  query: wood logs
+- text: Without oxygen underwater, the wood *doesn't rot* easily.
+  query: venice water
+- text: Venice spreads across more than *100* small islands.
+  query: venice aerial
+- text: About *400* bridges connect them together.
+  query: venice bridge
+- text: There are *no cars*. People use boats and their feet.
+  query: gondola
+- text: Would you live in a city *without* cars? Comment below.
+  query: venice sunset

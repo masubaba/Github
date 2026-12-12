@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Crocodile Facts That Are Wild 🐊
+description: |-
+  Crocodile facts: how to tell crocs from alligators, swallowed stones, one of the strongest bites and the largest living reptile.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [crocodile, alligator, reptiles, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Crocodiles are basically living *dinosaur* relatives.
+  query: crocodile
+- text: Alligators have a *U-shaped* snout.
+  query: alligator
+- text: Crocodiles have a more *V-shaped* snout.
+  query: crocodile head
+- text: Crocs have one of the *strongest* bites ever measured.
+  query: crocodile teeth
+- text: They sometimes swallow *stones*, which may help digestion.
+  query: river stones
+- text: The saltwater crocodile is the *largest* living reptile.
+  query: saltwater crocodile
+- text: Croc or *gator*? Comment below.
+  query: swamp

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Market Would You Wander? 🏮
+label: Which market would you wander?
+description: |-
+  Christmas market, flower market, night market or fruit market. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [markets, travel, street food, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: christmas market
+  duration: 4.5
+  text: A
+- query: flower market
+  duration: 4.5
+  text: B
+- query: night market asia
+  duration: 4.5
+  text: C
+- query: fruit market
+  duration: 4.5
+  text: D

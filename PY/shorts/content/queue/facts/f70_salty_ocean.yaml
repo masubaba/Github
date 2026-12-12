@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Why Is the Ocean Salty? 🌊
+description: |-
+  Why the ocean is salty: rocks, rivers and undersea vents, plus how salty the Dead Sea really is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ocean, science explained, ocean facts, earth science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is the ocean *salty* but rivers aren't?
+  query: ocean waves
+- text: Rain slowly *breaks down* rocks on land.
+  query: rain rocks
+- text: Rivers carry those *minerals* into the sea.
+  query: river
+- text: Undersea *vents* add more salt from below.
+  query: deep sea
+- text: Water evaporates, but the salt *stays* behind.
+  query: sea salt
+- text: Seawater is about *3.5%* salt.
+  query: ocean surface
+- text: Spread out, the salt could cover land about *150 meters* thick.
+  query: salt flats
+- text: The Dead Sea is about *ten times* saltier.
+  query: dead sea
+- text: Follow for more *ocean* facts.
+  query: beach waves

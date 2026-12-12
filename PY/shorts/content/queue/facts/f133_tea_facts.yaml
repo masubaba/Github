@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Tea Facts Every Tea Lover Should Know 🍵
+description: |-
+  Tea facts: all real tea comes from one plant, herbal tea isn't technically tea, and which country drinks the most tea per person.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tea, tea facts, drinks, food facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Tea lovers, you *need* to know this.
+  query: tea pouring
+- text: Green, black and white tea come from the *same* plant.
+  query: tea plantation
+- text: The difference is how the leaves are *processed*.
+  query: tea leaves
+- text: Herbal tea isn't technically *tea* at all.
+  query: herbal tea
+- text: Tea drinking began in *China*.
+  query: china mountains
+- text: '*Turkey* drinks the most tea per person in the world.'
+  query: turkish tea
+- text: Tea or *coffee*? Comment below.
+  query: tea cup

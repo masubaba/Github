@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Hot Air Balloon Ride 🎈
+label: Pick a hot air balloon ride
+description: |-
+  Floating above the world. Which balloon ride would you take?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [hot air balloon, travel, sky, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cappadocia balloons
+  duration: 4.5
+  text: A
+- query: balloon mountains
+  duration: 4.5
+  text: B
+- query: balloon sunset
+  duration: 4.5
+  text: C
+- query: balloon desert
+  duration: 4.5
+  text: D

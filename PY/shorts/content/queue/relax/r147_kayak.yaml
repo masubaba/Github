@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Kayak Spot 🛶
+label: Choose your kayak spot
+description: |-
+  Lakes, sea caves, rivers or fjords. Where would you paddle?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [kayak, adventure, water, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: kayak lake
+  duration: 4.5
+  text: A
+- query: kayak sea cave
+  duration: 4.5
+  text: B
+- query: kayak river
+  duration: 4.5
+  text: C
+- query: kayak fjord
+  duration: 4.5
+  text: D

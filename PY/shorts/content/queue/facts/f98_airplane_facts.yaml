@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Airplane Facts You Didn't Know ✈️
+description: |-
+  Airplane facts: the first flight lasted 12 seconds, black boxes are orange, why plane food tastes bland and how high planes fly.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [airplane facts, aviation, travel facts, flying, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Next time you fly, *remember* these.
+  query: airplane
+- text: The Wright brothers' first flight lasted about *12 seconds*.
+  query: old airplane
+- text: Planes usually cruise at around *10 to 12* kilometers up.
+  query: airplane clouds
+- text: A plane's black box is actually bright *orange*.
+  query: orange
+- text: Food tastes *blander* at altitude, so airlines season more.
+  query: airplane food
+- text: At any moment, *thousands* of planes are in the sky.
+  query: airport
+- text: Window seat or *aisle*? Comment below.
+  query: airplane window

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Waiting Feels So Long
+description: |-
+  The psychology of waiting: why idle and uncertain waits feel longer, and why stores put mirrors near elevators.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [waiting, time perception, behavior, psychology facts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean horizon
+scenes:
+- text: Why waiting
+  highlight: feels so long
+- text: 1. Empty time feels longer than busy time
+- text: 2. Uncertain waits feel longer than known ones
+- text: 3. Unexplained waits feel longest
+- text: 4. That's why elevators often have mirrors
+- text: Give your mind something to do

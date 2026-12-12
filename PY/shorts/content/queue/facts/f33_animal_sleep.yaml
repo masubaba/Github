@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: How Animals Sleep Is Honestly Wild 😴
+description: |-
+  Strange animal sleep facts: dolphins sleep with half their brain, frigatebirds nap while flying and sperm whales sleep standing up in the water.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [animal sleep, animal facts, nature facts, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Animals sleep in the *weirdest* ways. Wait for the last one.
+  query: kinetic sand cutting
+- text: Dolphins sleep with *half* of their brain at a time.
+  query: dolphins
+- text: Some ducks sleep with *one eye* open to watch for danger.
+  query: duck
+- text: Koalas can sleep up to *20 hours* a day.
+  query: koala sleeping
+- text: Horses can doze while *standing up*.
+  query: horse standing
+- text: Frigatebirds can take short naps while *flying*.
+  query: seabird flying
+- text: And sperm whales sleep floating *upright* in the water.
+  query: sperm whale
+- text: Which animal sleeps like *you*? Comment below.
+  query: satisfying slime

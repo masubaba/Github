@@ -1,0 +1,22 @@
+priority: 10
+not_before: "2026-12-27"
+mode: text
+style: psych_list
+title: 'The Fresh Start Effect: Why New Beginnings Motivate Us'
+description: |-
+  The fresh start effect: research found people are more likely to start goals after dates like New Year, Mondays and birthdays.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [fresh start effect, new year, motivation, goals, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean new day
+scenes:
+- text: Why new beginnings
+  highlight: motivate us
+- text: This is called the fresh start effect
+- text: 1. New Year, Mondays and birthdays feel like resets
+- text: 2. Gym visits rise after these dates
+- text: 3. We feel distant from our past mistakes
+- text: Your fresh start can be today

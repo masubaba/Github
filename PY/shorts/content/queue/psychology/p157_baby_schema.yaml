@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Cute Things Make You Want to Squeeze Them
+description: |-
+  Baby schema: big eyes, round faces and small noses trigger our urge to care. Some people even feel 'cute aggression'.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [cute aggression, baby schema, emotions, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink clouds sea
+scenes:
+- text: Why cute things
+  highlight: melt your heart
+- text: 1. Big eyes and round faces trigger care
+- text: 2. It's called baby schema
+- text: 3. It works with puppies and kittens too
+- text: 4. Some people feel 'cute aggression'
+- text: That urge to squeeze is normal

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Music Makes Workouts Feel Easier 🎧
+description: |-
+  Research suggests music can make exercise feel less tiring and help people keep going longer.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [workout music, exercise motivation, music psychology, fitness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach waves
+scenes:
+- text: Why music makes
+  highlight: workouts feel easier
+- text: 1. Music can distract you from tiredness
+- text: 2. Studies link it to lower perceived effort
+- text: 3. A strong beat can help you keep a rhythm
+- text: 4. Songs you love can boost motivation
+- text: What's your go-to workout song?

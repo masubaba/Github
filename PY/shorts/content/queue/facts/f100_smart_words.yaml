@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Words That Will Make You Sound Smarter 🧠
+description: |-
+  Fun vocabulary facts: aglet, glabella, a murder of crows, the ampersand and the long name for the fear of long words.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [vocabulary, english words, fun facts, language, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Learn these and you'll *sound* smarter.
+  query: books
+- text: The plastic tip on a shoelace is called an *aglet*.
+  query: shoelaces
+- text: The space between your eyebrows is the *glabella*.
+  query: face closeup
+- text: A group of crows is called a *murder*.
+  query: crows
+- text: The & symbol is called an *ampersand*.
+  query: typewriter
+- text: The fear of long words has a ridiculously *long* name. Ironic, right?
+  query: satisfying slime
+- text: Which word will you *use* today? Comment below.
+  query: dictionary

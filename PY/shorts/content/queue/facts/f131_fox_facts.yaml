@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Fox Facts That Sound Made Up 🦊
+description: |-
+  Fox facts: cat-like pupils, magnetic field pouncing, fennec fox ears and arctic foxes that change color with the seasons.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fox facts, foxes, animal facts, cute animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Foxes are *weirder* than you think.
+  query: fox
+- text: Foxes are in the dog family, but have pupils like *cats*.
+  query: fox eyes
+- text: Red foxes may use Earth's *magnetic field* to pounce.
+  query: fox jumping snow
+- text: Fennec foxes' giant ears help release *heat*.
+  query: fennec fox
+- text: Arctic foxes' fur changes *color* with the seasons.
+  query: arctic fox
+- text: Brown in summer, *white* in winter.
+  query: snow forest
+- text: Is the fox your favorite *animal*? Comment below.
+  query: red fox

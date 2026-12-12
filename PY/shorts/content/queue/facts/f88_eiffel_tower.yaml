@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: The Eiffel Tower Was Supposed to Be Temporary 🗼
+description: |-
+  Eiffel Tower facts: built to be temporary, hated by artists, repainted every few years and taller in summer.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [eiffel tower, paris, history facts, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Eiffel Tower was *never* meant to stay.
+  query: eiffel tower
+- text: It was built for the *1889* World's Fair.
+  query: paris
+- text: Its permit was only for about *20 years*.
+  query: paris old
+- text: Many famous artists *hated* it at first.
+  query: paris street
+- text: It was the *tallest* structure in the world until 1930.
+  query: eiffel tower night
+- text: It gets repainted about every *seven* years.
+  query: paint brush
+- text: Heat can make it a few *centimeters* taller in summer.
+  query: paris summer
+- text: Have you been to *Paris*? Comment below.
+  query: seine river

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Sea Turtles Have a Built-In GPS 🐢
+description: |-
+  Sea turtle facts: magnetic navigation, returning to the beach where they hatched, temperature deciding sex and deep-diving leatherbacks.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [sea turtle, turtles, ocean animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sea turtles have a *built-in* GPS.
+  query: sea turtle
+- text: They can sense Earth's *magnetic* field.
+  query: turtle swimming
+- text: Many females return to nest near where they *hatched*.
+  query: turtle beach
+- text: Sand temperature decides if babies are *male* or female.
+  query: baby turtles
+- text: Leatherbacks can dive over *1,000 meters*.
+  query: deep ocean
+- text: Turtles have been around since the *dinosaurs*.
+  query: turtle
+- text: Follow for more *ocean* facts.
+  query: ocean waves

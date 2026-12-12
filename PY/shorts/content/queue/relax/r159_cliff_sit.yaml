@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cliff to Sit On ⛰️
+label: Pick a cliff to sit on
+description: |-
+  Ocean, valley, sunset or foggy cliffs. Where would you sit and think?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cliff, views, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cliff ocean
+  duration: 4.5
+  text: A
+- query: cliff valley
+  duration: 4.5
+  text: B
+- query: cliff sunset
+  duration: 4.5
+  text: C
+- query: cliff fog
+  duration: 4.5
+  text: D

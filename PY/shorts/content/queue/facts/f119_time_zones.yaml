@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Time Zone Facts That Make No Sense 🕐
+description: |-
+  Time zone facts: every town once had its own time, railways changed everything, China uses one time zone and some zones are off by 30 or 45 minutes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [time zones, geography facts, history facts, clocks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Time zones are *weirder* than you think.
+  query: clock
+- text: Towns once set clocks by the *Sun*, so each had its own time.
+  query: old town
+- text: '*Railways* pushed countries to use standard time.'
+  query: old train
+- text: China is very wide, but uses just *one* time zone.
+  query: china
+- text: India's time is *30 minutes* off from most zones.
+  query: india
+- text: Nepal's is off by *45 minutes*.
+  query: himalaya
+- text: What time is it *for you*? Comment below.
+  query: satisfying sand

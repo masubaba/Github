@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Horoscopes Feel So Accurate (Barnum Effect)
+description: |-
+  The Barnum effect: vague, general statements can feel personal and accurate. It explains why horoscopes and personality quizzes feel right.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [barnum effect, horoscope, cognitive bias, personality, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: starry night ocean
+scenes:
+- text: Why horoscopes feel
+  highlight: so accurate
+- text: This is called the Barnum effect
+- text: 1. Vague statements can feel very personal
+- text: 2. In a classic test, everyone got the same text
+- text: 3. Most rated it highly accurate
+- text: Check if it could fit anyone

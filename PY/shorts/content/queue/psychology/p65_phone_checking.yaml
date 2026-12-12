@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Can't Stop Checking Your Phone
+description: |-
+  Why phones are so hard to put down: unpredictable rewards, habit loops and fear of missing out.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [phone addiction, dopamine, habits, focus, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake morning
+scenes:
+- text: Why you can't stop
+  highlight: checking your phone
+- text: 1. Rewards like likes come at random times
+- text: 2. Random rewards make habits stronger
+- text: 3. Fear of missing out keeps you checking
+- text: 4. Every check strengthens the habit loop
+- text: Try leaving it in another room for an hour

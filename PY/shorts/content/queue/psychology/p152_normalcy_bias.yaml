@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Normalcy Bias: Why People Ignore Warnings'
+description: |-
+  Normalcy bias: the tendency to believe things will stay normal, even when warning signs appear.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [normalcy bias, safety, cognitive bias, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: storm clouds sea
+scenes:
+- text: Why people
+  highlight: ignore warnings
+- text: This is called normalcy bias
+- text: 1. We expect tomorrow to look like today
+- text: 2. So we downplay warning signs
+- text: 3. People may wait too long to act
+- text: When warned, take it seriously

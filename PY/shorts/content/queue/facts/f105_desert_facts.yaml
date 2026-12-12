@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Desert Facts That Sound Fake 🏜️
+description: |-
+  Desert facts: camel humps hold fat, the driest place on Earth, freezing desert nights and sand dunes that sing.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [desert, desert facts, nature facts, earth facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Desert facts you've *never* heard.
+  query: desert dunes
+- text: Camel humps store *fat*, not water.
+  query: camel
+- text: Chile's Atacama is the *driest* non-polar desert on Earth.
+  query: atacama
+- text: Some spots there have *never* recorded rain.
+  query: dry land
+- text: Deserts can drop *below freezing* at night.
+  query: desert night
+- text: The Sahara is almost as big as the *United States*.
+  query: sahara
+- text: Some sand dunes make a loud *humming* sound.
+  query: sand dunes wind
+- text: Could you survive the *desert*? Comment below.
+  query: desert sunset

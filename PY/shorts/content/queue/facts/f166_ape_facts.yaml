@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Great Apes Are Smarter Than You Think 🦍
+description: |-
+  Great ape facts: shared DNA with humans, chimps using tools, orangutans making leaf umbrellas and gorillas building new nests every night.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [apes, gorilla, chimpanzee, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Great apes are *closer* to us than you think.
+  query: gorilla
+- text: Chimps share about *98%* of our DNA.
+  query: chimpanzee
+- text: Chimps use sticks as *tools* to fish for termites.
+  query: chimp
+- text: Orangutans use big leaves as *umbrellas*.
+  query: orangutan
+- text: Gorillas build a *new* nest to sleep in every night.
+  query: gorilla forest
+- text: Which ape is your *favorite*? Comment below.
+  query: jungle

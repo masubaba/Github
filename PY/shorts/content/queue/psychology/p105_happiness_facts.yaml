@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What Research Says About Happiness 😊
+description: |-
+  Facts from happiness research: relationships, experiences vs things, money and getting used to good things.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [happiness, positive psychology, wellbeing, life advice, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset beach
+scenes:
+- text: What really makes
+  highlight: people happy
+- text: 1. Close relationships matter most
+- text: 2. Experiences often beat buying things
+- text: 3. Money helps, but it's not everything
+- text: 4. We get used to new things fast
+- text: Invest in people and moments

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Loss Aversion: Why Losing Hurts More Than Winning'
+description: |-
+  Loss aversion: research suggests losses feel more powerful than gains of the same size.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [loss aversion, behavioral economics, decision making, money psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea waves
+scenes:
+- text: Why losing hurts
+  highlight: more than winning
+- text: This is called loss aversion
+- text: 1. Losing $10 feels worse than finding $10
+- text: 2. Losses can feel about twice as strong
+- text: 3. It makes us avoid smart risks
+- text: 'Ask: am I deciding out of fear of loss?'

@@ -1,0 +1,25 @@
+priority: 10
+mode: relax
+style: pick_one
+title: Where Would You Go Ice Skating? ⛸️
+label: Where would you go ice skating?
+description: |-
+  Frozen lakes, city rinks and winter lights. Where would you skate?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [ice skating, winter, christmas vibes, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: ice skating frozen lake
+  duration: 4.5
+  text: A
+- query: ice rink christmas
+  duration: 4.5
+  text: B
+- query: frozen mountain lake
+  duration: 4.5
+  text: C
+- query: ice rink night lights
+  duration: 4.5
+  text: D

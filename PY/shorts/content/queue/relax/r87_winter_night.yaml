@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Cozy Winter Night ❄️
+label: Pick your cozy winter night
+description: |-
+  Cozy winter nights. Which one would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [winter, cozy night, hygge, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: hot chocolate fireplace
+  duration: 4.5
+  text: A
+- query: snowy window night
+  duration: 4.5
+  text: B
+- query: christmas room lights
+  duration: 4.5
+  text: C
+- query: blanket candles
+  duration: 4.5
+  text: D

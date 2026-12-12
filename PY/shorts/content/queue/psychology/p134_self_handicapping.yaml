@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Some People Sabotage Themselves
+description: |-
+  Self-handicapping: creating obstacles before a challenge so failure can be blamed on something else.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self sabotage, self handicapping, fear of failure, motivation, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: quiet sea morning
+scenes:
+- text: Why we sometimes
+  highlight: sabotage ourselves
+- text: This is called self-handicapping
+- text: 1. Not studying before a big test
+- text: 2. So failing feels like 'I didn't try'
+- text: 3. It protects us from feeling not good enough
+- text: Real effort is braver than an excuse

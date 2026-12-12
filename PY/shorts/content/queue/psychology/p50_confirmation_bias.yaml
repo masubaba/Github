@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Confirmation Bias: Why We Only See What We Believe'
+description: |-
+  Confirmation bias: we tend to notice and remember information that supports what we already believe.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [confirmation bias, cognitive bias, critical thinking, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: clouds ocean sunrise
+scenes:
+- text: Why you only see
+  highlight: what you believe
+- text: This is called confirmation bias
+- text: 1. We notice facts that agree with us
+- text: 2. We forget the ones that don't
+- text: 3. We search in ways that confirm our view
+- text: 'Tip: look for the best argument against you'

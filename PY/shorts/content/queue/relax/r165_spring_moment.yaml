@@ -1,0 +1,28 @@
+mode: relax
+title: Which Spring Moment Is Yours? 🌷
+label: which spring moment is yours?
+description: |-
+  Blossoms, spring rain, birds or a green meadow. Pick your spring moment.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [spring, flowers, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: spring blossoms
+  duration: 5
+  text: blossoms
+- query: spring rain
+  duration: 5
+  text: spring rain
+- query: birds spring
+  duration: 5
+  text: birds
+- query: green meadow
+  duration: 5
+  text: green meadow

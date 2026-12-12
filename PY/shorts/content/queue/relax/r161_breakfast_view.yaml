@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Breakfast With a View ☀️
+label: Pick a breakfast with a view
+description: |-
+  Ocean balcony, breakfast in bed, garden or Paris café. Pick your morning.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [breakfast, morning, slow living, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: breakfast balcony ocean
+  duration: 4.5
+  text: A
+- query: breakfast in bed
+  duration: 4.5
+  text: B
+- query: breakfast garden
+  duration: 4.5
+  text: C
+- query: breakfast cafe paris
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Sunk Cost Fallacy: Why We Can''t Let Go'
+description: |-
+  The sunk cost fallacy: we keep going with something because of what we've already invested, even when quitting is better.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sunk cost fallacy, decision making, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise calm sea
+scenes:
+- text: Why it's so hard
+  highlight: to let go
+- text: This is called the sunk cost fallacy
+- text: 1. We stick with things because of past effort
+- text: 2. Like finishing a movie you hate
+- text: 3. But past costs can't be recovered
+- text: 'Ask: would I start this today?'

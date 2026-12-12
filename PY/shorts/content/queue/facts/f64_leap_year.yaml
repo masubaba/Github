@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Why Do We Have Leap Years? 📅
+description: |-
+  Leap years explained: Earth's orbit, Julius Caesar's calendar and why the year 1900 was not a leap year.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [leap year, calendar, science explained, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does February get an *extra* day sometimes?
+  query: calendar
+- text: A year on Earth is about *365 and a quarter* days.
+  query: earth orbit
+- text: So every four years, we add *one* extra day.
+  query: clock
+- text: Julius Caesar's calendar made this *official*.
+  query: rome
+- text: But that rule was a little *too* much.
+  query: hourglass
+- text: So years ending in 00 skip it, unless divisible by *400*.
+  query: numbers
+- text: That's why *2000* was a leap year but 1900 wasn't.
+  query: fireworks
+- text: Know anyone born on *February 29*? Tag them.
+  query: birthday cake

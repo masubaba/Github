@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Why Do Onions Make You Cry? 🧅
+description: |-
+  Why cutting onions makes you cry, the chemistry behind it and simple tricks to stop the tears.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [onions, kitchen tips, science explained, cooking, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do onions make you *cry*? It's a defense.
+  query: onion cutting
+- text: Cutting an onion breaks open its *cells*.
+  query: knife chopping
+- text: That releases enzymes that make a *sulfur* gas.
+  query: onion
+- text: When the gas reaches your eyes, it *irritates* them.
+  query: eye closeup
+- text: Your eyes make *tears* to wash it away.
+  query: water drops
+- text: 'Tip: chill the onion before cutting it.'
+  query: fridge
+- text: A *sharp* knife crushes fewer cells too.
+  query: sharp knife
+- text: Try it and *tell* me if it worked.
+  query: cooking kitchen

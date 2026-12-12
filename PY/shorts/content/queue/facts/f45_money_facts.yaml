@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Money Facts That Sound Fake But Are True 💵
+description: |-
+  Interesting money facts: dollar bills are made of cotton, the first coins, paper money in China and plastic banknotes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [money facts, finance, history facts, random facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Money facts you *didn't* know. The last one is surprising.
+  query: money
+- text: US dollar bills are mostly *cotton*, not paper.
+  query: dollar bills
+- text: Some of the first coins came from *Lydia*, in modern Turkey.
+  query: ancient coins
+- text: '*China* used paper money centuries before Europe.'
+  query: chinese lanterns
+- text: UK and Canadian banknotes are made of *plastic*.
+  query: banknotes
+- text: The word *salary* comes from the Latin word for salt.
+  query: salt
+- text: Which country's money do you *like* most? Comment below.
+  query: coins falling

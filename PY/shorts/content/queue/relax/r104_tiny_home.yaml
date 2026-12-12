@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Tiny Home Would You Live In? 🏠
+label: Which tiny home would you live in?
+description: |-
+  Tiny homes in beautiful places. Which one is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [tiny house, dream home, minimalism, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tiny house forest
+  duration: 4.5
+  text: A
+- query: tiny house beach
+  duration: 4.5
+  text: B
+- query: tiny house mountains
+  duration: 4.5
+  text: C
+- query: tiny house snow
+  duration: 4.5
+  text: D

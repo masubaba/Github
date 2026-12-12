@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Door-in-the-Face Technique
+description: |-
+  The door-in-the-face technique: after refusing a big request, people are more likely to accept a smaller one.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [door in the face, persuasion, negotiation, influence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sea calm
+scenes:
+- text: Ask big first,
+  highlight: then ask small
+- text: This is the door-in-the-face technique
+- text: 1. Someone asks for a big favor
+- text: 2. You say no
+- text: 3. Then a smaller ask feels fair
+- text: Think about the small ask on its own

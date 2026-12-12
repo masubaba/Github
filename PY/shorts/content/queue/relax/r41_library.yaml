@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Library Would You Get Lost In? 📚
+label: Which library would you get lost in?
+description: |-
+  Beautiful libraries and bookshops to get lost in. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [library, books, dark academia, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: grand library
+  duration: 4.5
+  text: A
+- query: cozy bookstore
+  duration: 4.5
+  text: B
+- query: library night
+  duration: 4.5
+  text: C
+- query: old books shelf
+  duration: 4.5
+  text: D

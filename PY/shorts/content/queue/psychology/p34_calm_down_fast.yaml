@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: 4 Ways to Calm Down Fast (Backed by Research)
+description: |-
+  Simple, research-informed ways to calm your body and mind quickly. General tips, not a replacement for professional help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [calm down, stress relief, anxiety tips, breathing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea waves sunset
+scenes:
+- text: 4 Ways to
+  highlight: calm down fast
+- text: 1. Breathe out longer than you breathe in
+- text: 2. Name 5 things you can see around you
+- text: 3. Put a name on the feeling you have
+- text: 4. Take a short walk outside

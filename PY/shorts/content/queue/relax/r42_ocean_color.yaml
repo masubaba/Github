@@ -1,0 +1,28 @@
+mode: relax
+title: Which Ocean Color Calms You? 🌊
+label: which ocean calms you?
+description: |-
+  Turquoise, deep blue, stormy gray or sunset gold. Which ocean calms you most?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [ocean, sea, waves, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: turquoise water beach
+  duration: 5
+  text: turquoise
+- query: deep blue ocean
+  duration: 5
+  text: deep blue
+- query: stormy sea
+  duration: 5
+  text: stormy gray
+- query: sunset ocean
+  duration: 5
+  text: sunset gold

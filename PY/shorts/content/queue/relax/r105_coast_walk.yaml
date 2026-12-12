@@ -1,0 +1,28 @@
+mode: relax
+title: Which Coast Would You Walk Along? 🏖️
+label: which coast would you walk along?
+description: |-
+  Rocky shores, white sand, black sand or cliffs. Which coast is yours?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [beach, coast, ocean, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: rocky coast
+  duration: 5
+  text: rocky shore
+- query: white sand beach
+  duration: 5
+  text: white sand
+- query: black sand beach
+  duration: 5
+  text: black sand
+- query: sea cliffs
+  duration: 5
+  text: sea cliffs

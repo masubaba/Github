@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Saturn's Rings Are Disappearing 🪐
+description: |-
+  Saturn's rings facts: what they're made of, how thin they really are, why they vanish from view and why they may be disappearing.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [saturn, saturn rings, space facts, astronomy, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Saturn's rings are slowly *disappearing*.
+  query: saturn
+- text: They're made of countless chunks of *ice* and rock.
+  query: ice
+- text: They stretch about *280,000 km* across.
+  query: saturn rings
+- text: But in many places they're only about *10 meters* thick.
+  query: saturn space
+- text: About every 15 years they line up *edge-on* and almost vanish from view.
+  query: planet
+- text: Bits of ice are also *raining* down onto Saturn.
+  query: ice melting
+- text: In a few hundred million years, the rings could be *gone*.
+  query: galaxy
+- text: Follow for more *space* facts.
+  query: stars

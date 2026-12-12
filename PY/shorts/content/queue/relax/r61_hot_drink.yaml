@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Cozy Drink ☕
+label: Choose your cozy drink
+description: |-
+  Hot chocolate, tea, latte or matcha? Pick your cozy drink.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cozy drink, hot chocolate, tea time, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: hot chocolate
+  duration: 4.5
+  text: A
+- query: tea cup steam
+  duration: 4.5
+  text: B
+- query: latte art
+  duration: 4.5
+  text: C
+- query: matcha
+  duration: 4.5
+  text: D

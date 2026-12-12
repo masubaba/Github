@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Fairytale Forest 🍄
+label: Pick your fairytale forest
+description: |-
+  Mushrooms, moss, magical light or fairy lights. Which forest would you enter?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [fairytale, enchanted forest, magical, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: mushroom forest
+  duration: 4.5
+  text: A
+- query: moss forest
+  duration: 4.5
+  text: B
+- query: enchanted forest light
+  duration: 4.5
+  text: C
+- query: fairy lights forest
+  duration: 4.5
+  text: D

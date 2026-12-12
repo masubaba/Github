@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: Why Some People Love Horror Movies 😱
+description: |-
+  Why do people enjoy being scared? Research suggests safe fear can be exciting and even help some people handle stress.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [horror movies, fear, emotions, psychology of fear, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: dark ocean night
+scenes:
+- text: Why people love
+  highlight: being scared
+- text: 1. Fear in a safe place can feel exciting
+- text: 2. Your body gets an adrenaline rush
+- text: 3. Relief after a scare can feel good
+- text: 4. Watching with friends can bring you closer

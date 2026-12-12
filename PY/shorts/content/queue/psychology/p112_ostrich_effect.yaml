@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Ostrich Effect: Why We Avoid Bad News'
+description: |-
+  The ostrich effect: we often avoid information we expect to be bad, like checking our bank account less when money is tight.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ostrich effect, avoidance, money psychology, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean clouds calm
+scenes:
+- text: Why we avoid
+  highlight: bad news
+- text: This is called the ostrich effect
+- text: 1. We avoid info we fear will be bad
+- text: 2. Investors check less when markets fall
+- text: 3. People delay opening scary emails or bills
+- text: Facing it early usually costs less

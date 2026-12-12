@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Winter Café ☕
+label: Pick a winter café
+description: |-
+  Snowy windows, Christmas lights and warm drinks. Which café would you pick?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cafe, winter, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cafe snow window
+  duration: 4.5
+  text: A
+- query: christmas cafe
+  duration: 4.5
+  text: B
+- query: cozy cafe night
+  duration: 4.5
+  text: C
+- query: mountain cafe snow
+  duration: 4.5
+  text: D

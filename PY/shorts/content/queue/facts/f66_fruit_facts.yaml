@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Fruit Facts That Sound Fake 🍉
+description: |-
+  Surprising fruit facts: watermelon water content, kiwi's real origin, banned durian, bouncing cranberries and strawberry seeds.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fruit facts, food facts, fruits, random facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Fruit facts that sound *fake*. The last one is real.
+  query: fruit cutting
+- text: A watermelon is about *92%* water.
+  query: watermelon
+- text: Kiwi fruit originally came from *China*.
+  query: kiwi fruit
+- text: Some Europeans once *feared* tomatoes were poisonous.
+  query: tomatoes
+- text: A strawberry has around *200* seeds on the outside.
+  query: strawberry
+- text: Fresh, good cranberries can actually *bounce*.
+  query: cranberries
+- text: Smelly durian is *banned* on Singapore's trains.
+  query: durian
+- text: Which fruit could you eat *every* day? Comment below.
+  query: fruit

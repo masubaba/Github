@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Deep Sea Creatures That Look Like Aliens 👽
+description: |-
+  Strange deep sea creatures: anglerfish lures, the vampire squid, the transparent-headed barreleye and squid with giant eyes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [deep sea, sea creatures, ocean facts, weird animals, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The deep sea is full of *real* aliens.
+  query: deep sea
+- text: Below about *1,000 meters*, there's no sunlight at all.
+  query: dark ocean
+- text: Anglerfish use a glowing *lure* to catch prey.
+  query: deep sea fish
+- text: In some species, males *fuse* to the female for life.
+  query: deep ocean
+- text: The vampire squid is *neither* a vampire nor a squid.
+  query: squid
+- text: The barreleye fish has a *see-through* head.
+  query: underwater dark
+- text: Colossal squid have the *largest* eyes known in nature.
+  query: giant squid
+- text: Would you go *down* there? Comment below.
+  query: submarine

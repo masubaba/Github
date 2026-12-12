@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Remember the First and Last Things Best
+description: |-
+  The serial position effect: people tend to remember the first and last items in a list best.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [serial position effect, memory, study tips, learning, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm waves beach
+scenes:
+- text: Why you remember
+  highlight: the first and last
+- text: This is called the serial position effect
+- text: 1. We remember the start of a list well
+- text: 2. We remember the end well too
+- text: 3. The middle often gets forgotten
+- text: Put the most important point first or last

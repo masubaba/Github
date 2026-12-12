@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Snow Isn't Actually White ❄️
+description: |-
+  Snow facts: why snow looks white, why snowflakes have six sides, why snowy days are so quiet and why ice is a mineral.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [snow facts, winter, science facts, snowflakes, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: 'Here is a weird one: snow *isn''t* actually white.'
+  query: snow falling
+- text: Each ice crystal is *clear*, like glass.
+  query: ice crystal
+- text: Snow looks white because it *scatters* all colors of light.
+  query: snow field sun
+- text: Snowflakes form with *six* sides.
+  query: snowflake macro
+- text: Fresh snow *absorbs* sound, so snowy days feel quiet.
+  query: snowy forest
+- text: Scientists even count ice as a *mineral*.
+  query: ice
+- text: Do you *love* snow or hate it? Comment below.
+  query: snow night

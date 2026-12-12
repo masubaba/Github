@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Great Wall of China Isn't One Wall
+description: |-
+  Great Wall of China facts: many walls, over 21,000 km long, built over 2,000 years and sticky rice in the mortar.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [great wall of china, china, history facts, landmarks, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Great Wall of China isn't *one* wall.
+  query: great wall china
+- text: It's many walls built by *different* dynasties.
+  query: great wall mountains
+- text: Together, they stretch over *21,000 km*.
+  query: great wall aerial
+- text: It was built over about *2,000* years.
+  query: ancient wall
+- text: Some parts used *sticky rice* in the mortar.
+  query: rice
+- text: Would you hike it? *Comment* below.
+  query: great wall sunset

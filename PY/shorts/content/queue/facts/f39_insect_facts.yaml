@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Insect Facts That Will Make You Look Twice 🐜
+description: |-
+  Wild insect facts: how many ants live on Earth, dragonfly hunting success, 17-year cicadas and the deadliest animal to humans.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [insect facts, bugs, ants, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Insects are *crazier* than any movie monster.
+  query: macro insect
+- text: Scientists estimate about *20 quadrillion* ants live on Earth.
+  query: ants
+- text: Dragonflies catch up to *95%* of the prey they chase.
+  query: dragonfly
+- text: Some cicadas live underground for *17 years*.
+  query: cicada
+- text: A firefly's light makes almost *no heat*.
+  query: fireflies night
+- text: Fleas can jump *dozens* of times their body length.
+  query: satisfying slime
+- text: The *deadliest* animal to humans is the mosquito.
+  query: mosquito
+- text: That's because of the *diseases* it spreads.
+  query: mosquito macro
+- text: Which bug do you *hate* most? Comment below.
+  query: satisfying cutting

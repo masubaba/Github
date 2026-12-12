@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Mountain View 🏔️
+label: Choose your mountain view
+description: |-
+  Breathtaking mountain views. Pick the one you'd wake up to.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [mountains, views, nature, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: alps village
+  duration: 4.5
+  text: A
+- query: mountain lake reflection
+  duration: 4.5
+  text: B
+- query: snowy peaks sunrise
+  duration: 4.5
+  text: C
+- query: misty mountains
+  duration: 4.5
+  text: D

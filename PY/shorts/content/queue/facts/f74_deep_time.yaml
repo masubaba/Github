@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Time Facts That Will Break Your Brain ⏳
+description: |-
+  Mind-bending time facts: T. rex and Stegosaurus, how long humans have existed, the galactic year and the age of the universe.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [time facts, dinosaurs, history of earth, mind blowing, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: These time facts will *break* your brain.
+  query: hourglass
+- text: T. rex lived closer to *us* than to Stegosaurus.
+  query: dinosaur
+- text: The dinosaurs died out about *66 million* years ago.
+  query: asteroid
+- text: Our species has existed for about *300,000* years.
+  query: cave
+- text: The Sun circles our galaxy once every *230 million* years or so.
+  query: milky way
+- text: The universe is about *13.8 billion* years old.
+  query: galaxy space
+- text: Squeeze Earth's history into one day, and humans show up in the final *seconds*.
+  query: clock
+- text: Feeling small yet? *Follow* for more.
+  query: stars timelapse

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Language Facts That Will Surprise You 🗣️
+description: |-
+  Fascinating language facts: how many languages exist, the country with 800 languages, a whistled language and why sign language isn't universal.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [language facts, languages, linguistics, world facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How many languages do you think *exist*?
+  query: world map
+- text: There are about *7,000* languages in the world.
+  query: people crowd
+- text: Papua New Guinea alone has over *800*.
+  query: tropical forest
+- text: Mandarin has the most *native* speakers.
+  query: china city
+- text: English has the most speakers *in total*.
+  query: london
+- text: Sign language is *not* the same everywhere.
+  query: hands
+- text: On La Gomera, people speak a *whistled* language.
+  query: canary islands
+- text: How many languages do *you* speak? Comment below.
+  query: satisfying sand

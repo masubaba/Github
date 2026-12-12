@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Self-Serving Bias: Success Is Me, Failure Isn''t'
+description: |-
+  Self-serving bias: we tend to credit ourselves for success and blame outside factors for failure.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [self serving bias, cognitive bias, self awareness, accountability, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon sunrise
+scenes:
+- text: Success is me,
+  highlight: failure isn't
+- text: This is called self-serving bias
+- text: '1. A good grade: ''I studied hard'''
+- text: '2. A bad grade: ''The test was unfair'''
+- text: 3. It protects our self-esteem
+- text: Growth starts when you own both

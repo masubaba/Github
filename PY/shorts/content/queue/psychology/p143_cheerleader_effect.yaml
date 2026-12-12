@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Cheerleader Effect: Why We Look Better in Groups'
+description: |-
+  The cheerleader effect: research found faces can look more attractive in a group than alone.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [cheerleader effect, attraction, perception, fun psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: beach sunset friends
+scenes:
+- text: Why people look better
+  highlight: in group photos
+- text: This is called the cheerleader effect
+- text: 1. Faces can seem more attractive in a group
+- text: 2. Our brain averages the faces together
+- text: 3. Averaged faces often look more appealing
+- text: Take more group pictures

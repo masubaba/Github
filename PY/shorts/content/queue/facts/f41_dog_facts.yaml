@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Dog Facts Every Dog Lover Needs to Know 🐶
+description: |-
+  Amazing dog facts: unique nose prints, a super-powered sense of smell, sweaty paws and the dog that doesn't bark.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [dog facts, dogs, pets, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your dog is *way* more amazing than you think.
+  query: cute dog
+- text: Every dog's *nose print* is unique, like a fingerprint.
+  query: dog nose
+- text: A dog's sense of smell is *thousands* of times stronger than ours.
+  query: dog sniffing
+- text: Dogs sweat mainly through their *paws*.
+  query: dog paws
+- text: The Basenji barely barks. It *yodels* instead.
+  query: basenji dog
+- text: A Border Collie named Chaser learned over *1,000* toy names.
+  query: border collie
+- text: Greyhounds can run around *70 km/h*.
+  query: greyhound running
+- text: Dogs likely *dream*, just like we do.
+  query: dog sleeping
+- text: Tag someone who *loves* dogs. Follow for more.
+  query: puppy playing

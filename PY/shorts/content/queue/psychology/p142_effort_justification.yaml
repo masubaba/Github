@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why We Value Things That Were Hard to Get
+description: |-
+  Effort justification: in a classic study, people who went through a harder initiation liked the group more.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [effort justification, cognitive dissonance, motivation, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean calm
+scenes:
+- text: Why hard things
+  highlight: feel more valuable
+- text: This is called effort justification
+- text: 1. People joined a group after a test
+- text: 2. Some had a much harder test
+- text: 3. They rated the group as better
+- text: Effort makes us value things more

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: The Truth About Wolves 🐺
+description: |-
+  Wolf facts: why wolves howl, the alpha wolf myth, wolf packs as families and how wolves changed Yellowstone.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [wolves, wolf facts, animal facts, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Almost everything you know about wolves is *wrong*.
+  query: wolf
+- text: The *alpha wolf* idea is outdated.
+  query: wolf pack
+- text: Most wolf packs are just a *family*.
+  query: wolf pups
+- text: Wolves howl to tell the pack *where* they are.
+  query: wolf howling
+- text: They can travel *dozens* of kilometers in a day.
+  query: wolf snow
+- text: Dogs and wolves share a *common ancestor*.
+  query: dog
+- text: Bringing wolves back to Yellowstone helped *reshape* the ecosystem.
+  query: yellowstone
+- text: Wolves or dogs? *Comment* below.
+  query: wolf forest

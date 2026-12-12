@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Boat Ride 🛶
+label: Pick a boat ride
+description: |-
+  Canoe, sailboat, gondola or rowboat. Which calm ride would you take?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [boat, lake, sailing, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: canoe lake
+  duration: 4.5
+  text: A
+- query: sailboat sunset
+  duration: 4.5
+  text: B
+- query: gondola venice
+  duration: 4.5
+  text: C
+- query: rowboat fog
+  duration: 4.5
+  text: D

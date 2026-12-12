@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Cabin to Live In 🌲
+label: Pick a cabin to live in
+description: |-
+  Cozy cabins in nature. Which one would you live in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cabin, cabin life, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: log cabin snow
+  duration: 4.5
+  text: A
+- query: a frame cabin forest
+  duration: 4.5
+  text: B
+- query: lakeside cabin
+  duration: 4.5
+  text: C
+- query: mountain cabin
+  duration: 4.5
+  text: D

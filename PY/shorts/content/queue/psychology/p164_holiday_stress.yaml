@@ -1,0 +1,21 @@
+priority: 10
+mode: text
+style: psych_list
+title: Why the Holidays Can Feel Stressful 🎄
+description: |-
+  Why the holiday season can feel stressful, from high expectations to busy schedules, plus small ways to ease it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [holiday stress, christmas, stress, self care, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: snowy calm night
+scenes:
+- text: Why the holidays
+  highlight: can feel stressful
+- text: 1. High expectations for a 'perfect' time
+- text: 2. Spending and money pressure
+- text: 3. Busy schedules and less sleep
+- text: 4. Missing people who aren't there
+- text: Lower the bar. Enjoy small moments.

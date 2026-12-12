@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: The James Webb Telescope Is Insane 🔭
+description: |-
+  James Webb Space Telescope facts: Christmas Day launch, a golden mirror, a tennis-court-sized sunshield and its position 1.5 million km away.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [james webb, telescope, space facts, nasa, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The James Webb telescope is *insane*.
+  query: galaxy
+- text: It launched on *Christmas Day*, 2021.
+  query: rocket launch
+- text: Its mirror is about *6.5 meters* wide.
+  query: telescope mirror
+- text: It's made of *18* gold-coated pieces.
+  query: gold
+- text: Its sunshield is about the size of a *tennis court*.
+  query: tennis court
+- text: It sits about *1.5 million* km from Earth.
+  query: earth from space
+- text: It sees in *infrared*, peering through cosmic dust.
+  query: nebula
+- text: Follow for more *space* facts.
+  query: stars

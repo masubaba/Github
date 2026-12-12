@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What Nature Does to Your Mind 🌿
+description: |-
+  Research suggests time in nature is linked to lower stress and better wellbeing. Even small doses may help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [nature, stress relief, wellbeing, mental health, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: forest lake calm
+scenes:
+- text: What nature does
+  highlight: to your mind
+- text: 1. Time in nature is linked to lower stress
+- text: 2. One study found 2 hours a week made a difference
+- text: 3. A green view from a window may help too
+- text: 4. Walks in nature can calm racing thoughts
+- text: Go outside today, even for 10 minutes

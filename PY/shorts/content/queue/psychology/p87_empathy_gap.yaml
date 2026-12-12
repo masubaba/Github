@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Shouldn't Shop When You're Hungry
+description: |-
+  The hot-cold empathy gap: we underestimate how our feelings right now affect our choices.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [empathy gap, decision making, self control, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean clouds
+scenes:
+- text: Why your mood
+  highlight: changes your choices
+- text: This is called the hot-cold empathy gap
+- text: 1. Hungry shoppers often buy more
+- text: 2. When calm, we underestimate future cravings
+- text: 3. When upset, we forget we'll calm down
+- text: Make big choices when you feel calm

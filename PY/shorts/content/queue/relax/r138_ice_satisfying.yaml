@@ -1,0 +1,28 @@
+mode: relax
+title: Which Ice Is Most Satisfying? 🧊
+label: which ice is most satisfying?
+description: |-
+  Cracking ice, melting ice, frozen bubbles or icicles. Pick one.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [ice, satisfying, winter, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: ice cracking
+  duration: 5
+  text: cracking
+- query: ice melting
+  duration: 5
+  text: melting
+- query: frozen bubble
+  duration: 5
+  text: frozen bubble
+- query: icicles
+  duration: 5
+  text: icicles

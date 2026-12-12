@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Pratfall Effect: Why Small Mistakes Make You Likeable'
+description: |-
+  The pratfall effect: a classic study suggests competent people can seem more likeable after a small, harmless mistake.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [pratfall effect, likeable, social psychology, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink clouds ocean
+scenes:
+- text: Small mistakes can
+  highlight: make you likeable
+- text: This is called the pratfall effect
+- text: 1. In a classic study, a skilled person spilled coffee
+- text: 2. Listeners liked them more after it
+- text: 3. Small flaws can make people more relatable
+- text: You don't have to be perfect

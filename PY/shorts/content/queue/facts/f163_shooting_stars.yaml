@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Shooting Stars Aren't Stars at All 🌠
+description: |-
+  Meteor facts: shooting stars are tiny bits of space dust, tons of it fall daily, comet tails point away from the Sun and Halley's Comet returns in 2061.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [shooting stars, meteors, comets, space facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Shooting stars aren't *stars* at all.
+  query: shooting star
+- text: Most are space dust, often no bigger than a *grain of sand*.
+  query: meteor shower
+- text: They burn up in our air at *incredible* speeds.
+  query: night sky
+- text: '*Tons* of space dust fall on Earth every day.'
+  query: dust particles
+- text: A comet's tail always points *away* from the Sun.
+  query: comet
+- text: Halley's Comet comes back about every *76* years.
+  query: stars
+- text: Its next visit is in *2061*. Will you see it?
+  query: telescope

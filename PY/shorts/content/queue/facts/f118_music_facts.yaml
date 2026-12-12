@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Music Facts That Will Surprise You 🎹
+description: |-
+  Music facts: Beethoven composing while deaf, Mozart's early start, the oldest instruments and the Happy Birthday copyright.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [music facts, music history, classical music, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Music facts you've *never* heard.
+  query: piano
+- text: Beethoven wrote his Ninth Symphony while almost completely *deaf*.
+  query: orchestra
+- text: Mozart was composing music at about *five* years old.
+  query: piano keys
+- text: A standard piano has *88* keys.
+  query: piano closeup
+- text: Some of the oldest instruments are bone *flutes* about 40,000 years old.
+  query: flute
+- text: Happy Birthday only became *public domain* in the US in 2016.
+  query: birthday cake
+- text: What song is stuck in your *head*? Comment below.
+  query: headphones

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Horse Facts Most People Don't Know 🐴
+description: |-
+  Horse facts: the biggest eyes of any land mammal, near 360 degree vision, breathing only through the nose and foals that walk within hours.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [horse facts, horses, animal facts, equestrian, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Horses are *way* more amazing than you think.
+  query: horse running
+- text: They have the *largest* eyes of any land mammal.
+  query: horse eye
+- text: They can see almost *all the way* around themselves.
+  query: horse field
+- text: Horses can only breathe through their *nose*.
+  query: horse closeup
+- text: Their hooves keep growing, like your *fingernails*.
+  query: horse hooves
+- text: A newborn foal can usually stand within about an *hour*.
+  query: foal
+- text: Do you ride *horses*? Comment below.
+  query: horses sunset

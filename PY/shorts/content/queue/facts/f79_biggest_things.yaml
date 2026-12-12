@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: The Biggest Things on Earth 🌍
+description: |-
+  World records of nature and humans: the tallest tree, the biggest flower, the largest organism, the biggest cave and the highest waterfall.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [world records, biggest in the world, nature facts, geography, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The *biggest* things on Earth. The last one is alive.
+  query: earth from space
+- text: The tallest building, Burj Khalifa, is about *828 meters* tall.
+  query: burj khalifa
+- text: The highest waterfall, Angel Falls, drops about *979 meters*.
+  query: waterfall
+- text: The tallest known tree is about *116 meters* tall.
+  query: redwood forest
+- text: The biggest flower can grow about *one meter* wide.
+  query: giant flower
+- text: Vietnam's *Son Doong* is the largest known cave.
+  query: cave
+- text: A single fungus in Oregon covers about *9 square kilometers*.
+  query: mushrooms forest
+- text: It may be the largest *living thing* on Earth.
+  query: forest
+- text: Which one would you *visit*? Comment below.
+  query: satisfying cutting

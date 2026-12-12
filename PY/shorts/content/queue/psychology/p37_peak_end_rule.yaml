@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Peak-End Rule: How Your Brain Rates Memories'
+description: |-
+  The peak-end rule: we judge experiences mostly by their most intense moment and how they end.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [peak end rule, memory, happiness, behavioral psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset beach calm
+scenes:
+- text: Your brain remembers
+  highlight: the peak and the end
+- text: This is called the peak-end rule
+- text: 1. We judge moments by their strongest point
+- text: 2. And by how they end
+- text: 3. The total length matters less
+- text: End your day with something good

@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Sharks Are Older Than Trees 🦈
+description: |-
+  Shark facts that sound fake: sharks are older than trees, have no bones, sense electricity and regrow their teeth for life.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [shark facts, sharks, ocean facts, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Sharks are *older* than trees. Yes, really.
+  query: shark
+- text: Sharks appeared over *400 million* years ago.
+  query: shark swimming
+- text: The first trees came tens of millions of years *later*.
+  query: ancient forest
+- text: Sharks have *no bones*. Their skeleton is cartilage.
+  query: shark underwater
+- text: They can sense tiny *electric* signals from other animals.
+  query: underwater blue
+- text: Some sharks must keep *swimming* to breathe.
+  query: shark ocean
+- text: They lose and regrow teeth their *whole* life.
+  query: shark teeth
+- text: The whale shark is the *biggest* fish in the world.
+  query: whale shark
+- text: Still scared of sharks? *Comment* below.
+  query: deep ocean

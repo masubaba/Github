@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Why Cats Always Land on Their Feet 🐈
+description: |-
+  How cats land on their feet: the righting reflex, flexible spines and why falls can still hurt them.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cats, cat facts, science explained, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: How do cats *always* land on their feet?
+  query: cat jumping
+- text: It's called the *righting reflex*.
+  query: cat
+- text: Kittens start to learn it at just a few *weeks* old.
+  query: kitten
+- text: A cat's *spine* is super flexible.
+  query: cat stretching
+- text: It twists its *front* half first, then the back.
+  query: cat slow motion
+- text: Its loose collarbone helps it *turn* fast.
+  query: cat playing
+- text: But falls can still *hurt* cats, so keep windows safe.
+  query: cat window
+- text: Does your cat do *crazy* jumps? Comment below.
+  query: cute cat

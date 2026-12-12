@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Like the Letters in Your Name
+description: |-
+  The name-letter effect: research found people tend to prefer the letters in their own name, especially their initials.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [name letter effect, self, fun psychology, names, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset sea
+scenes:
+- text: You probably like
+  highlight: the letters in your name
+- text: This is called the name-letter effect
+- text: 1. People prefer letters from their own name
+- text: 2. Especially their initials
+- text: 3. It has shown up across many languages
+- text: What's your favorite letter?

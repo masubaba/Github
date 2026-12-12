@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Small Talk Is Good for You
+description: |-
+  Research suggests brief chats with acquaintances and strangers, called weak ties, can boost happiness.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [small talk, social connection, happiness, social skills, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour sea
+scenes:
+- text: Small talk is
+  highlight: good for you
+- text: 1. Short chats with acquaintances matter
+- text: 2. They're called weak ties
+- text: 3. Studies link them to better mood
+- text: 4. A barista or neighbor counts too
+- text: Say hi to someone new today

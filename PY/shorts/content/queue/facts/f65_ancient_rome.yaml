@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Ancient Rome Facts That Sound Fake 🏛️
+description: |-
+  Ancient Rome facts: 2,000-year-old concrete, Caesar's pirate kidnapping, shared public toilets and a city of a million people.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ancient rome, roman empire, history facts, history, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Ancient Rome was *crazier* than you think.
+  query: colosseum
+- text: Roman concrete still stands after about *2,000* years.
+  query: pantheon
+- text: The Pantheon has the largest *unreinforced* concrete dome.
+  query: pantheon dome
+- text: The Colosseum could hold around *50,000* people.
+  query: colosseum rome
+- text: Romans used public toilets with *shared* seats.
+  query: ancient ruins
+- text: Julius Caesar was once *kidnapped* by pirates.
+  query: old ship
+- text: At its peak, Rome may have had *a million* people.
+  query: rome city
+- text: Would you survive in *Ancient Rome*? Comment below.
+  query: roman ruins

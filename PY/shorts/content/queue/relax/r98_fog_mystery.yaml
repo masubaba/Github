@@ -1,0 +1,28 @@
+mode: relax
+title: Which Fog Feels the Most Mysterious? 🌫️
+label: which fog feels mysterious?
+description: |-
+  Foggy forest, lake, city or mountains. Which one gives you chills?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [fog, mysterious, moody aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: foggy forest
+  duration: 5
+  text: forest fog
+- query: foggy lake
+  duration: 5
+  text: lake fog
+- query: foggy city
+  duration: 5
+  text: city fog
+- query: foggy mountains
+  duration: 5
+  text: mountain fog

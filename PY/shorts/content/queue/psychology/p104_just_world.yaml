@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Just-World Fallacy
+description: |-
+  The just-world fallacy: the belief that people always get what they deserve, and why it can make us less kind.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [just world fallacy, cognitive bias, empathy, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea clouds calm
+scenes:
+- text: Do people always get
+  highlight: what they deserve?
+- text: This is called the just-world fallacy
+- text: 1. We want to believe life is fair
+- text: 2. So we assume victims did something wrong
+- text: 3. It makes the world feel safer
+- text: But bad things happen to good people

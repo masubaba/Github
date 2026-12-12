@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Bystander Effect: Why Crowds Don''t Help'
+description: |-
+  The bystander effect: in a crowd, each person may feel less responsible to help. Here's how to get help if you need it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [bystander effect, social psychology, safety tips, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean horizon calm
+scenes:
+- text: Why crowds often
+  highlight: don't help
+- text: This is called the bystander effect
+- text: 1. More people can mean less help
+- text: 2. Each person assumes someone else will act
+- text: 3. Responsibility gets spread across the crowd
+- text: Need help? Point to one person and ask

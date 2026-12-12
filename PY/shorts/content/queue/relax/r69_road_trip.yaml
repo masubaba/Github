@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Dream Road Trip 🛣️
+label: Pick your dream road trip
+description: |-
+  Dream road trips. Which road would you drive?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [road trip, travel, scenic drive, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: coastal road
+  duration: 4.5
+  text: A
+- query: desert highway
+  duration: 4.5
+  text: B
+- query: autumn road
+  duration: 4.5
+  text: C
+- query: mountain pass road
+  duration: 4.5
+  text: D

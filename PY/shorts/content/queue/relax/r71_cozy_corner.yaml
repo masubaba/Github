@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Cozy Corner Would You Sit In? 🛋️
+label: Which cozy corner would you sit in?
+description: |-
+  Cozy corners for slow evenings. Pick one.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cozy corner, cozy home, interior, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: reading nook
+  duration: 4.5
+  text: A
+- query: window seat
+  duration: 4.5
+  text: B
+- query: armchair fireplace
+  duration: 4.5
+  text: C
+- query: cozy room lights
+  duration: 4.5
+  text: D

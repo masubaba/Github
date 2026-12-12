@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Status Quo Bias: Why Change Feels So Hard'
+description: |-
+  Status quo bias: we often prefer things to stay the same, even when change would be better.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [status quo bias, change, cognitive bias, decision making, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm lake sunrise
+scenes:
+- text: Why change feels
+  highlight: so hard
+- text: This is called status quo bias
+- text: 1. We prefer things to stay the same
+- text: 2. Losses feel bigger than equal gains
+- text: 3. Default options get picked most often
+- text: 'Ask: would I choose this if starting fresh?'

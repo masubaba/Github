@@ -1,0 +1,22 @@
+priority: 10
+not_before: "2026-12-27"
+mode: text
+style: psych_list
+title: How to Actually Keep Your New Year's Resolution
+description: |-
+  Research-based tips for keeping resolutions: start small, be specific and plan with if-then rules.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [new year resolution, goals, habits, motivation, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach calm
+scenes:
+- text: How to actually keep
+  highlight: your resolution
+- text: 1. Make it small and specific
+- text: '2. Use if-then plans: ''If X, then I''ll do Y'''
+- text: 3. Track your progress
+- text: 4. Expect slip-ups and keep going
+- text: Start with one goal, not ten

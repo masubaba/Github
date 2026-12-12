@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'Social Proof: Why We Copy the Crowd'
+description: |-
+  Social proof: when we're unsure, we look at what others are doing. It explains long lines, reviews and trends.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [social proof, influence, marketing psychology, behavior, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden beach evening
+scenes:
+- text: Why we follow
+  highlight: the crowd
+- text: This is called social proof
+- text: 1. When unsure, we copy what others do
+- text: 2. A long line makes a shop seem better
+- text: 3. Reviews shape what we buy
+- text: 'Ask: do I want this, or does the crowd?'

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Reptile Facts That Sound Made Up 🦎
+description: |-
+  Weird reptile facts: turtles that breathe through their butts, lizards that squirt blood, geckos that stick and snakes with no eyelids.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [reptile facts, reptiles, weird animals, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Reptile facts that sound *fake*. They're all true.
+  query: lizard
+- text: Snakes *smell* with their tongues.
+  query: snake tongue
+- text: Snakes have *no* eyelids, so they sleep with eyes open.
+  query: snake eye
+- text: Some turtles can breathe through their *butts*.
+  query: turtle
+- text: A horned lizard can squirt *blood* from its eyes.
+  query: horned lizard
+- text: Geckos stick to walls with millions of *tiny hairs*.
+  query: gecko
+- text: Komodo dragons can have babies *without* a mate.
+  query: komodo dragon
+- text: Which one is the *weirdest*? Comment below.
+  query: satisfying slime

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Antarctica Facts That Sound Unreal 🧊
+description: |-
+  Antarctica facts: most of Earth's ice, a blood-red waterfall, ice nearly 5 km thick and what would happen if it all melted.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [antarctica, earth facts, ice, geography, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Antarctica is the *strangest* place on Earth.
+  query: antarctica
+- text: It holds about *90%* of the ice on Earth.
+  query: glacier
+- text: Its ice is up to almost *5 km* thick in places.
+  query: ice sheet
+- text: It stores most of the world's *fresh water*.
+  query: icebergs
+- text: No one lives there *permanently*, only researchers.
+  query: research station snow
+- text: A waterfall there runs *blood red* because of iron.
+  query: red water
+- text: If all its ice melted, seas could rise about *58 meters*.
+  query: ocean waves
+- text: Would you spend a *winter* there? Comment below.
+  query: penguins

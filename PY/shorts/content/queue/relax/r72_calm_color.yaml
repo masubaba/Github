@@ -1,0 +1,28 @@
+mode: relax
+title: Which Color Calms You Most? 🎨
+label: which color calms you most?
+description: |-
+  Blue ocean, green forest, purple lavender or pink sunset. Which color calms you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [colors, calm colors, aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: blue ocean
+  duration: 5
+  text: blue
+- query: green forest
+  duration: 5
+  text: green
+- query: lavender field
+  duration: 5
+  text: purple
+- query: pink sunset
+  duration: 5
+  text: pink

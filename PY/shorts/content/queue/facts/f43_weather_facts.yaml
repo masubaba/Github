@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Weather Facts That Sound Fake ☁️
+description: |-
+  Surprising weather facts: raindrops aren't teardrops, clouds weigh hundreds of tons, snow in the Sahara and the coldest temperature ever recorded.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [weather facts, clouds, nature facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Weather facts that sound *fake*. The last one is chilling.
+  query: clouds timelapse
+- text: Raindrops aren't teardrop shaped. They look more like *buns*.
+  query: rain drops
+- text: A single fluffy cloud can weigh *hundreds* of tons.
+  query: cumulus clouds
+- text: It has *snowed* in the Sahara Desert.
+  query: sahara desert
+- text: Hailstones have grown *bigger* than a grapefruit.
+  query: hail
+- text: No two snowflakes are likely to be *exactly* alike.
+  query: snowflake macro
+- text: The coldest temperature recorded was about *minus 89* degrees Celsius.
+  query: antarctica
+- text: That was in *Antarctica*, in 1983.
+  query: ice
+- text: Hot or cold, which do you *prefer*? Comment below.
+  query: satisfying sand

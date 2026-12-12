@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Garden Path to Walk 🌹
+label: Pick a garden path to walk
+description: |-
+  Rose, bamboo, lavender or autumn garden. Which path would you walk?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [garden, walk, nature aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rose garden
+  duration: 4.5
+  text: A
+- query: bamboo path
+  duration: 4.5
+  text: B
+- query: lavender path
+  duration: 4.5
+  text: C
+- query: autumn garden path
+  duration: 4.5
+  text: D

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The IKEA Effect: Why We Love What We Build'
+description: |-
+  The IKEA effect: studies found people value things more when they put effort into making them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ikea effect, cognitive bias, behavioral psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean calm
+scenes:
+- text: Why you love things
+  highlight: you made yourself
+- text: This is called the IKEA effect
+- text: 1. Effort makes us value things more
+- text: 2. People overvalued furniture they built
+- text: 3. Even simple origami got rated higher
+- text: Effort creates attachment

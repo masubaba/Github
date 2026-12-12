@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Pygmalion Effect: Expectations Shape Results'
+description: |-
+  The Pygmalion effect: studies suggest that what others expect from us can influence how well we perform.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [pygmalion effect, expectations, motivation, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise ocean clouds
+scenes:
+- text: What others expect
+  highlight: can change you
+- text: This is called the Pygmalion effect
+- text: 1. Teachers were told some kids would bloom
+- text: 2. Those kids were picked at random
+- text: 3. Some still showed bigger gains later
+- text: Expectations can quietly shape results

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Being Bored Can Make You More Creative
+description: |-
+  Research suggests boredom may push the mind to wander, which can spark creative ideas.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [boredom, creativity, focus, mind wandering, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: quiet beach morning
+scenes:
+- text: Boredom can make you
+  highlight: more creative
+- text: 1. Boredom makes your mind wander
+- text: 2. Wandering minds make new connections
+- text: 3. One study found bored people got more creative
+- text: 4. Constant scrolling leaves no room for it
+- text: Let yourself be bored for 10 minutes

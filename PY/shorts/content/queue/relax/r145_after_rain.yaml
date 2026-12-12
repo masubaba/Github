@@ -1,0 +1,28 @@
+mode: relax
+title: Which Sky After the Rain? 🌈
+label: which sky after the rain?
+description: |-
+  Rainbows, golden clouds, puddle reflections or misty hills. Pick your after-rain moment.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [after rain, rainbow, sky, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: rainbow sky
+  duration: 5
+  text: rainbow
+- query: golden clouds
+  duration: 5
+  text: golden clouds
+- query: puddle reflection
+  duration: 5
+  text: puddle reflections
+- query: misty hills
+  duration: 5
+  text: misty hills

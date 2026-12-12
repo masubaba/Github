@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Illusory Truth Effect: Why Repeated Lies Feel True'
+description: |-
+  The illusory truth effect: repeated statements feel more true, even when they are false.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [illusory truth effect, misinformation, critical thinking, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: clouds sea calm
+scenes:
+- text: Why repeated things
+  highlight: feel true
+- text: This is called the illusory truth effect
+- text: 1. Hearing something often makes it feel true
+- text: 2. Familiar feels easier to believe
+- text: 3. It works even with false claims
+- text: Check the source, not how often you heard it

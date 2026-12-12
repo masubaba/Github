@@ -1,0 +1,28 @@
+priority: 10
+mode: info
+style: fast_facts
+title: Christmas Facts You Didn't Know 🎄
+description: |-
+  Christmas facts: where Christmas trees came from, the X in Xmas, the 1914 Christmas truce, Silent Night and the Santa red suit myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [christmas facts, christmas, holiday, history facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Christmas facts most people *don't* know.
+  query: christmas tree
+- text: The Christmas tree tradition comes from *Germany*.
+  query: german christmas market
+- text: The X in *Xmas* comes from the Greek letter for Christ.
+  query: christmas lights
+- text: Silent Night was first performed in *1818* in Austria.
+  query: snowy church
+- text: In 1914, soldiers held an unofficial *Christmas truce*.
+  query: snow field
+- text: Coca-Cola *didn't* invent Santa's red suit.
+  query: santa
+- text: Mistletoe is actually a *parasitic* plant.
+  query: mistletoe
+- text: What's your favorite *holiday* tradition? Comment below.
+  query: christmas fireplace

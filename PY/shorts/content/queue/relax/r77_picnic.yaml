@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Picnic Spot 🧺
+label: Choose your picnic spot
+description: |-
+  Perfect picnic spots for a sunny day. Which one is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [picnic, spring, summer, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: lakeside picnic
+  duration: 4.5
+  text: A
+- query: flower meadow
+  duration: 4.5
+  text: B
+- query: beach picnic
+  duration: 4.5
+  text: C
+- query: autumn park
+  duration: 4.5
+  text: D

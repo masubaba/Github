@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: The Watching Eyes Effect 👀
+description: |-
+  A famous study found that a picture of eyes near an honesty box made people pay more. We act differently when we feel watched.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [watching eyes effect, behavior, social psychology, honesty, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean sunset waves
+scenes:
+- text: We act differently
+  highlight: when we feel watched
+- text: 1. An office had an honesty box for drinks
+- text: 2. Some weeks, a photo of eyes was above it
+- text: 3. People paid more in those weeks
+- text: Even fake eyes can change behavior

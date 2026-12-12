@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Hot Spring to Relax In ♨️
+label: Pick a hot spring to relax in
+description: |-
+  Steaming hot springs in beautiful places. Which one would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [hot spring, onsen, relax, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: hot spring snow
+  duration: 4.5
+  text: A
+- query: hot spring mountains
+  duration: 4.5
+  text: B
+- query: japanese onsen
+  duration: 4.5
+  text: C
+- query: steaming pool nature
+  duration: 4.5
+  text: D

@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Where Your Favorite Foods Really Come From 🍕
+description: |-
+  Food origin facts: Hawaiian pizza from Canada, Caesar salad from Mexico, the sandwich, the chocolate chip cookie and the croissant.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [food history, food facts, pizza, random facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your favorite foods *aren't* from where you think.
+  query: food
+- text: Hawaiian pizza was invented in *Canada*.
+  query: pineapple pizza
+- text: Caesar salad was created in *Mexico*.
+  query: salad
+- text: The sandwich is named after the *Earl of Sandwich*.
+  query: sandwich
+- text: The croissant has roots in *Austria*, not France.
+  query: croissant
+- text: The chocolate chip cookie was invented in the *1930s*.
+  query: cookies
+- text: Ice cream cones became popular at a *1904* fair.
+  query: ice cream cone
+- text: Which food *surprised* you? Comment below.
+  query: satisfying cutting

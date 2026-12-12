@@ -1,0 +1,28 @@
+mode: relax
+title: Which Sleepy Animal Is You? 😴
+label: which sleepy animal is you?
+description: |-
+  Sleepy cat, dog, fox or panda. Which one is you on a Sunday?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [cute animals, sleepy, wholesome, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: cat sleeping
+  duration: 5
+  text: cat
+- query: dog sleeping
+  duration: 5
+  text: dog
+- query: fox sleeping
+  duration: 5
+  text: fox
+- query: panda sleeping
+  duration: 5
+  text: panda

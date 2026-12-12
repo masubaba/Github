@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Try Not to Think of a White Bear 🐻‍❄️
+description: |-
+  Ironic process theory: trying hard not to think about something can make it pop up more.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ironic process theory, thoughts, overthinking, psychology experiment, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: snow calm lake
+scenes:
+- text: Don't think of
+  highlight: a white bear
+- text: You just did, right?
+- text: 1. Trying to block a thought can backfire
+- text: 2. Your brain keeps checking for it
+- text: 3. So it keeps popping up
+- text: Notice the thought, then gently move on

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Night Animals Have Superpowers 🦉
+description: |-
+  Nocturnal animal facts: silent owl flight, vampire bats that share food, tarsier eyes and how well cats see in the dark.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [nocturnal animals, owls, bats, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Night animals have *real* superpowers.
+  query: night forest
+- text: Owls fly almost *silently* thanks to soft feather edges.
+  query: owl flying
+- text: Bats find food in the dark using *echoes*.
+  query: bats
+- text: Vampire bats *share* food with hungry roostmates.
+  query: bat cave
+- text: Each tarsier eye is about as big as its *brain*.
+  query: tarsier
+- text: Cats can see in about *a sixth* of the light we need.
+  query: cat eyes night
+- text: Which night animal is your *favorite*? Comment below.
+  query: moon night

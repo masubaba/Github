@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Treehouse to Hide In 🌳
+label: Pick a treehouse to hide in
+description: |-
+  Treehouses for a quiet escape. Which one would you hide in?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [treehouse, cabin, escape, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: treehouse forest
+  duration: 4.5
+  text: A
+- query: tree house night
+  duration: 4.5
+  text: B
+- query: jungle treehouse
+  duration: 4.5
+  text: C
+- query: treehouse lake
+  duration: 4.5
+  text: D

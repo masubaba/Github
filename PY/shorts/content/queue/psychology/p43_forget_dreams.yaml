@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Forget Your Dreams So Fast
+description: |-
+  Why most dreams fade within minutes of waking, and simple ways people use to remember them better.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [dreams, sleep, memory, dream facts, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky moon sea
+scenes:
+- text: Why you forget
+  highlight: your dreams
+- text: 1. Most dreams fade within minutes of waking
+- text: 2. Memory systems are less active in sleep
+- text: 3. Waking during a dream helps you recall it
+- text: 4. Keeping a dream journal can help
+- text: Write it down the moment you wake

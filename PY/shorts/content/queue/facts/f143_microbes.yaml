@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: You Are Half Bacteria (Kind Of) 🦠
+description: |-
+  Microbe facts: your body has about as many bacterial cells as human cells, most bacteria are harmless and a teaspoon of soil holds billions of microbes.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bacteria, microbiome, science facts, biology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You're *not* as human as you think.
+  query: microscope
+- text: Your body has about as many *bacterial* cells as human cells.
+  query: bacteria
+- text: The old *ten-to-one* claim was wrong.
+  query: satisfying paint mixing
+- text: Most of your bacteria are harmless or *helpful*.
+  query: petri dish
+- text: Gut bacteria help you *digest* food.
+  query: healthy food
+- text: A teaspoon of soil holds *billions* of microbes.
+  query: soil
+- text: Feeling a little *crowded*? Follow for more.
+  query: kinetic sand

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Hair Facts You Never Knew 💇
+description: |-
+  Hair facts: how fast hair grows, how many hairs you have, how many you lose daily and why hair turns gray.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [hair facts, human body, beauty, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your hair is doing more than you *think*.
+  query: hair wind
+- text: Hair grows about *1 cm* every month.
+  query: hair
+- text: You have around *100,000* hairs on your head.
+  query: hair closeup
+- text: Losing about *50 to 100* hairs a day is normal.
+  query: hair brush
+- text: Hair color comes from a pigment called *melanin*.
+  query: colorful hair
+- text: Gray hair grows when that pigment *stops* being made.
+  query: gray hair
+- text: Long hair or *short* hair? Comment below.
+  query: satisfying slime

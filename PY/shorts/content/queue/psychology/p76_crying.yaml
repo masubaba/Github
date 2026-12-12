@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Crying
+description: |-
+  Why we cry: what research suggests about emotional tears, comfort and feeling better afterward.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [crying, emotions, feelings, emotional health, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: rain sea grey calm
+scenes:
+- text: Why crying
+  highlight: is not weakness
+- text: 1. Humans are known for crying emotional tears
+- text: 2. Crying can signal that we need support
+- text: 3. Many people feel calmer after crying
+- text: 4. It can help you process strong feelings
+- text: It's okay to cry

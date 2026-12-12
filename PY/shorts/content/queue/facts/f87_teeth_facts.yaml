@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Teeth Facts That Will Make You Smile 🦷
+description: |-
+  Teeth facts: the hardest substance in your body, why enamel can't heal, how many teeth you have and the animal with thousands of teeth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [teeth facts, human body, dental, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your teeth are *tougher* than you think.
+  query: smile
+- text: Tooth enamel is the *hardest* substance in your body.
+  query: teeth
+- text: But enamel *can't* grow back once it's damaged.
+  query: toothbrush
+- text: You only get *two* sets of teeth in your life.
+  query: baby smile
+- text: Adults can have *32* teeth, including wisdom teeth.
+  query: dentist
+- text: Snails can have *thousands* of tiny teeth.
+  query: snail
+- text: Go brush your teeth. *Follow* for more.
+  query: toothpaste

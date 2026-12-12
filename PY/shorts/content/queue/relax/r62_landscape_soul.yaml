@@ -1,0 +1,28 @@
+mode: relax
+title: Which Landscape Is Your Soul? 🌄
+label: which landscape is your soul?
+description: |-
+  Desert, ocean, forest or mountains. Which landscape feels like your soul?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [landscape, nature, personality, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: desert dunes
+  duration: 5
+  text: desert
+- query: ocean waves
+  duration: 5
+  text: ocean
+- query: forest sunlight
+  duration: 5
+  text: forest
+- query: mountains
+  duration: 5
+  text: mountains

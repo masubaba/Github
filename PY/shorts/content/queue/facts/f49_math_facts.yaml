@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Math Facts That Feel Like Magic 🔢
+description: |-
+  Mind-blowing math facts: the birthday paradox, 0.999 equals 1, card deck shuffles and the pizza size trick.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [math facts, math, mind blowing, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Math facts that feel like *magic*.
+  query: kinetic sand cutting
+- text: In a room of *23* people, two likely share a birthday.
+  query: birthday party
+- text: 0.999 repeating forever is *exactly* equal to 1.
+  query: numbers
+- text: A well shuffled deck is probably in an order *never* seen before.
+  query: playing cards shuffle
+- text: Multiply 111,111,111 by itself and you get *12345678987654321*.
+  query: calculator
+- text: A 16 inch pizza has *four times* the area of an 8 inch one.
+  query: pizza
+- text: Which one *broke* your brain? Comment below.
+  query: satisfying sand

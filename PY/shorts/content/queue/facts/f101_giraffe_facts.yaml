@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Giraffe Facts That Sound Made Up 🦒
+description: |-
+  Giraffe facts: long dark tongues, unique spot patterns, a huge heart and a newborn's big first drop.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [giraffe, giraffe facts, animal facts, africa, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Giraffes are *stranger* than they look.
+  query: giraffe
+- text: They're the *tallest* animals, up to about 5.5 meters.
+  query: giraffe savanna
+- text: A giraffe's tongue can be about *45 cm* long.
+  query: giraffe tongue
+- text: Its dark color may help protect it from *sunburn*.
+  query: giraffe eating
+- text: Every giraffe has a *unique* spot pattern.
+  query: giraffe pattern
+- text: Its heart can weigh over *10 kilograms*.
+  query: giraffe closeup
+- text: Baby giraffes drop about *two meters* when they're born.
+  query: baby giraffe
+- text: And they can stand up within about an *hour*.
+  query: giraffes walking
+- text: Follow for more *wild* animal facts.
+  query: africa sunset

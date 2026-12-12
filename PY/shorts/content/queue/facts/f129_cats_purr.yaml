@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why Do Cats Purr? 🐈
+description: |-
+  Why cats purr: how they do it, why they purr when happy and when stressed, and which big cats can purr.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cats, cat purring, cat facts, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why do cats *purr*? It's not always happiness.
+  query: cat purring
+- text: Purring comes from fast twitches of *throat* muscles.
+  query: cat closeup
+- text: Cats purr when they're *relaxed* and happy.
+  query: cat sleeping
+- text: But they may also purr when stressed or *hurt*.
+  query: cat
+- text: Kittens can purr when they're just a few *days* old.
+  query: kitten
+- text: Cheetahs can purr, but lions *can't*.
+  query: cheetah
+- text: Does your cat purr *a lot*? Comment below.
+  query: cute cat

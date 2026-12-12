@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Default Effect: Why We Stick With Pre-Set Options'
+description: |-
+  The default effect: people tend to stick with whatever option is pre-selected, from settings to big life choices.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [default effect, nudge, decision making, behavioral economics, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea horizon calm
+scenes:
+- text: Why we stick with
+  highlight: the default
+- text: This is called the default effect
+- text: 1. People usually keep pre-set options
+- text: 2. Organ donor rates differ by country defaults
+- text: 3. Changing takes effort, so we don't
+- text: 'Check your defaults: apps, plans, habits'

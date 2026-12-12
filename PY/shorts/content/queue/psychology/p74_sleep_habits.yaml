@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 5 Habits of People Who Sleep Well 😴
+description: |-
+  Simple sleep habits that sleep research often recommends. General information, not medical advice.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sleep tips, better sleep, habits, night routine, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sea moon
+scenes:
+- text: 5 Habits of people
+  highlight: who sleep well
+- text: 1. They wake up at the same time daily
+- text: 2. They get daylight in the morning
+- text: 3. They avoid caffeine late in the day
+- text: 4. They keep the bedroom cool and dark
+- text: 5. They wind down before bed

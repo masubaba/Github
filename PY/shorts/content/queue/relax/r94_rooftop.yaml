@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Rooftop to Relax On 🌇
+label: Pick a rooftop to relax on
+description: |-
+  City sunsets, gardens, night lights or a pool. Which rooftop is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [rooftop, city views, sunset, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: rooftop city sunset
+  duration: 4.5
+  text: A
+- query: rooftop garden
+  duration: 4.5
+  text: B
+- query: rooftop night lights
+  duration: 4.5
+  text: C
+- query: rooftop pool
+  duration: 4.5
+  text: D

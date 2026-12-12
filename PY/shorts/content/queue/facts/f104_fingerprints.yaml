@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Even Identical Twins Have Different Fingerprints
+description: |-
+  Fingerprint facts: why identical twins don't match, when fingerprints form and when police first used them.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [fingerprints, twins, human body, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Identical twins share DNA, but *not* fingerprints.
+  query: fingerprint
+- text: Fingerprints form *before* you're born.
+  query: baby hand
+- text: Tiny differences in the womb make each one *unique*.
+  query: hand macro
+- text: They may help with *grip* and touch.
+  query: hands touching
+- text: Police first used them to solve a crime in the *1890s*.
+  query: old police
+- text: Today, they *unlock* our phones.
+  query: phone fingerprint
+- text: Do you know any *twins*? Tag them.
+  query: twins

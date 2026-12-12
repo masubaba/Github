@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: How the Moon Moves the Oceans 🌙
+description: |-
+  Tides explained: how the Moon pulls the oceans, why there are two high tides a day, spring tides and the world's biggest tides.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tides, moon, ocean, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The Moon moves *entire* oceans.
+  query: moon ocean
+- text: Its gravity pulls the water into a *bulge*.
+  query: ocean waves
+- text: There's also a bulge on the *opposite* side of Earth.
+  query: earth from space
+- text: That's why most coasts get *two* high tides a day.
+  query: beach tide
+- text: When the Sun lines up too, tides get *stronger*.
+  query: full moon
+- text: Canada's Bay of Fundy has tides up to about *16 meters*.
+  query: low tide
+- text: Follow for more *ocean* facts.
+  query: sea sunset

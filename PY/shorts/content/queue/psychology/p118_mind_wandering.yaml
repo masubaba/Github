@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Your Mind Wanders Almost Half the Time
+description: |-
+  A large study found people's minds wander almost half of their waking hours, and that wandering often made them less happy.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mind wandering, mindfulness, focus, happiness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: clouds ocean calm
+scenes:
+- text: Your mind wanders
+  highlight: almost half the time
+- text: 1. A big study pinged people during the day
+- text: 2. Minds wandered almost half the time
+- text: 3. People were often less happy while wandering
+- text: 4. Focus on now seemed linked to happiness
+- text: Notice where your mind is right now

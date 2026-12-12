@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Songs Get Stuck in Your Head 🎶
+description: |-
+  Earworms are very common. Why songs get stuck and a surprising trick one study found may help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [earworm, music psychology, songs, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset beach waves
+scenes:
+- text: Why songs get stuck
+  highlight: in your head
+- text: These are called earworms
+- text: 1. Most people get them regularly
+- text: 2. Catchy, repetitive songs stick most
+- text: 3. Hearing a song often makes it likelier
+- text: One study found chewing gum may help

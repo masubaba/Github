@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Your Advice Is Better for Others Than for You
+description: |-
+  Solomon's paradox: we reason more wisely about others' problems. Studies suggest stepping back can help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [solomons paradox, self talk, decision making, wisdom, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm sea sunset
+scenes:
+- text: Why you give better advice
+  highlight: to others
+- text: This is called Solomon's paradox
+- text: 1. We think clearer about others' problems
+- text: 2. Our own feelings cloud our judgment
+- text: 3. Distance helps you see the bigger picture
+- text: Try talking to yourself by your own name

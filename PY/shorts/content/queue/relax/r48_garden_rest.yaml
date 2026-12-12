@@ -1,0 +1,28 @@
+mode: relax
+title: Which Garden Would You Rest In? 🌿
+label: which garden would you rest in?
+description: |-
+  Japanese garden, English garden, zen garden or greenhouse. Where would you rest?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [garden, japanese garden, peaceful, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: japanese garden
+  duration: 5
+  text: japanese garden
+- query: english garden flowers
+  duration: 5
+  text: english garden
+- query: zen garden
+  duration: 5
+  text: zen garden
+- query: greenhouse plants
+  duration: 5
+  text: greenhouse

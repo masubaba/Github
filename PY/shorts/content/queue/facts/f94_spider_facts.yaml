@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Spider Facts That Will Change Your Mind 🕷️
+description: |-
+  Spider facts: silk stronger than steel by weight, blue blood, eight-eyed jumping spiders and spiders that fly on silk.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [spider facts, spiders, insects, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Spiders are *cooler* than you think. Stay with me.
+  query: spider web
+- text: Spider silk is *stronger* than steel by weight.
+  query: spider web dew
+- text: Most spiders are *harmless* to humans.
+  query: spider
+- text: Spider blood is *blue*, not red like ours.
+  query: spider macro
+- text: Jumping spiders have *eight* eyes and great vision.
+  query: jumping spider
+- text: Some spiders *fly* by floating on silk threads.
+  query: silk thread
+- text: Do spiders *still* scare you? Comment below.
+  query: satisfying slime

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Hammock Spot 🌴
+label: Pick your hammock spot
+description: |-
+  Lazy hammock spots for a slow day. Which one would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [hammock, relax, vacation, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: hammock beach palm
+  duration: 4.5
+  text: A
+- query: hammock forest
+  duration: 4.5
+  text: B
+- query: hammock mountain view
+  duration: 4.5
+  text: C
+- query: hammock garden
+  duration: 4.5
+  text: D

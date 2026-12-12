@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: Why Being Hungry Makes You Angry
+description: |-
+  Being 'hangry' is real: a study found hunger was linked to more anger and irritability in daily life.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [hangry, mood, emotions, food psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden beach waves
+scenes:
+- text: Being hangry
+  highlight: is real
+- text: 1. A study tracked people's hunger and mood
+- text: 2. More hunger meant more anger and irritability
+- text: 3. Hunger can make small things feel bigger
+- text: Eat something before a hard conversation

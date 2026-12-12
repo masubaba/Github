@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Cognitive Dissonance Explained Simply
+description: |-
+  Cognitive dissonance: the discomfort we feel when our actions and beliefs don't match, and how we try to fix it.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [cognitive dissonance, psychology explained, behavior, beliefs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean horizon sunrise
+scenes:
+- text: Why we lie
+  highlight: to ourselves
+- text: This is called cognitive dissonance
+- text: 1. Actions and beliefs don't match
+- text: 2. It creates mental discomfort
+- text: 3. So we change a belief or make excuses
+- text: Notice when you're justifying too hard

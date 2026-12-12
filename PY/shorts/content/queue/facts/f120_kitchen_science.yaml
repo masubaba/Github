@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Kitchen Science You Use Every Day 🍿
+description: |-
+  Everyday kitchen science: why popcorn pops, why apples turn brown, why bread rises and the salty water myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [kitchen science, food science, science explained, cooking, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your kitchen is full of *science*.
+  query: kitchen
+- text: Popcorn pops because water inside turns to *steam*.
+  query: popcorn
+- text: The pressure builds until the kernel *bursts*.
+  query: popcorn popping
+- text: Cut apples turn brown when they react with *oxygen*.
+  query: apple slices
+- text: A little *lemon* juice slows it down.
+  query: lemon
+- text: Bread rises because yeast makes tiny gas *bubbles*.
+  query: bread dough
+- text: And salt *doesn't* really make water boil faster.
+  query: boiling water
+- text: Which one did you *know*? Comment below.
+  query: cooking

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Rain Do You Love Most? 🌧️
+label: which rain do you love most?
+description: |-
+  Light drizzle, a stormy night or city rain. Which rain calms you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [rain, rain aesthetic, rainy day, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: light rain leaves
+  duration: 5
+  text: light drizzle
+- query: rain city street night
+  duration: 5
+  text: city rain
+- query: thunderstorm night
+  duration: 5
+  text: stormy night
+- query: rain puddle
+  duration: 5
+  text: rain puddles

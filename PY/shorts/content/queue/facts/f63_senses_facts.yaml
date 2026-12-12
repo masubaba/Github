@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: You Have More Than 5 Senses 🤯
+description: |-
+  Facts about your senses: you have more than five, the tongue map myth, why flavor is mostly smell and how hearing changes with age.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [senses, human body, science facts, brain, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You were taught you have *five* senses. That's wrong.
+  query: kinetic sand cutting
+- text: You also sense *balance* and where your body is.
+  query: balance
+- text: Close your eyes and touch your nose. That's a *sense* too.
+  query: satisfying paint
+- text: The tongue taste map is a *myth*.
+  query: tongue
+- text: Most of what we call flavor actually comes from *smell*.
+  query: food closeup
+- text: Your skin is your body's *largest* organ.
+  query: skin hand
+- text: You lose high pitched hearing as you get *older*.
+  query: headphones
+- text: Which sense would you *never* give up? Comment below.
+  query: satisfying slime

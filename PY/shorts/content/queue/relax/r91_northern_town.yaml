@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Northern Place Would You Visit? 🏔️
+label: Which northern place would you visit?
+description: |-
+  Norway, Iceland, Lapland or Alaska. Which northern escape would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [norway, iceland, nordic, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: norway fjord village
+  duration: 4.5
+  text: A
+- query: iceland landscape
+  duration: 4.5
+  text: B
+- query: lapland snow
+  duration: 4.5
+  text: C
+- query: alaska mountains
+  duration: 4.5
+  text: D

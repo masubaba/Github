@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Glass Is Made From Sand (And Other Glass Facts) 🫙
+description: |-
+  Glass facts: made from melted sand, lightning-made glass, volcanic obsidian and why old windows aren't thicker at the bottom because glass flows.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [glass, science facts, materials, myths, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Glass is made from *sand*. Here's how weird that is.
+  query: glass blowing
+- text: Sand is melted at well over *1,500* degrees Celsius.
+  query: molten glass
+- text: Lightning hitting sand can make glass tubes called *fulgurites*.
+  query: lightning
+- text: Volcanoes make a natural glass called *obsidian*.
+  query: obsidian
+- text: Old windows aren't thicker at the bottom because glass *flows*.
+  query: old window
+- text: They were just made *unevenly*.
+  query: stained glass
+- text: Mind *blown*? Follow for more.
+  query: satisfying cutting

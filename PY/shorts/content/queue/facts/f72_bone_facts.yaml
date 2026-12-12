@@ -1,0 +1,27 @@
+mode: info
+style: fast_facts
+title: Facts About Your Bones That Sound Fake 🦴
+description: |-
+  Bone facts: half your bones are in your hands and feet, the bone that touches no other bone, and why the funny bone isn't a bone.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bone facts, human body, skeleton, biology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your skeleton is *weirder* than you think.
+  query: skeleton
+- text: More than *half* of your bones are in your hands and feet.
+  query: hands feet
+- text: Bones are *living* tissue that rebuild themselves.
+  query: satisfying paint mixing
+- text: Your skeleton renews itself about every *ten* years.
+  query: kinetic sand
+- text: The *femur* in your thigh is your strongest bone.
+  query: running legs
+- text: The hyoid in your throat touches *no* other bone.
+  query: neck
+- text: And your funny bone isn't a bone. It's a *nerve*.
+  query: elbow
+- text: Ever hit your *funny bone*? Comment below.
+  query: satisfying slime

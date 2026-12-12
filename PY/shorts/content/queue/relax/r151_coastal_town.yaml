@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Coastal Town Would You Live In? 🌊
+label: Which coastal town would you live in?
+description: |-
+  Colorful cliffs, harbors and fishing villages. Pick your coastal home.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [coastal town, seaside, travel, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: amalfi coast
+  duration: 4.5
+  text: A
+- query: harbor town
+  duration: 4.5
+  text: B
+- query: greek island village
+  duration: 4.5
+  text: C
+- query: norway fishing village
+  duration: 4.5
+  text: D

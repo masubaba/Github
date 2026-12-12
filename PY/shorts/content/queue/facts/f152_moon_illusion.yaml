@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Why the Moon Looks Bigger Near the Horizon 🌕
+description: |-
+  The moon illusion explained: why the Moon looks huge near the horizon, why it can look orange, and how to test it yourself.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [moon illusion, moon, optical illusion, science explained, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why does the Moon look *huge* near the horizon?
+  query: moonrise
+- text: 'Here''s the twist: it''s *not* actually bigger.'
+  query: full moon
+- text: It's an *illusion* created by your brain.
+  query: moon sky
+- text: Cameras show it's about the *same* size.
+  query: camera
+- text: Low moons can look *orange* for the same reason sunsets do.
+  query: orange moon
+- text: 'Try it: hold out your *thumbnail* next to it.'
+  query: moon night
+- text: Did you know *this*? Comment below.
+  query: moon clouds

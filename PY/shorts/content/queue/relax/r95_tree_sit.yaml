@@ -1,0 +1,28 @@
+mode: relax
+title: Which Tree Would You Sit Under? 🌳
+label: which tree would you sit under?
+description: |-
+  Cherry blossom, oak, willow or palm. Which tree would you rest under?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [trees, nature, peaceful, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: cherry blossom tree
+  duration: 5
+  text: cherry blossom
+- query: oak tree field
+  duration: 5
+  text: old oak
+- query: willow tree lake
+  duration: 5
+  text: willow
+- query: palm tree beach
+  duration: 5
+  text: palm tree

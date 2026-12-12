@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Smiling 😊
+description: |-
+  What research says about smiling: contagious smiles, real vs polite smiles and how smiles affect others.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [smiling, body language, happiness, emotions, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: pink sunset beach
+scenes:
+- text: What a smile
+  highlight: really does
+- text: 1. Smiles are often contagious
+- text: 2. A real smile also crinkles the eyes
+- text: 3. Smiling people often seem more approachable
+- text: 4. Smiling may slightly lift your own mood

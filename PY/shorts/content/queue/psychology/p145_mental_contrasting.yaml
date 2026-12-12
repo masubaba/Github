@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: A Better Way to Reach Your Goals (WOOP)
+description: |-
+  Mental contrasting: research suggests imagining your goal and the obstacles in the way works better than positive thinking alone.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [goals, woop, motivation, self improvement, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea horizon
+scenes:
+- text: Positive thinking
+  highlight: is not enough
+- text: Try WOOP from motivation research
+- text: '1. Wish: what do you want?'
+- text: '2. Outcome: picture the best result'
+- text: '3. Obstacle: what will stop you?'
+- text: '4. Plan: if that happens, I will...'

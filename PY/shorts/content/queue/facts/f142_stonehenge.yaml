@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Stonehenge Is Older Than the Pyramids 🪨
+description: |-
+  Stonehenge facts: built in stages starting around 5,000 years ago, bluestones from Wales, solstice alignment and a stone from Scotland.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [stonehenge, history facts, ancient history, england, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Stonehenge was started *before* the Great Pyramid.
+  query: stonehenge
+- text: Work began around *5,000* years ago, in stages.
+  query: ancient stones
+- text: Some stones came from *Wales*, over 200 km away.
+  query: wales hills
+- text: One big stone even came from *Scotland*.
+  query: scotland
+- text: It lines up with the *solstice* sunrise and sunset.
+  query: sunrise field
+- text: How did they *move* them? Comment your theory.
+  query: stonehenge sunset

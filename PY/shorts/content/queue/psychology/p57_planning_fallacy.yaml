@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Everything Takes Longer Than You Think
+description: |-
+  The planning fallacy: we tend to underestimate how long tasks will take, even when we've been late before.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [planning fallacy, productivity, time management, cognitive bias, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning ocean calm
+scenes:
+- text: Why everything takes
+  highlight: longer than planned
+- text: This is called the planning fallacy
+- text: 1. We picture the best case scenario
+- text: 2. We forget delays from last time
+- text: 3. Even experts underestimate time
+- text: 'Tip: add extra time to every plan'

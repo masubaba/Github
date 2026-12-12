@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Candy Facts That Sound Made Up 🍬
+description: |-
+  Candy facts: cotton candy co-invented by a dentist, M&M's made for soldiers and PEZ created to help people quit smoking.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [candy, candy facts, food facts, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Candy facts that sound *fake*. All real.
+  query: candy
+- text: A *dentist* helped invent the cotton candy machine.
+  query: cotton candy
+- text: It became famous at the *1904* World's Fair.
+  query: fair
+- text: M&M's were made to *not melt*, perfect for soldiers.
+  query: chocolate candy
+- text: PEZ began as peppermints to help people stop *smoking*.
+  query: mints
+- text: What's your *favorite* candy? Comment below.
+  query: colorful candy

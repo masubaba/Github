@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why Urgent Tasks Beat Important Ones
+description: |-
+  The mere urgency effect: research found people often choose urgent tasks over more important ones, even when the reward is lower.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mere urgency effect, productivity, time management, priorities, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning sea calm
+scenes:
+- text: Why urgent beats
+  highlight: important
+- text: This is the mere urgency effect
+- text: 1. Deadlines grab our attention
+- text: 2. People picked urgent tasks with smaller rewards
+- text: 3. Important things without deadlines wait
+- text: Give important goals their own deadline

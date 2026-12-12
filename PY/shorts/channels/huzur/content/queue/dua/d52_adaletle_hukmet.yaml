@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: '"Sen Hükmedenlerin En Hayırlısısın"'
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbimiz! Bizimle kavmimiz arasında adaletle hükmet! Sen hükmedenlerin en hayırlısısın."
+  (A'râf Suresi, 89)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz şuayb, adalet, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: scales sky landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Haksızlığa
+  highlight: uğradıysan
+- text: Rabbimiz! Bizimle kavmimiz arasında adaletle hükmet!
+- text: Sen hükmedenlerin en hayırlısısın.
+- text: — A'râf Suresi, 89

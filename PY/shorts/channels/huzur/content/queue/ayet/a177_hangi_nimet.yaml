@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Rabbinizin Hangi Nimetini Yalanlayabilirsiniz?
+description: |-
+  "O halde Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz."
+  (Rahmân Suresi, 13)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [rahman suresi, şükür, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: nature montage waterfall landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Hangi
+  highlight: nimeti?
+- text: O halde Rabbinizin nimetlerinden
+- text: hangisini yalanlayabilirsiniz.
+- text: — Rahmân Suresi, 13

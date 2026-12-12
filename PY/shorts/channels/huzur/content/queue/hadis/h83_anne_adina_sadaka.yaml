@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Vefat Eden Annen İçin Sadaka Verebilir misin?
+description: |-
+  "Bir adam: "Annem ansızın vefat etti. Konuşabilseydi sadaka verirdi sanırım. Onun adına sadaka vereyim mi?" dedi. Peygamberimiz: "Evet, onun adına sadaka ver" buyurdu."
+  (Kaynak: Buhârî, 2760)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [anne, sadaka, vefat, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: flowers sunset field landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kaybettiğin biri
+  highlight: için ne yapabilirsin?
+- text: 'Bir adam: "Annem ansızın vefat etti.'
+- text: Konuşabilseydi sadaka verirdi sanırım.
+- text: Onun adına sadaka vereyim mi?" dedi.
+- text: 'Peygamberimiz: "Evet, onun adına sadaka ver" buyurdu.'
+- text: — Buhârî, 2760

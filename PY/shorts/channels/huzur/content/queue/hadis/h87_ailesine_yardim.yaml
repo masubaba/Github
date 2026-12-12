@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Peygamberimiz Evde Ne Yapardı?
+description: |-
+  "Hz. Âişe'ye, Peygamberimizin evde ne yaptığı soruldu. "Ailesinin işlerine yardım ederdi. Namaz vakti gelince namaza çıkardı" dedi."
+  (Kaynak: Buhârî, 676)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [aile, peygamberimizin ahlakı, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: kitchen window plants landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Peygamberimiz
+  highlight: evde ne yapardı?
+- text: Hz.
+- text: Âişe'ye, Peygamberimizin evde ne yaptığı soruldu.
+- text: '"Ailesinin işlerine yardım ederdi.'
+- text: Namaz vakti gelince namaza çıkardı" dedi.
+- text: — Buhârî, 676

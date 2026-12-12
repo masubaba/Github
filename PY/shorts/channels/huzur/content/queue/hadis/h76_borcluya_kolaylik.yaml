@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Borçlusuna Kolaylık Gösteren Tüccar
+description: |-
+  Peygamberimiz (s.a.v.) şu kıssayı anlattı:
+  "Bir tüccar insanlara borç verirdi. Darda kalan birini görünce yardımcılarına: "Ondan vazgeçin, belki Allah da bizden vazgeçer" derdi. Allah da onu bağışladı."
+  (Kaynak: Buhârî, 2078)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [borç, kolaylık, affetmek, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: old coins scale landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Alacağından
+  highlight: vazgeçen adam
+- text: Bir tüccar insanlara borç verirdi.
+- text: 'Darda kalan birini görünce yardımcılarına:'
+- text: '"Ondan vazgeçin, belki Allah da bizden vazgeçer" derdi.'
+- text: Allah da onu bağışladı.
+- text: — Buhârî, 2078

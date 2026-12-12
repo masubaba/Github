@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: '"Bizi Rahmetinle Kurtar"'
+description: |-
+  Kur'an'dan bir dua:
+  "Ey Rabbimiz! Bizi o zalimler topluluğu için deneme konusu kılma. Ve bizi rahmetinle o kafirler topluluğundan kurtar."
+  (Yûnus Suresi, 85-86)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Amin demeyi unutma. Huzur Notu
+  #shorts #dua #kurandakidualar
+tags: [hz musa, kurtuluş, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: night sea moonlight landscape no people
+  label: DUA
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Zor bir
+  highlight: durumdaysan
+- text: Ey Rabbimiz!
+- text: Bizi o zalimler topluluğu için deneme konusu kılma.
+- text: Ve bizi rahmetinle o kafirler topluluğundan kurtar.
+- text: — Yûnus Suresi, 85-86

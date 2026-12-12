@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Lokman'ın Oğluna İlk Öğüdü
+description: |-
+  "Lokman, oğluna öğüt vererek: Yavrucuğum! Allah'a ortak koşma! Doğrusu şirk, büyük bir zulümdür, demişti."
+  (Lokmân Suresi, 13)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [lokman suresi, tevhid, öğüt, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: old tree countryside landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir babanın
+  highlight: ilk öğüdü
+- text: 'Lokman, oğluna öğüt vererek: Yavrucuğum!'
+- text: Allah'a ortak koşma!
+- text: Doğrusu şirk, büyük bir zulümdür, demişti.
+- text: — Lokmân Suresi, 13

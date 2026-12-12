@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Namaza Koşarak Gitmeyin
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Namaza kamet getirildiğinde koşarak gelmeyin. Vakar ve sükûnetle yürüyerek gelin. Yetiştiğinizi kılın, kaçırdığınızı tamamlayın."
+  (Kaynak: Buhârî, 908)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [namaz, sükunet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: mosque door morning landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Geç mi
+  highlight: kaldın?
+- text: Namaza kamet getirildiğinde koşarak gelmeyin.
+- text: Vakar ve sükûnetle yürüyerek gelin.
+- text: Yetiştiğinizi kılın, kaçırdığınızı tamamlayın.
+- text: — Buhârî, 908

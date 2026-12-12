@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Verirken Hesap Tutma
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "İnfak et, hesabını tutma; yoksa Allah da sana hesapla verir. Saklama; yoksa Allah da senden saklar."
+  (Kaynak: Buhârî, 2591)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [infak, cömertlik, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: spring water flowing landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Verdikçe
+  highlight: bereketlenir
+- text: İnfak et, hesabını tutma; yoksa Allah da sana hesapla verir.
+- text: Saklama; yoksa Allah da senden saklar.
+- text: — Buhârî, 2591

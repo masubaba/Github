@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: Asıl Sabır Ne Zaman?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Sabır, musibetin ilk sarsıntısı anındadır."
+  (Kaynak: Buhârî, 1302)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [sabır, musibet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: waves
+style_overrides:
+  shared_query: waves hitting rocks landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Sabır
+  highlight: ne zaman sabırdır?
+- text: Sabır, musibetin ilk sarsıntısı anındadır.
+- text: — Buhârî, 1302

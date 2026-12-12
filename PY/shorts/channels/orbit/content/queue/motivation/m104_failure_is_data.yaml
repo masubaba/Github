@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Failure Is Just Data
+description: |-
+  A failed attempt tells you what to adjust.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [failure, learning, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Failure isn't a *verdict*.
+  query: man thinking
+- text: It's *data*.
+  query: graph
+- text: It tells you what didn't *work*.
+  query: notebook writing
+- text: Adjust. Try *again*.
+  query: basketball practice
+- text: Every failed attempt makes the next one *smarter*.
+  query: chess
+- text: Keep *collecting* data.
+  query: sunrise

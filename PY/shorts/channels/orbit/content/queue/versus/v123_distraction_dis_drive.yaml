@@ -1,0 +1,76 @@
+mode: versus
+title: Distraction vs Discipline vs Drive
+description: |-
+  Distraction never focused. Discipline showed up. Drive pushed a little further.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [drive, focus, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Distraction
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: One quick scroll...
+    2: Where'd the day go?
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+- name: Drive
+  color: '#FFB020'
+  counts:
+  - 4
+  - 110
+  - 380
+  - 1400
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.2
+  bubbles:
+    2: One more set.
+    3: Always one more.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Discipline plus drive.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

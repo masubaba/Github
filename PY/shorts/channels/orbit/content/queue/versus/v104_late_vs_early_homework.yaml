@@ -1,0 +1,65 @@
+mode: versus
+title: Last-Minute Homework vs Right After School
+description: |-
+  Same homework, different stress.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [homework, students, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Last Minute
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 10
+  - 40
+  - 120
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.8
+  bubbles:
+    0: Later...
+    2: Midnight panic.
+- name: Right Away
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 20
+  - 70
+  - 180
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Done by 6 PM.
+    3: Free evenings.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Assignments done well:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Do it first. Relax after.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Fall Seven Times, Stand Up Eight
+description: |-
+  A Japanese proverb: fall seven times, stand up eight.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [resilience, proverb, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: There's an old Japanese *proverb*.
+  query: japanese temple
+- text: '''Fall seven times, stand up *eight*.'''
+  query: man standing up
+- text: It's not about never *falling*.
+  query: boxing
+- text: It's about getting up *one more* time.
+  query: running
+- text: Than you *fell*.
+  query: mountain climb
+- text: Get up *again*.
+  query: sunrise mountain

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Brightest Star in the Night Sky 🌟
+description: |-
+  Sirius is the brightest star in the night sky, about 8.6 light-years away. It's actually a pair: a bright star and a small white dwarf.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sirius, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The brightest star in the night sky is *Sirius*.
+  query: bright star space
+- text: It's about *8.6* light-years away.
+  query: stars night sky
+- text: Being fairly close makes it look *brighter*.
+  query: night sky
+- text: It's actually *two* stars.
+  query: binary stars
+- text: A bright star and a tiny *white dwarf*.
+  query: star
+- text: Follow for more *space* facts.
+  query: stars night sky

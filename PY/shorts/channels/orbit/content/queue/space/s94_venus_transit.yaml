@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: You Probably Won't See This in Your Lifetime 🪐
+description: |-
+  A transit of Venus, when Venus crosses the face of the Sun, last happened in 2012. The next one is expected in 2117.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [transit of venus, venus, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Most people alive today won't see this *again*.
+  query: sun
+- text: A *transit* of Venus.
+  query: venus planet
+- text: Venus crosses in front of the *Sun*.
+  query: sun surface
+- text: It last happened in *2012*.
+  query: telescope
+- text: The next one is expected in *2117*.
+  query: calendar
+- text: Follow for more *space* facts.
+  query: stars night sky

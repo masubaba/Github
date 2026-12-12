@@ -1,0 +1,64 @@
+mode: versus
+title: 'Messy Room vs Clean Room: Study Focus'
+description: |-
+  A clutter-free space can make it easier to start.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [clean room, study, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Messy Room
+  color: '#B48CFF'
+  counts:
+  - 5
+  - 150
+  - 400
+  - 1200
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.7
+  bubbles:
+    0: Where's my book?
+    2: Can't focus here.
+- name: Clean Room
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Ready to work.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Pages studied:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Clear space, clear mind.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

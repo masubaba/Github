@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: This Is Your Reminder
+description: |-
+  A reminder to keep going, even when it's slow.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [reminder, keep going, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: This is your *reminder*.
+  query: night sky
+- text: You haven't come this far to *stop*.
+  query: mountain path
+- text: Slow progress is *progress*.
+  query: plant growing time lapse
+- text: Hard days are *normal*.
+  query: rain window
+- text: Keep *showing* up.
+  query: running sunrise
+- text: The future you is *counting* on it.
+  query: sunrise mountain top

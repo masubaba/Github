@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: There's a Fire Inside You 🔥
+description: |-
+  Earth's inner core is estimated to be around 5,000 to 6,000 °C, about as hot as the Sun's surface.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth core, inner strength, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Deep inside Earth, there's a *fire*.
+  query: lava flow
+- text: About as hot as the Sun's *surface*.
+  query: sun surface
+- text: You can't see it from *here*.
+  query: planet earth
+- text: But it powers Earth's magnetic *shield*.
+  query: northern lights
+- text: You've got a fire inside you *too*.
+  query: man training alone
+- text: Let it *power* you.
+  query: sunrise

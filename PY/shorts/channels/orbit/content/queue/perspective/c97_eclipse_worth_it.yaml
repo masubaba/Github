@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Some Moments Are Worth Crossing the World For 🌑
+description: |-
+  Totality during a solar eclipse usually lasts just a few minutes, yet people travel across the world to see it.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [eclipse, experiences, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: A total eclipse lasts just a few *minutes*.
+  query: solar eclipse
+- text: People cross *oceans* to see it.
+  query: airplane window
+- text: They plan for *years*.
+  query: calendar
+- text: For a few minutes of *darkness* at noon.
+  query: solar eclipse corona
+- text: Some moments are *worth* the effort.
+  query: crowd of people
+- text: Work for *yours*.
+  query: sunrise

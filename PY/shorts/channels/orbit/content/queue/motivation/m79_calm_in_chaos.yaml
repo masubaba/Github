@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Be the Calm in the Chaos
+description: |-
+  When things get loud, staying steady is a superpower.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [calm, mental strength, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: When everything gets *loud*...
+  query: busy city street
+- text: be the one who stays *calm*.
+  query: man meditating
+- text: Breathe *slowly*.
+  query: calm lake
+- text: Focus on the next *move*.
+  query: chess
+- text: Panic makes noise. Calm makes *progress*.
+  query: mountain top
+- text: Be the *calm*.
+  query: sunrise

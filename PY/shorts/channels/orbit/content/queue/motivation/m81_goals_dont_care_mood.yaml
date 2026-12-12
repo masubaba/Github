@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Goals Don't Care About Your Mood
+description: |-
+  Moods change daily. Goals need consistent effort.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [mood, consistency, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your goals don't care how you *feel*.
+  query: gym
+- text: They don't care that it's *Monday*.
+  query: alarm clock
+- text: Or that it's *raining*.
+  query: rain window
+- text: They only respond to *action*.
+  query: weightlifting
+- text: Feel whatever you feel.
+  query: man thinking
+- text: Then do it *anyway*.
+  query: running rain

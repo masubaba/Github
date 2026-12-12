@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Hard Days Build Strong People
+description: |-
+  The difficult days are often the ones that shape you most.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [resilience, hard days, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Easy days feel *good*.
+  query: calm beach
+- text: Hard days make you *strong*.
+  query: running rain
+- text: The workout you *didn't* want to do.
+  query: gym night
+- text: The day you kept going *anyway*.
+  query: man walking storm
+- text: Those are the ones that *build* you.
+  query: weightlifting
+- text: Thank your hard days *later*.
+  query: sunrise

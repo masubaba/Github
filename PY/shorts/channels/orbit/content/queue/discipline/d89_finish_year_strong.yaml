@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: 'Finish the Year Strong: 5 Rules'
+description: |-
+  Make the last weeks of the year count.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [year end, december, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: snowy city night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Finish the year
+  highlight: strong
+- text: 1. Don't wait for January
+- text: 2. Pick one habit to start now
+- text: 3. Close open loops
+- text: 4. Review what worked this year
+- text: 5. Rest, then start early

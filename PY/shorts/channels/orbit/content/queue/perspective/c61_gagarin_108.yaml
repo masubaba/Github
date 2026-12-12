@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: 108 Minutes Changed History 🚀
+description: |-
+  Yuri Gagarin's first human spaceflight in 1961 lasted about 108 minutes. A short moment can change everything.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [gagarin, impact, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The first human spaceflight lasted about *108* minutes.
+  query: earth from space
+- text: Less time than a *movie*.
+  query: cinema screen
+- text: It changed history *forever*.
+  query: rocket launch
+- text: You don't need years to make a *difference*.
+  query: man looking at horizon
+- text: Sometimes you need one brave *moment*.
+  query: sunrise
+- text: Take *yours*.
+  query: running sunrise

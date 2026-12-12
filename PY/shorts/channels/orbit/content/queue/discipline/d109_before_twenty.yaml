@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Things to Start Before You Turn 20
+description: |-
+  Habits worth starting early.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [teenagers, life advice, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: city sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Things to start
+  highlight: before 20
+- text: 1. A training habit
+- text: 2. Reading every day
+- text: 3. Saving a little money
+- text: 4. Sleeping on a schedule
+- text: 5. Learning one real skill

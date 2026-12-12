@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: On the Moon, the Sky Is Black at Noon 🌑
+description: |-
+  The Moon has almost no atmosphere to scatter sunlight, so its sky looks black even in daytime.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, sky, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: On the Moon, the sky is black even at *noon*.
+  query: astronaut on moon
+- text: Earth's blue sky comes from air scattering *sunlight*.
+  query: blue sky
+- text: The Moon has almost no *air*.
+  query: moon surface
+- text: So there's nothing to scatter the *light*.
+  query: moon in space
+- text: The Sun shines in a *black* sky.
+  query: sun
+- text: Follow for more *space* facts.
+  query: stars night sky

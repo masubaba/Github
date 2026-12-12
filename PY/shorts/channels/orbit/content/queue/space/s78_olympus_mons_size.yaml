@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Volcano Is as Wide as a Country 🌋
+description: |-
+  Olympus Mons on Mars is about 22 km tall and about 600 km wide, one of the largest volcanoes known in the Solar System.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [olympus mons, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This volcano is as wide as a *country*.
+  query: volcano
+- text: Olympus Mons on Mars is about *600 km* across.
+  query: mars surface
+- text: And about *22 km* tall.
+  query: mountain top
+- text: From its edge, you couldn't see the *top*.
+  query: horizon desert
+- text: It's one of the largest volcanoes we *know*.
+  query: mars
+- text: Follow for more *space* facts.
+  query: stars night sky

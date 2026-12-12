@@ -1,0 +1,65 @@
+mode: versus
+title: Thinking About It vs Just 5 Minutes
+description: |-
+  Five minutes of action beats hours of thinking.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [procrastination, five minutes, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Thinking
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Planning my routine
+    2: Still planning...
+- name: 5 Minutes
+  color: '#FFB020'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1825
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Just 5 minutes.
+    2: Became 20.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Minutes trained:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Start with 5 minutes.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

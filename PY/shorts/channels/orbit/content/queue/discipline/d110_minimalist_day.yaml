@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for a Simple, Focused Day
+description: |-
+  Do less, but better.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [minimalism, focus, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: clean room morning
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for a
+  highlight: simple day
+- text: 1. Three tasks maximum
+- text: 2. One workout
+- text: 3. One meal you cook
+- text: 4. One hour offline
+- text: 5. One thing you're grateful for

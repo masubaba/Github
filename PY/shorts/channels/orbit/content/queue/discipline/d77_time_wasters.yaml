@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Habits That Waste Your Time
+description: |-
+  Small time leaks that add up over a year.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [time management, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: clock ticking
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Habits that
+  highlight: waste your time
+- text: 1. Checking your phone 'for a second'
+- text: 2. Planning instead of doing
+- text: 3. Watching others' lives online
+- text: 4. Saying yes to everything
+- text: 5. Starting without a clear task

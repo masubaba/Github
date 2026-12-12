@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Actually Learn From Mistakes
+description: |-
+  Turn mistakes into lessons, not labels.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [mistakes, learning, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook writing
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Learn from
+  highlight: your mistakes
+- text: 1. Write down what happened
+- text: 2. Find one cause you control
+- text: 3. Decide one change
+- text: 4. Try again soon
+- text: 5. Don't repeat the shame, repeat the lesson

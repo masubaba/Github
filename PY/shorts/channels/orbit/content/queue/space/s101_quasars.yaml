@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Brightest Objects in the Universe 💡
+description: |-
+  Quasars are extremely bright galaxy centers powered by gas falling into supermassive black holes. Some outshine their whole galaxy.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [quasar, black hole, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The brightest objects in the universe surround black *holes*.
+  query: black hole
+- text: They're called *quasars*.
+  query: bright light burst
+- text: Gas swirls into a supermassive black hole and *heats* up.
+  query: galaxy
+- text: It glows brighter than an entire *galaxy*.
+  query: galaxies
+- text: We see many from billions of light-years *away*.
+  query: deep space
+- text: Follow for more *space* facts.
+  query: stars night sky

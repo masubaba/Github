@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for a Calm Mind
+description: |-
+  Simple daily habits for a steadier mind. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [calm, mental health, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm lake sunrise
+  label: RECOVERY
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for a
+  highlight: calm mind
+- text: 1. Less news, more nature
+- text: 2. Write your thoughts down
+- text: 3. Move daily
+- text: 4. Sleep on a schedule
+- text: 5. Talk to people you trust

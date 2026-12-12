@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Shining Has a Cost ☀️
+description: |-
+  The Sun turns about 4 million tons of its mass into energy every second. Shining takes fuel, so recharge.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [sun, rest, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Every second, the Sun turns about *4 million* tons of mass into energy.
+  query: sun
+- text: That's what it costs to *shine*.
+  query: sun rays
+- text: Shining takes *fuel*.
+  query: fire flames
+- text: You can't give light with an empty *tank*.
+  query: tired man
+- text: Sleep. Eat. *Recover*.
+  query: calm bedroom night
+- text: Then *shine*.
+  query: sunrise

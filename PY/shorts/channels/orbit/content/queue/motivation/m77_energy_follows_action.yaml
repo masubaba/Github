@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Energy Follows Action
+description: |-
+  Waiting to feel energized often doesn't work. Start, and energy tends to follow.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [energy, action, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Waiting to feel *energized*?
+  query: tired man
+- text: It often works the other *way* around.
+  query: running road
+- text: Start *moving*.
+  query: man tying shoes
+- text: Energy usually *follows*.
+  query: running sunrise
+- text: The first five minutes are the *hardest*.
+  query: stopwatch
+- text: Just get *through* them.
+  query: gym

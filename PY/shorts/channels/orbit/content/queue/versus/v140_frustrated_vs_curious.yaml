@@ -1,0 +1,63 @@
+mode: versus
+title: Frustrated Beginner vs Curious Beginner
+description: |-
+  Both were bad at first. One got angry, one got curious.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [beginner, curiosity, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Frustrated
+  color: '#FF5A6E'
+  counts:
+  - 2
+  - 10
+  - 10
+  - 10
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.3
+  bubbles:
+    0: I'm so slow!
+    2: Forget this.
+- name: Curious
+  color: '#5BE38C'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: How do I get faster?
+    3: Got faster.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Curiosity outlasts frustration.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

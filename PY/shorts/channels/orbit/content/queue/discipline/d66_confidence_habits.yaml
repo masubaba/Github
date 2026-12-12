@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Daily Habits That Build Confidence
+description: |-
+  Confidence grows from small actions repeated daily.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [confidence, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: man looking at mirror
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Daily habits that
+  highlight: build confidence
+- text: 1. Keep one promise to yourself
+- text: 2. Train your body
+- text: 3. Learn something new
+- text: 4. Speak up once a day
+- text: 5. Look after your appearance

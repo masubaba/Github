@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Stay in One Place, Grow Huge 🌋
+description: |-
+  Olympus Mons grew so big partly because Mars lacks moving tectonic plates, so lava kept piling up in the same spot.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [olympus mons, focus, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Why is the biggest volcano we know on *Mars*?
+  query: mars
+- text: Mars' surface doesn't drift like Earth's *plates*.
+  query: mars surface
+- text: So lava kept piling up in the *same* spot.
+  query: lava flow
+- text: For an incredibly long *time*.
+  query: time lapse sky
+- text: Focus on one thing long enough, and it grows *huge*.
+  query: mountain top
+- text: Stay in one *place*.
+  query: sunrise

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Last Time Humans Walked on the Moon 👣
+description: |-
+  Twelve astronauts walked on the Moon during six Apollo landings from 1969 to 1972. Gene Cernan of Apollo 17 was the last to leave the surface, in December 1972.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [apollo 17, moon, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Humans last walked on the Moon in *1972*.
+  query: moon surface
+- text: There were *six* Apollo landings.
+  query: astronaut on moon
+- text: '*Twelve* people walked on the surface.'
+  query: footprint on moon
+- text: Gene Cernan was the last to *leave*.
+  query: moon closeup
+- text: No one has walked there *since*.
+  query: full moon night sky
+- text: Follow for more *space* facts.
+  query: stars night sky

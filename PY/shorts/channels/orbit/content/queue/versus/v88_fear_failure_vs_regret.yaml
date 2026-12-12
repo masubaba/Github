@@ -1,0 +1,62 @@
+mode: versus
+title: Fear of Failure vs Fear of Regret
+description: |-
+  One was scared to fail. One was more scared of never trying.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [fear, regret, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Fear of Failure
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: What if I fail?
+    3: Never tried.
+- name: Fear of Regret
+  color: '#FFB020'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: What if I never try?
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Pick the fear that moves you.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,65 @@
+mode: versus
+title: 'Rushed Beginner vs Patient Beginner: Pull-Ups'
+description: |-
+  One wanted 20 pull-ups in a week. One built them slowly.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [pull ups, patience, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pullup
+tempo: 0.9
+lanes:
+- name: Rushed
+  color: '#FF5A6E'
+  counts:
+  - 3
+  - 3
+  - 3
+  - 3
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.5
+  bubbles:
+    0: 20 by next week!
+    1: Too hard. Quit.
+- name: Patient
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 40
+  - 250
+  - 1200
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    0: One is enough.
+    3: 10 in a row now.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Pull-ups done:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Slow builds strong.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

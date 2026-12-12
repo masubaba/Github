@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Confidence Is Earned in Private
+description: |-
+  Real confidence comes from evidence: things you've actually done.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [confidence, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Confidence isn't faked in *public*.
+  query: stage spotlight
+- text: It's earned in *private*.
+  query: man training alone
+- text: Every rep you did when nobody *watched*.
+  query: gym night
+- text: Every promise you *kept*.
+  query: notebook checklist
+- text: That's evidence. Your mind *notices*.
+  query: man looking at mirror
+- text: Go collect *evidence*.
+  query: sunrise

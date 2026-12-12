@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Every Rover That Has Driven on Mars 🤖
+description: |-
+  NASA rovers on Mars: Sojourner (1997), Spirit and Opportunity (2004), Curiosity (2012) and Perseverance (2021). China's Zhurong also landed in 2021.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [mars rovers, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Robots have been driving on Mars since *1997*.
+  query: mars rover
+- text: First came little *Sojourner*.
+  query: mars surface
+- text: Then *Spirit* and Opportunity in 2004.
+  query: red desert dunes
+- text: '*Curiosity* landed in 2012.'
+  query: mars
+- text: Perseverance and China's *Zhurong* arrived in 2021.
+  query: crater
+- text: Follow for more *space* facts.
+  query: stars night sky

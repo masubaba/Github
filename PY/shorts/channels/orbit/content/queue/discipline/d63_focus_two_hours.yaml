@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Focus for 2 Hours Straight
+description: |-
+  A simple setup for long, focused work.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [focus, deep work, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk night lamp
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: How to focus for
+  highlight: 2 hours straight
+- text: 1. Decide the one task first
+- text: 2. Phone in another room
+- text: 3. Water and snacks ready
+- text: 4. Close every extra tab
+- text: 5. Short break every 50 minutes

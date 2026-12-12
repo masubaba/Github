@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Earth Spins a Little Extra Every Day 🌍
+description: |-
+  Relative to the stars, Earth turns in about 23 hours 56 minutes. To face the Sun again, it turns about 4 minutes more.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth rotation, extra effort, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Earth spins once in about 23 hours 56 *minutes*.
+  query: earth rotating
+- text: But to face the Sun again, it needs about *4* minutes more.
+  query: sunrise earth from space
+- text: Every single *day*.
+  query: time lapse sky
+- text: A little extra makes the *day*.
+  query: clock ticking
+- text: Do a little *extra* today.
+  query: gym
+- text: Like *Earth*.
+  query: sunrise

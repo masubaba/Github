@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Two Weeks of Night. Then Sunrise 🌙
+description: |-
+  Each spot on the Moon gets about two weeks of night followed by about two weeks of daylight.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [moon, hope, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Night on the Moon lasts about two *weeks*.
+  query: dark night sky
+- text: Long. Cold. *Dark*.
+  query: moon closeup
+- text: But sunrise always *comes*.
+  query: sunrise earth from space
+- text: Followed by two weeks of *light*.
+  query: moon surface
+- text: Your long night will end *too*.
+  query: man walking rain
+- text: Hold *on*.
+  query: sunrise

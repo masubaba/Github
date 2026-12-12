@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Don't Let Comfort Make Your Decisions
+description: |-
+  Comfort always votes for staying the same.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [comfort zone, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Comfort always votes for *staying*.
+  query: cozy room
+- text: Stay in bed. Stay on the *couch*.
+  query: couch
+- text: Stay the *same*.
+  query: man on couch
+- text: Don't let comfort make your *decisions*.
+  query: man looking at mirror
+- text: Let your *goals* decide.
+  query: mountain top
+- text: Then *move*.
+  query: running sunrise

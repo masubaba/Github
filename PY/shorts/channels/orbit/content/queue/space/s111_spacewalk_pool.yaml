@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Astronauts Train for Spacewalks Underwater 🌊
+description: |-
+  NASA's Neutral Buoyancy Laboratory is a huge pool holding about 23 million liters of water, where astronauts rehearse spacewalks.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [astronaut training, spacewalk, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Astronauts train for space *underwater*.
+  query: underwater diving
+- text: NASA has a giant training *pool*.
+  query: swimming pool
+- text: It holds about *23 million* liters of water.
+  query: water closeup
+- text: Floating in water feels a bit like *weightlessness*.
+  query: astronaut floating
+- text: They rehearse spacewalks there for *hours*.
+  query: space station
+- text: Follow for more *space* facts.
+  query: stars night sky

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Clean Room, Clear Mind
+description: |-
+  A tidy space makes it easier to start and focus.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [clean room, focus, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: clean room morning
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Clean room,
+  highlight: clear mind
+- text: 1. Make your bed first
+- text: 2. Clear your desk every night
+- text: 3. Put things back right away
+- text: 4. Keep only what you use
+- text: 5. 10-minute reset before bed

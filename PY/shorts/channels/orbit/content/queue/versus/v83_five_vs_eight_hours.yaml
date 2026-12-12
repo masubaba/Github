@@ -1,0 +1,65 @@
+mode: versus
+title: '5 Hours of Sleep vs 8 Hours: Gym Progress'
+description: |-
+  Sleep supports recovery. Same program, different sleep. General information, not medical advice.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [sleep, recovery, gym, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: 5 Hours
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 80
+  - 180
+  - 400
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.7
+  bubbles:
+    1: Always tired...
+    2: Stuck again.
+- name: 8 Hours
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1825
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Recovered.
+    3: Still progressing.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same program.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Muscles grow while you rest.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

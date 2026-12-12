@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Strongest Magnets in the Universe 🧲
+description: |-
+  Magnetars are neutron stars with the strongest magnetic fields known, roughly a thousand trillion times stronger than Earth's.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [magnetar, neutron star, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The strongest magnets in the universe are dead *stars*.
+  query: neutron star
+- text: They're called *magnetars*.
+  query: bright star space
+- text: They're a type of neutron *star*.
+  query: galaxy
+- text: Their magnetic fields are *trillions* of times stronger than Earth's.
+  query: magnet
+- text: They can release huge flashes of *energy*.
+  query: bright light burst
+- text: Follow for more *space* facts.
+  query: stars night sky

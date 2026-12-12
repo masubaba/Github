@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Make Peace With Slow Progress
+description: |-
+  Slow progress is still progress. Most real change is slow.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [patience, progress, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Progress feels *slow*.
+  query: plant growing time lapse
+- text: Annoyingly *slow*.
+  query: clock ticking
+- text: Make *peace* with it.
+  query: calm lake
+- text: Slow is *still* forward.
+  query: running road
+- text: Fast usually doesn't *last*.
+  query: fireworks
+- text: Slow builds things that *stay*.
+  query: mountain

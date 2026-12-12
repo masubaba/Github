@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Total Solar Eclipse Lasts Only Minutes ⏱️
+description: |-
+  Totality during a total solar eclipse can last at most about 7.5 minutes at any one place, and usually much less.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [solar eclipse, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A total solar eclipse lasts only *minutes*.
+  query: solar eclipse
+- text: At most about *7.5* minutes in one place.
+  query: stopwatch
+- text: Usually just two or three *minutes*.
+  query: solar eclipse corona
+- text: The sky goes *dark* in the daytime.
+  query: dark sky
+- text: People travel across the world just to see *it*.
+  query: crowd of people
+- text: Follow for more *space* facts.
+  query: stars night sky

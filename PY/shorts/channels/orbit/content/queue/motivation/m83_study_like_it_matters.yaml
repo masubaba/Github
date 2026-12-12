@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Study Like It Matters
+description: |-
+  Your future options are being built in quiet study hours.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [students, study motivation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Those study hours feel *small*.
+  query: desk books lamp
+- text: Nobody's *watching*.
+  query: library
+- text: But they're building your *options*.
+  query: man writing notebook
+- text: Choices you'll have *later*.
+  query: city sunrise
+- text: Doors that will *open*.
+  query: open door light
+- text: Study like it *matters*. It does.
+  query: sunrise

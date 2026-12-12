@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Astronaut Who Didn't Walk on the Moon 🛰️
+description: |-
+  During Apollo 11, Michael Collins stayed in orbit while Armstrong and Aldrin landed. Without him, they couldn't have gotten home.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [michael collins, teamwork, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Apollo 11 had *three* astronauts.
+  query: rocket launch
+- text: Only two walked on the *Moon*.
+  query: astronaut on moon
+- text: Michael Collins stayed in *orbit*, alone.
+  query: moon in space
+- text: Without him, they couldn't get *home*.
+  query: spacecraft in space
+- text: Not every important role gets the *spotlight*.
+  query: stage spotlight
+- text: Do yours *well* anyway.
+  query: sunrise

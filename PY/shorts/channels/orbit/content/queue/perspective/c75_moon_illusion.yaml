@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Moon Isn't Bigger on the Horizon 🌕
+description: |-
+  The Moon looks bigger near the horizon, but its size in the sky barely changes. It's a trick of the brain called the Moon illusion.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [moon illusion, perception, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Moon looks huge near the *horizon*.
+  query: moonrise
+- text: But it isn't really *bigger*.
+  query: full moon night sky
+- text: It's a trick of your *brain*.
+  query: man thinking
+- text: Scientists call it the Moon *illusion*.
+  query: moon closeup
+- text: Your problems can look bigger than they *are* too.
+  query: rain window
+- text: Check *again*.
+  query: sunrise

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: NASA Crashed Into an Asteroid to Move It 💥
+description: |-
+  In 2022, NASA's DART spacecraft hit the asteroid moonlet Dimorphos and shortened its orbit by about 32 minutes, the first test of planetary defense.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [dart, asteroid, planetary defense, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: NASA crashed a spacecraft into an asteroid on *purpose*.
+  query: asteroid impact
+- text: The mission was called *DART*.
+  query: spacecraft in space
+- text: In 2022, it hit a small asteroid called *Dimorphos*.
+  query: asteroid space
+- text: Its orbit changed by about *32* minutes.
+  query: clock ticking
+- text: It was the first test of defending *Earth*.
+  query: earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

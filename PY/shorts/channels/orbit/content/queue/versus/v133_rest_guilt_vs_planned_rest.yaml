@@ -1,0 +1,65 @@
+mode: versus
+title: Rest-Day Guilt vs Planned Rest Days
+description: |-
+  Planned rest helps you train longer. General information, not medical advice.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [rest day, recovery, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: No Rest Ever
+  color: '#FF5A6E'
+  counts:
+  - 7
+  - 28
+  - 28
+  - 28
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    0: Rest is for the weak
+    2: Burned out.
+- name: Planned Rest
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 22
+  - 72
+  - 260
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Rest day. No guilt.
+    3: Still strong.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Rest is part of training.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

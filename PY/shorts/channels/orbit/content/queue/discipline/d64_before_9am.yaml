@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Things to Do Before 9 AM
+description: |-
+  A few things that make your morning count.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [morning routine, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise window
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Things to do
+  highlight: before 9 AM
+- text: 1. Wake up without snoozing
+- text: 2. Get outside light
+- text: 3. Move for 10 minutes
+- text: 4. Eat a real breakfast
+- text: 5. Start your most important task

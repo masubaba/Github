@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Everything Started Small 💥
+description: |-
+  The whole observable universe began in an extremely hot, dense state and has been expanding ever since.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [big bang, small beginnings, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Everything began incredibly *small*.
+  query: bright light burst
+- text: Hot. Dense. *Tiny*.
+  query: fire flames
+- text: Then it *expanded*.
+  query: universe galaxies space
+- text: Into billions of *galaxies*.
+  query: galaxies
+- text: Starting small is how the universe did it *too*.
+  query: nebula space
+- text: Start *small*.
+  query: sunrise

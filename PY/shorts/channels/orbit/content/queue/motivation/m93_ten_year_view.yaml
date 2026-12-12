@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Think in Ten Years
+description: |-
+  Short-term thinking feels good today. Long-term thinking builds a life.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [long term thinking, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Think in *ten* years.
+  query: man looking at horizon
+- text: Will this habit help *future* you?
+  query: running sunrise
+- text: Will this choice *matter*?
+  query: two roads
+- text: Most distractions don't *pass* the test.
+  query: smartphone
+- text: Most good habits *do*.
+  query: gym
+- text: Zoom out. *Choose* better.
+  query: earth from space

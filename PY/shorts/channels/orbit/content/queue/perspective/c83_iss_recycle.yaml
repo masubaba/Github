@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Turn Your Waste Into Fuel 💧
+description: |-
+  The space station recycles about 98% of its water. Even waste becomes something useful.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [recycling, mindset, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: On the space station, almost nothing is *wasted*.
+  query: space station
+- text: About *98%* of water gets recycled.
+  query: water closeup
+- text: Even sweat becomes drinking *water*.
+  query: glass of water
+- text: Your failures can be recycled *too*.
+  query: man thinking
+- text: Into lessons. Into *fuel*.
+  query: fire flames
+- text: Waste *nothing*.
+  query: sunrise

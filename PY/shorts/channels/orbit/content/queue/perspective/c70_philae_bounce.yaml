@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: A Messy Landing Still Counts ☄️
+description: |-
+  When Philae landed on comet 67P in 2014, it bounced and ended up in a shadow, but it still sent back valuable data.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [philae, imperfect, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Philae was the first probe to land on a *comet*.
+  query: rocky surface
+- text: The landing went *wrong*.
+  query: asteroid space
+- text: It bounced and ended up in a *shadow*.
+  query: dark rocks
+- text: It *still* sent back data.
+  query: radio telescope
+- text: A messy landing still *counts*.
+  query: man standing up
+- text: Don't wait for *perfect*.
+  query: sunrise

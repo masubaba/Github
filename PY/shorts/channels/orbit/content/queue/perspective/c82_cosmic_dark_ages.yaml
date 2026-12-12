@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Before the First Light, There Was Darkness 🌑
+description: |-
+  After the Big Bang, the universe went through 'cosmic dark ages' before the first stars formed and lit it up.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [first stars, hope, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The early universe had no *stars*.
+  query: dark night sky
+- text: Scientists call it the cosmic *dark ages*.
+  query: deep space
+- text: For millions of years, *darkness*.
+  query: dark room
+- text: Then the first stars *ignited*.
+  query: bright star space
+- text: Darkness before light is the oldest story there *is*.
+  query: sunrise earth from space
+- text: Your light is *coming*.
+  query: sunrise

@@ -1,0 +1,64 @@
+mode: versus
+title: Clock-Watcher vs In the Zone
+description: |-
+  One checked the time every five minutes. One forgot the clock existed.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [focus, deep work, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Clock-Watcher
+  color: '#FFB020'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.7
+  bubbles:
+    0: Only 5 minutes?!
+    2: Is it over yet?
+- name: In the Zone
+  color: '#5BE38C'
+  counts:
+  - 20
+  - 600
+  - 2000
+  - 7300
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Wait, it's done?
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Pages done:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Hide the clock.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

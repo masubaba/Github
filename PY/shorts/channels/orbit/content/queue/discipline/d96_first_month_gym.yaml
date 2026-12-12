@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Your First Month at the Gym 🏋️
+description: |-
+  What to focus on as a beginner. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [beginner gym, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: gym
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Your first month
+  highlight: at the gym
+- text: 1. Learn the basic lifts
+- text: 2. Start lighter than your ego wants
+- text: 3. Go 2-3 times a week
+- text: 4. Track your workouts
+- text: 5. Being sore is normal at first

@@ -1,0 +1,64 @@
+mode: versus
+title: People Pleaser vs Boundaries
+description: |-
+  One said yes to everyone. One protected training time.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [boundaries, people pleasing, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: People Pleaser
+  color: '#B48CFF'
+  counts:
+  - 2
+  - 6
+  - 10
+  - 20
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    0: Sure, I'll help!
+    2: No time for me.
+- name: Boundaries
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 12
+  - 42
+  - 156
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Can't, I'm training.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: No is a full sentence.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

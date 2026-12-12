@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: We Landed on a Comet in 2014 ☄️
+description: |-
+  ESA's Rosetta reached comet 67P in 2014 after a ten-year journey, and its lander Philae made the first landing on a comet.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [rosetta, philae, comet, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Humans landed a probe on a *comet*.
+  query: comet night sky
+- text: The Rosetta mission traveled for about *10* years.
+  query: deep space
+- text: It reached comet 67P in *2014*.
+  query: asteroid space
+- text: Its lander *Philae* touched down.
+  query: rocky surface
+- text: It bounced, but still sent back *data*.
+  query: radio telescope
+- text: Follow for more *space* facts.
+  query: stars night sky

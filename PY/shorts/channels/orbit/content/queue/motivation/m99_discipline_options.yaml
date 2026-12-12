@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Discipline Gives You Options
+description: |-
+  Discipline today creates choices tomorrow.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [freedom, discipline, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Discipline sounds like *restriction*.
+  query: man working late
+- text: It's actually *options*.
+  query: open door light
+- text: Train now, and your body can do *more*.
+  query: running mountain
+- text: Save now, and you can choose *later*.
+  query: coins jar
+- text: Study now, and doors *open*.
+  query: library
+- text: Discipline is how you get *choices*.
+  query: sunrise road

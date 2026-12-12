@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for a Calm Evening
+description: |-
+  Wind down so tomorrow starts well.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [evening routine, calm, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm bedroom night
+  label: RECOVERY
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for a
+  highlight: calm evening
+- text: 1. Dim the lights after dinner
+- text: 2. Tidy up for 10 minutes
+- text: 3. Plan tomorrow briefly
+- text: 4. Read instead of scrolling
+- text: 5. Same bedtime

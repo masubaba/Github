@@ -1,0 +1,64 @@
+mode: versus
+title: Waiting for the Weekend vs Using Weekday Evenings
+description: |-
+  Weekday evenings add up to more free time than weekends.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [time, evenings, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Weekend Only
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 8
+  - 28
+  - 104
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.2
+  bubbles:
+    0: Saturday, maybe.
+    2: Weekend was busy.
+- name: Weekday Evenings
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 20
+  - 70
+  - 260
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: 1 hour after dinner.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Hours on the goal:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Weeknights count.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

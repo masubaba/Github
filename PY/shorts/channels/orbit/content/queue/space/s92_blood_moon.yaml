@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why the Moon Turns Red During an Eclipse 🔴
+description: |-
+  During a total lunar eclipse, Earth's atmosphere bends sunlight onto the Moon and filters out blue light, turning it red.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [lunar eclipse, blood moon, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Sometimes the Moon turns *red*.
+  query: red moon
+- text: It happens during a total lunar *eclipse*.
+  query: lunar eclipse
+- text: Earth blocks direct sunlight from the *Moon*.
+  query: earth from space
+- text: But our air bends some red light onto it.
+  query: sunset
+- text: It's lit by the glow of every sunrise and sunset on *Earth*.
+  query: sunrise earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

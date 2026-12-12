@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Potential Means Nothing Without Habits
+description: |-
+  Potential is only a possibility. Habits turn it into reality.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [potential, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Everyone says you have *potential*.
+  query: people talking
+- text: Potential is just a *possibility*.
+  query: seed
+- text: It doesn't train. It doesn't *study*.
+  query: empty gym
+- text: '*Habits* do.'
+  query: weightlifting
+- text: Turn potential into *proof*.
+  query: plant growing time lapse
+- text: One day at a *time*.
+  query: sunrise

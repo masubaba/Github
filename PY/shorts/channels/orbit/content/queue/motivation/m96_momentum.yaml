@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Momentum Is Everything
+description: |-
+  Starting is hardest. Once you're moving, keep it going.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [momentum, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Starting is the *hardest* part.
+  query: rocket launch
+- text: Once you're moving, it gets *easier*.
+  query: train moving
+- text: That's *momentum*.
+  query: running
+- text: Don't throw it away for one lazy *day*.
+  query: couch
+- text: Protect your *streak*.
+  query: notebook checklist
+- text: Keep *rolling*.
+  query: sunrise road

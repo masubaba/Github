@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Winter Is Where It's Built ❄️
+description: |-
+  Cold, dark months are where quiet progress happens.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [winter, discipline, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Winter is where it's *built*.
+  query: snowy city night
+- text: Dark mornings. Cold *air*.
+  query: dark morning street
+- text: Most people *hibernate*.
+  query: cozy room
+- text: You keep *going*.
+  query: running snow
+- text: Nobody sees it in *December*.
+  query: snowfall
+- text: Everyone sees it in *summer*.
+  query: sunny beach

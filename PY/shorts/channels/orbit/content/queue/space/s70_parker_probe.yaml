@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Fastest Object Humans Ever Built ☀️
+description: |-
+  NASA's Parker Solar Probe flew about 6.1 million km from the Sun's surface in December 2024, reaching around 690,000 km/h.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [parker solar probe, sun, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The fastest thing humans ever built is flying near the *Sun*.
+  query: sun
+- text: It's called the Parker Solar *Probe*.
+  query: spacecraft in space
+- text: In 2024, it passed about *6.1 million* km from the Sun's surface.
+  query: sun surface
+- text: It hit around *690,000* km/h.
+  query: light trails
+- text: Its heat shield faces temperatures above *1,000* °C.
+  query: fire flames
+- text: Follow for more *space* facts.
+  query: stars night sky

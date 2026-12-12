@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Universe Was Dark Before the First Stars 🌑
+description: |-
+  After the Big Bang, the universe went through 'cosmic dark ages'. The first stars likely formed within a few hundred million years.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [first stars, early universe, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The early universe was *dark*.
+  query: dark night sky
+- text: Scientists call it the cosmic *dark ages*.
+  query: deep space
+- text: No stars had formed *yet*.
+  query: stars night sky
+- text: The first stars likely lit up within a few hundred million *years*.
+  query: bright star space
+- text: The universe's first *sunrise*.
+  query: sunrise earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

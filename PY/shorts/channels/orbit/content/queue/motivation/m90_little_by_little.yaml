@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Little by Little
+description: |-
+  Small steps, repeated, cover huge distances.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [small steps, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Little by *little*.
+  query: mountain path
+- text: One page. One *rep*.
+  query: open book
+- text: One *kilometer*.
+  query: running road
+- text: Nothing *dramatic*.
+  query: calm field
+- text: But look back in a *year*...
+  query: time lapse sky
+- text: and you'll barely *recognize* the path.
+  query: sunrise mountain top

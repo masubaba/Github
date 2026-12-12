@@ -1,0 +1,65 @@
+mode: versus
+title: Drifting After School vs Having a Plan
+description: |-
+  The hours after school decide a lot.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [after school, students, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Drifting
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 5
+  - 15
+  - 40
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Gaming, then sleep.
+    3: Where'd the year go?
+- name: Has a Plan
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 30
+  - 100
+  - 300
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Train, study, play.
+    3: Did it all.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Hours of progress:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Plan your free time.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

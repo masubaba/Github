@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Finish This Year Strong
+description: |-
+  There are still days left. Use them like they matter.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [year end, december, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: This year isn't *over* yet.
+  query: calendar
+- text: There are still days *left*.
+  query: snowy city night
+- text: Don't write it off until *January*.
+  query: fireworks
+- text: Start the habit *now*.
+  query: running snow
+- text: Walk into next year with a *head start*.
+  query: sunrise
+- text: Finish *strong*.
+  query: mountain top sunrise

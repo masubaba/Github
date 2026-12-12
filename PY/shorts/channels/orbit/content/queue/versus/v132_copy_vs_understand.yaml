@@ -1,0 +1,65 @@
+mode: versus
+title: Copying Answers vs Understanding Them
+description: |-
+  Copying gets you through today. Understanding gets you through the exam.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [studying, students, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Copying
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 30
+  - 30
+  - 30
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    0: Easy. Done.
+    2: 'Exam: blank.'
+- name: Understanding
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 450
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    0: Slow, but I get it.
+    3: 'Exam: easy.'
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Things understood:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 10
+  seconds: 5.5
+- title: EXAM DAY
+  seconds: 5.5
+  caption: Understanding lasts.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

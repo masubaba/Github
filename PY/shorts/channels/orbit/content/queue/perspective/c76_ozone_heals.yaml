@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Damage Can Heal 🌍
+description: |-
+  After countries agreed in 1987 to phase out ozone-damaging chemicals, the ozone layer began slowly recovering.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [ozone, healing, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The ozone layer was *damaged*.
+  query: earth from space
+- text: In 1987, the world agreed to *stop* the cause.
+  query: handshake
+- text: Slowly, it started to *heal*.
+  query: blue sky
+- text: It's still recovering, decades *later*.
+  query: clouds time lapse
+- text: Damage can heal, if you stop the *cause*.
+  query: man walking road
+- text: Start *today*.
+  query: sunrise

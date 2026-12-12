@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Start Where You Are
+description: |-
+  Use what you have. Do what you can.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [start now, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: No gym? Use the *floor*.
+  query: push ups
+- text: No time? Use *10* minutes.
+  query: stopwatch
+- text: No money? Use the *library*.
+  query: library
+- text: Start where you *are*.
+  query: man standing at edge
+- text: With what you *have*.
+  query: running shoes by door
+- text: That's *enough*.
+  query: sunrise

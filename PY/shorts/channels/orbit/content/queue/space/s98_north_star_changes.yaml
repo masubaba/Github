@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The North Star Won't Always Be Polaris 🧭
+description: |-
+  Earth's axis slowly wobbles in a cycle of about 26,000 years. Around 12,000 years from now, Vega will be near the north celestial pole.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [north star, precession, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The North Star won't always be *Polaris*.
+  query: north star night sky
+- text: Earth's axis slowly *wobbles*.
+  query: spinning globe
+- text: One wobble takes about *26,000* years.
+  query: time lapse night sky
+- text: In about 12,000 years, *Vega* will be near the pole.
+  query: bright star space
+- text: Even the 'fixed' stars *shift*.
+  query: star trails
+- text: Follow for more *space* facts.
+  query: stars night sky

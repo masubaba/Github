@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Finish With Purpose 🪐
+description: |-
+  Cassini ended its mission by diving into Saturn, protecting moons that might hold life, and sent data until the very end.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [cassini, finishing, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Cassini didn't just run out of *fuel*.
+  query: saturn rings space
+- text: It chose its *ending*.
+  query: saturn
+- text: It dove into Saturn to protect moons that might hold *life*.
+  query: moon in space
+- text: And it sent data until the last *second*.
+  query: radio telescope
+- text: However something ends, finish with *purpose*.
+  query: sunset
+- text: Give it *everything*.
+  query: sunrise

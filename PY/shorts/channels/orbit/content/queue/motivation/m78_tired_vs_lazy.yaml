@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Tired or Lazy? Know the Difference
+description: |-
+  Real tiredness needs rest. Laziness needs a push. Be honest with yourself.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [rest, self awareness, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Are you tired, or are you *lazy*?
+  query: man on couch
+- text: Tired means your body needs *rest*.
+  query: calm bedroom night
+- text: Lazy means your mind wants *comfort*.
+  query: smartphone scrolling
+- text: Rest when you're *tired*.
+  query: man resting
+- text: Push when you're *lazy*.
+  query: gym
+- text: Be *honest* with yourself.
+  query: man looking at mirror

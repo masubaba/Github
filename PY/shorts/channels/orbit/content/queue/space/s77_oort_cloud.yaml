@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Solar System's Mysterious Outer Shell ☁️
+description: |-
+  The Oort Cloud is a theorized far-off shell of icy objects around the Solar System, thought to be the source of long-period comets. It has never been directly observed.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [oort cloud, comets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Solar System may have a giant outer *shell*.
+  query: deep space
+- text: Scientists call it the Oort *Cloud*.
+  query: stars night sky
+- text: Trillions of icy objects, far beyond *Pluto*.
+  query: ice closeup
+- text: It's thought to send us long-period *comets*.
+  query: comet night sky
+- text: But no one has ever seen it *directly*.
+  query: telescope
+- text: Follow for more *space* facts.
+  query: stars night sky

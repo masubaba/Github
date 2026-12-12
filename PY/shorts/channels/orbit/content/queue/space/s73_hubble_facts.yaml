@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Hubble Circles Earth Every 95 Minutes 🔭
+description: |-
+  The Hubble Space Telescope launched in 1990, orbits about 540 km up, circles Earth roughly every 95 minutes and has made more than 1.5 million observations.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [hubble, telescope, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Hubble circles Earth about every *95* minutes.
+  query: telescope
+- text: It orbits roughly *540 km* above us.
+  query: earth from space
+- text: It launched in *1990*.
+  query: rocket launch
+- text: It has made more than *1.5 million* observations.
+  query: galaxy
+- text: And it's *still* working.
+  query: nebula space
+- text: Follow for more *space* facts.
+  query: stars night sky

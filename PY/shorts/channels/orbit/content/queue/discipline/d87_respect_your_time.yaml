@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for Respecting Your Time
+description: |-
+  Treat your time like the limited resource it is.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [time, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: clock ticking
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Respect
+  highlight: your time
+- text: 1. Plan your day the night before
+- text: 2. Batch small tasks
+- text: 3. Limit pointless meetings and calls
+- text: 4. Protect one deep-work block
+- text: 5. Leave room to rest

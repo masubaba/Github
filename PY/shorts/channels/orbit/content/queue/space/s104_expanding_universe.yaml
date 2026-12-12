@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Universe Is Expanding 🔭
+description: |-
+  In the 1920s, work by Georges Lemaître and Edwin Hubble showed that distant galaxies are moving away from us, meaning the universe is expanding.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [expanding universe, hubble, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The universe is getting *bigger*.
+  query: universe galaxies space
+- text: In the 1920s, astronomers noticed something *strange*.
+  query: telescope
+- text: Distant galaxies were moving *away* from us.
+  query: galaxies
+- text: The farther away, the *faster*.
+  query: light trails
+- text: Space itself is *expanding*.
+  query: deep space
+- text: Follow for more *space* facts.
+  query: stars night sky

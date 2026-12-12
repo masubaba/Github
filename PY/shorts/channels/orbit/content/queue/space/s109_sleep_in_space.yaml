@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: How Astronauts Sleep in Space 😴
+description: |-
+  On the ISS, astronauts sleep in small crew cabins in sleeping bags attached to the wall, so they don't float around.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [astronauts, sleep, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: How do astronauts *sleep*?
+  query: astronaut floating
+- text: There's no up or down in *orbit*.
+  query: space station
+- text: They zip into sleeping bags tied to the *wall*.
+  query: sleeping bag
+- text: So they don't float *around*.
+  query: astronaut
+- text: Many use eye masks because the Sun rises so *often*.
+  query: sunrise earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

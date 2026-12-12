@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: When It Broke, They Used Sunlight 🔭
+description: |-
+  After the Kepler telescope lost two of its reaction wheels, engineers balanced it using the pressure of sunlight and kept finding planets.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [kepler, adapt, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Kepler telescope *broke*.
+  query: telescope
+- text: It lost the parts that kept it *steady*.
+  query: spacecraft in space
+- text: Engineers found a clever *fix*.
+  query: control room screens
+- text: They used the gentle push of *sunlight* to balance it.
+  query: sun rays
+- text: It kept finding planets for *years*.
+  query: planet in space
+- text: When plan A breaks, *adapt*.
+  query: sunrise

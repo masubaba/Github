@@ -1,0 +1,65 @@
+mode: versus
+title: Idea Person vs Execution Person
+description: |-
+  Ideas are everywhere. Execution is rare.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [ideas, execution, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Ideas
+  color: '#B48CFF'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.6
+  bubbles:
+    0: Billion-dollar idea!
+    3: Still just ideas.
+- name: Execution
+  color: '#FFB020'
+  counts:
+  - 0
+  - 1
+  - 3
+  - 10
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Built it.
+    3: 10 shipped.
+  winner: true
+stages:
+- title: MONTH 1
+  seconds: 5.5
+  caption: 'Ideas vs things built:'
+  caption_color: '#E9EEFF'
+- title: MONTH 3
+  seconds: 5.5
+- title: MONTH 6
+  seconds: 5.5
+- title: MONTH 12
+  seconds: 5.5
+  caption: Ideas are cheap. Do it.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

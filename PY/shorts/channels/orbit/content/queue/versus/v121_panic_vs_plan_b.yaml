@@ -1,0 +1,65 @@
+mode: versus
+title: Panics at Setbacks vs Has a Plan B
+description: |-
+  When the plan broke, one panicked and one adjusted.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [setbacks, plan b, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Panic
+  color: '#FF5A6E'
+  counts:
+  - 3
+  - 3
+  - 3
+  - 3
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.4
+  bubbles:
+    0: Gym closed. Ruined!
+    1: Whatever. Done.
+- name: Plan B
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Run outside then.
+    3: Never stopped.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Plan A breaks.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Always have a plan B.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

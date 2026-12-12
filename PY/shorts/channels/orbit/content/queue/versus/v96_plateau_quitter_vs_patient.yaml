@@ -1,0 +1,69 @@
+mode: versus
+title: Quits at the Plateau vs Stays Patient
+description: |-
+  Progress stalled for both. Only one stayed long enough to break through.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [plateau, patience, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Plateau Quitter
+  color: '#FF5A6E'
+  counts:
+  - 40
+  - 60
+  - 60
+  - 60
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.0
+  bubbles:
+    1: Stuck. Pointless.
+    2: Quit.
+- name: Patient
+  color: '#7FD4FF'
+  counts:
+  - 40
+  - 60
+  - 61
+  - 100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Stuck. Keep going.
+    3: Broke through.
+  winner: true
+stages:
+- title: MONTH 1
+  seconds: 5.5
+  caption: 'Max lift in kg:'
+  caption_color: '#E9EEFF'
+- title: MONTH 3
+  seconds: 5.5
+  caption: The plateau.
+  caption_color: '#FFB020'
+- title: MONTH 6
+  seconds: 5.5
+  caption: Still stuck...
+  caption_color: '#FFB020'
+- title: MONTH 12
+  seconds: 5.5
+  caption: Plateaus end.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

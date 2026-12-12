@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Beauty From Leftovers 🌠
+description: |-
+  The Geminid meteors come from dusty debris left behind by an asteroid. What's left behind can still light up the sky.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [geminids, resilience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: December's Geminid meteors are *leftovers*.
+  query: meteor shower
+- text: Dust and rock shed by an *asteroid*.
+  query: asteroid space
+- text: Earth passes through the debris every *year*.
+  query: earth from space
+- text: And it lights up the whole *sky*.
+  query: shooting star
+- text: What's left after a hard time can still *shine*.
+  query: man looking at stars
+- text: Look *up*.
+  query: milky way

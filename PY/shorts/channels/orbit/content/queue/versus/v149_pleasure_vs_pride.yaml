@@ -1,0 +1,63 @@
+mode: versus
+title: Short-Term Pleasure vs Long-Term Pride
+description: |-
+  Pleasure fades by tomorrow. Pride lasts for years.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [pride, delayed gratification, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Pleasure
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 5
+  - 5
+  - 5
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    0: Feels good now!
+    1: Feels bad later.
+- name: Pride
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Hard, but proud.
+    3: Proud for real.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Choose what you'll be proud of.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

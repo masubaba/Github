@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Waiting to Be Chosen
+description: |-
+  Nobody needs to pick you. Pick yourself and start.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [self belief, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop waiting to be *chosen*.
+  query: man waiting
+- text: For permission. For a *sign*.
+  query: rain window
+- text: For someone to say 'you're *ready*'.
+  query: crowd of people
+- text: Pick *yourself*.
+  query: man looking at mirror
+- text: Start before anyone *believes* in you.
+  query: running sunrise
+- text: They'll catch up *later*.
+  query: sunrise mountain top

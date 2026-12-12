@@ -1,0 +1,64 @@
+mode: versus
+title: Multitasker vs Single-Tasker
+description: |-
+  Switching tasks costs focus. One did one thing at a time.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [multitasking, focus, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Multitasker
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.9
+  bubbles:
+    0: Doing 5 things!
+    2: None finished...
+- name: Single-Tasker
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: One thing. Done.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Tasks finished:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Focus beats juggling.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

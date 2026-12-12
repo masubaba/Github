@@ -1,0 +1,63 @@
+mode: versus
+title: Checks the Mirror vs Checks the Logbook
+description: |-
+  The mirror changes slowly. The logbook shows progress every week.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [tracking, gym, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Mirror
+  color: '#B48CFF'
+  counts:
+  - 5
+  - 30
+  - 30
+  - 30
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.1
+  bubbles:
+    0: No change yet...
+    2: Nothing's working.
+- name: Logbook
+  color: '#7FD4FF'
+  counts:
+  - 5
+  - 90
+  - 300
+  - 1100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: +2.5 kg this week.
+    3: Look at that list.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Track what you can measure.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

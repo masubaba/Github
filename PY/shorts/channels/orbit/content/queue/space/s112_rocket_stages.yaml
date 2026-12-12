@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Rockets Drop Pieces of Themselves 🚀
+description: |-
+  Rockets use stages. When a stage runs out of fuel, it's dropped so the rocket carries less weight.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [rocket stages, rockets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Rockets drop pieces of themselves on *purpose*.
+  query: rocket launch
+- text: They're built in *stages*.
+  query: rocket
+- text: When one stage runs out of fuel, it *separates*.
+  query: rocket launch smoke
+- text: Less weight means the rest goes *faster*.
+  query: earth from space
+- text: Some boosters now even land and get *reused*.
+  query: rocket landing
+- text: Follow for more *space* facts.
+  query: stars night sky

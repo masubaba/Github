@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Still Shining After the Peak 💫
+description: |-
+  When a star like the Sun runs out of fuel, it leaves a white dwarf that keeps glowing for billions of years.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [white dwarf, aging, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: When a star like our Sun runs out of *fuel*...
+  query: sunset
+- text: it doesn't just *vanish*.
+  query: stars night sky
+- text: It leaves a white *dwarf*.
+  query: bright star space
+- text: Which keeps glowing for *billions* of years.
+  query: galaxy
+- text: Your best days aren't *only* behind you.
+  query: man looking at horizon
+- text: Keep *glowing*.
+  query: sunrise

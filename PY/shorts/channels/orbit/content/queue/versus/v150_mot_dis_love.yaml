@@ -1,0 +1,76 @@
+mode: versus
+title: Motivation vs Discipline vs Love of the Game
+description: |-
+  Motivation fades. Discipline keeps going. Love makes it feel easy.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [love the process, running, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 5
+  - 25
+  - 25
+  - 25
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.5
+  bubbles:
+    2: Not feeling it.
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Doing it anyway.
+- name: Love
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 100
+  - 340
+  - 1250
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.1
+  bubbles:
+    3: I just love this.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Learn to love the process.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

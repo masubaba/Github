@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Questions to Ask Yourself Every Sunday
+description: |-
+  A weekly check-in to stay on track.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [weekly review, self reflection, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook coffee
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Ask yourself
+  highlight: every Sunday
+- text: 1. What went well this week?
+- text: 2. What wasted my time?
+- text: 3. Did I keep my promises?
+- text: 4. What's my top goal next week?
+- text: 5. What will I do differently?

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Even Astronauts Stay Tethered 🧑‍🚀
+description: |-
+  During spacewalks, astronauts stay attached to the station with safety tethers.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [spacewalk, support, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Astronauts are among the bravest people *alive*.
+  query: astronaut
+- text: Even they stay *tethered*.
+  query: astronaut floating
+- text: Safety lines connect them to the *station*.
+  query: space station
+- text: Asking for support isn't *weakness*.
+  query: friends talking
+- text: It's how you go farther *safely*.
+  query: earth from space
+- text: Find your *tethers*.
+  query: sunrise

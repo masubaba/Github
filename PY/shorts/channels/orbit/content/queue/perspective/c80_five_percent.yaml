@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: You Only See 5% of the Story 🌌
+description: |-
+  Ordinary matter makes up only about 5% of the universe. Most of what's out there can't be seen directly.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [universe, perspective, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Everything you can see is about *5%* of the universe.
+  query: universe galaxies space
+- text: The rest is *hidden*.
+  query: dark night sky
+- text: People are like that *too*.
+  query: crowd of people
+- text: You only see *5%* of their story.
+  query: man walking city
+- text: Be *kind*.
+  query: friends laughing
+- text: And don't judge your life by others' *5%*.
+  query: sunrise

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Raise Your Standards
+description: |-
+  You often get what you accept. Raise the bar a little.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [standards, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You get what you *accept*.
+  query: man looking at mirror
+- text: Accept skipped workouts, you get *more*.
+  query: couch
+- text: Accept late nights, you get *tired* days.
+  query: smartphone scrolling night
+- text: Raise the bar. Just a *little*.
+  query: barbell
+- text: Then raise it *again*.
+  query: weightlifting
+- text: Standards shape *lives*.
+  query: sunrise mountain top

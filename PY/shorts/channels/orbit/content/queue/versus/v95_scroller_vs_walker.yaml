@@ -1,0 +1,65 @@
+mode: versus
+title: Doom-Scroller vs Evening Walker
+description: |-
+  Same 30 minutes after dinner. Very different year.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [walking, screen time, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Scroller
+  color: '#FF5A6E'
+  counts:
+  - 30
+  - 900
+  - 3000
+  - 10950
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 2.0
+  bubbles:
+    0: Just checking...
+    3: Feel worse, somehow
+- name: Walker
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    1: Clear head.
+    3: 1,095 km walked.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Minutes scrolled vs km walked:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Take the walk.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

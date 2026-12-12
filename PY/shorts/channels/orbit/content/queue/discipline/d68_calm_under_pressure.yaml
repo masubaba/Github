@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Stay Calm Under Pressure
+description: |-
+  Simple ways to stay steady when it counts. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [calm, pressure, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm lake
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Stay calm
+  highlight: under pressure
+- text: 1. Slow your breathing, long exhale
+- text: 2. Focus on the next small step
+- text: 3. Prepare so nerves have less room
+- text: 4. Talk to yourself like a coach
+- text: 5. Remember past times you handled it

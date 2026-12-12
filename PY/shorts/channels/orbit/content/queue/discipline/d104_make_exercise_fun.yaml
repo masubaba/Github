@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Ways to Make Exercise Fun
+description: |-
+  If you enjoy it, you'll keep doing it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [exercise, fun, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: friends running
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Make exercise
+  highlight: fun
+- text: 1. Play a sport with friends
+- text: 2. New playlist every week
+- text: 3. Try different activities
+- text: 4. Set small challenges
+- text: 5. Train outside sometimes

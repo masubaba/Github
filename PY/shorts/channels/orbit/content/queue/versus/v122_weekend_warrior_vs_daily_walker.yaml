@@ -1,0 +1,64 @@
+mode: versus
+title: Weekend Warrior vs Daily Walker
+description: |-
+  Big sessions on weekends versus a little every day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [walking, consistency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Weekend Warrior
+  color: '#FFB020'
+  counts:
+  - 0
+  - 80
+  - 200
+  - 500
+  states:
+  - 'off'
+  - 'on'
+  - 'off'
+  - 'on'
+  speed: 1.5
+  bubbles:
+    1: 20 km Saturday!
+    2: Too sore. Skip.
+- name: Daily Walker
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Never sore. No skips.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Kilometers:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: A little daily wins.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

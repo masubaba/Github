@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Walk Away From What Drains You
+description: |-
+  Some habits and places leave you empty. Notice them and step back.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [energy, boundaries, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Notice what *drains* you.
+  query: man tired
+- text: The endless *scrolling*.
+  query: smartphone scrolling night
+- text: The *negative* talks.
+  query: people arguing
+- text: The *late* nights for nothing.
+  query: city lights night
+- text: You don't owe them your *energy*.
+  query: man walking alone
+- text: Walk *away*. Build instead.
+  query: sunrise road

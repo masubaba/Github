@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Seven Earth-Sized Planets Around One Star 🌍
+description: |-
+  TRAPPIST-1 is a small, cool star about 40 light-years away with seven roughly Earth-sized planets, several in or near its habitable zone.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [trappist-1, exoplanets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: One star has *seven* Earth-sized planets.
+  query: planet in space
+- text: It's called *TRAPPIST-1*.
+  query: red star
+- text: It's about *40* light-years away.
+  query: stars night sky
+- text: The star is small and *cool*.
+  query: red dwarf star
+- text: Several planets may be in its *habitable* zone.
+  query: earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

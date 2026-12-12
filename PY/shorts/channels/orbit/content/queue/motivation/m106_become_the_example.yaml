@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Become the Example
+description: |-
+  You don't have to tell people how to live. Show them.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [leadership, example, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You don't need to *lecture* anyone.
+  query: people talking
+- text: Just be the *example*.
+  query: man running
+- text: Train *consistently*.
+  query: gym
+- text: Keep your *word*.
+  query: handshake
+- text: People notice what you *do*.
+  query: crowd of people
+- text: Way more than what you *say*.
+  query: sunrise

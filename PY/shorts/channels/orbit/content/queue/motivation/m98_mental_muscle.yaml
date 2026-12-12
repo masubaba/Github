@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Mental Strength Is a Muscle
+description: |-
+  Doing hard things on purpose can build mental toughness over time.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [mental strength, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Mental strength works like a *muscle*.
+  query: weightlifting
+- text: It grows when you *use* it.
+  query: gym
+- text: Do one hard thing on *purpose*.
+  query: running rain
+- text: Every *day*.
+  query: calendar
+- text: Small hard things build a strong *mind*.
+  query: mountain climb
+- text: Start your *training*.
+  query: sunrise

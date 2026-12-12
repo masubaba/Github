@@ -1,0 +1,65 @@
+mode: versus
+title: 'Rage Quitter vs Calm Learner: Learning Chess ♟️'
+description: |-
+  Both lost. One quit angry, one studied the loss.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [chess, learning, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Rage Quitter
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 5
+  - 5
+  - 5
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.4
+  bubbles:
+    0: This game is rigged!
+    1: Uninstalled.
+- name: Calm Learner
+  color: '#7FD4FF'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Why did I lose?
+    3: Much better now.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Games reviewed:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Every loss is a lesson.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Summer Has Shooting Stars ☄️
+description: |-
+  The Perseid meteor shower peaks every August, when Earth passes through debris left by Comet Swift–Tuttle.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [perseids, meteor shower, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Every August, the sky fills with shooting *stars*.
+  query: meteor shower
+- text: That's the *Perseid* meteor shower.
+  query: shooting star
+- text: Earth passes through dust from Comet *Swift-Tuttle*.
+  query: comet night sky
+- text: Tiny grains burn up in our *atmosphere*.
+  query: meteor
+- text: Best seen from a dark place after *midnight*.
+  query: night sky mountain
+- text: Follow for more *space* facts.
+  query: stars night sky

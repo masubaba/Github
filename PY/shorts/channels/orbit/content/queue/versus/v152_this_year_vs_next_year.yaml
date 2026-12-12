@@ -1,0 +1,65 @@
+mode: versus
+title: This Year's Habits vs Next Year's Habits
+description: |-
+  Same you, two choices. Which year will you have?
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [new year, habits, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Same Habits
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Same as last year.
+    3: Same again.
+- name: New Habits
+  color: '#FFB020'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Starting now.
+    3: Different person.
+  winner: true
+stages:
+- title: JANUARY
+  seconds: 5.5
+  caption: 'Push-ups done:'
+  caption_color: '#E9EEFF'
+- title: FEBRUARY
+  seconds: 5.5
+- title: APRIL
+  seconds: 5.5
+- title: DECEMBER
+  seconds: 5.5
+  caption: Which year will you have?
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

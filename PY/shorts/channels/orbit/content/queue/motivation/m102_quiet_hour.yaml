@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Find One Quiet Hour
+description: |-
+  One hour with no noise can change the direction of your life.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [focus, deep work, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Find one quiet *hour*.
+  query: calm room morning
+- text: No phone. No *noise*.
+  query: smartphone face down
+- text: Just you and the thing that *matters*.
+  query: man writing notebook
+- text: One hour a day is 365 hours a *year*.
+  query: calendar
+- text: That's enough to change your *direction*.
+  query: two roads
+- text: Find your *hour*.
+  query: sunrise

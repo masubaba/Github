@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Even Light Takes Time ⚡
+description: |-
+  Light from the Sun takes about 8 minutes to reach us. Even the fastest thing in the universe needs time.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [patience, light, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Light is the fastest thing in the *universe*.
+  query: light beam dark
+- text: Even light takes about *8* minutes to arrive from the Sun.
+  query: sun
+- text: Years to reach us from other *stars*.
+  query: stars night sky
+- text: If light needs time, so do *you*.
+  query: man looking at horizon
+- text: Results are *traveling*.
+  query: running road
+- text: Be *patient*.
+  query: sunrise

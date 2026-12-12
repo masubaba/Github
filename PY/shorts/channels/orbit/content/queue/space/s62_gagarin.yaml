@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The First Human in Space Flew for 108 Minutes 🚀
+description: |-
+  On 12 April 1961, Yuri Gagarin became the first human in space, orbiting Earth once in about 108 minutes.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [yuri gagarin, space history, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The first human in space flew for just *108* minutes.
+  query: earth from space
+- text: His name was Yuri *Gagarin*.
+  query: astronaut
+- text: The date was April 12, *1961*.
+  query: rocket launch
+- text: He orbited Earth *once*.
+  query: satellite orbiting earth
+- text: Those minutes changed *history*.
+  query: stars
+- text: Follow for more *space* facts.
+  query: stars night sky

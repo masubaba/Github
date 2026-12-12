@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Doing More With Less ☀️
+description: |-
+  NASA's Juno runs on solar power at Jupiter, where sunlight is about 25 times weaker than at Earth.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [juno, resourcefulness, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: At Jupiter, sunlight is about *25 times* weaker.
+  query: jupiter
+- text: NASA's Juno still runs on *solar* power.
+  query: solar panels
+- text: It just uses really big *panels*.
+  query: spacecraft in space
+- text: Less light. Still *working*.
+  query: dark night sky
+- text: You don't need perfect *conditions*.
+  query: man training alone
+- text: Use what you *have*.
+  query: sunrise

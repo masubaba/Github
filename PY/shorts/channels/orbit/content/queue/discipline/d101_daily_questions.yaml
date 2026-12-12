@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: 3 Questions for a Disciplined Day
+description: |-
+  Ask these every morning and night.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [self reflection, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise window
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Questions for a
+  highlight: disciplined day
+- text: 'Morning: What''s the one thing today?'
+- text: 'Morning: What could distract me?'
+- text: 'Night: Did I keep my word?'
+- text: 'Night: What will I improve tomorrow?'
+- text: Simple. Daily. Powerful

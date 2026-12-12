@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Preparation Is Your Heat Shield ☀️
+description: |-
+  Parker Solar Probe flies close to the Sun behind a carbon heat shield about 11 cm thick. Preparation protects you when things heat up.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [parker solar probe, preparation, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: One spacecraft flies closer to the Sun than any *other*.
+  query: sun
+- text: It survives behind a heat shield about *11 cm* thick.
+  query: spacecraft in space
+- text: Engineers built it long before the *heat*.
+  query: laboratory
+- text: That's what preparation *is*.
+  query: man writing notebook
+- text: Build your shield *before* the pressure.
+  query: gym
+- text: Then fly *close* to the fire.
+  query: sun surface

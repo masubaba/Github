@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: A Small Star With Seven Worlds 🌍
+description: |-
+  TRAPPIST-1 is a small, dim star, yet it has seven roughly Earth-sized planets.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [trappist-1, small, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: TRAPPIST-1 is a small, dim *star*.
+  query: red dwarf star
+- text: Much smaller than our *Sun*.
+  query: sun
+- text: Yet it has *seven* Earth-sized planets.
+  query: planet in space
+- text: Small doesn't mean *empty*.
+  query: stars night sky
+- text: You don't need to be big to build a *world*.
+  query: man writing notebook
+- text: Start *building*.
+  query: sunrise

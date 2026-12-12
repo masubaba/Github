@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You're Doing Better Than You Think
+description: |-
+  If you're trying to improve, you're already ahead of where you were.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [encouragement, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You're doing better than you *think*.
+  query: sunrise
+- text: You're here, trying to *improve*.
+  query: man looking at horizon
+- text: That already *counts*.
+  query: notebook checklist
+- text: Progress hides when you look too *close*.
+  query: man looking at mirror
+- text: Step back. Look at last *year*.
+  query: time lapse sky
+- text: See? Keep *going*.
+  query: running sunrise

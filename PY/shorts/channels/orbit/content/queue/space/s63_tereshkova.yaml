@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The First Woman in Space 👩‍🚀
+description: |-
+  In June 1963, Valentina Tereshkova became the first woman in space, orbiting Earth 48 times in nearly three days.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [valentina tereshkova, space history, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The first woman in space flew in *1963*.
+  query: astronaut
+- text: Her name was Valentina *Tereshkova*.
+  query: rocket launch
+- text: She orbited Earth *48* times.
+  query: earth from space
+- text: Her flight lasted almost *three* days.
+  query: time lapse night sky
+- text: She flew *solo*.
+  query: spacecraft in space
+- text: Follow for more *space* facts.
+  query: stars night sky

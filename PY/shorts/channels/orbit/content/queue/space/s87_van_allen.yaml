@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Earth's Radiation Belts Were Found by the First US Satellite 🛰️
+description: |-
+  In 1958, Explorer 1, the first US satellite, helped discover the Van Allen radiation belts, zones of charged particles trapped by Earth's magnetic field.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [van allen belts, explorer 1, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Earth is wrapped in invisible *radiation* belts.
+  query: earth from space
+- text: They're called the Van Allen *belts*.
+  query: atmosphere from space
+- text: They trap charged particles in Earth's magnetic *field*.
+  query: northern lights
+- text: They were discovered in *1958*.
+  query: old satellite
+- text: With help from Explorer 1, the first US *satellite*.
+  query: rocket launch
+- text: Follow for more *space* facts.
+  query: stars night sky

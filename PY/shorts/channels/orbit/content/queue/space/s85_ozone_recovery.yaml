@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Ozone Hole Is Healing 🌍
+description: |-
+  After the 1987 Montreal Protocol phased out ozone-damaging chemicals, the ozone layer has been slowly recovering. Scientists expect it to return to 1980 levels over the coming decades.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [ozone layer, earth, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The ozone hole is slowly *healing*.
+  query: earth from space
+- text: Ozone high above us blocks harmful *UV* light.
+  query: sun rays
+- text: Certain chemicals were thinning *it*.
+  query: atmosphere from space
+- text: In 1987, countries agreed to phase them *out*.
+  query: handshake
+- text: It's expected to recover over the coming *decades*.
+  query: blue sky
+- text: Follow for more *space* facts.
+  query: stars night sky

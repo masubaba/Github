@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Handle Failure
+description: |-
+  Failure hurts. Here's how to use it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [failure, resilience, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: rain window
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to handle
+  highlight: failure
+- text: 1. Feel it, don't hide it
+- text: 2. Ask what you can learn
+- text: 3. Separate the result from you
+- text: 4. Make one small next move
+- text: 5. Try again, smarter

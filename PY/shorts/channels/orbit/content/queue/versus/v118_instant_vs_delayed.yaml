@@ -1,0 +1,63 @@
+mode: versus
+title: Instant Gratification vs Delayed Gratification
+description: |-
+  One chose what felt good now. One chose what pays later.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [delayed gratification, patience, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Instant
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 10
+  - 10
+  - 10
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    0: Feels good NOW.
+    2: Nothing to show.
+- name: Delayed
+  color: '#7FD4FF'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Later is better.
+    3: Paid off.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Wait for the better reward.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

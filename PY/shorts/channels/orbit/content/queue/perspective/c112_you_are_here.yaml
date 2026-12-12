@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: You Are Here 📍
+description: |-
+  Out of hundreds of billions of galaxies, on one planet around one star, here you are. Make it count.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [perspective, gratitude, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Hundreds of billions of *galaxies*.
+  query: universe galaxies space
+- text: One galaxy. One *star*.
+  query: milky way
+- text: One small blue *planet*.
+  query: earth from space
+- text: And out of all of it, *you're* here.
+  query: man looking at stars
+- text: That's *rare*.
+  query: stars night sky
+- text: Make it *count*.
+  query: sunrise

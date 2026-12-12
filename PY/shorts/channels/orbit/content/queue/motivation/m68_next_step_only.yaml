@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Staring at the Top of the Mountain
+description: |-
+  Looking at the whole climb can freeze you. Focus on the next step.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [focus, big goals, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop staring at the *top*.
+  query: mountain top
+- text: It looks *impossible* from here.
+  query: mountain climber
+- text: Look at your *feet*.
+  query: hiking boots
+- text: Just the next *step*.
+  query: mountain path
+- text: Then the one after *that*.
+  query: hiking
+- text: That's how every summit is *reached*.
+  query: sunrise mountain top

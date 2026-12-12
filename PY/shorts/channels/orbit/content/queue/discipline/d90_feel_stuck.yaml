@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: What to Do When You Feel Stuck
+description: |-
+  Small moves to get unstuck.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [stuck, motivation, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: foggy road
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: When you
+  highlight: feel stuck
+- text: 1. Change your environment
+- text: 2. Shrink the next step
+- text: 3. Talk to someone
+- text: 4. Move your body
+- text: 5. Do one thing you've been avoiding

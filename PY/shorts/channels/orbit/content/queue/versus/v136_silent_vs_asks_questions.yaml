@@ -1,0 +1,65 @@
+mode: versus
+title: Never Asks Questions vs Asks in Class
+description: |-
+  One question can save hours of confusion.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [students, asking questions, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Stays Silent
+  color: '#B48CFF'
+  counts:
+  - 1
+  - 20
+  - 60
+  - 150
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    0: Don't look dumb...
+    3: Still confused.
+- name: Asks
+  color: '#FFB020'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1000
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Wait, why is that?
+    2: Now I get it.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Topics understood:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: FINALS
+  seconds: 5.5
+  caption: Ask the question.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

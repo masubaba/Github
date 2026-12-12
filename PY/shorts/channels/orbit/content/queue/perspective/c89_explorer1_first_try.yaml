@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The First Try Can Discover Something Big 🛰️
+description: |-
+  Explorer 1, the first US satellite, helped discover Earth's Van Allen radiation belts in 1958.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [explorer 1, first try, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: America's very first satellite found something *big*.
+  query: rocket launch
+- text: Explorer 1 launched in *1958*.
+  query: old satellite
+- text: It helped discover Earth's radiation *belts*.
+  query: earth from space
+- text: On its *first* mission.
+  query: satellite orbiting earth
+- text: Your first try might teach you *more* than you expect.
+  query: man writing notebook
+- text: So *try*.
+  query: sunrise

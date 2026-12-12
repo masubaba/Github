@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Get Comfortable Being Bored
+description: |-
+  Mastery is often boring. Learn to tolerate repetition.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [boredom, mastery, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Want to get great at something?
+  query: piano practice
+- text: Get comfortable being *bored*.
+  query: running track
+- text: Same drills. Same *basics*.
+  query: basketball practice
+- text: Over and *over*.
+  query: gym
+- text: Most quit when it gets *boring*.
+  query: couch
+- text: That's where great *starts*.
+  query: sunrise

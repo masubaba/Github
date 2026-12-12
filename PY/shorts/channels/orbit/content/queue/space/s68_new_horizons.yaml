@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: It Took Nine Years to Reach Pluto 🛰️
+description: |-
+  NASA's New Horizons launched in 2006 and flew past Pluto in July 2015. In 2019 it flew past Arrokoth, the most distant object ever explored up close.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [new horizons, pluto, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: It took over *nine* years to reach Pluto.
+  query: pluto planet
+- text: New Horizons launched in *2006*.
+  query: rocket launch
+- text: It flew past Pluto in July *2015*.
+  query: planet surface
+- text: Then it visited an even farther object, *Arrokoth*.
+  query: asteroid space
+- text: The most distant world ever explored up *close*.
+  query: deep space
+- text: Follow for more *space* facts.
+  query: stars night sky

@@ -1,0 +1,63 @@
+mode: versus
+title: Negative Friends vs Driven Friends
+description: |-
+  The people around you shape what feels normal.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [friends, environment, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Negative Group
+  color: '#B48CFF'
+  counts:
+  - 2
+  - 4
+  - 4
+  - 4
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.9
+  bubbles:
+    0: Running's for nerds
+    1: Okay, I'll stop.
+- name: Driven Group
+  color: '#FFB020'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Run with us!
+    3: We all improved.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: You become your circle.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

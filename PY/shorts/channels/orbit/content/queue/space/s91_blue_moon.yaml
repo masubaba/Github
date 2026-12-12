@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Blue Moon Isn't Blue 🔵
+description: |-
+  A 'blue moon' usually means the second full Moon in one calendar month. It happens about every two to three years, and the Moon doesn't look blue.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [blue moon, moon, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A blue moon isn't actually *blue*.
+  query: full moon night sky
+- text: It usually means a second full Moon in one *month*.
+  query: calendar
+- text: It happens about every two to three *years*.
+  query: moon
+- text: That's where 'once in a blue moon' comes *from*.
+  query: moon closeup
+- text: The Moon looks the same as *always*.
+  query: moonlight ocean
+- text: Follow for more *space* facts.
+  query: stars night sky

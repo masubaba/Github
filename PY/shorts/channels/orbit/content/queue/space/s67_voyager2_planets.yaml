@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Only One Spacecraft Has Visited Uranus and Neptune 🪐
+description: |-
+  Voyager 2 is the only spacecraft to have visited Uranus (1986) and Neptune (1989).
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [voyager 2, uranus, neptune, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Only one spacecraft has visited Uranus and *Neptune*.
+  query: neptune planet
+- text: Its name is *Voyager 2*.
+  query: voyager spacecraft
+- text: It flew past Uranus in *1986*.
+  query: uranus planet
+- text: And Neptune in *1989*.
+  query: deep space
+- text: No one has gone *back* since.
+  query: stars
+- text: Follow for more *space* facts.
+  query: stars night sky

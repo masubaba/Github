@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: How Many Galaxies Are There? 🌌
+description: |-
+  Estimates suggest the observable universe contains hundreds of billions of galaxies, possibly up to around two trillion.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [galaxies, universe, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: How many galaxies *exist*?
+  query: galaxies
+- text: Not millions. *Hundreds of billions*.
+  query: universe galaxies space
+- text: Some estimates go up to about *two trillion*.
+  query: deep space
+- text: Each one can hold billions of *stars*.
+  query: milky way
+- text: And that's just the part we can *see*.
+  query: stars night sky
+- text: Follow for more *space* facts.
+  query: stars night sky

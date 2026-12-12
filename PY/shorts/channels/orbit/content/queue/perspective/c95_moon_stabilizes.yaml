@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Right People Keep You Steady 🌙
+description: |-
+  Scientists think the Moon helps stabilize the tilt of Earth's axis, keeping our climate more stable over long periods.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [moon, relationships, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Earth has a quiet *partner*.
+  query: moon in space
+- text: Scientists think the Moon helps keep Earth's tilt *steady*.
+  query: earth from space
+- text: That steadiness helps keep our climate more *stable*.
+  query: calm ocean
+- text: The right people do that for *you*.
+  query: friends talking
+- text: They keep you from *wobbling*.
+  query: spinning globe
+- text: Keep them *close*.
+  query: sunrise

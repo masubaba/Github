@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: One Bad Day Doesn't Ruin Anything
+description: |-
+  A slip is not a fall. Get back to normal at the next chance.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [setbacks, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Had a bad day?
+  query: rain window
+- text: Skipped the gym. Ate badly. Wasted *hours*.
+  query: couch
+- text: That doesn't ruin your *week*.
+  query: calendar
+- text: Only giving up *does*.
+  query: storm clouds
+- text: Next choice. Make it *good*.
+  query: gym
+- text: That's all it *takes*.
+  query: sunrise

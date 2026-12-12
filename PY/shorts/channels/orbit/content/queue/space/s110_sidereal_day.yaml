@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Day on Earth Isn't Exactly 24 Hours 🌍
+description: |-
+  Earth spins once relative to the stars in about 23 hours 56 minutes. The 24-hour day is measured from Sun to Sun, because Earth also moves along its orbit.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [earth rotation, time, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Earth doesn't spin once every 24 *hours*.
+  query: earth rotating
+- text: Relative to the stars, it's about 23 hours 56 *minutes*.
+  query: star trails
+- text: But Earth also moves along its *orbit*.
+  query: solar system
+- text: So it spins a little extra to face the Sun *again*.
+  query: sunrise earth from space
+- text: That's our *24-hour* day.
+  query: clock ticking
+- text: Follow for more *space* facts.
+  query: stars night sky

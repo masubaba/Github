@@ -1,0 +1,66 @@
+mode: versus
+title: 20-Task To-Do List vs 3-Task List
+description: |-
+  A long list feels productive. A short list gets finished.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [to do list, productivity, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: 20 Tasks
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 2
+  - 5
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.6
+  bubbles:
+    0: So much to do!
+    2: Always behind.
+- name: 3 Tasks
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: All done. Again.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Days fully completed:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+  caption: 'Long list: 0. Short list: 30.'
+  caption_color: '#E9EEFF'
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Finish beats overload.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

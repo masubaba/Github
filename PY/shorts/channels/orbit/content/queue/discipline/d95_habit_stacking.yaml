@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Habit Stacking Examples That Work
+description: |-
+  Attach new habits to ones you already have.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [habit stacking, habits, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook coffee
+  label: HABIT SCIENCE
+  accent: '0xFF3B3B'
+scenes:
+- text: Habit stacking
+  highlight: examples
+- text: 1. After coffee, read 5 pages
+- text: 2. After brushing teeth, 10 push-ups
+- text: 3. After dinner, a 10-minute walk
+- text: 4. After waking, drink water
+- text: 5. Before bed, plan tomorrow

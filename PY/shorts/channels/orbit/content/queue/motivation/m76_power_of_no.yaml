@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Power of Saying No
+description: |-
+  Every yes takes time from something else. Protect your priorities.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [boundaries, focus, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Every *yes* costs something.
+  query: calendar
+- text: Your time. Your energy. Your *focus*.
+  query: clock ticking
+- text: Saying no isn't *rude*.
+  query: man walking alone
+- text: It's how you protect what *matters*.
+  query: notebook desk
+- text: No to distractions. Yes to your *goals*.
+  query: gym
+- text: Learn to say *no*.
+  query: sunrise

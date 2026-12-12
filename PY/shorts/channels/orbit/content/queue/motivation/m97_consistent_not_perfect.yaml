@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Be Consistent, Not Perfect
+description: |-
+  Perfect is fragile. Consistent is strong.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [consistency, perfectionism, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop trying to be *perfect*.
+  query: man thinking
+- text: Perfect breaks the first time you *slip*.
+  query: broken glass
+- text: Consistent *bends*.
+  query: tree in wind
+- text: Then keeps *going*.
+  query: running road
+- text: Aim for *most* days.
+  query: calendar
+- text: Not *all* of them.
+  query: sunrise

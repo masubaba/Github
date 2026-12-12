@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: What a Good Gym Session Looks Like 🏋️
+description: |-
+  A simple structure for any workout. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [workout structure, gym, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: gym weights
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: A good gym
+  highlight: session
+- text: 1. Warm up 5-10 minutes
+- text: 2. Main lift first, fresh
+- text: 3. A few accessory exercises
+- text: 4. Write down what you did
+- text: 5. Cool down and go home

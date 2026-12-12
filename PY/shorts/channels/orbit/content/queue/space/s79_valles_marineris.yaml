@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Mars Has a Canyon That Would Cross a Continent 🏜️
+description: |-
+  Valles Marineris on Mars is about 4,000 km long and up to about 7 km deep, dwarfing the Grand Canyon.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [valles marineris, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Mars has a canyon that would cross a *continent*.
+  query: canyon
+- text: It's called Valles *Marineris*.
+  query: mars surface
+- text: It's about *4,000 km* long.
+  query: red desert dunes
+- text: Up to about *7 km* deep.
+  query: cliff
+- text: It makes the Grand Canyon look *tiny*.
+  query: grand canyon
+- text: Follow for more *space* facts.
+  query: stars night sky

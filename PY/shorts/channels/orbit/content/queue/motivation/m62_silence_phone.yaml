@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Silence Your Phone. Hear Your Goals.
+description: |-
+  With fewer notifications, it's easier to hear what you actually want.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [focus, phone, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your phone buzzes about a hundred times a *day*.
+  query: smartphone notifications
+- text: Every buzz pulls you *away*.
+  query: man distracted phone
+- text: Your goals don't *buzz*.
+  query: notebook desk
+- text: They wait *quietly*.
+  query: calm lake
+- text: Silence the noise for one *hour*.
+  query: smartphone face down
+- text: You might finally hear what you *want*.
+  query: sunrise

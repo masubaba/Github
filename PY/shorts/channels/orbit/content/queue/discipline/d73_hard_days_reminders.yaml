@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Things to Remember on Hard Days
+description: |-
+  Read this when today feels heavy.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [hard days, encouragement, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: rain window night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Remember this
+  highlight: on hard days
+- text: 1. This feeling will pass
+- text: 2. You've survived every hard day so far
+- text: 3. Small effort still counts
+- text: 4. Rest is allowed
+- text: 5. Tomorrow is a new try

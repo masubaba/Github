@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: It's Not You. It's the Air ✨
+description: |-
+  Stars twinkle because Earth's moving air bends their light. The stars themselves shine steadily.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [stars, self doubt, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Stars look like they *flicker*.
+  query: stars night sky
+- text: But they shine *steadily*.
+  query: bright star space
+- text: The flicker comes from our moving *air*.
+  query: heat haze
+- text: Sometimes your doubt isn't about *you*.
+  query: man thinking
+- text: It's the noise *around* you.
+  query: busy city street
+- text: Keep shining *steady*.
+  query: space station

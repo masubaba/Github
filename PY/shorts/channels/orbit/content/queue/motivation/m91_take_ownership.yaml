@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Own Everything You Can Control
+description: |-
+  You can't control everything, but you can own your response.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [ownership, mindset, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You can't control *everything*.
+  query: storm clouds
+- text: Not the weather. Not other *people*.
+  query: crowd of people
+- text: But you can control your *effort*.
+  query: gym
+- text: Your *habits*.
+  query: notebook checklist
+- text: Your *response*.
+  query: man meditating
+- text: Own *that*.
+  query: sunrise

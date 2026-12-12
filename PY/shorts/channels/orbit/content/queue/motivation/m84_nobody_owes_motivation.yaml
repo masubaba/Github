@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Nobody Owes You Motivation
+description: |-
+  Motivation isn't delivered. You build it through action.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [motivation, responsibility, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Nobody owes you *motivation*.
+  query: empty gym
+- text: Not a video. Not a *coach*.
+  query: smartphone
+- text: Not your *friends*.
+  query: friends talking
+- text: Motivation is *built*.
+  query: weightlifting
+- text: By keeping small *promises*.
+  query: notebook checklist
+- text: Start building *yours*.
+  query: sunrise

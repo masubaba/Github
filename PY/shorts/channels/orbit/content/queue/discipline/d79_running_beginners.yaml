@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Running Rules for Beginners 🏃
+description: |-
+  Start running without burning out. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [running, beginner, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: running park
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Running rules
+  highlight: for beginners
+- text: 1. Start with run-walk intervals
+- text: 2. Go slow enough to talk
+- text: 3. Add distance gradually
+- text: 4. Rest days matter
+- text: 5. Good shoes help

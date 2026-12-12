@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Even the Universe Keeps Growing 🔭
+description: |-
+  Since the 1920s we've known the universe is expanding. Growth is built into the cosmos.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [universe, growth, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The universe isn't *standing* still.
+  query: universe galaxies space
+- text: It's *expanding*.
+  query: galaxies
+- text: Every moment, space gets a little *bigger*.
+  query: deep space
+- text: Growth is built into the *cosmos*.
+  query: nebula space
+- text: Why should *you* stay the same?
+  query: man looking at mirror
+- text: Keep *growing*.
+  query: sunrise

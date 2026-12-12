@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: You Travel About 940 Million Km Every Year 🌍
+description: |-
+  Earth travels roughly 940 million km around the Sun each year. You're always moving. Choose a direction.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth orbit, direction, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Every year, you travel about *940 million* km.
+  query: earth from space
+- text: That's Earth's trip around the *Sun*.
+  query: solar system
+- text: You're always moving *anyway*.
+  query: milky way
+- text: The question is where *you're* going.
+  query: man looking at horizon
+- text: Choose a *direction*.
+  query: two roads
+- text: Then *go*.
+  query: sunrise road

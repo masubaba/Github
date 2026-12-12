@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Be Grateful You Get to Train
+description: |-
+  Being able to move, train and learn is a gift many people don't have.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [gratitude, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You don't *have* to train.
+  query: gym
+- text: You *get* to.
+  query: running sunrise
+- text: Legs that run. Lungs that *breathe*.
+  query: running road
+- text: A mind that can *learn*.
+  query: man reading book
+- text: Not everyone has *that*.
+  query: calm field
+- text: Don't waste it. *Use* it.
+  query: sunrise mountain top

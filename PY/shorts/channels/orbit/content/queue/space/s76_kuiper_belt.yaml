@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: There's a Huge Icy Zone Beyond Neptune 🧊
+description: |-
+  The Kuiper Belt is a vast region of icy bodies beyond Neptune. Pluto is one of its largest members.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [kuiper belt, pluto, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Beyond Neptune, there's a huge *icy* zone.
+  query: ice closeup
+- text: It's called the Kuiper *Belt*.
+  query: deep space
+- text: It's full of frozen *leftovers* from the Solar System's birth.
+  query: asteroid space
+- text: '*Pluto* lives there.'
+  query: pluto planet
+- text: Some short-period comets come from there too.
+  query: comet night sky
+- text: Follow for more *space* facts.
+  query: stars night sky

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: One Day on the Moon Lasts a Month 🌙
+description: |-
+  From sunrise to sunrise, a day on the Moon lasts about 29.5 Earth days, so each spot gets about two weeks of daylight and two weeks of night.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, lunar day, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: One day on the Moon lasts about a *month*.
+  query: moon
+- text: Sunrise to sunrise takes about *29.5* Earth days.
+  query: moon in space
+- text: That's about two weeks of *daylight*.
+  query: moon surface
+- text: Followed by two weeks of *night*.
+  query: dark night sky
+- text: The same cycle gives us the Moon's *phases*.
+  query: full moon night sky
+- text: Follow for more *space* facts.
+  query: stars night sky

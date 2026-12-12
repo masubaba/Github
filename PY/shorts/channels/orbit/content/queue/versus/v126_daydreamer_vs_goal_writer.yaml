@@ -1,0 +1,65 @@
+mode: versus
+title: Daydreamer vs Goal Writer
+description: |-
+  One imagined the goal. One wrote it down with a plan.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [goal setting, writing goals, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Daydreamer
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Imagine if...
+    3: Still imagining.
+- name: Goal Writer
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 12
+  - 42
+  - 156
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Written. Planned.
+    3: Goal reached.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Steps completed:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+  caption: A goal on paper gets real.
+  caption_color: '#5BE38C'
+- title: WEEK 52
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

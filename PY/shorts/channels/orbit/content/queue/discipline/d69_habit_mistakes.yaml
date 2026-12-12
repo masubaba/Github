@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Beginner Mistakes With Habits
+description: |-
+  Why most new habits fail early, and how to avoid it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [habits, mistakes, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook coffee
+  label: HABIT SCIENCE
+  accent: '0xFF3B3B'
+scenes:
+- text: Habit mistakes
+  highlight: beginners make
+- text: 1. Starting too big
+- text: 2. Changing 10 things at once
+- text: 3. Relying on motivation
+- text: 4. Quitting after one missed day
+- text: 5. Not tracking anything

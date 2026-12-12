@@ -1,0 +1,65 @@
+mode: versus
+title: Gossip Videos vs Learning on Walks
+description: |-
+  Same headphones, same 30 minutes. Different year.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [podcasts, learning, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Gossip Videos
+  color: '#B48CFF'
+  counts:
+  - 30
+  - 900
+  - 3000
+  - 10950
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.6
+  bubbles:
+    0: Did you see this?!
+    3: Learned nothing.
+- name: Learning Walk
+  color: '#5BE38C'
+  counts:
+  - 30
+  - 900
+  - 3000
+  - 10950
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: Great episode today.
+    3: 182 hours learned.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Minutes spent:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Feed your mind on the move.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

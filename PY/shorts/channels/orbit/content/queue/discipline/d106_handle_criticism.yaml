@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Handle Criticism
+description: |-
+  Take what helps, leave what doesn't.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [criticism, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm lake
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to handle
+  highlight: criticism
+- text: 1. Pause before you react
+- text: '2. Ask: is any of it true?'
+- text: 3. Consider who it's from
+- text: 4. Keep what helps you grow
+- text: 5. Let the rest go

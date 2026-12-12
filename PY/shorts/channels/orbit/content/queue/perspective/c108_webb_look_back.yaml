@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Look Back to See Clearly 🔭
+description: |-
+  The James Webb Space Telescope sees ancient light from galaxies billions of years ago, helping us understand how everything began.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [james webb, reflection, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Webb looks *back* in time.
+  query: telescope
+- text: It sees light that left galaxies over *13 billion* years ago.
+  query: galaxies
+- text: Looking back helps us understand *now*.
+  query: universe galaxies space
+- text: Look back at your *year*.
+  query: notebook writing
+- text: What worked? What *didn't*?
+  query: man thinking
+- text: Then plan *forward*.
+  query: sunrise

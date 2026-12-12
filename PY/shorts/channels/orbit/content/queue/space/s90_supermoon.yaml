@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: What Is a Supermoon, Really? 🌕
+description: |-
+  A supermoon is a full Moon near its closest point to Earth. It can look up to about 14% bigger and 30% brighter than a full Moon at its farthest.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [supermoon, moon, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: What is a *supermoon*?
+  query: full moon night sky
+- text: A full Moon close to its nearest point to *Earth*.
+  query: moon in space
+- text: It can look up to *14%* bigger.
+  query: moon closeup
+- text: And about *30%* brighter.
+  query: moonlight ocean
+- text: Compared to a full Moon at its *farthest*.
+  query: full moon
+- text: Follow for more *space* facts.
+  query: stars night sky

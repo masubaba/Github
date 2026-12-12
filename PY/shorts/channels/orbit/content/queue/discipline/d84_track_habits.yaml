@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Track Your Habits
+description: |-
+  What gets tracked often gets done.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [habit tracking, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook checklist
+  label: HABIT SCIENCE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to track
+  highlight: your habits
+- text: 1. Pick 1-3 habits only
+- text: 2. Use a simple calendar or app
+- text: 3. Mark it right after doing it
+- text: 4. Never miss twice
+- text: 5. Review weekly

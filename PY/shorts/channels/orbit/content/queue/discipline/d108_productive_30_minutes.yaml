@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Be Productive in Just 30 Minutes
+description: |-
+  Short on time? Make 30 minutes count.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [productivity, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: stopwatch
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Productive in
+  highlight: 30 minutes
+- text: 1. Decide the task before the timer
+- text: 2. Remove every distraction
+- text: 3. Start with the hardest part
+- text: 4. Don't check messages
+- text: 5. Stop and note where to resume

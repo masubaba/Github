@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Beat Distractions at Home
+description: |-
+  Focus when your home is full of distractions.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [focus, home, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk work
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Beat distractions
+  highlight: at home
+- text: 1. Have one spot just for work
+- text: 2. Tell others your focus hours
+- text: 3. Headphones on
+- text: 4. Phone in another room
+- text: 5. Leave the house if needed

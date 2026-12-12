@@ -1,0 +1,65 @@
+mode: versus
+title: Consumer vs Creator
+description: |-
+  One watched content all day. One made something every day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [creator, creativity, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Consumer
+  color: '#FF5A6E'
+  counts:
+  - 100
+  - 3000
+  - 10000
+  - 36500
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.8
+  bubbles:
+    0: Watching for ideas
+    3: Still watching.
+- name: Creator
+  color: '#FFB020'
+  counts:
+  - 1
+  - 30
+  - 100
+  - 365
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: Made something.
+    3: 365 creations.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Videos watched vs things made:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Create more than you consume.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

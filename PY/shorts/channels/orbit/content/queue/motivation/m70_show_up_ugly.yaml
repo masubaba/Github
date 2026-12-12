@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Show Up Ugly
+description: |-
+  Not every session will be great. Showing up anyway is the point.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [consistency, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Show up *ugly*.
+  query: rain window
+- text: Tired. Unmotivated. Not your *best*.
+  query: tired man
+- text: Do a bad workout. A *messy* study session.
+  query: gym
+- text: It still *counts*.
+  query: notebook checklist
+- text: Perfect days are *rare*.
+  query: sunrise
+- text: Ugly days build *champions*.
+  query: boxing training

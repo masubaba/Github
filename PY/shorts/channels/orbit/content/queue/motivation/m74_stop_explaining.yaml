@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Explaining. Start Doing.
+description: |-
+  You don't need to justify your goals to anyone.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [action, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop explaining your *goals*.
+  query: people talking
+- text: Not everyone will *get* it.
+  query: crowd of people
+- text: You don't need their *approval*.
+  query: man walking alone
+- text: You need *action*.
+  query: gym
+- text: Less talking. More *doing*.
+  query: weightlifting
+- text: Let them *watch*.
+  query: sunrise

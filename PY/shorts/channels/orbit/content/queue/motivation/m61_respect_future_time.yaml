@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Respect Your Future Time
+description: |-
+  The hours you waste now are hours your future self needed.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [time management, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Every hour you waste is *borrowed*.
+  query: clock ticking
+- text: Borrowed from the person you'll be *later*.
+  query: man looking at horizon
+- text: They needed that hour to *learn*.
+  query: man reading book
+- text: To train. To *build*.
+  query: gym
+- text: Respect their time. *Use* yours.
+  query: sunrise
+- text: They'll *thank* you.
+  query: mountain top sunrise

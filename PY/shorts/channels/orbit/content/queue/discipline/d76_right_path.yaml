@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Signs You're on the Right Path
+description: |-
+  Signs you're moving in the right direction.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [right path, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: mountain path
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Signs you're on
+  highlight: the right path
+- text: 1. You're tired but fulfilled
+- text: 2. Your habits match your goals
+- text: 3. You lose track of time working
+- text: 4. Old distractions feel boring
+- text: 5. You're proud, quietly

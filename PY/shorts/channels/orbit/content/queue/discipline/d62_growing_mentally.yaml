@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Signs You're Growing Mentally
+description: |-
+  Quiet signs your mindset is getting stronger.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [mindset, growth, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: mountain sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Signs you're
+  highlight: growing mentally
+- text: 1. You react less, think more
+- text: 2. You enjoy your own company
+- text: 3. Criticism doesn't crush you
+- text: 4. You care less about approval
+- text: 5. You choose long-term over easy

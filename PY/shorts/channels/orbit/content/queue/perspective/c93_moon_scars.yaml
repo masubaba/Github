@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Moon Wears Its Scars 🌕
+description: |-
+  The Moon has almost no weather to erase impact craters, so its scars stay visible for billions of years.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [moon craters, scars, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Moon is covered in *scars*.
+  query: moon crater
+- text: Billions of years of *impacts*.
+  query: asteroid impact
+- text: No weather to erase *them*.
+  query: moon surface
+- text: And it's still *beautiful*.
+  query: full moon night sky
+- text: Your scars are part of your *story*.
+  query: man looking at mirror
+- text: Wear them *proudly*.
+  query: sunrise

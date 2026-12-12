@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You're Allowed to Be a Beginner
+description: |-
+  Being new at something is not embarrassing. It's the only way in.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [beginner, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You're allowed to be *bad* at first.
+  query: beginner gym
+- text: You're allowed to look *new*.
+  query: running
+- text: Every expert had a clumsy *day one*.
+  query: guitar practice
+- text: The only shame is never *starting*.
+  query: couch
+- text: Be a proud *beginner*.
+  query: man smiling gym
+- text: Start *today*.
+  query: sunrise

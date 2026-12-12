@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Apollo 11 Facts You Probably Didn't Know 🌕
+description: |-
+  Apollo 11 landed on 20 July 1969. Armstrong and Aldrin spent about 21.5 hours on the surface while Michael Collins orbited above, and they brought back about 21.5 kg of samples.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [apollo 11, moon landing, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Apollo 11 landed on the Moon in July *1969*.
+  query: astronaut on moon
+- text: Armstrong and Aldrin stayed about *21.5* hours.
+  query: moon surface
+- text: Michael Collins orbited *above* them, alone.
+  query: moon in space
+- text: They brought back about *21.5 kg* of Moon rock.
+  query: rocks closeup
+- text: Around *600 million* people watched on TV, by many estimates.
+  query: old television
+- text: Follow for more *space* facts.
+  query: stars night sky

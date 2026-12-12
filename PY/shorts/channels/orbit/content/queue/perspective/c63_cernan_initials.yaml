@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: He Wrote His Daughter's Initials on the Moon 🌙
+description: |-
+  Apollo 17 astronaut Gene Cernan traced his daughter's initials in the lunar dust. With no wind, marks like that can last a very long time.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [gene cernan, legacy, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The last man on the Moon wrote something in the *dust*.
+  query: moon surface
+- text: His daughter's *initials*.
+  query: footprint on moon
+- text: No wind. No *rain*.
+  query: moon closeup
+- text: They could stay there for a very long *time*.
+  query: full moon night sky
+- text: What are *you* leaving behind?
+  query: man looking at stars
+- text: Make it *worth* it.
+  query: sunrise

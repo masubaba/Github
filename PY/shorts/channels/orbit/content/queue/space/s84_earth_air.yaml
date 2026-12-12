@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: What Is the Air You're Breathing? 🌬️
+description: |-
+  Earth's atmosphere is about 78% nitrogen and 21% oxygen, with small amounts of argon, carbon dioxide and other gases.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [atmosphere, earth, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Most of the air you breathe isn't *oxygen*.
+  query: blue sky clouds
+- text: About *78%* is nitrogen.
+  query: atmosphere from space
+- text: Only about *21%* is oxygen.
+  query: forest sunlight
+- text: The rest is mostly *argon*, plus carbon dioxide and more.
+  query: clouds time lapse
+- text: A thin layer that keeps us *alive*.
+  query: earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

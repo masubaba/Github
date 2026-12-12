@@ -1,0 +1,62 @@
+mode: versus
+title: Worrying About Others vs Focusing on Yourself
+description: |-
+  Energy spent watching others is energy taken from your own race.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [focus, comparison, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Watching Others
+  color: '#B48CFF'
+  counts:
+  - 2
+  - 20
+  - 50
+  - 100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.7
+  bubbles:
+    0: What's he doing?
+    2: She's ahead...
+- name: Own Lane
+  color: '#7FD4FF'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Eyes forward.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Stay in your lane.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

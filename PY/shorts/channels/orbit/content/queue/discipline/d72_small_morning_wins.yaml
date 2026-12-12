@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Small Wins to Start Your Day
+description: |-
+  Easy wins that build momentum every morning.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [morning, small wins, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise field
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Small wins to
+  highlight: start your day
+- text: 1. Get up on the first alarm
+- text: 2. Make your bed
+- text: 3. Drink water
+- text: 4. Open the curtains
+- text: 5. Write one goal for today

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Digital Minimalism Rules 📱
+description: |-
+  Use technology on purpose, not by default.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [digital minimalism, phone, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: smartphone dark desk
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Digital minimalism
+  highlight: rules
+- text: 1. Delete apps you don't need
+- text: 2. Keep only key notifications
+- text: 3. Phone-free meals
+- text: 4. A screen-free hour daily
+- text: 5. Check messages at set times

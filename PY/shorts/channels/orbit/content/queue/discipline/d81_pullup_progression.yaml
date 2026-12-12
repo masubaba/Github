@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Get Your First Pull-Up
+description: |-
+  A beginner pull-up progression. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [pull ups, beginner, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: pull up bar
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: How to get your
+  highlight: first pull-up
+- text: 1. Dead hangs to build grip
+- text: 2. Scapular pulls
+- text: 3. Slow negatives from the top
+- text: 4. Band-assisted pull-ups
+- text: 5. Your first full rep

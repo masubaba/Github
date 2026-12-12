@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Set Up Your Desk for Focus
+description: |-
+  Your environment can help or hurt your focus.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [desk setup, focus, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: clean desk morning light
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Set up your desk
+  highlight: for focus
+- text: 1. Only today's task on the desk
+- text: 2. Phone out of sight
+- text: 3. Good light
+- text: 4. Water within reach
+- text: 5. Comfortable, not too comfy

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for Training in Winter ❄️
+description: |-
+  Stay consistent in cold, dark months. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [winter, workout, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: snowy city night
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for
+  highlight: winter training
+- text: 1. Lay out warm clothes the night before
+- text: 2. Warm up a bit longer
+- text: 3. Have an indoor backup workout
+- text: 4. Train at the same time daily
+- text: 5. Spring results start in winter

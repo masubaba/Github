@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Astronauts Drink Recycled Sweat and Urine 💧
+description: |-
+  The International Space Station recycles about 98% of its water, including from sweat, breath moisture and urine.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [iss, water recycling, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Astronauts drink recycled *urine*.
+  query: water closeup
+- text: And sweat. And even moisture from *breath*.
+  query: astronaut
+- text: The space station recycles about *98%* of its water.
+  query: space station
+- text: Cleaned so well it's safe to *drink*.
+  query: glass of water
+- text: In space, *nothing* gets wasted.
+  query: earth from space
+- text: Follow for more *space* facts.
+  query: stars night sky

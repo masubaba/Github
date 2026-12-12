@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for Patience
+description: |-
+  How to stay patient while results take time.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [patience, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: plant growing
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for
+  highlight: patience
+- text: 1. Track effort, not just results
+- text: 2. Compare to last year, not last week
+- text: 3. Expect plateaus
+- text: 4. Trust the boring basics
+- text: 5. Keep showing up

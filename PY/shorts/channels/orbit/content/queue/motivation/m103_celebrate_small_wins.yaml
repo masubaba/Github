@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Celebrate Small Wins
+description: |-
+  Noticing small progress helps you keep going.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [small wins, motivation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Celebrate the *small* wins.
+  query: man smiling
+- text: First week done. First *pull-up*.
+  query: pull ups
+- text: First book *finished*.
+  query: open book
+- text: Your brain loves *progress*.
+  query: notebook checklist
+- text: Notice it. *Enjoy* it.
+  query: sunrise
+- text: Then go get the *next* one.
+  query: running

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Become Hard to Distract
+description: |-
+  In a world built to distract you, focus is rare and valuable.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [focus, attention, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Everything is built to *distract* you.
+  query: smartphone notifications
+- text: Apps. Ads. *Alerts*.
+  query: city lights night
+- text: Focus is becoming *rare*.
+  query: man writing notebook
+- text: Which makes it *valuable*.
+  query: gold
+- text: Become hard to *distract*.
+  query: man reading book
+- text: That's your *edge*.
+  query: sunrise

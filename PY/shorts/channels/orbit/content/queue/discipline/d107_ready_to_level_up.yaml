@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Signs You're Ready to Level Up
+description: |-
+  Signs it's time for the next challenge.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [growth, level up, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: stairs sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Signs you're ready
+  highlight: to level up
+- text: 1. Your routine feels easy
+- text: 2. You're bored, not tired
+- text: 3. You keep thinking about more
+- text: 4. Your habits run on autopilot
+- text: 5. You're a little scared, in a good way

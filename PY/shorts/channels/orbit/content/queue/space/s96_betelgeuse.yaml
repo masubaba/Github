@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Star Would Swallow Mars' Orbit ⭐
+description: |-
+  Betelgeuse is a red supergiant. Placed where the Sun is, it would extend beyond the orbit of Mars. It dimmed dramatically in 2019–2020, likely because of a dust cloud.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [betelgeuse, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This star is unbelievably *huge*.
+  query: red star
+- text: It's called *Betelgeuse*.
+  query: orion constellation
+- text: Put it where the Sun is, and it would reach past *Mars*.
+  query: solar system
+- text: In 2019, it suddenly got much *dimmer*.
+  query: stars night sky
+- text: Scientists think a dust cloud was to *blame*.
+  query: nebula space
+- text: Follow for more *space* facts.
+  query: stars night sky

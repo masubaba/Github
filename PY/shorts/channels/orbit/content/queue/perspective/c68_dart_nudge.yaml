@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: A Small Push Can Change an Orbit 💥
+description: |-
+  NASA's DART spacecraft gave the asteroid Dimorphos a small push and changed its orbit by about 32 minutes.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [dart, small changes, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: NASA nudged an *asteroid*.
+  query: asteroid space
+- text: A small spacecraft. A big *rock*.
+  query: spacecraft in space
+- text: Its orbit changed by about *32* minutes.
+  query: clock ticking
+- text: A small push changed its whole *path*.
+  query: satellite orbiting earth
+- text: One small habit can change *yours*.
+  query: notebook checklist
+- text: Push *today*.
+  query: sunrise

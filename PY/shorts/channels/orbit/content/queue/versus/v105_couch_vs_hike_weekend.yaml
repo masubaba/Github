@@ -1,0 +1,65 @@
+mode: versus
+title: Couch Weekend vs Hike Weekend
+description: |-
+  Two ways to spend Saturday. One year later, very different memories.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [weekend, outdoors, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Couch
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Just one more show
+    3: Weekends blur.
+- name: Hiker
+  color: '#5BE38C'
+  counts:
+  - 8
+  - 32
+  - 112
+  - 416
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: New trail today.
+    3: 416 km of trails.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Kilometers hiked:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Make weekends memorable.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

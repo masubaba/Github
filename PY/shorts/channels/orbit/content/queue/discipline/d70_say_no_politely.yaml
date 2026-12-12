@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Say No Without Guilt
+description: |-
+  Protect your time without being rude.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [boundaries, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm city morning
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to say no
+  highlight: without guilt
+- text: 1. 'Thanks, but I can't this time'
+- text: 2. You don't owe a long excuse
+- text: 3. Offer another time if you want
+- text: 4. Your goals need your time
+- text: 5. Practice on small things

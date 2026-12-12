@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Gym Won't Fix Everything. It Helps.
+description: |-
+  Exercise isn't a cure-all, but research suggests it helps mood, sleep and focus. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [exercise benefits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: The gym won't fix *everything*.
+  query: gym
+- text: But it *helps*.
+  query: weightlifting
+- text: Research links exercise to better *mood*.
+  query: man smiling
+- text: Better *sleep*.
+  query: calm bedroom night
+- text: Better *focus*.
+  query: man writing notebook
+- text: Not magic. Just *worth* it.
+  query: sunrise

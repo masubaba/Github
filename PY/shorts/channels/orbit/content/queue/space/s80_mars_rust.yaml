@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Why Is Mars Red? Rust 🔴
+description: |-
+  Mars looks red because its dust and rocks are rich in iron oxide, basically rust.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [mars, red planet, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Why is Mars *red*?
+  query: mars
+- text: Its surface is full of *iron*.
+  query: rocks closeup
+- text: That iron has reacted to form iron *oxide*.
+  query: rusty metal
+- text: 'In other words: *rust*.'
+  query: rust closeup
+- text: The whole planet is basically *rusty*.
+  query: red desert dunes
+- text: Follow for more *space* facts.
+  query: stars night sky

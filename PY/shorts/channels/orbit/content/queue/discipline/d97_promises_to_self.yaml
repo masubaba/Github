@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Keep Promises to Yourself
+description: |-
+  Build self-trust one promise at a time.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [self trust, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook checklist
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Keep promises
+  highlight: to yourself
+- text: 1. Make them small
+- text: 2. Write them down
+- text: 3. Do them early in the day
+- text: 4. Never promise when emotional
+- text: 5. Celebrate kept promises

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Train in Harder Conditions 🌊
+description: |-
+  Astronauts rehearse spacewalks for hours in a giant pool, practicing in tough conditions before the real thing.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [astronaut training, practice, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Astronauts practice spacewalks *underwater*.
+  query: underwater diving
+- text: For hours in a giant *pool*.
+  query: swimming pool
+- text: Heavy suits. Hard *work*.
+  query: astronaut
+- text: So space feels *familiar*.
+  query: space station
+- text: Train harder than the test.
+  query: gym
+- text: Then the test feels *easier*.
+  query: sunrise

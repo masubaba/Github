@@ -1,0 +1,63 @@
+mode: versus
+title: Bought All the Gear vs Actually Runs
+description: |-
+  Gear doesn't run. You do.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [running, gear, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Gear Buyer
+  color: '#B48CFF'
+  counts:
+  - 5
+  - 5
+  - 5
+  - 5
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.4
+  bubbles:
+    0: New shoes! New watch!
+    1: Looks great on shelf.
+- name: Runner
+  color: '#FFB020'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Old shoes. Fine.
+    3: 1,095 km.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Gear doesn't run. You do.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

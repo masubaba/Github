@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Just Win the Next 10 Minutes
+description: |-
+  You don't need to fix your whole life today. Win the next ten minutes.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [productivity, small wins, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Feeling *overwhelmed*?
+  query: man thinking dark room
+- text: Forget the whole *day*.
+  query: calendar
+- text: Forget the whole *year*.
+  query: time lapse city
+- text: Just win the next *10 minutes*.
+  query: stopwatch
+- text: Then win the *next* 10.
+  query: man writing notebook
+- text: That's how days get *won*.
+  query: sunrise

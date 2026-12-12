@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Everything You Can See Is Only 5% 🌌
+description: |-
+  Normal matter makes up only about 5% of the universe. Roughly 27% is dark matter and about 68% is dark energy.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [dark matter, dark energy, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Everything you can see is only about *5%* of the universe.
+  query: galaxy
+- text: Stars, planets, *people*.
+  query: earth from space
+- text: About *27%* is dark matter.
+  query: deep space
+- text: About *68%* is dark energy.
+  query: universe galaxies space
+- text: We still don't know what either *really* is.
+  query: telescope
+- text: Follow for more *space* facts.
+  query: stars night sky

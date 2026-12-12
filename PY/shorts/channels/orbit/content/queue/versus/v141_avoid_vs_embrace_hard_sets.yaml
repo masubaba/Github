@@ -1,0 +1,63 @@
+mode: versus
+title: Avoids Hard Sets vs Embraces Them
+description: |-
+  Growth lives in the sets that feel hard. Train safely with good form.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [hard work, gym, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Avoids Hard
+  color: '#B48CFF'
+  counts:
+  - 3
+  - 60
+  - 150
+  - 400
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    1: Too heavy. Skip it.
+    3: Same weights.
+- name: Embraces Hard
+  color: '#FFB020'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Hard. Good.
+    3: Way stronger.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Hard sets build strength.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

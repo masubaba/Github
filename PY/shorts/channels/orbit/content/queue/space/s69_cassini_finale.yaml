@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Spacecraft Crashed Into Saturn on Purpose 🪐
+description: |-
+  In September 2017, NASA's Cassini ended its mission by diving into Saturn, partly to avoid ever contaminating moons that might hold life.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [cassini, saturn, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A spacecraft crashed into Saturn on *purpose*.
+  query: saturn
+- text: Cassini studied Saturn for *13* years.
+  query: saturn rings space
+- text: In 2017, it was running out of *fuel*.
+  query: spacecraft in space
+- text: Scientists didn't want it to hit a moon that might hold *life*.
+  query: moon in space
+- text: So it dove into Saturn, sending data until the *end*.
+  query: planet in space
+- text: Follow for more *space* facts.
+  query: stars night sky

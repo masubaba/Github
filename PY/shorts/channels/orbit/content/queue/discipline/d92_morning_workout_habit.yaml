@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Build a Morning Workout Habit
+description: |-
+  Make morning training automatic.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [morning workout, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark morning running
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Build a morning
+  highlight: workout habit
+- text: 1. Sleep earlier first
+- text: 2. Clothes ready the night before
+- text: 3. Start with 15 minutes
+- text: 4. Same days every week
+- text: 5. Don't check your phone first

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: What You Tolerate Continues
+description: |-
+  If you keep allowing a habit, it keeps happening.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [habits, standards, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: What you tolerate *continues*.
+  query: smartphone scrolling night
+- text: The snooze button. The *excuses*.
+  query: alarm clock snooze
+- text: The 'just this *once*'.
+  query: couch
+- text: Nothing changes until you *decide*.
+  query: man looking at mirror
+- text: Decide *today*.
+  query: sunrise
+- text: Then *act* like it.
+  query: gym

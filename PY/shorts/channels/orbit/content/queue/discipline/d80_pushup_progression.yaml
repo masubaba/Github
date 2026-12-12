@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Can't Do a Push-Up? Start Here
+description: |-
+  A simple push-up progression for beginners. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [push ups, beginner, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: push ups
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Can't do a push-up?
+  highlight: start here
+- text: 1. Wall push-ups
+- text: 2. Incline push-ups on a bench
+- text: 3. Knee push-ups
+- text: 4. Slow lowering from the top
+- text: 5. Full push-ups

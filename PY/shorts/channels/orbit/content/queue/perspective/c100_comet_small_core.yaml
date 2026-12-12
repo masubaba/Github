@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: A Small Core Can Leave a Huge Trail ☄️
+description: |-
+  A comet's solid nucleus is often just a few kilometers wide, yet its tail can stretch for millions of kilometers.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [comets, impact, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: A comet's core is often just a few kilometers *wide*.
+  query: comet
+- text: Its tail can stretch *millions* of kilometers.
+  query: comet night sky
+- text: Small core. Huge *trail*.
+  query: shooting star
+- text: You don't have to be big to leave a *mark*.
+  query: man looking at stars
+- text: Just keep *moving*.
+  query: running sunrise
+- text: And *shine*.
+  query: stars night sky

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Beep That Started the Space Age 📡
+description: |-
+  Sputnik 1 launched on 4 October 1957, the first artificial satellite. It weighed about 84 kg and sent out simple radio beeps.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sputnik, space history, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A tiny metal ball started the *space age*.
+  query: satellite orbiting earth
+- text: It was called *Sputnik 1*.
+  query: old satellite
+- text: It launched in October *1957*.
+  query: rocket launch
+- text: It weighed only about *84 kg*.
+  query: metal sphere
+- text: It just sent out simple radio *beeps*.
+  query: radio antenna
+- text: Follow for more *space* facts.
+  query: stars night sky

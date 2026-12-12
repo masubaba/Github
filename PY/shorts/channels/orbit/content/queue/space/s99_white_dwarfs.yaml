@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Star the Size of Earth 💫
+description: |-
+  A white dwarf is the leftover core of a star like the Sun: roughly as massive as the Sun but about the size of Earth.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [white dwarf, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Imagine a star the size of *Earth*.
+  query: earth from space
+- text: That's a *white dwarf*.
+  query: bright star space
+- text: It's the leftover core of a star like our *Sun*.
+  query: sun
+- text: It can hold about as much mass as the *Sun*.
+  query: galaxy
+- text: Our Sun will become one in billions of *years*.
+  query: sunset
+- text: Follow for more *space* facts.
+  query: stars night sky

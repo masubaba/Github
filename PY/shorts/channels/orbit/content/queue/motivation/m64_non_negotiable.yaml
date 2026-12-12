@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Make It Non-Negotiable
+description: |-
+  When something is non-negotiable, you stop debating it every day.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [non negotiables, habits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Brushing your teeth isn't a *debate*.
+  query: toothbrush
+- text: You just *do* it.
+  query: bathroom morning
+- text: What if training worked the *same* way?
+  query: gym
+- text: What if reading did *too*?
+  query: open book
+- text: Pick one thing. Make it *non-negotiable*.
+  query: notebook checklist
+- text: No debate. No *vote*. Just done.
+  query: running sunrise

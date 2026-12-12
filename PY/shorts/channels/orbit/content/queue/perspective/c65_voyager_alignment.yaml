@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Some Windows Open Once in 175 Years 🪐
+description: |-
+  Voyager 2 visited four giant planets thanks to a rare alignment that happens roughly once every 175 years.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [voyager 2, opportunity, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In the 1970s, the outer planets *lined up*.
+  query: solar system
+- text: An alignment that happens about once every *175* years.
+  query: planets aligned
+- text: NASA used it to send Voyager 2 past *four* giant planets.
+  query: voyager spacecraft
+- text: They didn't *wait* for next time.
+  query: rocket launch
+- text: Some windows don't open *twice*.
+  query: open door light
+- text: When yours opens, *go*.
+  query: sunrise

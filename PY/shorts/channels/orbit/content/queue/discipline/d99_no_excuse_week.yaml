@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Try a No-Excuse Week
+description: |-
+  Seven days, no excuses. See what changes.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [challenge, no excuses, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark gym
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Try a
+  highlight: no-excuse week
+- text: 1. Wake at the same time daily
+- text: 2. Train every planned day
+- text: 3. No phone the first hour
+- text: 4. Finish your top task daily
+- text: 5. Bed on time

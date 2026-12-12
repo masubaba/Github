@@ -1,0 +1,65 @@
+mode: versus
+title: 'After Losing: Quit vs Learn'
+description: |-
+  Both lost the match. One quit, one trained harder.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [losing, sports, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Quit
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 10
+  - 10
+  - 10
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.5
+  bubbles:
+    0: I lost. I'm done.
+    1: Never again.
+- name: Learn
+  color: '#FFB020'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: What went wrong?
+    3: Won the rematch.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Both lose the match.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Losses teach.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

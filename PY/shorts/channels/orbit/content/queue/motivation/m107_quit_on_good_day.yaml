@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Never Quit on a Bad Day
+description: |-
+  If you want to quit, wait for a good day to decide. You'll usually keep going.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [dont quit, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Want to *quit*?
+  query: rain window
+- text: Don't decide on a *bad* day.
+  query: storm clouds
+- text: Bad days lie about how hard it *is*.
+  query: tired man
+- text: Wait for a *good* day.
+  query: sunrise
+- text: Then decide.
+  query: man looking at horizon
+- text: You probably won't *quit*.
+  query: running sunrise

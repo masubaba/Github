@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Let Them Doubt You
+description: |-
+  Use doubt as fuel, not as a verdict.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [doubt, self belief, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Somebody doubts *you*.
+  query: people talking
+- text: Maybe they *laughed*.
+  query: crowd of people
+- text: Their doubt is an *opinion*.
+  query: man walking city
+- text: Not a *prediction*.
+  query: storm clouds
+- text: Don't argue. *Work*.
+  query: gym night
+- text: Let results do the *talking*.
+  query: sunrise mountain top

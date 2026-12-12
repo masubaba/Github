@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Even Stars Have Dim Seasons ⭐
+description: |-
+  In 2019–2020, Betelgeuse dimmed so much that people wondered if it would explode. It was likely a dust cloud, and the star brightened again.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [betelgeuse, hard times, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 2019, a famous star suddenly went *dim*.
+  query: red star
+- text: People wondered if Betelgeuse was *dying*.
+  query: stars night sky
+- text: It was likely just a cloud of *dust*.
+  query: nebula space
+- text: Then it *brightened* again.
+  query: bright star space
+- text: Your dim season isn't your *ending*.
+  query: man walking rain
+- text: You'll *shine* again.
+  query: sunrise

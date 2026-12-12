@@ -1,0 +1,65 @@
+mode: versus
+title: Same Routine Forever vs Trying New Things
+description: |-
+  Growth often starts with one new experience.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [comfort zone, new experiences, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Same Forever
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: I like the usual.
+    3: Same year again.
+- name: New Things
+  color: '#FFB020'
+  counts:
+  - 1
+  - 4
+  - 14
+  - 52
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Never tried this!
+    3: 52 new things.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'New things tried:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Try something new this week.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

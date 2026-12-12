@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Let Go of What Already Did Its Job 🚀
+description: |-
+  Rockets drop empty stages to get lighter. Let go of what no longer helps you climb.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [rockets, letting go, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Rockets drop their empty *stages*.
+  query: rocket launch smoke
+- text: They did their *job*.
+  query: rocket
+- text: Carrying them would slow the rocket *down*.
+  query: rocket launch
+- text: Some habits got you *here*.
+  query: man looking at mirror
+- text: They won't get you *there*.
+  query: mountain top
+- text: Let them go. *Climb*.
+  query: earth from space

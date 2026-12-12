@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Who You Keep Close Matters ⭐
+description: |-
+  Sirius is the brightest star in our night sky, partly because it's relatively close, about 8.6 light-years away.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [sirius, friends, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The brightest star in our sky is *Sirius*.
+  query: bright star space
+- text: Part of the reason? It's *close*.
+  query: stars night sky
+- text: Only about *8.6* light-years away.
+  query: night sky
+- text: What's close to you shapes what you *see*.
+  query: friends talking
+- text: Keep bright people *close*.
+  query: friends laughing
+- text: Their light *reaches* you.
+  query: sunrise

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Webb Sees Galaxies From the Dawn of Time 🔭
+description: |-
+  The James Webb Space Telescope has spotted galaxies as they were less than 300 million years after the Big Bang.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [james webb, early galaxies, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Webb can see galaxies from the *dawn* of time.
+  query: galaxies
+- text: Some date to under *300 million* years after the Big Bang.
+  query: deep space
+- text: Their light traveled over *13 billion* years.
+  query: light beam dark
+- text: Looking far means looking *back*.
+  query: telescope
+- text: Webb is a *time machine*.
+  query: universe galaxies space
+- text: Follow for more *space* facts.
+  query: stars night sky

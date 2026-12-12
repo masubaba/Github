@@ -1,0 +1,67 @@
+mode: versus
+title: One Long Session vs Spaced Review 🧠
+description: |-
+  Research suggests spacing out review helps you remember more than cramming.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [spaced repetition, study tips, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: One Long Session
+  color: '#FFB020'
+  counts:
+  - 100
+  - 100
+  - 100
+  - 100
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    0: 6 hours straight!
+    2: Forgot most of it.
+- name: Spaced Review
+  color: '#5BE38C'
+  counts:
+  - 20
+  - 60
+  - 90
+  - 100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: Quick review again.
+    3: Still remember.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same 100 facts.
+  caption_color: '#E9EEFF'
+- title: DAY 3
+  seconds: 5
+- title: DAY 10
+  seconds: 5.5
+  caption: Spacing helps memory.
+  caption_color: '#5BE38C'
+- title: DAY 30
+  seconds: 5.5
+  caption: 'Facts remembered:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: A Label Doesn't Change What You Are 💙
+description: |-
+  Pluto was reclassified as a dwarf planet in 2006. It's still one of the most fascinating worlds we've explored.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [pluto, labels, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 2006, Pluto got a new *label*.
+  query: pluto planet
+- text: '''Dwarf planet.'''
+  query: stars night sky
+- text: Pluto didn't *change*.
+  query: planet surface
+- text: It still has mountains of ice and a giant *heart*.
+  query: ice closeup
+- text: Labels don't change what you *are*.
+  query: man looking at mirror
+- text: Be *Pluto*.
+  query: sunrise

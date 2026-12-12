@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Act Now. The Light Is Already Old ✨
+description: |-
+  The Andromeda Galaxy's light left it about 2.5 million years ago. Everything we see is the past. Only now is yours to use.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [andromeda, present moment, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Andromeda's light left it about *2.5 million* years ago.
+  query: andromeda galaxy
+- text: You're seeing its *past*.
+  query: stars night sky
+- text: All starlight is *old* news.
+  query: milky way
+- text: The only moment you can use is *now*.
+  query: clock ticking
+- text: Not yesterday. Not *someday*.
+  query: calendar
+- text: Right *now*.
+  query: sunrise

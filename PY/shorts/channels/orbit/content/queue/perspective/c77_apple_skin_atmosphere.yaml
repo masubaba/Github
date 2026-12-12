@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Thin Layer That Keeps You Alive 🍎
+description: |-
+  If Earth were an apple, the breathable part of the atmosphere would be roughly as thin as its skin.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [atmosphere, fragile, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Imagine Earth as an *apple*.
+  query: earth from space
+- text: The air we breathe would be about as thin as the *skin*.
+  query: atmosphere from space
+- text: That's all that keeps us *alive*.
+  query: blue sky clouds
+- text: The things that protect you are often *fragile*.
+  query: sunrise
+- text: Your sleep. Your health. Your *people*.
+  query: friends laughing
+- text: Protect them.
+  query: calm lake

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: One Lap Around the Galaxy Takes 230 Million Years 🌌
+description: |-
+  The Sun takes roughly 230 million years to orbit the center of the Milky Way. Some journeys are long. Enjoy the ride.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [milky way, journey, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Sun takes about *230 million* years to circle our galaxy.
+  query: milky way
+- text: One lap. *Millions* of years.
+  query: galaxy
+- text: Some journeys are really *long*.
+  query: long empty road
+- text: Yours might be *too*.
+  query: man walking road
+- text: Don't just rush to the *end*.
+  query: mountain path
+- text: Enjoy the *ride*.
+  query: sunrise

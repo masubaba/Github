@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Study When You Don't Feel Like It
+description: |-
+  Ways to start studying without motivation.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [study motivation, students, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk books lamp
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Study when you
+  highlight: don't feel like it
+- text: 1. Promise just 10 minutes
+- text: 2. Start with the easiest part
+- text: 3. Study somewhere new
+- text: 4. Use a timer
+- text: 5. Reward yourself after

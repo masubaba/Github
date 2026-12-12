@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: One Habit Can Change Everything
+description: |-
+  Some habits pull others with them. Start with one.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [keystone habit, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: One habit can change *everything*.
+  query: running sunrise
+- text: Start training, and you sleep *better*.
+  query: calm bedroom night
+- text: Sleep better, and you focus *more*.
+  query: desk work
+- text: Focus more, and you get *more* done.
+  query: notebook checklist
+- text: Habits pull *other* habits.
+  query: dominoes falling
+- text: Pick your first *domino*.
+  query: sunrise

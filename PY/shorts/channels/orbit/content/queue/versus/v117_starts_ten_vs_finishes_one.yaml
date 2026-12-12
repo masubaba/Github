@@ -1,0 +1,65 @@
+mode: versus
+title: Starts 10 Projects vs Finishes 1
+description: |-
+  Finishing one thing beats starting ten.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [finishing, focus, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Starts 10
+  color: '#FF5A6E'
+  counts:
+  - 1
+  - 4
+  - 8
+  - 10
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.6
+  bubbles:
+    0: New idea!
+    3: 10 unfinished.
+- name: Finishes 1
+  color: '#5BE38C'
+  counts:
+  - 0
+  - 1
+  - 3
+  - 12
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Done. Next.
+    3: 12 finished.
+  winner: true
+stages:
+- title: MONTH 1
+  seconds: 5.5
+  caption: 'Projects finished:'
+  caption_color: '#E9EEFF'
+- title: MONTH 3
+  seconds: 5.5
+- title: MONTH 6
+  seconds: 5.5
+- title: MONTH 12
+  seconds: 5.5
+  caption: Finish what you start.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

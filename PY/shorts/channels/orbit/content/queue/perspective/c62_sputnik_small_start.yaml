@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Big Things Start With a Beep 📡
+description: |-
+  Sputnik 1 only sent out simple radio beeps, yet it launched the entire space age.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [sputnik, small beginnings, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Sputnik 1 couldn't do much.
+  query: old satellite
+- text: It just went *beep*.
+  query: radio antenna
+- text: Yet that beep started the *space age*.
+  query: rocket launch
+- text: Rockets. Astronauts. The *Moon*.
+  query: astronaut on moon
+- text: Your first step can be *tiny*.
+  query: first step
+- text: Just make it *beep*.
+  query: sunrise

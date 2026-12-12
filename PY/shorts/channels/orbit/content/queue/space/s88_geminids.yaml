@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: December's Best Meteor Shower Comes From an Asteroid 🌠
+description: |-
+  The Geminid meteor shower peaks in mid-December. Unlike most showers, it comes from debris of an asteroid, 3200 Phaethon. Under dark skies it can show over 100 meteors an hour.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [geminids, meteor shower, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: December has one of the best meteor *showers*.
+  query: meteor shower
+- text: They're called the *Geminids*.
+  query: shooting star
+- text: They peak in the middle of *December*.
+  query: night sky
+- text: Most showers come from comets. This one comes from an *asteroid*.
+  query: asteroid space
+- text: Under dark skies, you can see over *100* an hour.
+  query: milky way
+- text: Follow for more *space* facts.
+  query: stars night sky

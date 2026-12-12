@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Moon Swings Between Boiling and Freezing 🌡️
+description: |-
+  On the Moon's equator, daytime can reach about 120 °C and night can drop to about −130 °C.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, temperature, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Moon is both boiling and *freezing*.
+  query: moon closeup
+- text: In daytime, about *120* °C.
+  query: sun
+- text: At night, about minus *130* °C.
+  query: ice closeup
+- text: There's no air to hold the *heat*.
+  query: moon surface
+- text: Some shadowed craters are even *colder*.
+  query: moon crater
+- text: Follow for more *space* facts.
+  query: stars night sky

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Ten Years to Reach a Comet ☄️
+description: |-
+  ESA's Rosetta traveled for about ten years before reaching comet 67P in 2014.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [rosetta, patience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: A spacecraft chased a comet for *10* years.
+  query: comet night sky
+- text: Rosetta launched in *2004*.
+  query: rocket launch
+- text: It reached the comet in *2014*.
+  query: asteroid space
+- text: A whole decade of *traveling*.
+  query: deep space
+- text: Some goals need that kind of *patience*.
+  query: mountain path
+- text: Keep *chasing*.
+  query: running road

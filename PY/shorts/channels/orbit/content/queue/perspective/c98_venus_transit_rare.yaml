@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Some Chances Won't Come Back 🪐
+description: |-
+  The last transit of Venus was in 2012. The next is expected in 2117.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [venus transit, opportunity, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The last transit of Venus was in *2012*.
+  query: sun
+- text: The next one is expected in *2117*.
+  query: calendar
+- text: Most people alive today missed their *chance*.
+  query: crowd of people
+- text: Some chances don't come *back*.
+  query: sunset
+- text: Don't miss *yours* waiting for later.
+  query: man looking at horizon
+- text: Look *now*.
+  query: sunrise

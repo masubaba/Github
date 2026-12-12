@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for Working Out at Home 🏠
+description: |-
+  Train at home with no equipment. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [home workout, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: home workout
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for
+  highlight: home workouts
+- text: 1. Pick a fixed spot
+- text: 2. Same time every day
+- text: 3. Push-ups, squats, lunges, planks
+- text: 4. Add reps over time
+- text: 5. Clothes on = workout starts

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Comeback Is Stronger Than the Setback
+description: |-
+  Setbacks happen. What you do next matters more.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [comeback, resilience, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You got knocked *down*.
+  query: boxing
+- text: It happens to *everyone*.
+  query: rain window
+- text: The setback is one *moment*.
+  query: storm clouds
+- text: The comeback is a *decision*.
+  query: man standing up
+- text: Make it louder than the *fall*.
+  query: boxing training
+- text: Get *up*.
+  query: sunrise mountain

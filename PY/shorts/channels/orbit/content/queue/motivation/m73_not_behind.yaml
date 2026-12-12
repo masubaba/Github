@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You're Not Behind
+description: |-
+  There's no universal timeline. Start from where you are.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [comparison, timeline, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You're not *behind*.
+  query: man looking at horizon
+- text: Behind *who*?
+  query: crowd of people
+- text: There's no official *timeline*.
+  query: calendar
+- text: Some start at 15. Some at *45*.
+  query: running park
+- text: Your race starts when *you* start.
+  query: starting line track
+- text: So start *now*.
+  query: sunrise

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Earth Heals Its Craters 🌍
+description: |-
+  Earth has been hit many times, but wind, water and moving plates erase most impact craters over time.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth, healing, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Earth has been hit by space rocks many *times*.
+  query: asteroid impact
+- text: So why aren't we covered in craters like the *Moon*?
+  query: moon crater
+- text: Wind. Water. Moving *plates*.
+  query: ocean waves
+- text: Earth slowly *heals* itself.
+  query: forest sunlight
+- text: Given time, so can *you*.
+  query: man walking road
+- text: Keep *living*.
+  query: sunrise

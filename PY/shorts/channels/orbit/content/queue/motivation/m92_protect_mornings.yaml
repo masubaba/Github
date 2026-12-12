@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Protect Your Mornings
+description: |-
+  Your first hour shapes the day. Guard it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [morning routine, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your first hour is *precious*.
+  query: sunrise window
+- text: Don't give it to your *phone*.
+  query: smartphone in bed night
+- text: Don't give it to other people's *problems*.
+  query: busy office
+- text: Give it to *you*.
+  query: morning stretch
+- text: Move. Think. *Plan*.
+  query: man writing notebook
+- text: Then face the *world*.
+  query: city sunrise

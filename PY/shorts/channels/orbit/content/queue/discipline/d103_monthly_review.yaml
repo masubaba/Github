@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Monthly Review Questions 📅
+description: |-
+  Look back once a month to grow faster.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [monthly review, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook desk
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Monthly
+  highlight: review questions
+- text: 1. What am I proud of?
+- text: 2. Which habit stuck?
+- text: 3. Which habit failed, and why?
+- text: 4. What drained my energy?
+- text: 5. One goal for next month?

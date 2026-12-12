@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Study Breaks That Actually Recharge You
+description: |-
+  Better breaks for better focus.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [study tips, breaks, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: park walk morning
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Study breaks that
+  highlight: recharge you
+- text: 1. A short walk outside
+- text: 2. Stretch for 5 minutes
+- text: 3. Drink water
+- text: 4. Look out a window
+- text: 5. Avoid scrolling, it's not rest

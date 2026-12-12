@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Telescope Found Thousands of Planets 🪐
+description: |-
+  NASA's Kepler space telescope (2009–2018) discovered more than 2,600 confirmed exoplanets by watching stars dim as planets passed in front.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [kepler, exoplanets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: One telescope found thousands of *planets*.
+  query: telescope
+- text: It was called *Kepler*.
+  query: stars night sky
+- text: It watched stars for tiny *dips* in light.
+  query: bright star space
+- text: A dip means a planet passed in *front*.
+  query: planet in space
+- text: It confirmed more than *2,600* planets.
+  query: galaxy
+- text: Follow for more *space* facts.
+  query: stars night sky

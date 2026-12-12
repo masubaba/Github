@@ -1,0 +1,64 @@
+mode: versus
+title: 2-Hour Workouts Once a Week vs 30 Minutes Often
+description: |-
+  Shorter, frequent workouts are easier to stick with.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [workout length, consistency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: 2 Hours, Rarely
+  color: '#B48CFF'
+  counts:
+  - 1
+  - 3
+  - 6
+  - 15
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.4
+  bubbles:
+    1: No 2-hour slot today
+    3: Kinda fell off.
+- name: 30 Min, Often
+  color: '#7FD4FF'
+  counts:
+  - 4
+  - 16
+  - 56
+  - 208
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Easy to fit in.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Short and often wins.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

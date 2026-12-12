@@ -1,0 +1,65 @@
+mode: versus
+title: Alarm in Bed vs Alarm Across the Room
+description: |-
+  One small setup change made mornings easier.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [wake up early, environment, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Alarm in Bed
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 4
+  - 12
+  - 40
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    0: '*snooze*'
+    2: Snooze x5.
+- name: Across Room
+  color: '#FFB020'
+  counts:
+  - 1
+  - 30
+  - 100
+  - 365
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Had to get up.
+    3: Easy now.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Morning runs:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Design beats willpower.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

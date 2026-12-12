@@ -1,0 +1,65 @@
+mode: versus
+title: Lazy Sunday vs Productive Sunday
+description: |-
+  Rest is good. But one hour of planning on Sunday changes the whole week.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [sunday, planning, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Lazy Sunday
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Monday me will do it
+    2: Chaos again.
+- name: Planned Sunday
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 4
+  - 14
+  - 52
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: One hour to plan.
+    3: Calm weeks.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Weeks planned:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+- title: WEEK 52
+  seconds: 5.5
+  caption: Sunday decides Monday.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Your Footprints Last Longer Than You Think 👣
+description: |-
+  With no wind or rain, astronaut footprints on the Moon can last a very long time.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [legacy, actions, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The footprints on the Moon are still *there*.
+  query: footprint on moon
+- text: No wind or rain to *erase* them.
+  query: moon surface
+- text: Your actions leave marks *too*.
+  query: footprints sand
+- text: On the people around *you*.
+  query: friends laughing
+- text: Longer than you *think*.
+  query: full moon night sky
+- text: Leave good *ones*.
+  query: sunrise

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Bounce Back After a Bad Week
+description: |-
+  One bad week doesn't define you.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [comeback, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise road
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Bounce back after
+  highlight: a bad week
+- text: 1. Sleep well tonight
+- text: 2. Clean your space
+- text: 3. Pick one easy win tomorrow
+- text: 4. Restart your main habit
+- text: 5. Forgive yourself and move

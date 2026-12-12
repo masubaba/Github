@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for Your New Year
+description: |-
+  Start the new year with simple rules that last.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [new year, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: fireworks night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for your
+  highlight: new year
+- text: 1. One habit, not ten
+- text: 2. Start before January 1st
+- text: 3. Track it weekly
+- text: 4. Never miss twice
+- text: 5. Be patient with yourself

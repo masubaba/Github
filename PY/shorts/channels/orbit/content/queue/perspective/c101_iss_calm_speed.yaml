@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Calm at 28,000 km/h 🛰️
+description: |-
+  The space station races around Earth at about 28,000 km/h, yet inside, astronauts float calmly.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [iss, calm, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The space station moves at about *28,000* km/h.
+  query: space station
+- text: Inside, astronauts float *calmly*.
+  query: astronaut floating
+- text: No rushing. No *panic*.
+  query: earth from space
+- text: Life can move fast around *you*.
+  query: busy city street
+- text: Stay calm *inside*.
+  query: man meditating
+- text: That's *control*.
+  query: sunrise

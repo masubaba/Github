@@ -9,3 +9,21 @@ config:
     daily_limit: 6
     delete_after_upload: true
     slots: ["16:30", "21:30"]
+  stock:
+    # Sıradan sorgular yerine daha güçlü, dinamik motivasyon sahneleri (rastgele biri seçilir)
+    query_boost:
+      sunrise: ["athlete running sunrise", "man sprinting sunrise", "runner silhouette sunrise", "mountain summit sunrise"]
+      gym: ["boxing training", "athlete gym workout", "man lifting heavy weights", "battle ropes workout", "boxer punching bag"]
+      running: ["sprinter running track", "athlete sprint", "running stairs training", "trail running"]
+      running sunrise: ["athlete running sunrise", "runner silhouette sunrise", "sprinting beach sunrise"]
+      running road: ["athlete running road", "runner city night", "marathon runner"]
+      running track: ["sprinter running track", "athlete sprint start"]
+      running rain: ["running in rain", "athlete training rain"]
+      weightlifting: ["deadlift heavy", "athlete weightlifting", "barbell squat heavy", "powerlifting"]
+      push ups: ["push ups workout", "athlete push ups"]
+      mountain climb: ["mountain climber summit", "rock climbing", "climber reaching top"]
+      mountain top: ["mountain climber summit", "hiker summit celebration", "man standing on mountain peak"]
+      sunrise mountain top: ["mountain summit sunrise", "hiker summit sunrise", "man standing on mountain peak sunrise"]
+      sunrise mountain: ["mountain summit sunrise", "mountains sunrise aerial"]
+      man looking at horizon: ["man standing on cliff", "man looking at city skyline", "man standing on mountain peak"]
+      man walking alone: ["man walking city night", "lone man walking road"]

@@ -14,10 +14,10 @@ video:
   width: 1080
   height: 1920
   fps: 30
-  crf: 20
-  maxrate: "8M"                 # bitrate üst sınırı (YouTube 1080p için yeterli, dosya boyutunu sınırlar)
-  bufsize: "16M"
-  preset: "medium"
+  crf: 18
+  maxrate: "12M"                # bitrate üst sınırı (YouTube 1080p için yeterli, dosya boyutunu sınırlar)
+  bufsize: "24M"
+  preset: "slow"
   scene_padding: 0.35           # her sahnenin sonuna eklenecek sessizlik (sn)
   background_color: "0x111111"  # Pexels yoksa düz arka plan
   music_volume: 0.12            # assets/music içinde mp3 varsa rastgele biri eklenir (0 = kapalı)

@@ -21,3 +21,4 @@ channels/*/credentials/*
 channels/*/output/
 channels/*/cache/
 channels/*/logs/auto.lock
+samples/

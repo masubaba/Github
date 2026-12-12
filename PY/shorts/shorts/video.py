@@ -139,6 +139,26 @@ def _spell_numbers(t: str) -> str:
     return re.sub(r"(?<![\w.])\d[\d,]*(?:\.\d+)?(?![\w])", num, t)
 
 
+_CLIP_INFO: dict[str, tuple[float, int, int]] = {}
+
+
+def _clip_info(clip) -> tuple[float, int, int]:
+    """(süre, genişlik, yükseklik) — ffprobe ile, önbellekli."""
+    k = str(clip)
+    if k not in _CLIP_INFO:
+        import json as _j, subprocess as _sp
+        from .common import need_binary
+        try:
+            o = _j.loads(_sp.run([need_binary("ffprobe"), "-v", "error", "-select_streams", "v:0",
+                                  "-show_entries", "stream=width,height:format=duration", "-of", "json", k],
+                                 capture_output=True, text=True).stdout)
+            st = (o.get("streams") or [{}])[0]
+            _CLIP_INFO[k] = (float(o.get("format", {}).get("duration") or 0), int(st.get("width") or 0), int(st.get("height") or 0))
+        except Exception:
+            _CLIP_INFO[k] = (0.0, 0, 0)
+    return _CLIP_INFO[k]
+
+
 def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=print) -> Path:
     v, sub = cfg["video"], dict(cfg["subtitles"])
     W, H, fps = v["width"], v["height"], v["fps"]
@@ -176,12 +196,27 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
     elif scene.get("query"):
         clip, source = stock.fetch_clip(scene["query"], dur, cfg, W, log)
 
+    pre = []
     if clip:
-        bg = ["-stream_loop", "-1", "-i", str(clip)]
+        cdur = _clip_info(clip)[0]
+        start = float(scene.get("clip_start") or 0)
+        if cdur and start and start + dur > cdur:  # ortak klipte sona yaklaşıldı: başa sar
+            start = max(0.0, cdur - dur) if cdur > dur else 0.0
+        if cdur and cdur - start < dur:
+            # Klip sahneden kısa: döngü (aynı görüntünün baştan başlaması) yerine hafifçe yavaşlat
+            slow = min(1.6, dur / max(0.5, cdur - start) * 1.03)
+            pre.append(f"setpts={slow:.3f}*PTS")
+            log(f"  (klip kısa: {cdur:.1f} sn, {slow:.2f}x yavaşlatıldı)")
+        bg = (["-ss", f"{start:.2f}"] if start else []) + ["-stream_loop", "-1", "-i", str(clip)]
     else:
         bg = ["-f", "lavfi", "-i", f"color=c={v['background_color']}:s={W}x{H}:r={fps}"]
 
-    filters = [f"scale={W}:{H}:force_original_aspect_ratio=increase", f"crop={W}:{H}", f"fps={fps}", "setsar=1"]
+    filters = pre + [f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos", f"crop={W}:{H}"]
+    if clip:
+        cw, ch = _clip_info(clip)[1:]
+        if cw and ch and max(W / cw, H / ch) > 1.15:  # büyütülen klipte yumuşamayı biraz geri al
+            filters.append("unsharp=5:5:0.6:5:5:0.0")
+    filters += [f"fps={fps}", "setsar=1"]
     if st.get("dim"):  # yazı okunsun diye arka planı biraz karart
         filters.append(f"eq=brightness={-float(st['dim']):.2f}")
     if st.get("label"):
@@ -273,10 +308,15 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     if style.get("shared_clip") and scenes and not any(sc.get("clip") for sc in scenes):
         # tüm sahnelerde aynı sakin arka plan (psikoloji yazı formatı)
         q = style.get("shared_query") or scenes[0].get("query") or "sunset ocean"
-        tot = sum(float(sc.get("duration") or 4) for sc in scenes)
+        est = lambda sc: float(sc.get("duration") or max(2.5, 1.2 + 0.32 * len(((sc.get("text") or "") + " " + (sc.get("highlight") or "")).split())))
+        tot = sum(est(sc) for sc in scenes)
         clip, _ = stock.fetch_clip(q, tot, cfg, cfg["video"]["width"], log)
-        if clip:
-            scenes = [{**sc, "clip": str(clip), "query": None} for sc in scenes]
+        if clip:  # her sahne klibin kaldığı yerden devam eder (sahne başında görüntü sıçramaz)
+            off, out_sc = 0.0, []
+            for sc in scenes:
+                out_sc.append({**sc, "clip": str(clip), "query": None, "clip_start": off})
+                off += est(sc)
+            scenes = out_sc
     auto = (cfg.get("music") or {}).get("auto_import_from")
     if auto and Path(auto).expanduser().exists():  # yeni inen müzikleri sormadan doğru klasöre al
         music.import_music(Path(auto).expanduser(), apply=True, log=lambda m: log(m) if "taşındı" in m else None)

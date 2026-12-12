@@ -14,16 +14,22 @@ from .common import CACHE, env, http, remember_clip, used_clips
 API = "https://pixabay.com/api/videos/"
 
 
+def _eff(f: dict) -> int:
+    """9:16 kırpıldıktan sonra kalan gerçek genişlik (1080'e ne kadar yakınsa o kadar net)."""
+    return int(min(f.get("width", 0), f.get("height", 0) * 9 / 16))
+
+
 def _pick_file(video: dict, want_w: int) -> dict | None:
     files = [f for f in video.get("videos", {}).values() if f.get("url") and f.get("width")]
     if not files:
         return None
-    # Pixabay'de çoğu video yatay; kırpınca 9:16'da yeterli netlik için yüksekliği hedefe yakın olanı seç
-    want_h = want_w * 16 // 9
-    def score(f):
-        h = f["height"]
-        return (h < want_h * 0.5, abs(h - want_h))  # çok düşük çözünürlüğü sona at
-    return min(files, key=score)
+    # Kırpılınca hedef genişliği (1080) karşılayan en küçük dosya; yoksa en netini al
+    good = [f for f in files if _eff(f) >= want_w * 0.95]
+    return min(good, key=lambda f: f["width"] * f["height"]) if good else max(files, key=_eff)
+
+
+def _best_eff(hit: dict) -> int:
+    return max((_eff(f) for f in hit.get("videos", {}).values() if f.get("url")), default=0)
 
 
 def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -> Path | None:
@@ -36,7 +42,7 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
         query = re.sub(r"(no|without) (people|person|humans?)", " ", query, flags=re.I).strip()
     r = http().get(
         API,
-        params={"key": key, "q": query[:100], "per_page": max(3, int(cfg.get("per_page", 20))),
+        params={"key": key, "q": query[:100], "per_page": max(3, int(cfg.get("per_page", 40))),
                 "safesearch": "true", "video_type": cfg.get("video_type", "film")},
         timeout=30,
     )
@@ -48,8 +54,14 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
         hits = [h for h in hits if not bad & {t.strip().lower() for t in h.get("tags", "").split(",")}]
     if not hits:
         return None
-    portrait = [h for h in hits if any(f.get("height", 0) > f.get("width", 1) for f in h.get("videos", {}).values())]
-    pool = [h for h in (portrait or hits) if h.get("duration", 0) >= min_duration] or portrait or hits
+    # Netlik: kırpınca ~1080 genişlik veren klipler önce (4K yatay ya da dikey); bulanık upscale olmasın
+    for floor in (want_w * 0.95, want_w * 0.66, 0):
+        sharp = [h for h in hits if _best_eff(h) >= floor]
+        if sharp:
+            break
+    # Süre: sahneden kısa klip döngüye girer; önce yeterince uzun olanlar, yoksa en uzunlar
+    long_ = [h for h in sharp if h.get("duration", 0) >= min_duration + 0.5]
+    pool = long_ or sorted(sharp, key=lambda h: -h.get("duration", 0))[:3]
     used = used_clips()
     pool = [h for h in pool if f"pixabay:{h.get('id')}" not in used] or pool  # daha önce kullanılanları atla
     hit = random.choice(pool)

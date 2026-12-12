@@ -22,6 +22,10 @@ def active_sources(cfg: dict) -> list[str]:
 
 
 def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int, log=print) -> tuple[Path | None, str | None]:
+    boost = (cfg.get("stock", {}).get("query_boost") or {}).get((query or "").strip().lower())
+    if boost:  # kanal ayarı: sıradan sorgu yerine daha güçlü/dinamik bir sahne (ör. gym -> boxing training)
+        import random
+        query = random.choice(boost) if isinstance(boost, list) else str(boost)
     for name in active_sources(cfg):
         fn = SOURCES[name][0]
         try:

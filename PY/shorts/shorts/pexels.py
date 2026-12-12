@@ -14,11 +14,11 @@ API = "https://api.pexels.com/videos/search"
 
 def _pick_file(video: dict, want_w: int) -> dict | None:
     files = [f for f in video.get("video_files", []) if f.get("file_type") == "video/mp4" and f.get("width")]
-    portrait = [f for f in files if f["height"] > f["width"]] or files
-    if not portrait:
+    if not files:
         return None
-    # hedef genişliğe en yakın, ama gereksiz 4K indirmesin
-    return min(portrait, key=lambda f: abs(f["width"] - want_w))
+    eff = lambda f: int(min(f["width"], f["height"] * 9 / 16))  # 9:16 kırpınca kalan genişlik
+    good = [f for f in files if eff(f) >= want_w * 0.95]
+    return min(good, key=lambda f: f["width"] * f["height"]) if good else max(files, key=eff)
 
 
 def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -> Path | None:

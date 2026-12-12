@@ -232,6 +232,7 @@ auto:                           # python main.py auto  (zamanlayıcı bunu çal�
   rotation: ["relax", "facts", "psychology"]   # konular sırayla döner
   upload: true                  # izin dosyası yoksa sadece üretir, yüklemeyi sonraya bırakır
   publish_at: ""                # "" = private kalır (telefondan sen yayınlarsın); "18:00" = o saatte otomatik yayın
+  delete_after_upload: true     # YouTube video id alınınca bilgisayardaki video klasörü silinir
 
 music:
   auto_import_from: "~/Downloads"   # her build'de listedeki yeni müzikleri buradan assets\music\<konu> altına taşır ("" = kapalı)

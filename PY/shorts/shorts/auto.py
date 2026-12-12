@@ -66,6 +66,15 @@ def _next_publish_at(hhmm: str) -> str | None:
     return t.isoformat(timespec="seconds")
 
 
+def _delete_output(out: Path, log) -> None:
+    """Yüklemesi doğrulanan videonun output/<ad> klasörünü siler (yalnızca output altında)."""
+    out_root = (ROOT / "output").resolve()
+    d = Path(out).resolve().parent
+    if d.parent == out_root:
+        shutil.rmtree(d, ignore_errors=True)
+        log(f"  bilgisayardan silindi: {d.name}")
+
+
 def _order_key(f: Path):
     """Önce 'priority' (büyük olan önce, ör. Noel videoları), sonra doğal sıra (f11 < f100)."""
     try:
@@ -157,6 +166,8 @@ def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
                 continue
 
             vid = yt.upload(out, script, cfg, log=log, publish_at=_next_publish_at(acfg.get("publish_at", "")))
+            if vid and acfg.get("delete_after_upload"):
+                _delete_output(out, log)
             dest = DONE / t / f.name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(f), str(dest))

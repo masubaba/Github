@@ -36,3 +36,25 @@ tracks:
   - {title: "Inconsciousness", artist: "Mini Vandals", category: psychology, mood: sad}
   - {title: "Things I Could Have Said", artist: "Adam MacDougall", category: psychology, mood: sad}
   - {title: "Between The Spaces", artist: "The Soundlings", category: psychology, mood: dramatic}
+  # --- facts (ek, 12 Ara 2026) ---
+  - {title: "Interplanetary Alignment", artist: "NoMBe", category: facts, mood: calm}
+  - {title: "Zodiac Structures", artist: "NoMBe", category: facts, mood: calm}
+  - {title: "Seaside Piazza", artist: "Aaron Kenny", category: facts, mood: calm}
+  - {title: "In the Temple Garden", artist: "Aaron Kenny", category: facts, mood: calm}
+  - {title: "Low Noon", artist: "John Patitucci", category: facts, mood: calm}
+  - {title: "East West", artist: "John Patitucci", category: facts, mood: calm}
+  - {title: "July", artist: "John Patitucci", category: facts, mood: calm}
+  - {title: "Singularity", artist: "The Grey Room / Density & Time", category: facts, mood: calm}
+  - {title: "Spaghettification", artist: "The Grey Room / Density & Time", category: facts, mood: calm}
+  - {title: "Cosmic", artist: "Lish Grooves", category: facts, mood: calm}
+  # --- psychology (ek, 12 Ara 2026) ---
+  - {title: "Night Falls", artist: "Everet Almond", category: psychology, mood: dramatic}
+  - {title: "Searching", artist: "Nat Keefe", category: psychology, mood: dramatic}
+  - {title: "Yearning", artist: "Nat Keefe", category: psychology, mood: dramatic}
+  - {title: "Wandering", artist: "Nat Keefe", category: psychology, mood: dramatic}
+  - {title: "invocation", artist: "Lish Grooves", category: psychology, mood: sad}
+  - {title: "melding", artist: "Lish Grooves", category: psychology, mood: calm}
+  - {title: "Red Shift", artist: "The Grey Room / Density & Time", category: psychology, mood: sad}
+  - {title: "Kayak", artist: "The Grey Room / Density & Time", category: psychology, mood: sad}
+  - {title: "Pretty Filmscore", artist: "Freedom Trail Studio", category: psychology, mood: sad}
+  - {title: "A Distant Call", artist: "Dan \"Lebo\" Lebowitz, Tone Seeker", category: psychology, mood: sad}

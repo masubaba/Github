@@ -142,7 +142,7 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
 
     lock = LOGS / "auto.lock"
     LOGS.mkdir(parents=True, exist_ok=True)
-    if lock.exists() and time.time() - lock.stat().st_mtime < 4 * 3600:
+    if lock.exists() and time.time() - lock.stat().st_mtime < 4 * 3600 and _alive(lock):
         log("Başka bir üretim zaten çalışıyor (logs/auto.lock). Çıkılıyor.")
         return 0
     lock.write_text(str(os.getpid()), encoding="utf-8")
@@ -150,6 +150,29 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
         return _run(cfg, topics, count, topic, can_upload, acfg, log)
     finally:
         lock.unlink(missing_ok=True)
+
+
+def _alive(lock: Path) -> bool:
+    """Kilidi yazan süreç hâlâ çalışıyor mu? (yarıda kesilen çalışma kilidi bırakmasın)"""
+    try:
+        pid = int(lock.read_text(encoding="utf-8").strip())
+    except Exception:
+        return True
+    if os.name != "nt":
+        try:
+            os.kill(pid, 0)
+            return True
+        except OSError:
+            return False
+    import ctypes
+    k = ctypes.windll.kernel32
+    h = k.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+    if not h:
+        return False
+    code = ctypes.c_ulong()
+    k.GetExitCodeProcess(h, ctypes.byref(code))
+    k.CloseHandle(h)
+    return code.value == 259  # STILL_ACTIVE
 
 
 def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:

@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Allah'ın En Sevmediği Kimse
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Allah katında insanların en sevimsizi, en çok husumet edip tartışandır."
+  (Kaynak: Buhârî, 7188)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [tartışma, ahlak, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: storm clouds dark landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Tartışmayı
+  highlight: seven biri mi?
+- text: Allah katında insanların en sevimsizi,
+- text: en çok husumet edip tartışandır.
+- text: — Buhârî, 7188

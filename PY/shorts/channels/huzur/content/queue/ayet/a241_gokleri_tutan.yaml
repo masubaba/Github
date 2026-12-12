@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Gökleri ve Yeri Tutan O'dur
+description: |-
+  "Şüphesiz Allah gökleri ve yeri, nizamları bozulmasın diye tutuyor. Andolsun ki onların nizamı eğer bir bozulursa, kendisinden başka hiç kimse onları tutamaz. Şüphesiz O, halimdir, çok bağışlayıcıdır."
+  (Fâtır Suresi, 41)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [fatır suresi, tefekkür, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: earth rotating space landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Evren
+  highlight: neden dağılmıyor?
+- text: Şüphesiz Allah gökleri ve yeri,
+- text: nizamları bozulmasın diye tutuyor.
+- text: Andolsun ki onların nizamı eğer bir bozulursa,
+- text: kendisinden başka hiç kimse onları tutamaz.
+- text: Şüphesiz O, halimdir, çok bağışlayıcıdır.
+- text: — Fâtır Suresi, 41

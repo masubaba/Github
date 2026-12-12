@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Dört Şeyden Allah'a Sığının
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Belanın zorluğundan, bedbahtlığa düşmekten, kötü kazadan ve düşmanların sevinmesinden Allah'a sığının."
+  (Kaynak: Buhârî, 6616)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dua, sığınma, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: storm passing sky landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bu dört şeyden
+  highlight: Allah'a sığın
+- text: Belanın zorluğundan, bedbahtlığa düşmekten,
+- text: kötü kazadan ve düşmanların sevinmesinden Allah'a sığının.
+- text: — Buhârî, 6616

@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Duan Kabul Olmuyor mu?
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Biriniz 'Dua ettim de kabul olmadı' diyerek acele etmedikçe duası kabul olunur."
+  (Kaynak: Buhârî, 6340)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [dua, sabır, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: seed growing slowly landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: '"Duam kabul'
+  highlight: olmadı" deme
+- text: Biriniz "Dua ettim de kabul olmadı" diyerek
+- text: acele etmedikçe duası kabul olunur.
+- text: — Buhârî, 6340

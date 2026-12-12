@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Gücünüz Yettiği Kadar Yapın
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Size neyi yasakladıysam ondan kaçının. Neyi emrettiysem de gücünüz yettiği ölçüde onu yapın."
+  (Kaynak: Buhârî ve Müslim (Nevevî, 40 Hadis, 9))
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kolaylık, itaat, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: stone steps garden landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Gücünün
+  highlight: yettiği kadar
+- text: Size neyi yasakladıysam ondan kaçının.
+- text: Neyi emrettiysem de gücünüz yettiği ölçüde onu yapın.
+- text: — Buhârî ve Müslim (Nevevî, 40 Hadis, 9)

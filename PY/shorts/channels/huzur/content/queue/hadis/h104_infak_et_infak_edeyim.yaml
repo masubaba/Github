@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: '"Sen Harca, Ben de Sana Vereyim"'
+description: |-
+  Peygamberimiz (s.a.v.), Allah Teâlâ'nın şöyle buyurduğunu bildirdi:
+  "Ey Âdemoğlu! Sen infak et ki ben de sana infak edeyim."
+  (Kaynak: Buhârî, 5352)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [infak, kudsi hadis, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: fountain water flowing landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Verdikçe
+  highlight: verilir
+- text: Ey Âdemoğlu!
+- text: Sen infak et ki ben de sana infak edeyim.
+- text: — Buhârî, 5352

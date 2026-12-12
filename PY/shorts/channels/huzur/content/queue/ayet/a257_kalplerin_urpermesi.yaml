@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Kalplerin Ürpermesi Zamanı Gelmedi mi?
+description: |-
+  "İman edenlerin Allah'ı anma ve O'ndan inen Kur'an sebebiyle kalplerinin ürpermesi zamanı daha gelmedi mi?"
+  (Hadîd Suresi, 16)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [hadid suresi, kalp, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rain on leaves landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kalbin
+  highlight: yumuşadı mı?
+- text: İman edenlerin Allah'ı anma ve O'ndan inen Kur'an sebebiyle
+- text: kalplerinin ürpermesi zamanı daha gelmedi mi?
+- text: — Hadîd Suresi, 16

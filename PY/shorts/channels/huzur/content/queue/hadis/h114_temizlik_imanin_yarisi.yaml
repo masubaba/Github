@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Temizlik İmanın Yarısıdır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Temizlik imanın yarısıdır. Namaz bir nurdur, sadaka bir delildir, sabır bir ışıktır."
+  (Kaynak: Müslim (Nevevî, 40 Hadis, 23))
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [temizlik, namaz, sabır, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: clear water flowing stones landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İmanın
+  highlight: yarısı
+- text: Temizlik imanın yarısıdır.
+- text: Namaz bir nurdur, sadaka bir delildir, sabır bir ışıktır.
+- text: — Müslim (Nevevî, 40 Hadis, 23)

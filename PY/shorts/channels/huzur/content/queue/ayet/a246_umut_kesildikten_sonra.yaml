@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Umutlar Kesildikten Sonra Yağmur
+description: |-
+  "O, (insanlar) umutlarını kestikten sonra, yağmuru indiren, rahmetini her tarafa yayandır. O, hakiki dosttur, övülmeye layık olandır."
+  (Şûrâ Suresi, 28)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [şura suresi, umut, rahmet, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: rain
+style_overrides:
+  shared_query: rain falling desert landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Umudun
+  highlight: bittiyse
+- text: O, (insanlar) umutlarını kestikten sonra,
+- text: yağmuru indiren, rahmetini her tarafa yayandır.
+- text: O, hakiki dosttur, övülmeye layık olandır.
+- text: — Şûrâ Suresi, 28

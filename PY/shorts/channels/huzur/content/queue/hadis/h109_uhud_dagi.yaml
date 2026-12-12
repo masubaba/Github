@@ -1,0 +1,23 @@
+mode: text
+style: psych_list
+title: '"Uhud Bizi Seven Bir Dağdır"'
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Uhud, bizi seven ve bizim de sevdiğimiz bir dağdır."
+  (Kaynak: Buhârî, 4083)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [uhud, medine, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: mountain sunset medina landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir dağ
+  highlight: sever mi?
+- text: Uhud, bizi seven ve bizim de sevdiğimiz bir dağdır.
+- text: — Buhârî, 4083

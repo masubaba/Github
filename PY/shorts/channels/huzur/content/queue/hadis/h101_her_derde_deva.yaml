@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Her Hastalığın Şifası Var
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Allah hiçbir hastalık indirmedi ki, onun şifasını da indirmiş olmasın."
+  (Kaynak: Buhârî, 5678)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [şifa, hastalık, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: herbs garden sunlight landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Umudunu
+  highlight: kesme
+- text: Allah hiçbir hastalık indirmedi ki,
+- text: onun şifasını da indirmiş olmasın.
+- text: — Buhârî, 5678

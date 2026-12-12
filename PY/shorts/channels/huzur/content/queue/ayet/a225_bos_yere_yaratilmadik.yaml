@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Boş Yere mi Yaratıldık?
+description: |-
+  "Sizi sadece boş yere yarattığımızı ve sizin hakikaten huzurumuza geri getirilmeyeceğinizi mi sandınız."
+  (Mü'minûn Suresi, 115)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [müminun suresi, anlam, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: stars night desert landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Boşuna
+  highlight: mı?
+- text: Sizi sadece boş yere yarattığımızı ve sizin hakikaten
+- text: huzurumuza geri getirilmeyeceğinizi mi sandınız.
+- text: — Mü'minûn Suresi, 115

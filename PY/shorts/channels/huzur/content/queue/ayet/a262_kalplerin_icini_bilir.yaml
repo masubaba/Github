@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: Yaratan Bilmez mi?
+description: |-
+  "Sözünüzü ister gizleyin, ister açığa vurun; bilin ki O, kalplerin içindekini bilmektedir. Hiç yaratan bilmez mi? O, en ince işleri görüp bilmektedir ve her şeyden haberdardır."
+  (Mülk Suresi, 13-14)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [mülk suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: soft bokeh lights landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Kalbinden
+  highlight: geçeni bilir
+- text: Sözünüzü ister gizleyin, ister açığa vurun;
+- text: bilin ki O, kalplerin içindekini bilmektedir.
+- text: Hiç yaratan bilmez mi?
+- text: O, en ince işleri görüp bilmektedir
+- text: ve her şeyden haberdardır.
+- text: — Mülk Suresi, 13-14

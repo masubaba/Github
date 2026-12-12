@@ -1,0 +1,29 @@
+mode: text
+style: psych_list
+title: 'Mâûn Suresi: Yetimi İten, Yoksulu Unutan'
+description: |-
+  "Dini yalanlayanı gördün mü. İşte o, yetimi itip kakar. Yoksulu doyurmaya teşvik etmez. Yazıklar olsun o namaz kılanlara ki. Onlar namazlarını ciddiye almazlar. Onlar gösteriş yapanlardır. Ve hayra da mani olurlar."
+  (Mâûn Suresi, 1-7)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [maun suresi, yetim, yardım, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: empty bowl table landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Namaz kılıp
+  highlight: yetimi unutmak
+- text: Dini yalanlayanı gördün mü.
+- text: İşte o, yetimi itip kakar.
+- text: Yoksulu doyurmaya teşvik etmez.
+- text: Yazıklar olsun o namaz kılanlara ki.
+- text: Onlar namazlarını ciddiye almazlar.
+- text: Onlar gösteriş yapanlardır.
+- text: Ve hayra da mani olurlar.
+- text: — Mâûn Suresi, 1-7

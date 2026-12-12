@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Allah'a Ancak Takvanız Ulaşır
+description: |-
+  "Onların ne etleri ne de kanları Allah'a ulaşır; fakat O'na sadece sizin takvanız ulaşır."
+  (Hac Suresi, 37)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [hac suresi, kurban, takva, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: meadow sunrise grass landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Allah'a
+  highlight: ne ulaşır?
+- text: Onların ne etleri ne de kanları Allah'a ulaşır;
+- text: fakat O'na sadece sizin takvanız ulaşır.
+- text: — Hac Suresi, 37

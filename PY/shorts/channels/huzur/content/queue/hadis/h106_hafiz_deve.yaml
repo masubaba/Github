@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Kur'an'ı Ezberleyen Bağlı Develer Gibidir
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kur'an'ı ezbere bilen kimse, bağlı develeri olan kimse gibidir. Onları bağlı tutarsa elinde kalır, salıverirse gider."
+  (Kaynak: Buhârî, 5031)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [kuran, hafızlık, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: camels resting desert landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Ezberin
+  highlight: kaçmasın
+- text: Kur'an'ı ezbere bilen kimse,
+- text: bağlı develeri olan kimse gibidir.
+- text: Onları bağlı tutarsa elinde kalır, salıverirse gider.
+- text: — Buhârî, 5031

@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Yetimi Koruyan Cennette Peygamberimizle
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Ben ve yetimi koruyup gözeten kimse cennette şöyleyiz."
+  (Kaynak: Buhârî, 5304)
+
+  Peygamberimiz bunu söylerken işaret ve orta parmağını aralarını biraz açarak göstermiştir.
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [yetim, cennet, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: lamb in meadow no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Bir yetimin
+  highlight: başını okşa
+- text: Ben ve yetimi koruyup gözeten kimse cennette şöyleyiz.
+- text: — Buhârî, 5304

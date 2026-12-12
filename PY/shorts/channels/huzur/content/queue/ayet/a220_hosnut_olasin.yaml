@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Hoşnut Olasın Diye Tesbih Et
+description: |-
+  "(Resulüm!) Sen, onların söylediklerine sabret. Güneşin doğmasından önce de batmasından önce de Rabbini övgü ile tesbih et; gecenin bir kısım saatleri ile gündüzün etrafında (iki ucunda) da tesbih et ki, sen, Allah'tan hoşnut olasın, (Allah da senden)."
+  (Tâhâ Suresi, 130)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [taha suresi, tesbih, huzur, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: sunrise and sunset sky landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: İç huzuru
+  highlight: nerede?
+- text: (Resulüm!)
+- text: Sen, onların söylediklerine sabret.
+- text: Güneşin doğmasından önce de batmasından önce de Rabbini
+- text: övgü ile tesbih et; gecenin bir kısım saatleri ile
+- text: gündüzün etrafında (iki ucunda) da tesbih et ki,
+- text: sen, Allah'tan hoşnut olasın, (Allah da senden).
+- text: — Tâhâ Suresi, 130

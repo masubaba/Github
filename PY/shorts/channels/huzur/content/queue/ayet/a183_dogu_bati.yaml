@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Nereye Dönersen Dön, Allah Oradadır
+description: |-
+  "Doğu da Allah'ındır batı da. Nereye dönerseniz Allah'ın yüzü (zatı) oradadır. Şüphesiz Allah'(ın rahmeti ve nimeti) geniştir, O her şeyi bilendir."
+  (Bakara Suresi, 115)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [bakara suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: sunrise and sunset horizon landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Nereye
+  highlight: dönersen dön
+- text: Doğu da Allah'ındır batı da.
+- text: Nereye dönerseniz Allah'ın yüzü (zatı) oradadır.
+- text: Şüphesiz Allah'(ın rahmeti ve nimeti)
+- text: geniştir, O her şeyi bilendir.
+- text: — Bakara Suresi, 115

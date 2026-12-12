@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Gece Okunan Bakara'nın Son İki Ayeti
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kim geceleyin Bakara Suresi'nin son iki ayetini okursa, bu ona yeter."
+  (Kaynak: Buhârî, 4008)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [amenerrasulu, bakara suresi, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: night sky stars calm landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Her gece
+  highlight: bu iki ayet
+- text: Kim geceleyin Bakara Suresi'nin son iki
+- text: ayetini okursa, bu ona yeter.
+- text: — Buhârî, 4008

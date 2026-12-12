@@ -1,0 +1,27 @@
+mode: text
+style: psych_list
+title: 'Nasr Suresi: Zaferde Bile İstiğfar'
+description: |-
+  "Allah'ın yardımı ve zaferi geldiği. Ve insanların bölük bölük Allah'ın dinine girmekte olduklarını gördüğün vakit. Rabbine hamdederek O'nu tesbih et ve O'ndan mağfiret dile. Çünkü O, tevbeleri çok kabul edendir."
+  (Nasr Suresi, 1-3)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [nasr suresi, istiğfar, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: sunrise victory sky landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Zafer
+  highlight: geldiğinde
+- text: Allah'ın yardımı ve zaferi geldiği.
+- text: Ve insanların bölük bölük Allah'ın dinine
+- text: girmekte olduklarını gördüğün vakit.
+- text: Rabbine hamdederek O'nu tesbih et ve O'ndan mağfiret dile.
+- text: Çünkü O, tevbeleri çok kabul edendir.
+- text: — Nasr Suresi, 1-3

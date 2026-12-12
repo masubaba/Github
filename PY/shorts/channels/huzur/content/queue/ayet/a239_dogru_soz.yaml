@@ -1,0 +1,28 @@
+mode: text
+style: psych_list
+title: Doğru Söz Söyleyin
+description: |-
+  "Ey iman edenler! Allah'tan korkun ve doğru söz söyleyin. (Böyle davranırsanız) Allah işlerinizi düzeltir ve günahlarınızı bağışlar. Kim Allah ve Resulüne itaat ederse büyük bir kurtuluşa ermiş olur."
+  (Ahzâb Suresi, 70-71)
+
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #ayet #kuran
+tags: [ahzab suresi, doğruluk, ayet, kuran, ayet meali, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: clear water spring landscape no people
+  label: AYET
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Doğru söz
+  highlight: ne kazandırır?
+- text: Ey iman edenler!
+- text: Allah'tan korkun ve doğru söz söyleyin.
+- text: (Böyle davranırsanız) Allah işlerinizi
+- text: düzeltir ve günahlarınızı bağışlar.
+- text: Kim Allah ve Resulüne itaat ederse
+- text: büyük bir kurtuluşa ermiş olur.
+- text: — Ahzâb Suresi, 70-71

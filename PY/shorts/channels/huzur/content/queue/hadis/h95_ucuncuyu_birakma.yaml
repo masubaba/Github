@@ -1,0 +1,25 @@
+mode: text
+style: psych_list
+title: Üç Kişiyken İkiniz Fısıldaşmayın
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Üç kişi olduğunuzda, diğer insanlarla karışıncaya kadar ikiniz üçüncüyü bırakıp gizlice konuşmasın; çünkü bu onu üzer."
+  (Kaynak: Buhârî, 6290)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [adap, nezaket, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: wind
+style_overrides:
+  shared_query: three trees field landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Biri yalnız
+  highlight: kalmasın
+- text: Üç kişi olduğunuzda, diğer insanlarla
+- text: karışıncaya kadar ikiniz üçüncüyü bırakıp
+- text: gizlice konuşmasın; çünkü bu onu üzer.
+- text: — Buhârî, 6290

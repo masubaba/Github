@@ -1,0 +1,24 @@
+mode: text
+style: psych_list
+title: Oruçluyken Unutarak Yersen
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Kim oruçluyken unutarak yer veya içerse orucunu tamamlasın. Çünkü onu Allah yedirmiş ve içirmiştir."
+  (Kaynak: Buhârî, 6669)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [oruç, ramazan, kolaylık, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: water
+style_overrides:
+  shared_query: glass of water sunlight landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Unutup
+  highlight: yedin mi?
+- text: Kim oruçluyken unutarak yer veya içerse orucunu tamamlasın.
+- text: Çünkü onu Allah yedirmiş ve içirmiştir.
+- text: — Buhârî, 6669

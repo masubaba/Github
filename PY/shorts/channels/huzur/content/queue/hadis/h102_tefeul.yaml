@@ -1,0 +1,26 @@
+mode: text
+style: psych_list
+title: Uğursuzluk Yoktur, Güzel Söz Vardır
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Uğursuzluk yoktur. Onun hayırlısı tefe'üldür. 'Tefe'ül nedir?' diye soruldu. 'Birinizin duyduğu güzel sözdür' buyurdu."
+  (Kaynak: Buhârî, 5755)
+
+  Her gün bir huzur notu için Huzur Notu kanalını takip et.
+  #shorts #hadis #hadisişerif
+tags: [batıl inanç, güzel söz, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
+music_category: huzur
+ambient: birds
+style_overrides:
+  shared_query: sunny window curtains landscape no people
+  label: HADİS
+  accent: '0xE9C46A'
+  numbered: false
+scenes:
+- text: Uğursuzluk
+  highlight: diye bir şey yok
+- text: Uğursuzluk yoktur.
+- text: Onun hayırlısı tefe'üldür.
+- text: '"Tefe''ül nedir?" diye soruldu.'
+- text: '"Birinizin duyduğu güzel sözdür" buyurdu.'
+- text: — Buhârî, 5755

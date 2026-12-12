@@ -1,0 +1,28 @@
+mode: relax
+title: Which Season Feels Like Home? 🍂
+label: which season feels like home?
+description: |-
+  Spring, summer, autumn or winter: which season feels like home to you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [seasons, autumn, cozy, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: cherry blossom
+  duration: 5
+  text: spring
+- query: summer evening field
+  duration: 5
+  text: summer
+- query: autumn leaves falling
+  duration: 5
+  text: autumn
+- query: snowfall forest
+  duration: 5
+  text: winter

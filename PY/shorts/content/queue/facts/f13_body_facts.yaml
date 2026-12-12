@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Facts About Your Body You Never Knew
+description: |-
+  Surprising human body facts: babies have more bones than adults, your body glows, and you are taller in the morning.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [human body, body facts, science facts, biology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your body is weirder than you think. Watch till the *end*.
+  query: soap cutting
+- text: Babies are born with about *300* bones. Adults have 206.
+  query: baby feet
+- text: The smallest bone in your body is inside your *ear*.
+  query: ear
+- text: Your heart beats around *100,000* times every single day.
+  query: heart beat
+- text: Your fingernails grow *faster* than your toenails.
+  query: hands
+- text: Pinch your nose, close your mouth, and try to *hum*.
+  query: satisfying paint mixing
+- text: You are slightly *taller* in the morning than at night.
+  query: morning stretch
+- text: Your stomach lining *replaces itself* every few days.
+  query: kinetic sand
+- text: And your body actually *glows*, just too faintly to see.
+  query: glow dark
+- text: Did you know the *last* one? Comment below.
+  query: satisfying cutting

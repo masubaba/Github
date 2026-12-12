@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Ocean Facts That Are Honestly Terrifying 🌊
+description: |-
+  Deep ocean facts: the Mariana Trench, the blue whale's heart, the immortal jellyfish and sharks that live for centuries.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [ocean facts, deep sea, marine life, sea creatures, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The ocean is *stranger* than space. Here's why.
+  query: deep ocean
+- text: Only about a *quarter* of the seafloor is mapped in detail.
+  query: underwater
+- text: The Mariana Trench is *deeper* than Mount Everest is tall.
+  query: deep sea dark
+- text: A blue whale's heart can weigh around *180 kilograms*.
+  query: whale
+- text: The blue whale is the *largest* animal known to have ever lived.
+  query: blue whale
+- text: Ocean plankton make about *half* of the oxygen we breathe.
+  query: plankton
+- text: One jellyfish can *reverse* its life cycle and start over.
+  query: jellyfish
+- text: Greenland sharks may live for over *250* years.
+  query: shark
+- text: And with seahorses, the *males* give birth.
+  query: seahorse
+- text: Would you go to the *bottom* of the ocean? Comment below.
+  query: ocean waves

@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Space Facts That Will Break Your Brain 🤯
+description: |-
+  Mind-blowing space facts: a day on Venus, neutron stars, Martian blue sunsets and why there are more trees on Earth than stars in our galaxy.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [space facts, astronomy, universe, planets, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: I doubt you knew the *last* space fact.
+  query: galaxy stars
+- text: A day on Venus is *longer* than its whole year.
+  query: venus planet
+- text: Sunlight takes about *eight minutes* to reach Earth.
+  query: sun space
+- text: Saturn is *less dense* than water.
+  query: saturn
+- text: A teaspoon of neutron star would weigh *billions* of tons.
+  query: star space
+- text: Jupiter's Great Red Spot is a storm *bigger than Earth*.
+  query: jupiter
+- text: Sunsets on Mars look *blue*, not orange.
+  query: mars
+- text: Astronaut footprints on the Moon could last for *millions* of years.
+  query: moon surface
+- text: Earth has more trees than the Milky Way has *stars*.
+  query: forest aerial
+- text: Follow for more facts about the *universe*.
+  query: nebula

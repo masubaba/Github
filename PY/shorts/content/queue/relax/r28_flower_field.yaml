@@ -1,0 +1,28 @@
+mode: relax
+title: Which Flower Field Would You Lie In? 🌸
+label: which field would you lie in?
+description: |-
+  Lavender, sunflowers, tulips or poppies. Pick your flower field.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [flowers, flower field, spring, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: lavender field
+  duration: 5
+  text: lavender
+- query: sunflower field
+  duration: 5
+  text: sunflowers
+- query: tulip field
+  duration: 5
+  text: tulips
+- query: poppy field
+  duration: 5
+  text: poppies

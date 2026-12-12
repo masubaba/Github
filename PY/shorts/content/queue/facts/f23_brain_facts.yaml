@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Brain Facts That Prove Your Brain Is Insane 🧠
+description: |-
+  Amazing brain facts: energy use, 86 billion neurons, why you can't tickle yourself and the 10% myth.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [brain facts, neuroscience, human brain, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Your brain is doing things you never *notice*.
+  query: satisfying paint mixing
+- text: Your brain is about *2%* of your weight but uses 20% of your energy.
+  query: brain
+- text: It holds around *86 billion* neurons.
+  query: neurons
+- text: Brain tissue itself has *no* pain receptors.
+  query: kinetic sand
+- text: You can't tickle yourself because your brain *predicts* it.
+  query: feather
+- text: Yawning is *contagious*, even reading about it.
+  query: yawning cat
+- text: Your brain keeps developing until about your *mid twenties*.
+  query: student studying
+- text: And the *10%* myth? You use almost all of your brain.
+  query: glowing lights
+- text: Did you *yawn* yet? Be honest.
+  query: satisfying slime

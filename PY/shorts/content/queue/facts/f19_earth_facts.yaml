@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Weird Facts About Planet Earth 🌍
+description: |-
+  Surprising Earth facts: Antarctica is a desert, Australia is wider than the Moon, the Sahara was once green and Everest is still growing.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [earth facts, geography facts, planet earth, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You live on this planet, but bet you didn't know *these*.
+  query: earth from space
+- text: Antarctica is the *largest desert* on Earth.
+  query: antarctica
+- text: Australia is *wider* than the Moon.
+  query: australia
+- text: The Sahara was *green* with lakes thousands of years ago.
+  query: sahara desert
+- text: Mount Everest still grows a few *millimeters* every year.
+  query: mount everest
+- text: Lightning strikes Earth about *40 to 50* times every second.
+  query: lightning
+- text: Earth isn't a perfect ball. It *bulges* at the equator.
+  query: planet earth
+- text: Russia stretches across *eleven* time zones.
+  query: russia winter
+- text: And Earth's days are slowly getting *longer*.
+  query: sunrise timelapse
+- text: Which one is the *weirdest*? Comment below.
+  query: satisfying sand

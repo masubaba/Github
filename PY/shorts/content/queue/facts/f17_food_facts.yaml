@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Food Facts That Sound Fake But Are True 🍌
+description: |-
+  Surprising food facts: bananas are berries, strawberries aren't, peanuts aren't nuts and ketchup was once sold as medicine.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [food facts, fruit facts, random facts, food, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Food facts that sound fake. The *last* one is crazy.
+  query: fruit cutting
+- text: Botanically, bananas are *berries*, but strawberries are not.
+  query: banana
+- text: Peanuts aren't nuts. They are *legumes*, like beans.
+  query: peanuts
+- text: Apples float because about a *quarter* of them is air.
+  query: apple water
+- text: Early carrots were mostly *purple* or yellow, not orange.
+  query: carrots
+- text: A pineapple plant can take about *two years* to grow one fruit.
+  query: pineapple
+- text: Each cashew grows hanging *outside* a fruit called a cashew apple.
+  query: cashew
+- text: Archaeologists have found honey in ancient *Egyptian tombs*.
+  query: honey dripping
+- text: And in the 1830s, ketchup was sold as *medicine*.
+  query: ketchup
+- text: Which one did you *already* know? Tell me below.
+  query: satisfying cutting

@@ -1,0 +1,28 @@
+mode: relax
+title: Which Forest Would You Walk Through? 🌲
+label: which forest would you walk through?
+description: |-
+  Misty pines, bamboo, autumn colors or rainforest. Which forest calls you?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [forest, nature walk, trees, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: misty pine forest
+  duration: 5
+  text: misty pines
+- query: bamboo forest
+  duration: 5
+  text: bamboo
+- query: autumn forest path
+  duration: 5
+  text: autumn woods
+- query: rainforest
+  duration: 5
+  text: rainforest

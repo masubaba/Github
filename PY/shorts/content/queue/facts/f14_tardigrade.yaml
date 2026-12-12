@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: This Tiny Animal Survived Outer Space 🐻
+description: |-
+  Meet the tardigrade, or water bear: a tiny animal that survived exposure to space and can survive extreme conditions.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tardigrade, water bear, animal facts, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: This *tiny* animal survived a trip to outer space.
+  query: microscope
+- text: It's called a *tardigrade*, or water bear.
+  query: moss macro
+- text: Most are smaller than *one millimeter* long.
+  query: water drop macro
+- text: It has *eight* chubby legs with tiny claws.
+  query: microscope lab
+- text: When things get bad, it dries out and *curls into a ball*.
+  query: kinetic sand cutting
+- text: In that state, it can survive *extreme* heat and cold.
+  query: ice melting
+- text: In 2007, scientists exposed tardigrades to *open space*.
+  query: earth from space
+- text: Some of them came back and were still *alive*.
+  query: satisfying slime
+- text: They live almost everywhere, even in the *moss* outside.
+  query: moss forest
+- text: Would you survive what a *water bear* can? Follow for more.
+  query: planet earth

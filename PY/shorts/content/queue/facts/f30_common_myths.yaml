@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Myths You Still Believe (But Are False) ❌
+description: |-
+  Common myths debunked: the Great Wall from space, goldfish memory, cracking knuckles, bats being blind and more.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [myths, myth busting, misconceptions, fun facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: You've believed these myths your *whole life*.
+  query: kinetic sand cutting
+- text: The Great Wall *isn't* visible from space with the naked eye.
+  query: great wall china
+- text: Goldfish can remember things for *months*, not seconds.
+  query: goldfish
+- text: Bulls aren't angered by red. They react to *movement*.
+  query: bull
+- text: Studies found no link between cracking knuckles and *arthritis*.
+  query: hands
+- text: Bats *aren't* blind. Many see quite well.
+  query: bat
+- text: Chameleons mostly change color to *communicate*, not hide.
+  query: chameleon
+- text: Hair and nails *don't* keep growing after death.
+  query: satisfying slime
+- text: Which myth did *you* believe? Be honest.
+  query: satisfying cutting

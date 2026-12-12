@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Sleep You Should Know 😴
+description: |-
+  What sleep does to your mind: emotions, alertness and dreams, based on sleep research.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [sleep, sleep facts, brain, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: night sky stars calm
+scenes:
+- text: What sleep does
+  highlight: to your mind
+- text: 1. Poor sleep can make emotions feel stronger
+- text: 2. Tired brains notice the negative more
+- text: 3. A short nap can boost alertness
+- text: 4. Most vivid dreams happen in REM sleep
+- text: 5. Sleep helps your brain store new memories

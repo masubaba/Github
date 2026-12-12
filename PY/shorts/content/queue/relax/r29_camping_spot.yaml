@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Camping Spot ⛺
+label: Pick your camping spot
+description: |-
+  Dreamy camping spots for a quiet night. Which one is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [camping, outdoors, campfire, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: tent lake
+  duration: 4.5
+  text: A
+- query: desert camp stars
+  duration: 4.5
+  text: B
+- query: campfire forest
+  duration: 4.5
+  text: C
+- query: mountain tent
+  duration: 4.5
+  text: D

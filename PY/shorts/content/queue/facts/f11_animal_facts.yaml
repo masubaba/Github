@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Animal Facts That Sound Made Up (But Are 100% True)
+description: |-
+  Quick animal facts that sound fake but are backed by science: octopus hearts, cube-shaped poop, koala fingerprints and more.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [animal facts, weird animals, nature facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Animal facts that sound fake. The *last* one is wild.
+  query: kinetic sand cutting
+- text: An octopus has *three* hearts and blue blood.
+  query: octopus
+- text: A group of flamingos is called a *flamboyance*.
+  query: flamingo
+- text: Butterflies taste their food with their *feet*.
+  query: butterfly flower
+- text: Koalas have fingerprints almost *identical* to human fingerprints.
+  query: koala
+- text: Hummingbirds are the only birds that can fly *backwards* for long.
+  query: hummingbird
+- text: Owls can't move their eyes, so they *turn their heads* instead.
+  query: owl
+- text: Sea otters often hold hands while sleeping so they *don't drift apart*.
+  query: sea otter
+- text: And wombats poop in little *cubes*.
+  query: wombat
+- text: Which one surprised you the *most*? Tell me below.
+  query: satisfying slime

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Procrastinate (It's Not Laziness)
+description: |-
+  Research suggests procrastination is often about managing feelings, not time. Here's why it happens and a simple way to start.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [procrastination, productivity, motivation, study tips, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: morning sea calm
+scenes:
+- text: Procrastination is
+  highlight: not laziness
+- text: 1. It's often a way to avoid a bad feeling
+- text: 2. Big tasks can feel scary to start
+- text: 3. Fear of doing it badly can freeze you
+- text: 4. Being kind to yourself may help you start
+- text: 'Tip: commit to just two minutes'

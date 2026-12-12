@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Why You Overthink at Night (Psychology)
+description: |-
+  Why do worries feel bigger at night? What research says about nighttime overthinking and one simple trick that may help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [overthinking, anxiety, night thoughts, sleep, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: moon night ocean
+scenes:
+- text: Why you overthink
+  highlight: at night
+- text: 1. There are fewer distractions to hold your focus
+- text: 2. Tiredness makes emotions harder to manage
+- text: 3. Problems often feel bigger when you're tired
+- text: 'Tip: writing a to-do list before bed may help'
+- text: Studies found it can help you fall asleep faster

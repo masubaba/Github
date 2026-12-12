@@ -1,0 +1,28 @@
+mode: relax
+title: Which Sky Would You Watch Forever? ✨
+label: which sky would you watch forever?
+description: |-
+  Aurora, Milky Way, pink sunset or storm clouds: which sky could you watch forever?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [sky, aurora, stars, sunset, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: aurora borealis
+  duration: 5
+  text: northern lights
+- query: milky way stars
+  duration: 5
+  text: milky way
+- query: pink sunset clouds
+  duration: 5
+  text: pink sunset
+- query: storm clouds timelapse
+  duration: 5
+  text: storm clouds

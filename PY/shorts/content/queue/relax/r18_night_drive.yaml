@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Choose Your Night Drive 🚗
+label: Choose your night drive
+description: |-
+  Late night drives for calm thoughts. Which road would you take?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [night drive, city lights, lofi vibes, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: city lights night drive
+  duration: 4.5
+  text: A
+- query: desert road night
+  duration: 4.5
+  text: B
+- query: rainy road night
+  duration: 4.5
+  text: C
+- query: mountain road night
+  duration: 4.5
+  text: D

@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: History Facts That Mess With Your Sense of Time ⏳
+description: |-
+  History facts that sound impossible: Cleopatra and the Moon landing, Oxford and the Aztecs, mammoths and the pyramids.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [history facts, history, ancient history, timeline, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: History facts that will *mess* with your sense of time.
+  query: hourglass
+- text: Cleopatra lived *closer* to the Moon landing than to the Great Pyramid.
+  query: pyramids egypt
+- text: Oxford University is *older* than the Aztec Empire.
+  query: old library
+- text: Woolly mammoths were still alive when the *pyramids* were built.
+  query: snow tundra
+- text: Nintendo was founded in *1889* as a playing card company.
+  query: playing cards
+- text: The shortest war in history lasted under *an hour*.
+  query: old ship
+- text: Vikings almost certainly *didn't* wear horned helmets.
+  query: viking
+- text: An early fax machine was invented *before* the telephone.
+  query: old telephone
+- text: Which fact *broke* your brain? Comment below.
+  query: satisfying paint

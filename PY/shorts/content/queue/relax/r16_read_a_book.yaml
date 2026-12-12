@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Read a Book? 📖
+label: Where would you read a book?
+description: |-
+  Perfect spots to read a book. Which one is yours?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [reading, book aesthetic, cozy reading, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: old library
+  duration: 4.5
+  text: A
+- query: garden bench
+  duration: 4.5
+  text: B
+- query: window rain
+  duration: 4.5
+  text: C
+- query: hammock beach
+  duration: 4.5
+  text: D

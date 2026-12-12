@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: How Long Does It Really Take to Build a Habit?
+description: |-
+  Is it 21 days? A well-known study found it took 66 days on average to form a habit. Here's what it means for you.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [habits, habit building, self improvement, discipline, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise beach
+scenes:
+- text: Building a habit takes
+  highlight: longer than 21 days
+- text: 1. One study found it took 66 days on average
+- text: 2. For some people it took far longer
+- text: 3. Missing one day didn't ruin progress
+- text: 4. Linking it to an existing routine helps
+- text: Be patient with yourself

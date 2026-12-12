@@ -1,0 +1,21 @@
+mode: text
+style: psych_list
+title: 'The Halo Effect: Why Looks Change How We Judge People'
+description: |-
+  The halo effect is a cognitive bias where one good trait colors how we see everything else about a person.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [halo effect, cognitive bias, first impressions, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour ocean
+scenes:
+- text: One trait can change
+  highlight: how we see everything
+- text: This is called the halo effect
+- text: 1. One good trait colors our whole judgment
+- text: 2. Attractive people are often seen as smarter
+- text: 3. Confident speakers can seem more correct
+- text: 4. It works the other way, too
+- text: Try to judge people by what they actually do

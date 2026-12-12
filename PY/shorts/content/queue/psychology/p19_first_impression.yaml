@@ -1,0 +1,19 @@
+mode: text
+style: psych_list
+title: 4 Simple Ways to Make a Great First Impression
+description: |-
+  Small, research-backed habits that help people like you when you first meet them.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [first impressions, social skills, likeable, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour beach
+scenes:
+- text: 4 Ways to make a
+  highlight: great first impression
+- text: 1. Smile genuinely when you meet
+- text: 2. Remember and use their name
+- text: 3. Ask follow-up questions
+- text: 4. Let them talk more than you do

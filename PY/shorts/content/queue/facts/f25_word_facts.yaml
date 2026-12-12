@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: English Word Facts You've Never Noticed
+description: |-
+  Fun English language facts: the tittle, the octothorpe, the word bookkeeper and where goodbye comes from.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [english facts, language facts, words, english vocabulary, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Words you use every day hide *weird* secrets.
+  query: typewriter
+- text: The dot over an *i* is called a tittle.
+  query: handwriting
+- text: 'The # symbol is also called an *octothorpe*.'
+  query: keyboard
+- text: Bookkeeper has *three* double letters in a row.
+  query: old books
+- text: Strengths is a long word with only *one* vowel.
+  query: letters
+- text: You can type *typewriter* using only the top row.
+  query: typing keyboard
+- text: Goodbye comes from *God be with ye*.
+  query: waving goodbye
+- text: The verb *run* has hundreds of meanings in the Oxford dictionary.
+  query: dictionary
+- text: Which one will you *tell* a friend? Follow for more.
+  query: satisfying sand

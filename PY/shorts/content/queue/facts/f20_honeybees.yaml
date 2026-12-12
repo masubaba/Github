@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Honeybees Are Smarter Than You Think 🐝
+description: |-
+  Amazing honeybee facts: the waggle dance, five eyes, face recognition and how little honey one bee makes in its lifetime.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [bees, honeybee, insect facts, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Honeybees are *way* smarter than you think.
+  query: honeybee flower
+- text: Bees *dance* to tell each other where flowers are.
+  query: bee hive
+- text: It's called the *waggle dance*, and it shows direction and distance.
+  query: bees honeycomb
+- text: A honeybee has *five* eyes, not two.
+  query: bee macro
+- text: Their wings beat over *200* times every second.
+  query: bee flying
+- text: Studies show bees can learn to *recognize* human faces.
+  query: bee closeup
+- text: One worker bee makes about *a twelfth* of a teaspoon of honey.
+  query: honey dripping
+- text: That's its *entire* lifetime of work.
+  query: honey spoon
+- text: Next time you eat honey, *thank* a bee. Follow for more.
+  query: sunflower bee

@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Room Would You Fall Asleep In? 😴
+label: Which room would you fall asleep in?
+description: |-
+  Cozy rooms to fall asleep in. Pick A, B, C or D.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cozy room, sleep aesthetic, cozy vibes, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cozy bedroom rain window
+  duration: 4.5
+  text: A
+- query: cabin fireplace night
+  duration: 4.5
+  text: B
+- query: attic room night
+  duration: 4.5
+  text: C
+- query: bedroom candles
+  duration: 4.5
+  text: D

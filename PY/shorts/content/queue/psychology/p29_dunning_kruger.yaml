@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: The Dunning-Kruger Effect Explained
+description: |-
+  The Dunning-Kruger effect: people with less skill may overestimate their ability, while experts may underestimate theirs.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [dunning kruger effect, cognitive bias, confidence, self awareness, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sea clouds sunset
+scenes:
+- text: Why beginners can feel
+  highlight: like experts
+- text: This is called the Dunning-Kruger effect
+- text: 1. Low skill can make mistakes hard to see
+- text: 2. So beginners may overrate themselves
+- text: 3. Experts may underrate their own skill
+- text: Real confidence grows with real knowledge

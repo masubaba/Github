@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 5 Small Habits That Can Improve Your Mood
+description: |-
+  Simple, research-supported habits that can lift your mood a little every day.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mood, habits, mental health tips, wellbeing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunrise sea
+scenes:
+- text: 5 Small habits that
+  highlight: lift your mood
+- text: 1. A short walk outside
+- text: 2. Morning sunlight
+- text: 3. A regular sleep schedule
+- text: 4. Talking to someone you trust
+- text: 5. Writing down one good thing each day

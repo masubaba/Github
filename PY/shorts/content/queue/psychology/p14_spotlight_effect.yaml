@@ -1,0 +1,21 @@
+mode: text
+style: psych_list
+title: 'The Spotlight Effect: Nobody Is Watching You That Closely'
+description: |-
+  The spotlight effect is our tendency to overestimate how much others notice us. A classic Cornell study showed it clearly.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [spotlight effect, social anxiety, cognitive bias, confidence, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset ocean waves
+scenes:
+- text: Nobody notices you
+  highlight: as much as you think
+- text: This is called the spotlight effect
+- text: 1. We overestimate how much others notice us
+- text: 2. In a study, students wore an awkward T-shirt
+- text: 3. They guessed half the room noticed it
+- text: 4. In reality, far fewer people did
+- text: Everyone is busy thinking about themselves

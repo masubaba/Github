@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Cat Facts Every Cat Lover Should Know 🐱
+description: |-
+  Cute and surprising cat facts: sleep, sweet taste, ear muscles, a third eyelid and why cats meow at humans.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [cat facts, cats, pets, animal facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Cat facts you probably *didn't* know.
+  query: cute cat
+- text: Cats sleep around *12 to 16* hours a day.
+  query: cat sleeping
+- text: Cats *can't* taste sweet things.
+  query: cat eating
+- text: Each cat ear has around *30* muscles.
+  query: cat ears
+- text: Cats have a *third eyelid* to protect their eyes.
+  query: cat eyes
+- text: Adult cats mostly meow to talk to *humans*, not other cats.
+  query: cat meowing
+- text: A cat's whiskers help it sense its *surroundings* in the dark.
+  query: cat whiskers
+- text: A group of kittens is called a *kindle*.
+  query: kittens playing
+- text: Tag a *cat lover*. Follow for more.
+  query: cat playing

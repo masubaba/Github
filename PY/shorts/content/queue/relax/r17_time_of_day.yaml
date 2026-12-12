@@ -1,0 +1,28 @@
+mode: relax
+title: Which Time of Day Is Your Favorite? 🌅
+label: which time of day is yours?
+description: |-
+  Sunrise, golden hour, blue hour or midnight? Tell us your favorite time of day.
+
+  #shorts #relaxing #calm #aesthetic
+tags: [sunrise, sunset, night sky, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: sunrise mountains
+  duration: 5
+  text: sunrise
+- query: golden hour field
+  duration: 5
+  text: golden hour
+- query: blue hour city
+  duration: 5
+  text: blue hour
+- query: night stars sky
+  duration: 5
+  text: midnight

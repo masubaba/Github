@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Facts About Color That Will Change How You See
+description: |-
+  Color and vision facts: how many colors we see, why pink isn't in the rainbow and how common color blindness is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [color facts, vision, eyes, science facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Color is *weirder* than you think. Watch closely.
+  query: paint mixing
+- text: Humans may tell apart around *a million* colors.
+  query: colorful paint
+- text: Most of us see them with just *three* types of cones.
+  query: eye macro
+- text: Pink isn't in the rainbow. Your *brain* makes it up.
+  query: rainbow
+- text: About *1 in 12* men have some color blindness.
+  query: colored pencils
+- text: For women, it's only around *1 in 200*.
+  query: color powder
+- text: Some people may have a rare *fourth* cone type.
+  query: colorful lights
+- text: Look around. Your brain is *painting* everything you see.
+  query: satisfying paint
+- text: Follow for more *mind-bending* facts.
+  query: ink water

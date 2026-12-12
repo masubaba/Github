@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Music 🎵
+description: |-
+  What music does to your brain and mood, based on research about music, memory and emotion.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [music psychology, music facts, brain, emotions, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset sea calm waves
+scenes:
+- text: What music does
+  highlight: to your brain
+- text: 1. Music you love can trigger dopamine
+- text: 2. That's why some songs give you chills
+- text: 3. Songs from your teen years often stick most
+- text: 4. Calm music can help some people relax
+- text: 5. Singing together can make people feel closer

@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Why Is the Sky Blue? Explained in 30 Seconds
+description: |-
+  Why is the sky blue and why are sunsets orange? A simple explanation of Rayleigh scattering in under a minute.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [why is the sky blue, science explained, physics, sky, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Why is the sky *blue*? Most people can't explain it.
+  query: blue sky clouds
+- text: Sunlight looks white, but it holds *every color* of the rainbow.
+  query: rainbow
+- text: When it hits our air, tiny molecules *scatter* the light.
+  query: sun rays
+- text: Blue light has *shorter* waves, so it scatters much more.
+  query: light waves
+- text: That scattered blue reaches your eyes from *all directions*.
+  query: sky timelapse
+- text: So why not *violet*? Our eyes are less sensitive to it.
+  query: purple sky
+- text: At sunset, light travels through *much more* air.
+  query: sunset
+- text: Most blue scatters away, leaving *orange* and red.
+  query: orange sunset
+- text: This effect is called *Rayleigh scattering*.
+  query: clouds timelapse
+- text: Now you can explain it to *anyone*. Follow for more.
+  query: blue sky

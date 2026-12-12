@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Lightning Is Hotter Than the Sun ⚡
+description: |-
+  Incredible lightning facts: hotter than the Sun's surface, how thunder works and how to tell how far a storm is.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [lightning, weather facts, storm, science, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Lightning is *hotter* than the surface of the Sun.
+  query: lightning storm
+- text: A bolt can reach about *30,000* degrees Celsius.
+  query: lightning strike
+- text: The Sun's surface is only around *5,500* degrees.
+  query: sun surface
+- text: That heat makes the air *explode* outward.
+  query: thunderstorm
+- text: That sudden blast of air is the *thunder* you hear.
+  query: storm clouds
+- text: Want to know how far away it is? *Count* the seconds.
+  query: lightning night
+- text: Divide by *three* to get the distance in kilometers.
+  query: storm timelapse
+- text: And yes, lightning *does* strike the same place twice.
+  query: city skyline lightning
+- text: The Empire State Building gets hit about *20* times a year.
+  query: new york skyline
+- text: Follow for more facts about *nature*.
+  query: rain clouds

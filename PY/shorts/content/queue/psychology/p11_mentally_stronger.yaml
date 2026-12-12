@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 5 Signs You're Mentally Stronger Than You Think
+description: |-
+  Mental strength often shows up in quiet ways. Here are 5 signs psychologists link to resilience.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mental strength, resilience, signs, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset beach waves
+scenes:
+- text: 5 Signs you're
+  highlight: mentally strong
+- text: 1. You can sit with discomfort without running
+- text: 2. You admit when you're wrong
+- text: 3. You don't need everyone to like you
+- text: 4. You keep going after small failures
+- text: 5. You ask for help when you need it

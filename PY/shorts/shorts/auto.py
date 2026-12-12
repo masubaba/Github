@@ -10,12 +10,14 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import shutil
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import upload as yt
-from . import video
+from . import validate, video
 from .common import ROOT, load_script
 
 QUEUE = ROOT / "content" / "queue"
@@ -88,6 +90,19 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
     if acfg.get("upload", True) and not no_upload and not can_upload:
         log("! YouTube izin dosyası yok: videolar üretilecek, yükleme izin dosyası gelince yapılacak.")
 
+    lock = LOGS / "auto.lock"
+    LOGS.mkdir(parents=True, exist_ok=True)
+    if lock.exists() and time.time() - lock.stat().st_mtime < 4 * 3600:
+        log("Başka bir üretim zaten çalışıyor (logs/auto.lock). Çıkılıyor.")
+        return 0
+    lock.write_text(str(os.getpid()), encoding="utf-8")
+    try:
+        return _run(cfg, topics, count, topic, can_upload, acfg, log)
+    finally:
+        lock.unlink(missing_ok=True)
+
+
+def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
     st = _load_state()
     done_count = 0
     for _ in range(count):
@@ -97,6 +112,13 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
             break
         t = f.parent.name
         key = f.relative_to(ROOT).as_posix()
+        errs = validate.check(f, cfg)
+        if errs:  # bozuk senaryo üretilmez, ayrı klasöre alınır
+            bad = ROOT / "content" / "invalid" / t / f.name
+            bad.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(f), str(bad))
+            log(f"  ! {f.name} geçersiz, content/invalid klasörüne alındı: {'; '.join(errs)}")
+            continue
         script = load_script(f)
         now = datetime.now().strftime("%Y-%m-%d %H:%M")
         log(f"\n=== [{t}] {script.get('title')} ({f.name})")

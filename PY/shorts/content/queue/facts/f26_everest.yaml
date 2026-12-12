@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Mount Everest Facts Most People Don't Know 🏔️
+description: |-
+  Surprising facts about Mount Everest: ocean fossils at the summit, the death zone, and why it isn't the tallest mountain base to peak.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [mount everest, mountains, geography, earth facts, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Mount Everest is *stranger* than you think.
+  query: mount everest
+- text: It stands about *8,849* meters above sea level.
+  query: himalaya
+- text: Its summit rock holds fossils from an ancient *seafloor*.
+  query: fossil
+- text: Above 8,000 meters is called the *death zone*.
+  query: mountain climbers
+- text: There, the air has about a *third* of the oxygen at sea level.
+  query: snow mountain wind
+- text: It was first climbed in *1953* by Hillary and Tenzing.
+  query: mountain summit
+- text: Measured base to peak, Hawaii's *Mauna Kea* is taller.
+  query: mauna kea
+- text: Most of Mauna Kea is hidden *underwater*.
+  query: hawaii ocean
+- text: Would you ever *climb* it? Comment below.
+  query: mountain clouds

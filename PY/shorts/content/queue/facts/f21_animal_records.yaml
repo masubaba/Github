@@ -1,0 +1,31 @@
+mode: info
+style: fast_facts
+title: Animal World Records You Won't Believe 🐆
+description: |-
+  The fastest, strangest and most extreme animal records: peregrine falcons, cheetahs, Arctic terns and more.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [animal records, animal facts, fastest animals, nature, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: The animal kingdom's craziest records. Wait for the *last* one.
+  query: kinetic sand cutting
+- text: A cheetah can sprint at over *100 km/h*.
+  query: cheetah running
+- text: A diving peregrine falcon can pass *300 km/h*.
+  query: falcon flying
+- text: A giraffe has *seven* neck bones, the same as you.
+  query: giraffe
+- text: An ostrich's eye is *bigger* than its brain.
+  query: ostrich
+- text: Arctic terns fly around *70,000 km* every year.
+  query: tern bird
+- text: A mantis shrimp packs one of the *fastest* punches in nature.
+  query: colorful shrimp
+- text: Horses physically *can't* throw up.
+  query: horse
+- text: And adult elephants *can't* jump.
+  query: elephant
+- text: Which record shocked you *most*? Comment below.
+  query: satisfying slime

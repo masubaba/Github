@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick a Café to Sit In for Hours ☕
+label: Pick a café to sit in for hours
+description: |-
+  Cozy cafés for slow days. Which one would you pick?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [cafe, coffee, cozy aesthetic, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cafe rain window
+  duration: 4.5
+  text: A
+- query: paris cafe street
+  duration: 4.5
+  text: B
+- query: mountain cafe
+  duration: 4.5
+  text: C
+- query: beach cafe
+  duration: 4.5
+  text: D

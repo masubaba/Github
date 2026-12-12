@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Psychology Facts About Your Memory 🧠
+description: |-
+  Your memory is not a recording. Research-backed facts about how memory really works.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [memory, brain facts, how memory works, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm ocean horizon
+scenes:
+- text: Your memory is
+  highlight: not a recording
+- text: 1. Your brain often fills memory gaps with guesses
+- text: 2. Recalling a memory can slightly change it
+- text: 3. Walking through a doorway can make you forget
+- text: 4. Sleep helps lock in what you learned today
+- text: 5. Testing yourself works better than rereading

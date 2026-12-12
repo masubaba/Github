@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: Signs Your Mind Needs a Break
+description: |-
+  Common signs of mental tiredness and why rest matters. If these last a long time, talking to a professional can help.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mental rest, burnout, self care, stress, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: calm beach waves
+scenes:
+- text: Signs your mind
+  highlight: needs a break
+- text: 1. Small things irritate you more than usual
+- text: 2. It's hard to focus on simple tasks
+- text: 3. You scroll but don't enjoy it
+- text: 4. You wake up tired after enough sleep
+- text: 5. Everything feels like extra effort

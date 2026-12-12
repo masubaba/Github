@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Mere Exposure Effect: Why Songs Grow on You'
+description: |-
+  The mere exposure effect: we tend to like things more simply because we see or hear them often.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [mere exposure effect, cognitive bias, marketing psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: ocean horizon clouds
+scenes:
+- text: Why you start to like
+  highlight: what you see often
+- text: This is called the mere exposure effect
+- text: 1. We often like things more after repeat exposure
+- text: 2. It's why a song can grow on you
+- text: 3. Familiar faces can feel more friendly
+- text: 4. Ads use this by showing you the same thing

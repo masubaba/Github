@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Tech Facts That Sound Fake But Are True 💻
+description: |-
+  Surprising technology history: the first website, the first YouTube video, the first computer bug and more.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [tech facts, internet history, computer facts, technology, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Tech facts that sound *fake*. Watch to the end.
+  query: computer code
+- text: The *first* website ever is still online today.
+  query: old computer
+- text: The first YouTube video was *19 seconds* at a zoo.
+  query: zoo elephant
+- text: One famous early computer *bug* was a real moth.
+  query: moth
+- text: Email is *older* than the World Wide Web.
+  query: email laptop
+- text: In 1980, a 2.5 GB hard drive weighed about *250 kilograms*.
+  query: hard drive
+- text: The word *robot* comes from a Czech word for forced labor.
+  query: robot
+- text: And *Wi-Fi* doesn't actually stand for anything.
+  query: wifi router
+- text: Which one *surprised* you? Follow for more.
+  query: satisfying cutting

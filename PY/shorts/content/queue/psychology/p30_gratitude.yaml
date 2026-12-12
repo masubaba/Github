@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: What Gratitude Does to Your Brain
+description: |-
+  Research on gratitude suggests small daily practices can make people feel happier and more connected.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [gratitude, happiness, positive psychology, wellbeing, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden sunset sea
+scenes:
+- text: What gratitude does
+  highlight: to your mind
+- text: 1. Writing a thank-you letter can lift mood
+- text: 2. Noticing small good things adds up
+- text: 3. Gratitude can make you feel more connected
+- text: 4. Some studies link it to better sleep
+- text: 'Try: name 3 good things before bed'

@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 'The Ben Franklin Effect: Ask for a Favor to Be Liked'
+description: |-
+  The Ben Franklin effect: studies suggest people may like you more after doing you a small favor.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [ben franklin effect, psychology tricks, social psychology, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: sunset clouds sea
+scenes:
+- text: Want someone to like you?
+  highlight: ask for a small favor
+- text: This is called the Ben Franklin effect
+- text: 1. Franklin asked a rival to lend him a rare book
+- text: 2. The rival later became more friendly
+- text: 3. Studies suggest helping you can raise liking
+- text: 4. Keep the favor small and easy

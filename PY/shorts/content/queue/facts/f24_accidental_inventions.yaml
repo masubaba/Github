@@ -1,0 +1,29 @@
+mode: info
+style: fast_facts
+title: Inventions That Happened by Accident
+description: |-
+  Famous inventions discovered by accident: the microwave, penicillin, Post-it notes, super glue, X-rays and Velcro.
+
+  Follow Calmtime_Shorts for more quick facts.
+  #shorts #facts #didyouknow
+tags: [inventions, history facts, science history, accidental inventions, facts, fun facts, did you know, random facts, interesting facts, shorts]
+music_category: facts
+scenes:
+- text: Some of the best inventions were total *accidents*.
+  query: kinetic sand cutting
+- text: The microwave came after a chocolate bar *melted* in an engineer's pocket.
+  query: chocolate melting
+- text: Penicillin was found when *mold* grew on a forgotten dish.
+  query: petri dish
+- text: Post-it notes came from a glue that *failed* to stick well.
+  query: sticky notes
+- text: Super glue was first *rejected* as too sticky.
+  query: glue
+- text: X-rays were discovered by *accident* in 1895.
+  query: x ray
+- text: Velcro was inspired by burrs stuck to a *dog's fur*.
+  query: dog walking
+- text: Sometimes mistakes *change* the world.
+  query: lightbulb
+- text: Which invention can't you *live* without? Comment below.
+  query: satisfying cutting

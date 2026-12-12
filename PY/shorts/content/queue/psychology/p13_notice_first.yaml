@@ -1,0 +1,20 @@
+mode: text
+style: psych_list
+title: 4 Things People Notice About You First
+description: |-
+  Studies suggest first impressions form in a fraction of a second. These are the cues people often notice first.
+
+  #shorts #psychology #psychologyfacts
+  General information based on research, not medical advice.
+tags: [first impressions, body language, social skills, psychology, psychology facts, human behavior, mindset, self improvement, shorts]
+music_category: psychology
+style_overrides:
+  shared_query: golden hour field
+scenes:
+- text: People notice these
+  highlight: in seconds
+- text: 1. Your facial expression
+- text: 2. Your posture
+- text: 3. Your tone of voice
+- text: 4. Whether you make eye contact
+- text: First impressions can form in under a second

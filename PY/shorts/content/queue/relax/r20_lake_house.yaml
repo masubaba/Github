@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Which Lake Would You Live By? 🏞️
+label: Which lake would you live by?
+description: |-
+  Calm lakes to live by. Pick A, B, C or D.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [lake, nature, cabin life, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: foggy lake morning
+  duration: 4.5
+  text: A
+- query: autumn lake
+  duration: 4.5
+  text: B
+- query: mountain lake
+  duration: 4.5
+  text: C
+- query: sunset lake dock
+  duration: 4.5
+  text: D

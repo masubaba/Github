@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Where Would You Watch the Sunset? 🌇
+label: Where would you watch the sunset?
+description: |-
+  Beautiful sunset spots. Pick your favorite.
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [sunset, golden hour, views, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: cliff ocean sunset
+  duration: 4.5
+  text: A
+- query: desert dunes sunset
+  duration: 4.5
+  text: B
+- query: city rooftop sunset
+  duration: 4.5
+  text: C
+- query: mountain peak sunset
+  duration: 4.5
+  text: D

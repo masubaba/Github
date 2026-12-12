@@ -1,0 +1,31 @@
+mode: relax
+title: Which One Calms You the Most? ✨
+label: which one calms you most?
+description: |-
+  Calm nature scenes with soft music. Which one relaxes you the most?
+
+  #shorts #relaxing #calm #aesthetic
+tags: [nature, calming, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+style_overrides:
+  label_box: black@0.0
+  label_border: 5
+  text_size: 70
+  text_y: h*0.5
+  fade: 0.3
+scenes:
+- query: ocean waves beach
+  duration: 5
+  text: ocean waves
+- query: fireplace fire
+  duration: 5
+  text: crackling fire
+- query: rain leaves
+  duration: 5
+  text: rain on leaves
+- query: forest stream
+  duration: 5
+  text: forest stream
+- query: wind chimes
+  duration: 5
+  text: wind chimes

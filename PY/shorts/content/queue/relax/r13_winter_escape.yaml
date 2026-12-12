@@ -1,0 +1,24 @@
+mode: relax
+style: pick_one
+title: Pick Your Winter Escape ❄️
+label: Pick your winter escape
+description: |-
+  Winter escapes for the cold season. Which one would you choose?
+
+  Comment your pick below 👇
+  #shorts #relaxing #calm #aesthetic
+tags: [winter, snow, cozy winter, relaxing, calm, aesthetic, satisfying, relaxing video, shorts]
+music_category: relax
+scenes:
+- query: snowy cabin night
+  duration: 4.5
+  text: A
+- query: northern lights
+  duration: 4.5
+  text: B
+- query: hot spring snow
+  duration: 4.5
+  text: C
+- query: frozen lake mountains
+  duration: 4.5
+  text: D

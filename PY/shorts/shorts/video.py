@@ -71,6 +71,74 @@ def _local(p: str) -> Path:
     return Path(p) if Path(p).is_absolute() else ROOT / p
 
 
+_UNITS = [  # sayıdan sonra gelen birimler (seslendirme için açık yazılır)
+    (r"km/h", "kilometers per hour"), (r"km/s", "kilometers per second"), (r"m/s", "meters per second"),
+    (r"mph", "miles per hour"), (r"km", "kilometers"), (r"cm", "centimeters"), (r"mm", "millimeters"),
+    (r"kg", "kilograms"), (r"mg", "milligrams"), (r"lbs?", "pounds"), (r"ft", "feet"), (r"kcal", "calories"),
+    (r"KB", "kilobytes"), (r"MB", "megabytes"), (r"GB", "gigabytes"),
+]
+_SAY = {  # harf harf okunması gereken / yanlış okunan kısaltmalar
+    "UV": "U V", "US": "U S", "UK": "U K", "GPS": "G P S", "DNA": "D N A", "ISS": "I S S", "TV": "T V",
+    "PC": "P C", "MRI": "M R I", "NYC": "New York City", "WWII": "World War Two", "WWI": "World War One",
+    "AD": "A D", "BC": "B C", "AC": "A C", "SOS": "S O S", "REM": "R E M", "WHO": "W H O", "OK": "okay",
+    "vs": "versus", "vs.": "versus", "e.g.": "for example", "i.e.": "that is", "etc.": "and so on",
+    "Dr.": "Doctor", "Mr.": "Mister", "Mrs.": "Missus", "St.": "Saint",
+}
+
+
+def speech_text(text: str) -> str:
+    """Ekrandaki metni seslendirmeye hazırlar: vurgu yıldızları, emoji, sembol ve birimler okunur hale gelir."""
+    t = text.replace("*", "")
+    t = re.sub("[\U0001F000-\U0001FAFF☀-➿️‍]", "", t)  # emoji
+    t = re.sub(r"(?<![\w.])-(?=\d)", "minus ", t)  # -180 derece
+    t = re.sub(r"(\d)\s*[–—-]\s*(\d)", r"\1 to \2", t)  # 100-400
+    t = re.sub(r"\s*°\s*C\b", " degrees Celsius", t)
+    t = re.sub(r"\s*°\s*F\b", " degrees Fahrenheit", t)
+    t = re.sub(r"\s*°", " degrees", t)
+    t = re.sub(r"(\d)\s*%", r"\1 percent", t)
+    t = re.sub(r"(\d)\s*[x×]\b", r"\1 times", t)
+    for u, w in _UNITS:
+        t = re.sub(r"(\d)\s*" + u + r"\b", r"\1 " + w, t)
+    t = re.sub(r"~\s*(?=\d)", "about ", t)
+    t = t.replace("&", " and ").replace("#", "number ").replace("—", ", ").replace("–", ", ")
+    t = t.replace("24/7", "twenty-four seven")
+    t = re.sub(r"/(year|day|hour|second|minute|week|month)\b", r" per \1", t)
+    t = re.sub(r"(?<=\d)/(?=\d)", " out of ", t)  # 9/10
+    t = re.sub(r"(?<=[A-Za-z])/(?=[A-Za-z])", " or ", t)
+    for k, v in _SAY.items():
+        t = re.sub(r"(?<![\w.])" + re.escape(k) + r"(?!\w)", v, t)
+    t = _spell_numbers(t)
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+
+def _spell_numbers(t: str) -> str:
+    """Sayıları yazıyla yazar: ses motoru '2,300' ya da '4.4' gibi sayıları bölerek okuyabiliyor."""
+    try:
+        from num2words import num2words as nw
+    except ImportError:
+        return t
+    w = lambda x, **k: nw(x, **k).replace(",", "")
+    t = re.sub(r"^\s*(\d{1,2})\.\s+", lambda m: f"Number {w(int(m.group(1)))}. ", t)  # liste: "2. ..."
+    t = re.sub(r"\$\s?(\d[\d,]*(?:\.\d+)?)(\s?(?:million|billion|trillion))?",
+               lambda m: f"{m.group(1)}{m.group(2) or ''} dollars", t)
+
+    def decade(m):
+        y = w(int(m.group(1)), to="year")
+        return (y[:-1] + "ies") if y.endswith("y") else y + "s"
+    t = re.sub(r"\b(1[0-9]\d0|20[0-9]0)s\b", decade, t)
+    t = re.sub(r"\b(\d+)(st|nd|rd|th)\b", lambda m: w(int(m.group(1)), to="ordinal"), t)
+    t = re.sub(r"(?<![\d,.])(1[1-9]\d\d|20\d\d)(?!\d|[,.]\d|\s*(?:km|kilo|meters|people|years|feet|miles|light))",
+               lambda m: w(int(m.group(1)), to="year"), t)
+
+    def num(m):
+        s = m.group(0).replace(",", "")
+        try:
+            return w(float(s)) if "." in s else w(int(s))
+        except ValueError:
+            return m.group(0)
+    return re.sub(r"(?<![\w.])\d[\d,]*(?:\.\d+)?(?![\w])", num, t)
+
+
 def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=print) -> Path:
     v, sub = cfg["video"], dict(cfg["subtitles"])
     W, H, fps = v["width"], v["height"], v["fps"]
@@ -97,7 +165,7 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         if not text:
             raise ValueError(f"Sahne {i + 1}: bilgi modunda 'text' zorunlu")
         wav = work / f"s{i:02d}.wav"
-        engine = tts.synthesize(text, wav, cfg["tts"])
+        engine = tts.synthesize(speech_text(text), wav, cfg["tts"])
         dur = duration(wav) + float(v.get("scene_padding", 0.3))
         audio_in = ["-i", str(wav)]
         fade = 0.0

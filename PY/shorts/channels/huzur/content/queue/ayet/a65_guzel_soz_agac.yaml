@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Güzel Söz, Kökü Sağlam Bir Ağaç Gibidir 🌳
-description: |-
-  "Görmedin mi Allah nasıl bir misal getirdi: Güzel bir sözü, kökü (yerde) sabit, dalları gökte olan güzel bir ağaca (benzetti). (O ağaç), Rabbinin izniyle her zaman yemişini verir. Öğüt alsınlar diye Allah insanlara misaller getirir."
+description: '"Görmedin mi, Allah güzel bir sözü nasıl bir misalle anlattı: Kökü yerde sağlam, dalları gökte olan güzel bir ağaç gibi. O ağaç Rabbinin izniyle her zaman meyvesini verir. Allah, öğüt alsınlar diye insanlara misaller verir."
+
   (İbrâhîm Suresi, 24-25)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [ibrahim suresi, güzel söz, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- ibrahim suresi
+- güzel söz
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,9 +30,5 @@ style_overrides:
 scenes:
 - text: Güzel bir söz
   highlight: neye benzer?
-- text: 'Görmedin mi Allah nasıl bir misal getirdi:'
-- text: Güzel bir sözü, kökü (yerde) sabit,
-- text: dalları gökte olan güzel bir ağaca (benzetti).
-- text: (O ağaç), Rabbinin izniyle her zaman yemişini verir.
-- text: Öğüt alsınlar diye Allah insanlara misaller getirir.
+- text: 'Görmedin mi, Allah güzel bir sözü nasıl bir misalle anlattı: Kökü yerde sağlam, dalları gökte olan güzel bir ağaç gibi. O ağaç Rabbinin izniyle her zaman meyvesini verir. Allah, öğüt alsınlar diye insanlara misaller verir.'
 - text: — İbrâhîm Suresi, 24-25

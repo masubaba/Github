@@ -24,3 +24,5 @@ config:
       text_min: 3.8             # yazılar daha yavaş: en az 3.8 sn
       text_base: 2.2
       text_per_word: 0.45
+      resplit: true             # cümleleri noktalama ve virgülden doğal yerinden böl
+      resplit_words: 12

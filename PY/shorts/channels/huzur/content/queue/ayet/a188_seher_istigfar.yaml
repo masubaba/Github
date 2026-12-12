@@ -1,14 +1,26 @@
 mode: text
 style: psych_list
 title: Seher Vakti Bağışlanma Dileyenler
-description: |-
-  "Sabreden, dürüst olan, huzurda boyun büken, hayra harcayan ve seher vaktinde Allah'tan bağış dileyenler (içindir)."
+description: '"Onlar sabredenler, doğru olanlar, Allah''a gönülden boyun eğenler, hayra harcayanlar ve seher vakitlerinde bağışlanma dileyenlerdir."
+
   (Âl-i İmrân Suresi, 17)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [ali imran suresi, seher, istiğfar, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- ali imran suresi
+- seher
+- istiğfar
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -19,7 +31,5 @@ style_overrides:
 scenes:
 - text: Seherde
   highlight: uyanık olanlar
-- text: Sabreden, dürüst olan, huzurda boyun büken,
-- text: hayra harcayan ve seher vaktinde Allah'tan
-- text: bağış dileyenler (içindir).
+- text: Onlar sabredenler, doğru olanlar, Allah'a gönülden boyun eğenler, hayra harcayanlar ve seher vakitlerinde bağışlanma dileyenlerdir.
 - text: — Âl-i İmrân Suresi, 17

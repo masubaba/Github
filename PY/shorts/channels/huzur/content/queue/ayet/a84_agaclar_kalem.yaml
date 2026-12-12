@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Bütün Ağaçlar Kalem Olsa…
-description: |-
-  "Şayet yeryüzündeki ağaçlar kalem, deniz de arkasından yedi deniz katılarak (mürekkep olsa) yine Allah'ın sözleri (yazmakla) tükenmez. Şüphe yok ki Allah mutlak galip ve hikmet sahibidir."
+description: '"Yeryüzündeki bütün ağaçlar kalem olsa, deniz de mürekkep olsa ve arkasından yedi deniz daha eklense, yine de Allah''ın sözleri tükenmez. Şüphesiz Allah mutlak güç ve hikmet sahibidir."
+
   (Lokmân Suresi, 27)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [lokman suresi, tefekkür, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- lokman suresi
+- tefekkür
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,8 +30,5 @@ style_overrides:
 scenes:
 - text: Ağaçlar kalem
   highlight: denizler mürekkep
-- text: Şayet yeryüzündeki ağaçlar kalem, deniz de
-- text: arkasından yedi deniz katılarak (mürekkep olsa)
-- text: yine Allah'ın sözleri (yazmakla) tükenmez.
-- text: Şüphe yok ki Allah mutlak galip ve hikmet sahibidir.
+- text: Yeryüzündeki bütün ağaçlar kalem olsa, deniz de mürekkep olsa ve arkasından yedi deniz daha eklense, yine de Allah'ın sözleri tükenmez. Şüphesiz Allah mutlak güç ve hikmet sahibidir.
 - text: — Lokmân Suresi, 27

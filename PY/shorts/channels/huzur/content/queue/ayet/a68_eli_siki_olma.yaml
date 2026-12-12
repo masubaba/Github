@@ -1,14 +1,26 @@
 mode: text
 style: psych_list
 title: Ne Cimri Ol Ne Savurgan
-description: |-
-  "Eli sıkı olma; büsbütün eli açık da olma. Sonra kınanır, (kaybettiklerinin) hasretini çeker durursun."
+description: '"Elini boynuna bağlayıp cimri olma, büsbütün de açıp savurma. Sonra kınanır, pişmanlık içinde kalırsın."
+
   (İsrâ Suresi, 29)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [isra suresi, denge, israf, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- isra suresi
+- denge
+- israf
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: water
 style_overrides:
@@ -19,6 +31,5 @@ style_overrides:
 scenes:
 - text: Para konusunda
   highlight: denge
-- text: Eli sıkı olma; büsbütün eli açık da olma.
-- text: Sonra kınanır, (kaybettiklerinin) hasretini çeker durursun.
+- text: Elini boynuna bağlayıp cimri olma, büsbütün de açıp savurma. Sonra kınanır, pişmanlık içinde kalırsın.
 - text: — İsrâ Suresi, 29

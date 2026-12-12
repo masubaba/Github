@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Ufuklarda ve İnsanın Kendinde Ayetler
-description: |-
-  "İnsanlara ufuklarda ve kendi nefislerinde ayetlerimizi göstereceğiz ki onun (Kur'an'ın) gerçek olduğu, onlara iyice belli olsun. Rabbinin her şeye şahit olması, yetmez mi."
+description: '"Ayetlerimizi onlara hem ufuklarda hem de kendi içlerinde göstereceğiz ki, onun hak olduğu iyice ortaya çıksın. Rabbinin her şeye şahit olması yetmez mi?"
+
   (Fussilet Suresi, 53)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [fussilet suresi, tefekkür, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- fussilet suresi
+- tefekkür
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: waves
 style_overrides:
@@ -19,8 +30,5 @@ style_overrides:
 scenes:
 - text: Ayetler
   highlight: her yerde
-- text: İnsanlara ufuklarda ve kendi nefislerinde
-- text: ayetlerimizi göstereceğiz ki onun (Kur'an'ın)
-- text: gerçek olduğu, onlara iyice belli olsun.
-- text: Rabbinin her şeye şahit olması, yetmez mi.
+- text: Ayetlerimizi onlara hem ufuklarda hem de kendi içlerinde göstereceğiz ki, onun hak olduğu iyice ortaya çıksın. Rabbinin her şeye şahit olması yetmez mi?
 - text: — Fussilet Suresi, 53

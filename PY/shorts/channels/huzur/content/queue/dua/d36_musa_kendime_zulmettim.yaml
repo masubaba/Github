@@ -1,15 +1,27 @@
 mode: text
 style: psych_list
 title: Hz. Musa'nın Tevbe Duası
-description: |-
-  Kur'an'dan bir dua:
-  "Rabbim! Doğrusu kendime zulmettim (başıma iş açtım). Beni bağışla."
+description: 'Kur''an''dan bir dua:
+
+  "Rabbim! Gerçekten kendime zulmettim. Beni bağışla."
+
   (Kasas Suresi, 16)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Amin demeyi unutma. Huzur Notu
-  #shorts #dua #kurandakidualar
-tags: [hz musa, tevbe, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+
+  #shorts #dua #kurandakidualar'
+tags:
+- hz musa
+- tevbe
+- dua
+- kurandaki dualar
+- rabbena
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: rain
 style_overrides:
@@ -20,6 +32,5 @@ style_overrides:
 scenes:
 - text: Pişmansan
   highlight: bu duayı oku
-- text: Rabbim! Doğrusu kendime zulmettim (başıma iş açtım).
-- text: Beni bağışla.
+- text: Rabbim! Gerçekten kendime zulmettim. Beni bağışla.
 - text: — Kasas Suresi, 16

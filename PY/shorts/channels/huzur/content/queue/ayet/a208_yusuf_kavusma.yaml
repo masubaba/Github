@@ -1,16 +1,29 @@
 mode: text
 style: psych_list
 title: 'Yıllar Sonra Kavuşma: "Ben Yusuf''um"'
-description: |-
-  "Çünkü kim (Allah'tan) korkar ve sabrederse, şüphesiz Allah güzel davrananların mükafatını zayi etmez."
+description: '"Kim Allah''a karşı gelmekten sakınır ve sabrederse, şüphesiz Allah iyilik yapanların mükafatını zayi etmez."
+
   (Yûsuf Suresi, 90)
+
 
   Hz. Yusuf, kendisini tanımayan kardeşlerine kim olduğunu açıkladığında bunu söylemiştir.
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [yusuf suresi, hz yusuf, sabır, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- yusuf suresi
+- hz yusuf
+- sabır
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -21,6 +34,5 @@ style_overrides:
 scenes:
 - text: Sabrın
   highlight: sonu
-- text: Çünkü kim (Allah'tan) korkar ve sabrederse,
-- text: şüphesiz Allah güzel davrananların mükafatını zayi etmez.
+- text: Kim Allah'a karşı gelmekten sakınır ve sabrederse, şüphesiz Allah iyilik yapanların mükafatını zayi etmez.
 - text: — Yûsuf Suresi, 90

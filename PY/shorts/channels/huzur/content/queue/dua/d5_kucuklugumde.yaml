@@ -1,15 +1,26 @@
 mode: text
 style: psych_list
 title: '"Küçüklüğümde Beni Nasıl Yetiştirdilerse…"'
-description: |-
-  Kur'an'dan bir dua:
-  "Rabbim! Küçüklüğümde onlar beni nasıl yetiştirmişlerse, şimdi de sen onlara (öyle) rahmet et!"
+description: 'Kur''an''dan bir dua:
+
+  "Rabbim! Onlar beni küçükken nasıl yetiştirdilerse, sen de onlara öyle merhamet et."
+
   (İsrâ Suresi, 24)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Amin demeyi unutma. Huzur Notu
-  #shorts #dua #kurandakidualar
-tags: [anne baba, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+
+  #shorts #dua #kurandakidualar'
+tags:
+- anne baba
+- dua
+- kurandaki dualar
+- rabbena
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -20,6 +31,5 @@ style_overrides:
 scenes:
 - text: Anne babana
   highlight: bu duayı et
-- text: Rabbim! Küçüklüğümde onlar beni nasıl yetiştirmişlerse,
-- text: şimdi de sen onlara (öyle) rahmet et!
+- text: Rabbim! Onlar beni küçükken nasıl yetiştirdilerse, sen de onlara öyle merhamet et.
 - text: — İsrâ Suresi, 24

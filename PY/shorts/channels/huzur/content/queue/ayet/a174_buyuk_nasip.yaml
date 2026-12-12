@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Bu Güzelliğe Ancak Sabredenler Ulaşır
-description: |-
-  "Buna (bu güzel davranışa) ancak sabredenler kavuşturulur; buna ancak (hayırdan) büyük nasibi olan kimse kavuşturulur."
+description: '"Bu güzel davranışa ancak sabredenler ulaşır; buna ancak büyük nasip sahibi olanlar kavuşur."
+
   (Fussilet Suresi, 35)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [fussilet suresi, sabır, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- fussilet suresi
+- sabır
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: water
 style_overrides:
@@ -19,6 +30,5 @@ style_overrides:
 scenes:
 - text: Kötülüğe iyilikle
   highlight: karşılık vermek
-- text: Buna (bu güzel davranışa) ancak sabredenler kavuşturulur;
-- text: buna ancak (hayırdan) büyük nasibi olan kimse kavuşturulur.
+- text: Bu güzel davranışa ancak sabredenler ulaşır; buna ancak büyük nasip sahibi olanlar kavuşur.
 - text: — Fussilet Suresi, 35

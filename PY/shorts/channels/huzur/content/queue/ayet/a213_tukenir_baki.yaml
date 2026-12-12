@@ -1,14 +1,26 @@
 mode: text
 style: psych_list
 title: Sizdeki Tükenir, Allah Katındaki Kalır
-description: |-
-  "Sizin yanınızdaki (dünya malı) tükenir, Allah katındakiler ise bakidir. Elbette sabırlı davrananlara yapmakta olduklarının en güzeliyle mükafatlarını vereceğiz."
+description: '"Sizin yanınızdaki tükenir, Allah''ın katındaki ise kalıcıdır. Sabredenlere, yaptıklarının en güzeliyle mükafatlarını mutlaka vereceğiz."
+
   (Nahl Suresi, 96)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [nahl suresi, dünya, ahiret, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- nahl suresi
+- dünya
+- ahiret
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,8 +31,5 @@ style_overrides:
 scenes:
 - text: Elindeki
   highlight: tükenecek
-- text: Sizin yanınızdaki (dünya malı) tükenir,
-- text: Allah katındakiler ise bakidir.
-- text: Elbette sabırlı davrananlara yapmakta olduklarının
-- text: en güzeliyle mükafatlarını vereceğiz.
+- text: Sizin yanınızdaki tükenir, Allah'ın katındaki ise kalıcıdır. Sabredenlere, yaptıklarının en güzeliyle mükafatlarını mutlaka vereceğiz.
 - text: — Nahl Suresi, 96

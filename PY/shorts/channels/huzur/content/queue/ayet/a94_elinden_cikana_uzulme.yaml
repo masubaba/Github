@@ -1,14 +1,26 @@
 mode: text
 style: psych_list
 title: Elinden Çıkana Üzülme
-description: |-
-  "Yeryüzünde vuku bulan ve sizin başınıza gelen herhangi bir musibet yoktur ki, biz onu yaratmadan önce, bir kitapta yazılmış olmasın. Şüphesiz bu, Allah'a göre kolaydır. (Allah bunu) elinizden çıkana üzülmeyesiniz ve Allah'ın size verdiği nimetlerle şımarmayasınız diye açıklamaktadır. Çünkü Allah, kendini beğenip böbürlenen kimseleri sevmez."
+description: '"Yeryüzünde ve kendi başınıza gelen hiçbir musibet yoktur ki, biz onu yaratmadan önce bir kitapta yazılı olmasın. Şüphesiz bu Allah''a kolaydır. Bu, elinizden çıkana üzülmeyesiniz ve size verdiklerine şımarmayasınız diyedir. Allah kendini beğenip böbürlenenleri sevmez."
+
   (Hadîd Suresi, 22-23)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [hadid suresi, kader, teslimiyet, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- hadid suresi
+- kader
+- teslimiyet
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: water
 style_overrides:
@@ -19,11 +31,5 @@ style_overrides:
 scenes:
 - text: Bir şey mi
   highlight: kaybettin?
-- text: Yeryüzünde vuku bulan ve sizin başınıza gelen
-- text: herhangi bir musibet yoktur ki, biz onu yaratmadan
-- text: önce, bir kitapta yazılmış olmasın.
-- text: Şüphesiz bu, Allah'a göre kolaydır.
-- text: (Allah bunu) elinizden çıkana üzülmeyesiniz ve Allah'ın size
-- text: verdiği nimetlerle şımarmayasınız diye açıklamaktadır.
-- text: Çünkü Allah, kendini beğenip böbürlenen kimseleri sevmez.
+- text: Yeryüzünde ve kendi başınıza gelen hiçbir musibet yoktur ki, biz onu yaratmadan önce bir kitapta yazılı olmasın. Şüphesiz bu Allah'a kolaydır. Bu, elinizden çıkana üzülmeyesiniz ve size verdiklerine şımarmayasınız diyedir. Allah kendini beğenip böbürlenenleri sevmez.
 - text: — Hadîd Suresi, 22-23

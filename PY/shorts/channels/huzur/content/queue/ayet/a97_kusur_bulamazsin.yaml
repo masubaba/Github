@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: 'Göğe Bak: Bir Kusur Görebiliyor musun?'
-description: |-
-  "O ki, birbiri ile ahenktar yedi göğü yaratmıştır. Rahman olan Allah'ın yaratışında hiçbir uygunsuzluk göremezsin. Gözünü çevir de bir bak, bir bozukluk görebiliyor musun. Sonra gözünü, tekrar tekrar çevir bak; göz (aradığı bozukluğu bulmaktan) aciz ve bitkin halde sana dönecektir."
+description: '"O, yedi göğü kat kat yaratandır. Rahman''ın yaratışında hiçbir uyumsuzluk göremezsin. Bir daha bak, bir çatlak görüyor musun? Sonra tekrar tekrar bak; gözün aradığını bulamadan yorgun ve bitkin sana döner."
+
   (Mülk Suresi, 3-4)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [mülk suresi, tefekkür, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- mülk suresi
+- tefekkür
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,10 +30,5 @@ style_overrides:
 scenes:
 - text: Gökyüzünde
   highlight: kusur var mı?
-- text: O ki, birbiri ile ahenktar yedi göğü yaratmıştır.
-- text: Rahman olan Allah'ın yaratışında
-- text: hiçbir uygunsuzluk göremezsin.
-- text: Gözünü çevir de bir bak, bir bozukluk görebiliyor musun.
-- text: Sonra gözünü, tekrar tekrar çevir bak; göz (aradığı
-- text: bozukluğu bulmaktan) aciz ve bitkin halde sana dönecektir.
+- text: O, yedi göğü kat kat yaratandır. Rahman'ın yaratışında hiçbir uyumsuzluk göremezsin. Bir daha bak, bir çatlak görüyor musun? Sonra tekrar tekrar bak; gözün aradığını bulamadan yorgun ve bitkin sana döner.
 - text: — Mülk Suresi, 3-4

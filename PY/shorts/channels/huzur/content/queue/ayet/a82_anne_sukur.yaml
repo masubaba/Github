@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Annen Seni Nice Sıkıntılarla Taşıdı
-description: |-
-  "Biz insana, ana-babasına iyi davranmasını tavsiye etmişizdir. Çünkü anası onu nice sıkıntılara katlanarak taşımıştır. Sütten ayrılması da iki yıl içinde olur. (İşte bunun için) önce bana, sonra da ana-babana şükret diye tavsiyede bulunmuşuzdur. Dönüş ancak banadır."
+description: '"Biz insana anne babasına iyi davranmasını öğütledik. Annesi onu sıkıntı üstüne sıkıntıyla taşıdı, sütten kesilmesi de iki yıl içinde oldu. Bana ve anne babana şükret. Dönüş ancak banadır."
+
   (Lokmân Suresi, 14)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [lokman suresi, anne, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- lokman suresi
+- anne
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -19,11 +30,5 @@ style_overrides:
 scenes:
 - text: Annene
   highlight: son ne zaman teşekkür ettin?
-- text: Biz insana, ana-babasına iyi
-- text: davranmasını tavsiye etmişizdir.
-- text: Çünkü anası onu nice sıkıntılara katlanarak taşımıştır.
-- text: Sütten ayrılması da iki yıl içinde olur.
-- text: (İşte bunun için) önce bana, sonra da ana-babana
-- text: şükret diye tavsiyede bulunmuşuzdur.
-- text: Dönüş ancak banadır.
+- text: Biz insana anne babasına iyi davranmasını öğütledik. Annesi onu sıkıntı üstüne sıkıntıyla taşıdı, sütten kesilmesi de iki yıl içinde oldu. Bana ve anne babana şükret. Dönüş ancak banadır.
 - text: — Lokmân Suresi, 14

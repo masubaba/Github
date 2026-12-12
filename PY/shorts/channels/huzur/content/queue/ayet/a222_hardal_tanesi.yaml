@@ -1,14 +1,26 @@
 mode: text
 style: psych_list
 title: Hardal Tanesi Kadar Bile Olsa
-description: |-
-  "Biz, kıyamet günü için adalet terazileri kurarız. Artık kimseye, hiçbir şekilde haksızlık edilmez. (Yapılan iş,) bir hardal tanesi kadar dahi olsa, onu (adalet terazisine) getiririz. Hesap gören olarak biz (herkese) yeteriz."
+description: '"Kıyamet günü için adalet terazileri kurarız. Artık kimseye hiçbir şekilde haksızlık edilmez. Yapılan iş bir hardal tanesi kadar bile olsa, onu ortaya getiririz. Hesap gören olarak biz yeteriz."
+
   (Enbiyâ Suresi, 47)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [enbiya suresi, adalet, ahiret, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- enbiya suresi
+- adalet
+- ahiret
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,9 +31,5 @@ style_overrides:
 scenes:
 - text: Küçük
   highlight: deme
-- text: Biz, kıyamet günü için adalet terazileri kurarız.
-- text: Artık kimseye, hiçbir şekilde haksızlık edilmez.
-- text: (Yapılan iş,) bir hardal tanesi kadar dahi
-- text: olsa, onu (adalet terazisine) getiririz.
-- text: Hesap gören olarak biz (herkese) yeteriz.
+- text: Kıyamet günü için adalet terazileri kurarız. Artık kimseye hiçbir şekilde haksızlık edilmez. Yapılan iş bir hardal tanesi kadar bile olsa, onu ortaya getiririz. Hesap gören olarak biz yeteriz.
 - text: — Enbiyâ Suresi, 47

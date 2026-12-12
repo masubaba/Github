@@ -167,6 +167,67 @@ def _source_label(scenes: list) -> str | None:
     return None
 
 
+def _resplit(scenes: list, max_words: int = 12) -> list:
+    """Yazı formatı: ortadaki sahneleri birleştirip cümleleri doğal yerlerinden yeniden böler.
+    İlk sahne (kanca, highlight'lı) ve son sahne (— kaynak) olduğu gibi kalır.
+    Meal metnine dokunulmaz, sadece bölme yerleri değişir."""
+    if len(scenes) < 3:
+        return scenes
+    head = [scenes[0]] if scenes[0].get("highlight") else []
+    tail = [scenes[-1]] if (scenes[-1].get("text") or "").strip()[:1] in "\u2014\u2013-" else []
+    body = scenes[len(head):len(scenes) - len(tail)]
+    if not body or any(sc.get("highlight") or sc.get("duration") for sc in body):
+        return scenes
+    text = " ".join((sc.get("text") or "").strip() for sc in body)
+    text = re.sub(r"\s+", " ", text).strip()
+    # 1) güçlü noktalama: . ! ? ; :
+    parts = [p.strip() for p in re.findall(r"[^.!?;:]+[.!?;:]*", text) if p.strip()]
+    out = []
+    for p in parts:
+        out.extend(_split_long(p, max_words))
+    # çok kısa parçayı (1-2 kelime) bir öncekine ekle
+    merged, carry = [], ""
+    for p in out:  # çok kısa parça (ör. "Rabbim!", "Rabbin bal arısına:") tek başına ekrana gelmesin
+        p = (carry + " " + p).strip() if carry else p
+        carry = ""
+        if len(p.split()) <= 3:
+            if merged and merged[-1].rstrip()[-1:] in ",":  # önceki cümlenin devamı: ona ekle
+                merged[-1] = merged[-1] + " " + p
+            else:
+                carry = p
+        else:
+            merged.append(p)
+    if carry:
+        if merged:
+            merged[-1] = merged[-1] + " " + carry
+        else:
+            merged.append(carry)
+    merged = [q for m in merged for q in _split_long(m, max_words)]
+    base = {k: v for k, v in body[0].items() if k not in ("text",)}
+    return head + [{**base, "text": p} for p in merged] + tail
+
+
+def _split_long(p: str, max_words: int) -> list:
+    w = p.split()
+    if len(w) <= max_words:
+        return [p]
+    depth, inside = 0, set()  # parantez içinden bölme
+    for i, x in enumerate(w):
+        if depth > 0:
+            inside.add(i)
+        depth += x.count("(") - x.count(")")
+    # 2) ortaya en yakın virgülden böl
+    cuts = [i + 1 for i, x in enumerate(w[:-1]) if x.endswith(",")]
+    cuts = [c for c in cuts if 3 <= c <= len(w) - 3 and c not in inside]
+    if not cuts:  # 3) bağlaçtan önce böl (ve, ama, fakat, çünkü, ki, ancak)
+        cuts = [i for i, x in enumerate(w) if x.lower().strip(",") in ("ve", "ama", "fakat", "çünkü", "ancak", "yahut", "veya")
+                and 3 <= i <= len(w) - 3 and i not in inside]
+    if not cuts:
+        return [p]  # doğal kesim yeri yoksa bölme (yarım cümle göstermektense uzun satır)
+    c = min(cuts, key=lambda c: abs(c - len(w) / 2))
+    return _split_long(" ".join(w[:c]), max_words) + _split_long(" ".join(w[c:]), max_words)
+
+
 _CLIP_INFO: dict[str, tuple[float, int, int]] = {}
 
 
@@ -339,6 +400,8 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     cfg = {**cfg, "style": style,
            "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": cfg["tts"].get("force_profile") or script.get("profile") or style.get("profile")}}
     scenes = script["scenes"]
+    if style.get("resplit") and mode == "text":
+        scenes = _resplit(scenes, int(style.get("resplit_words", 12)))
     if style.get("shared_clip") and scenes and not any(sc.get("clip") for sc in scenes):
         # tüm sahnelerde aynı sakin arka plan (psikoloji yazı formatı)
         q = style.get("shared_query") or scenes[0].get("query") or "sunset ocean"

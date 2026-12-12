@@ -1,14 +1,26 @@
 mode: text
 style: psych_list
 title: 'Yolu Gösterdik: Şükreden mi, Nankör mü?'
-description: |-
-  "Şüphesiz biz ona (doğru) yolu gösterdik. İster şükredici olsun ister nankör."
+description: '"Şüphesiz biz ona doğru yolu gösterdik. İster şükreden olsun, ister nankör."
+
   (İnsân Suresi, 3)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [insan suresi, irade, şükür, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- insan suresi
+- irade
+- şükür
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,6 +31,5 @@ style_overrides:
 scenes:
 - text: Seçim
   highlight: senin elinde
-- text: Şüphesiz biz ona (doğru) yolu gösterdik.
-- text: İster şükredici olsun ister nankör.
+- text: Şüphesiz biz ona doğru yolu gösterdik. İster şükreden olsun, ister nankör.
 - text: — İnsân Suresi, 3

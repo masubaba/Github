@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Gece Yataklarından Kalkanlar
-description: |-
-  "Korkuyla ve umutla Rablerine yalvarmak üzere (ibadet ettikleri için), vücutları yataklardan uzak kalır ve kendilerine verdiğimiz rızıktan Allah yolunda harcarlar. Yaptıklarına karşılık olarak, onlar için ne mutluluklar saklandığını hiç kimse bilemez."
+description: '"Korkarak ve umarak Rablerine dua etmek için yanları yataklarından uzaklaşır ve kendilerine verdiğimiz rızıktan harcarlar. Yaptıklarına karşılık onlar için nice göz aydınlıkları saklandığını hiç kimse bilemez."
+
   (Secde Suresi, 16-17)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [secde suresi, teheccüd, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- secde suresi
+- teheccüd
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,9 +30,5 @@ style_overrides:
 scenes:
 - text: Gece
   highlight: uyanık olanlar
-- text: Korkuyla ve umutla Rablerine yalvarmak üzere (ibadet
-- text: ettikleri için), vücutları yataklardan uzak kalır ve
-- text: kendilerine verdiğimiz rızıktan Allah yolunda harcarlar.
-- text: Yaptıklarına karşılık olarak, onlar için ne
-- text: mutluluklar saklandığını hiç kimse bilemez.
+- text: Korkarak ve umarak Rablerine dua etmek için yanları yataklarından uzaklaşır ve kendilerine verdiğimiz rızıktan harcarlar. Yaptıklarına karşılık onlar için nice göz aydınlıkları saklandığını hiç kimse bilemez.
 - text: — Secde Suresi, 16-17

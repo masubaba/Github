@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: 'Lokman: Hardal Tanesi Kadar Bile Olsa'
-description: |-
-  "(Lokman, öğütlerine devamla şöyle demişti:) Yavrucuğum! Yaptığın iş (iyilik veya kötülük), bir hardal tanesi ağırlığında bile olsa ve bu, bir kayanın içinde veya göklerde yahut yerin derinliklerinde bulunsa, yine de Allah onu (senin karşına) getirir. Doğrusu Allah, en ince işleri görüp bilmektedir ve her şeyden haberdardır."
+description: '"Yavrucuğum! Yaptığın iş bir hardal tanesi ağırlığında olsa ve bir kayanın içinde, göklerde ya da yerin derinliklerinde bulunsa, Allah onu yine de ortaya getirir. Şüphesiz Allah en ince işleri bilir, her şeyden haberdardır."
+
   (Lokmân Suresi, 16)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [lokman suresi, öğüt, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- lokman suresi
+- öğüt
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -19,11 +30,5 @@ style_overrides:
 scenes:
 - text: Gizli sandığın
   highlight: her şey
-- text: (Lokman, öğütlerine devamla şöyle demişti:) Yavrucuğum!
-- text: Yaptığın iş (iyilik veya kötülük), bir hardal tanesi
-- text: ağırlığında bile olsa ve bu, bir kayanın içinde veya
-- text: göklerde yahut yerin derinliklerinde bulunsa,
-- text: yine de Allah onu (senin karşına) getirir.
-- text: Doğrusu Allah, en ince işleri görüp
-- text: bilmektedir ve her şeyden haberdardır.
+- text: Yavrucuğum! Yaptığın iş bir hardal tanesi ağırlığında olsa ve bir kayanın içinde, göklerde ya da yerin derinliklerinde bulunsa, Allah onu yine de ortaya getirir. Şüphesiz Allah en ince işleri bilir, her şeyden haberdardır.
 - text: — Lokmân Suresi, 16

@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: Ahiret Yurdu Kimin İçin?
-description: |-
-  "İşte ahiret yurdu! Biz onu yeryüzünde böbürlenmeyi ve bozgunculuğu arzulamayan kimselere veririz. (En güzel) akıbet, takva sahiplerinindir."
+description: '"İşte ahiret yurdu! Onu yeryüzünde büyüklenmeyi ve bozgunculuğu istemeyenlere veririz. Güzel son, Allah''a karşı gelmekten sakınanlarındır."
+
   (Kasas Suresi, 83)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [kasas suresi, tevazu, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- kasas suresi
+- tevazu
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: water
 style_overrides:
@@ -19,8 +30,5 @@ style_overrides:
 scenes:
 - text: Güzel son
   highlight: kimin?
-- text: İşte ahiret yurdu!
-- text: Biz onu yeryüzünde böbürlenmeyi ve
-- text: bozgunculuğu arzulamayan kimselere veririz.
-- text: (En güzel) akıbet, takva sahiplerinindir.
+- text: İşte ahiret yurdu! Onu yeryüzünde büyüklenmeyi ve bozgunculuğu istemeyenlere veririz. Güzel son, Allah'a karşı gelmekten sakınanlarındır.
 - text: — Kasas Suresi, 83

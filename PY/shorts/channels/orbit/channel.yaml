@@ -33,8 +33,23 @@ config:
       boxing: ["boxing training", "boxer punching bag dark", "boxer shadow boxing"]
       tired man: ["athlete exhausted after workout", "man catching breath after run"]
   tts:
-    force_profile: orbit_deep   # kanalın tek sesi (senaryodaki profil yok sayılır)
+    fx_presets:
+      cinematic: "highpass=f=65,equalizer=f=100:t=q:w=1:g=3,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3500:t=q:w=1.2:g=2.5,deesser=i=0.35,acompressor=threshold=-24dB:ratio=3.5:attack=4:release=90:makeup=3,aecho=0.85:0.5:40|70:0.08|0.05,loudnorm=I=-14:TP=-1.5:LRA=7"
+      cinematic_deep: "rubberband=pitch=0.95:formant=preserved,highpass=f=60,equalizer=f=95:t=q:w=1:g=3.5,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3500:t=q:w=1.2:g=2.5,deesser=i=0.35,acompressor=threshold=-24dB:ratio=3.5:attack=4:release=90:makeup=3,aecho=0.85:0.5:40|70:0.08|0.05,loudnorm=I=-14:TP=-1.5:LRA=7"
+    force_profile: orbit_deep2   # kanalın tek sesi (senaryodaki profil yok sayılır)
     profiles:
+      orbit_deep2:
+        description: "Fenrir, perde kaydırmasız, sinematik sıcak ton"
+        engine: kokoro
+        kokoro_voice: am_fenrir
+        speed: 0.93
+        fx: cinematic
+      orbit_deep3:
+        description: "Fenrir + Michael, hafif kalınlaştırılmış, sinematik"
+        engine: kokoro
+        kokoro_voice: {am_fenrir: 0.7, am_michael: 0.3}
+        speed: 0.92
+        fx: cinematic_deep
       orbit_deep:
         description: "Derin, karizmatik Amerikan erkek sesi (Fenrir)"
         engine: kokoro

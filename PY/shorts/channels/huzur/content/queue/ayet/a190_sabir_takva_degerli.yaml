@@ -1,14 +1,25 @@
 mode: text
 style: psych_list
 title: 'İşlerin En Değerlisi: Sabır ve Takva'
-description: |-
-  "Eğer sabreder ve takva gösterirseniz, muhakkak ki bu, (yapılacak) işlerin en değerlisidir."
+description: '"Eğer sabreder ve Allah''a karşı gelmekten sakınırsanız, şüphesiz bu, azim gerektiren işlerin en değerlisidir."
+
   (Âl-i İmrân Suresi, 186)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-  #shorts #ayet #kuran
-tags: [ali imran suresi, sabır, ayet, kuran, ayet meali, islam, huzur, shorts]
+
+  #shorts #ayet #kuran'
+tags:
+- ali imran suresi
+- sabır
+- ayet
+- kuran
+- ayet meali
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: waves
 style_overrides:
@@ -19,8 +30,5 @@ style_overrides:
 scenes:
 - text: Üzücü sözler
   highlight: işittiğinde
-- text: Eğer sabreder ve takva
-- text: gösterirseniz, muhakkak
-- text: ki bu, (yapılacak)
-- text: işlerin en değerlisidir.
+- text: Eğer sabreder ve Allah'a karşı gelmekten sakınırsanız, şüphesiz bu, azim gerektiren işlerin en değerlisidir.
 - text: — Âl-i İmrân Suresi, 186

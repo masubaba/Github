@@ -1,15 +1,27 @@
 mode: text
 style: psych_list
 title: Havarilerin Duası
-description: |-
-  Kur'an'dan bir dua:
-  "Rabbimiz! İndirdiğine inandık ve Peygamber'e uyduk. Şimdi bizi (birliğini ve peygamberlerini tasdik eden) şahitlerden yaz."
+description: 'Kur''an''dan bir dua:
+
+  "Rabbimiz! İndirdiğine inandık ve Peygamber''e uyduk. Bizi şahitlik edenlerle beraber yaz."
+
   (Âl-i İmrân Suresi, 53)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Amin demeyi unutma. Huzur Notu
-  #shorts #dua #kurandakidualar
-tags: [havariler, iman, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+
+  #shorts #dua #kurandakidualar'
+tags:
+- havariler
+- iman
+- dua
+- kurandaki dualar
+- rabbena
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -20,7 +32,5 @@ style_overrides:
 scenes:
 - text: Hz. İsa'ya
   highlight: inananların duası
-- text: Rabbimiz! İndirdiğine inandık ve Peygamber'e uyduk.
-- text: Şimdi bizi (birliğini ve peygamberlerini
-- text: tasdik eden) şahitlerden yaz.
+- text: Rabbimiz! İndirdiğine inandık ve Peygamber'e uyduk. Bizi şahitlik edenlerle beraber yaz.
 - text: — Âl-i İmrân Suresi, 53

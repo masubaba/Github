@@ -1,17 +1,30 @@
 mode: text
 style: psych_list
 title: '"Rabbim, Katında Bana Cennette Bir Ev Yap"'
-description: |-
-  Kur'an'dan bir dua:
-  "Rabbim! Bana katında, cennette bir ev yap; beni Firavun'dan ve onun (kötü) işinden koru ve beni zalimler topluluğundan kurtar!"
+description: 'Kur''an''dan bir dua:
+
+  "Rabbim! Bana katında, cennette bir ev yap. Beni Firavun''dan ve onun kötü işlerinden kurtar, beni zalimler topluluğundan kurtar."
+
   (Tahrîm Suresi, 11)
 
-  Bu dua, Firavun'un imanlı eşi Hz. Âsiye'nin duasıdır.
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+  Bu dua, Firavun''un imanlı eşi Hz. Âsiye''nin duasıdır.
+
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Amin demeyi unutma. Huzur Notu
-  #shorts #dua #kurandakidualar
-tags: [hz asiye, cennet, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+
+  #shorts #dua #kurandakidualar'
+tags:
+- hz asiye
+- cennet
+- dua
+- kurandaki dualar
+- rabbena
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -22,7 +35,5 @@ style_overrides:
 scenes:
 - text: Bir kadının
   highlight: imanlı duası
-- text: Rabbim!
-- text: Bana katında, cennette bir ev yap; beni Firavun'dan ve onun
-- text: (kötü) işinden koru ve beni zalimler topluluğundan kurtar!
+- text: Rabbim! Bana katında, cennette bir ev yap. Beni Firavun'dan ve onun kötü işlerinden kurtar, beni zalimler topluluğundan kurtar.
 - text: — Tahrîm Suresi, 11

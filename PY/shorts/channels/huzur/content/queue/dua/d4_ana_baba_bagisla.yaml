@@ -1,15 +1,27 @@
 mode: text
 style: psych_list
 title: Anne Baba İçin Kur'an'dan Dua
-description: |-
-  Kur'an'dan bir dua:
-  "Ey Rabbim! Beni ve soyumdan gelecekleri namazı devamlı kılanlardan eyle; ey Rabbimiz! Duamı kabul et. Ey Rabbimiz! (Amellerin) hesap olunacağı gün beni, ana-babamı ve müminleri bağışla."
+description: 'Kur''an''dan bir dua:
+
+  "Rabbim! Beni ve soyumdan gelecekleri namazı devamlı kılanlardan eyle. Rabbimiz, duamı kabul et! Rabbimiz! Hesabın görüleceği gün beni, anne babamı ve müminleri bağışla."
+
   (İbrâhîm Suresi, 40-41)
 
-  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
+
+  Meal: Diyanet meallerinden sadeleştirilmiştir.
+
   Amin demeyi unutma. Huzur Notu
-  #shorts #dua #kurandakidualar
-tags: [anne baba, hz ibrahim, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
+
+  #shorts #dua #kurandakidualar'
+tags:
+- anne baba
+- hz ibrahim
+- dua
+- kurandaki dualar
+- rabbena
+- islam
+- huzur
+- shorts
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -20,9 +32,5 @@ style_overrides:
 scenes:
 - text: Anne baban için
   highlight: bir dua
-- text: Ey Rabbim! Beni ve soyumdan gelecekleri namazı
-- text: devamlı kılanlardan eyle; ey Rabbimiz!
-- text: Duamı kabul et.
-- text: Ey Rabbimiz! (Amellerin) hesap olunacağı gün beni,
-- text: ana-babamı ve müminleri bağışla.
+- text: Rabbim! Beni ve soyumdan gelecekleri namazı devamlı kılanlardan eyle. Rabbimiz, duamı kabul et! Rabbimiz! Hesabın görüleceği gün beni, anne babamı ve müminleri bağışla.
 - text: — İbrâhîm Suresi, 40-41

@@ -129,6 +129,7 @@ def main() -> int:
     au.add_argument("--topic")
     au.add_argument("--no-upload", action="store_true")
     sp.add_parser("queue", help="Kuyruk durumunu göster")
+    sp.add_parser("auth", help="YouTube hesabına bağlan (tarayıcı açılır), bağlı kanalı gösterir")
     an = sp.add_parser("analyze", help="Referans YouTube videosunu tarz için incele (video sonra silinir)")
     an.add_argument("url")
     an.add_argument("--every", type=float, default=1.5, help="Kaç saniyede bir kare")
@@ -161,6 +162,19 @@ def main() -> int:
     cfg = _config(a)
     if a.cmd == "check":
         return cmd_check(cfg)
+    if a.cmd == "auth":
+        from shorts import upload
+        from googleapiclient.discovery import build as gbuild
+        creds = upload._credentials()
+        print("Bağlantı tamam, anahtar kaydedildi.")
+        try:  # yalnızca yükleme izni varsa kanal adı okunamaz; sorun değil
+            yt = gbuild("youtube", "v3", credentials=creds, cache_discovery=False)
+            items = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+            if items:
+                print("Bağlı kanal:", items[0]["snippet"]["title"])
+        except Exception:
+            pass
+        return 0
     if a.cmd == "voices":
         return cmd_voices(cfg, a.text, a.profile)
 

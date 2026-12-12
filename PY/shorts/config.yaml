@@ -232,6 +232,7 @@ auto:                           # python main.py auto  (zamanlayıcı bunu çal�
   rotation: ["relax", "facts", "psychology"]   # konular sırayla döner
   upload: true                  # izin dosyası yoksa sadece üretir, yüklemeyi sonraya bırakır
   publish_at: ""                # "" = private kalır (telefondan sen yayınlarsın); "18:00" = o saatte otomatik yayın
+  daily_limit: 6                # günde en fazla bu kadar yükleme (kaçırılan görevler üst üste binse de)
   delete_after_upload: true     # YouTube video id alınınca bilgisayardaki video klasörü silinir
 
 music:

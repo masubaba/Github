@@ -50,6 +50,15 @@ def _log(row: dict) -> None:
         w.writerow(row)
 
 
+def _uploaded_today() -> int:
+    if not LOG_CSV.exists():
+        return 0
+    today = datetime.now().strftime("%Y-%m-%d")
+    with open(LOG_CSV, encoding="utf-8-sig", newline="") as f:
+        return sum(1 for r in csv.reader(f)
+                   if len(r) > 4 and r[0].startswith(today) and r[4] == "yüklendi")
+
+
 def queue_status(topics: list[str]) -> dict[str, int]:
     return {t: len(list((QUEUE / t).glob("*.yaml"))) for t in topics}
 
@@ -114,6 +123,13 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
     can_upload = acfg.get("upload", True) and not no_upload and yt.has_credentials()
     if acfg.get("upload", True) and not no_upload and not can_upload:
         log("! YouTube izin dosyası yok: videolar üretilecek, yükleme izin dosyası gelince yapılacak.")
+
+    if can_upload:
+        left = int(acfg.get("daily_limit", 6)) - _uploaded_today()
+        if left <= 0:
+            log("Bugünkü yükleme sınırına ulaşıldı. Çıkılıyor.")
+            return 0
+        count = min(count, left)
 
     lock = LOGS / "auto.lock"
     LOGS.mkdir(parents=True, exist_ok=True)

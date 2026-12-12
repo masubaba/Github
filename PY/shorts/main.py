@@ -39,6 +39,25 @@ def cmd_check(cfg: dict) -> int:
     return 0 if ok else 1
 
 
+KEY_NAMES = {"pixabay": "PIXABAY_API_KEY", "pexels": "PEXELS_API_KEY"}
+
+
+def cmd_set_key(service: str) -> int:
+    import getpass
+    from dotenv import set_key
+
+    env_file = ROOT / ".env"
+    if not env_file.exists():
+        env_file.write_text((ROOT / ".env.example").read_text(encoding="utf-8"), encoding="utf-8")
+    value = getpass.getpass(f"{service} anahtarını yapıştır (ekranda görünmez) ve Enter'a bas: ").strip()
+    if not value:
+        print("Boş girildi, bir şey değişmedi.")
+        return 1
+    set_key(str(env_file), KEY_NAMES[service], value, quote_mode="never")
+    print(f"Kaydedildi: {env_file} ({KEY_NAMES[service]}, {len(value)} karakter)")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="YouTube Shorts üretici")
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
@@ -53,8 +72,12 @@ def main() -> int:
     u.add_argument("video")
     u.add_argument("script")
     u.add_argument("--privacy", choices=["private", "unlisted", "public"])
+    k = sp.add_parser("set-key", help="API anahtarını .env dosyasına güvenle yazar")
+    k.add_argument("service", choices=list(KEY_NAMES))
     a = ap.parse_args()
 
+    if a.cmd == "set-key":
+        return cmd_set_key(a.service)
     cfg = load_config(a.config)
     if a.cmd == "check":
         return cmd_check(cfg)

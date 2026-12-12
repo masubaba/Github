@@ -12,3 +12,15 @@ config:
   relax:
     music_volume: 0.12      # ney/enstrümantal iyice arkada
   ambient_volume: 0.45      # doğa sesi (assets/ambient/<tür>)
+  styles:
+    psych_list:
+      label_from_source: true   # üst etiket: "AYET" yerine "İSRÂ SURESİ · 37" / "BUHÂRÎ · 6035"
+      label_size: 52
+      text_font: "C:/Windows/Fonts/seguibl.ttf"   # Segoe UI Black: kalın, Türkçe karakterli
+      font: "C:/Windows/Fonts/seguibl.ttf"
+      text_size: 72
+      text_fade: 0.7            # yazı yumuşakça belirip kaybolur
+      highlight_delay: 0.6      # vurgu satırı biraz sonra gelir
+      text_min: 3.8             # yazılar daha yavaş: en az 3.8 sn
+      text_base: 2.2
+      text_per_word: 0.45

@@ -17,11 +17,19 @@ def slugify(s: str) -> str:
 
 
 def _drawtext(text_file: Path, sub: dict) -> str:
+    extra = ""
+    if sub.get("fade_in") or sub.get("fade_out"):  # yazı yumuşakça belirip kaybolsun (arka plan akmaya devam eder)
+        fi, fo, d = float(sub.get("fade_in") or 0.01), float(sub.get("fade_out") or 0.01), float(sub["dur"])
+        st0 = float(sub.get("delay", 0))
+        extra = (f":alpha='if(lt(t,{st0:.2f}),0,if(lt(t,{st0 + fi:.2f}),(t-{st0:.2f})/{fi:.2f},"
+                 f"if(gt(t,{d - fo:.2f}),max(0,({d:.2f}-t)/{fo:.2f}),1)))'")
+    if sub.get("shadow"):
+        extra += ":shadowcolor=black@0.55:shadowx=0:shadowy=4"
     return (
         f"drawtext=fontfile='{ff_path(sub['font'])}':textfile='{ff_path(text_file)}':expansion=none"
         f":fontsize={sub['size']}:fontcolor={sub['color']}"
         f":borderw={sub['border_width']}:bordercolor={sub['border_color']}"
-        f":line_spacing=12:text_align=C:x=(w-text_w)/2:y={sub['y']}"
+        f":line_spacing={sub.get('line_spacing', 12)}:text_align=C:x=(w-text_w)/2:y={sub['y']}{extra}"
     )
 
 
@@ -139,6 +147,26 @@ def _spell_numbers(t: str) -> str:
     return re.sub(r"(?<![\w.])\d[\d,]*(?:\.\d+)?(?![\w])", num, t)
 
 
+def _text_dur(scene: dict, st: dict) -> float:
+    """Yazı formatında sahne süresi: kelime sayısına göre (stil ayarlarıyla yavaşlatılabilir)."""
+    words = len(((scene.get("text") or "") + " " + (scene.get("highlight") or "")).split())
+    return max(float(st.get("text_min", 2.5)), float(st.get("text_base", 1.2)) + float(st.get("text_per_word", 0.32)) * words)
+
+
+def _tr_upper(s: str) -> str:
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
+
+def _source_label(scenes: list) -> str | None:
+    """Son sahnedeki kaynak satırından ('— İsrâ Suresi, 37') üst etiket üretir: 'İSRÂ SURESİ · 37'."""
+    for sc in reversed(scenes):
+        t = (sc.get("text") or "").strip()
+        if t[:1] in "—–-" and len(t) > 2:
+            src = t.lstrip("—–- ").strip()
+            return _tr_upper(re.sub(r",\s*", " · ", src))
+    return None
+
+
 _CLIP_INFO: dict[str, tuple[float, int, int]] = {}
 
 
@@ -167,8 +195,7 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
     st = {**cfg["subtitles"], **(cfg.get("style") or {}), **(scene.get("_style") or {})}
     if mode == "text":
         # Konuşmasız yazı formatı: süre kelime sayısından, müzik sonra eklenir
-        words = len((text + " " + (scene.get("highlight") or "")).split())
-        dur = float(scene.get("duration") or max(2.5, 1.2 + 0.32 * words))
+        dur = float(scene.get("duration") or _text_dur(scene, st))
         audio_in = ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]
         engine = "yok"
         sub["y"] = st.get("text_y", "(h-text_h)/2")
@@ -228,9 +255,14 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         txt = _tf(work, f"s{i:02d}_sub.txt", "\n".join(textwrap.wrap(clean, sub["max_chars_per_line"])))
         if st.get("text_size"):
             sub["size"] = st["text_size"]
+        if st.get("text_font"):
+            sub["font"] = st["text_font"]
+        if st.get("text_fade") and mode == "text":
+            f_ = float(st["text_fade"])
+            sub.update(fade_in=f_, fade_out=f_ * 0.8, dur=dur, shadow=True)
         filters.append(_drawtext(txt, sub))
         if scene.get("highlight"):  # alt satır vurgu renginde (ör. "fake friend" kırmızı)
-            hl = {**sub, "color": st.get("accent", "red"), "y": f"({sub['y']})+{int(sub['size'] * 1.3 * len(textwrap.wrap(clean, sub['max_chars_per_line'])))}"}
+            hl = {**sub, "color": st.get("accent", "red"), "delay": float(st.get("highlight_delay", 0)) if st.get("text_fade") else 0, "y": f"({sub['y']})+{int(sub['size'] * 1.3 * len(textwrap.wrap(clean, sub['max_chars_per_line'])))}"}
             filters.append(_drawtext(_tf(work, f"s{i:02d}_hl.txt", scene["highlight"]), hl))
     if fade > 0 and dur > 2 * fade:
         filters += [f"fade=t=in:st=0:d={fade}", f"fade=t=out:st={dur - fade:.3f}:d={fade}"]
@@ -302,13 +334,15 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     style = {**preset, **(script.get("style_overrides") or {})}
     if script.get("label"):
         style["label"] = script["label"]
+    if style.get("label_from_source"):  # Huzur: "AYET" yerine kaynak (sure adı · ayet no)
+        style["label"] = _source_label(script.get("scenes") or []) or style.get("label")
     cfg = {**cfg, "style": style,
-           "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": script.get("profile") or style.get("profile")}}
+           "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": cfg["tts"].get("force_profile") or script.get("profile") or style.get("profile")}}
     scenes = script["scenes"]
     if style.get("shared_clip") and scenes and not any(sc.get("clip") for sc in scenes):
         # tüm sahnelerde aynı sakin arka plan (psikoloji yazı formatı)
         q = style.get("shared_query") or scenes[0].get("query") or "sunset ocean"
-        est = lambda sc: float(sc.get("duration") or max(2.5, 1.2 + 0.32 * len(((sc.get("text") or "") + " " + (sc.get("highlight") or "")).split())))
+        est = lambda sc: float(sc.get("duration") or _text_dur(sc, style))
         tot = sum(est(sc) for sc in scenes)
         clip, _ = stock.fetch_clip(q, tot, cfg, cfg["video"]["width"], log)
         if clip:  # her sahne klibin kaldığı yerden devam eder (sahne başında görüntü sıçramaz)

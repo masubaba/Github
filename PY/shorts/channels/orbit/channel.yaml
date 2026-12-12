@@ -27,3 +27,31 @@ config:
       sunrise mountain: ["mountain summit sunrise", "mountains sunrise aerial"]
       man looking at horizon: ["man standing on cliff", "man looking at city skyline", "man standing on mountain peak"]
       man walking alone: ["man walking city night", "lone man walking road"]
+      hooded pushups: ["man in hoodie doing push ups", "push ups dark gym", "hoodie workout night"]
+      night run: ["running at night city", "runner night street lights", "man running night rain"]
+      dark gym: ["dark gym workout", "gym training dramatic light", "man training alone gym night"]
+      boxing: ["boxing training", "boxer punching bag dark", "boxer shadow boxing"]
+      tired man: ["athlete exhausted after workout", "man catching breath after run"]
+  tts:
+    force_profile: orbit_deep   # kanalın tek sesi (senaryodaki profil yok sayılır)
+    profiles:
+      orbit_deep:
+        description: "Derin, karizmatik Amerikan erkek sesi (Fenrir)"
+        engine: kokoro
+        kokoro_voice: am_fenrir
+        speed: 0.9
+        fx: deep_room
+      orbit_george:
+        description: "Derin İngiliz anlatıcı (George), yavaş ve ağır"
+        engine: kokoro
+        kokoro_voice: bm_george
+        speed: 0.88
+        fx: deep_room
+      orbit_blend:
+        description: "Onyx + Fenrir karışımı, kalın ve sert"
+        engine: kokoro
+        kokoro_voice: {am_onyx: 0.5, am_fenrir: 0.5}
+        speed: 0.9
+        fx: deep_room
+  video:
+    music_volume: 0.22        # sert motivasyon müzikleri seslendirmenin altında daha belirgin

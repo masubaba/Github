@@ -120,6 +120,9 @@ def main() -> int:
     au.add_argument("--topic", choices=["relax", "facts", "psychology"])
     au.add_argument("--no-upload", action="store_true")
     sp.add_parser("queue", help="Kuyruk durumunu göster")
+    an = sp.add_parser("analyze", help="Referans YouTube videosunu tarz için incele (video sonra silinir)")
+    an.add_argument("url")
+    an.add_argument("--every", type=float, default=1.5, help="Kaç saniyede bir kare")
     im = sp.add_parser("import-music", help="İndirilen müzikleri konularına göre assets\\music altına taşır")
     im.add_argument("--from", dest="src", default=str(Path.home() / "Downloads"))
     im.add_argument("--apply", action="store_true", help="Gerçekten taşı (yoksa sadece listeler)")
@@ -127,6 +130,10 @@ def main() -> int:
     k.add_argument("service", choices=list(KEY_NAMES))
     a = ap.parse_args()
 
+    if a.cmd == "analyze":
+        from shorts import analyze
+        analyze.analyze(a.url, a.every)
+        return 0
     if a.cmd in ("auto", "queue"):
         from shorts import auto
         cfg = load_config(a.config)

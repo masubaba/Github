@@ -1,0 +1,65 @@
+mode: versus
+title: 'Obsession vs Balance: Who Lasts Longer?'
+description: |-
+  Obsession burned out. Balance kept going, with rest days included.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [burnout, balance, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Obsession
+  color: '#FF5A6E'
+  counts:
+  - 20
+  - 600
+  - 600
+  - 600
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    1: No rest days!
+    2: Burned out.
+- name: Balance
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 250
+  - 800
+  - 2900
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Rest day today.
+    3: Still training.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Burnout isn't discipline.
+  caption_color: '#FF5A6E'
+- title: DAY 365
+  seconds: 5.5
+  caption: Rest is part of the plan.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

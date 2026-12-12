@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Venus Spins Slower Than You Jog 🏃
+description: |-
+  Venus rotates so slowly that a point on its equator moves at only about 6.5 km/h, around the speed of a brisk walk or easy jog.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [venus, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Venus spins slower than you can *jog*.
+  query: venus planet
+- text: Its equator moves at only about *6.5 km/h*.
+  query: running park
+- text: Earth's equator moves at about *1,670 km/h*.
+  query: earth rotating
+- text: One Venus spin takes about *243* Earth days.
+  query: calendar
+- text: Slowest-spinning planet in the Solar *System*.
+  query: solar system
+- text: Follow for more *space* facts.
+  query: stars night sky

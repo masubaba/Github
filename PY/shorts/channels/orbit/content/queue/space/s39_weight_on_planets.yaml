@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: What You'd Weigh on Other Worlds ⚖️
+description: |-
+  Your weight changes with gravity: about 38% of your Earth weight on Mars, about 17% on the Moon and about 2.5 times on Jupiter (at the cloud tops).
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [gravity, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Your weight depends on *where* you are.
+  query: bathroom scale
+- text: On the Moon, about *17%* of your Earth weight.
+  query: astronaut on moon
+- text: On Mars, about *38%*.
+  query: mars
+- text: On Jupiter, about *2.5 times* as much.
+  query: jupiter
+- text: Your mass stays the *same*. Gravity changes.
+  query: weightlifting
+- text: Follow for more *space* facts.
+  query: stars night sky

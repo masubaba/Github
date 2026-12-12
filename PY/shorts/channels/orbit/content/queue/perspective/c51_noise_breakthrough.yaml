@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Their Annoying Noise Was a Nobel Prize 📡
+description: |-
+  Arno Penzias and Robert Wilson tried to get rid of a stubborn radio hiss. It turned out to be the afterglow of the Big Bang.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [big bang, persistence, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Two scientists couldn't get rid of an annoying *hiss*.
+  query: radio antenna
+- text: They checked everything. Even *pigeons*.
+  query: pigeons
+- text: The noise was the afterglow of the *Big Bang*.
+  query: universe galaxies space
+- text: Their 'problem' was a *Nobel* Prize.
+  query: gold medal
+- text: Sometimes the thing bugging you is the *breakthrough*.
+  query: man thinking
+- text: Look *closer*.
+  query: stars night sky

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Signs You're Making Progress (Even If It Doesn't Feel Like It)
+description: |-
+  Progress isn't always visible. Here are quiet signs it's happening.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [progress, growth, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: running road sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Signs of
+  highlight: hidden progress
+- text: 1. Your old 'hard' now feels normal
+- text: 2. You recover faster from bad days
+- text: 3. You think about quitting less
+- text: 4. People ask what you're doing differently
+- text: Trust the process

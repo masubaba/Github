@@ -1,0 +1,62 @@
+mode: versus
+title: Victim Mindset vs Owner Mindset
+description: |-
+  One blamed everything. One owned what they could control.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [mindset, responsibility, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Victim
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Not my fault.
+    2: Life is unfair.
+- name: Owner
+  color: '#7FD4FF'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: My job to fix it.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Own what you can control.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

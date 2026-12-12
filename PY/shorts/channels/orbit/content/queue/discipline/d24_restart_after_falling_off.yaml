@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Restart After Falling Off
+description: |-
+  Fell off your routine? Here's how to get back without the guilt.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [restart, comeback, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise road
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to restart after
+  highlight: falling off
+- text: 1. Skip the guilt, it wastes energy
+- text: 2. Restart smaller than before
+- text: 3. Pick one habit, not ten
+- text: 4. Do it today, not on Monday
+- text: Every comeback starts with one day

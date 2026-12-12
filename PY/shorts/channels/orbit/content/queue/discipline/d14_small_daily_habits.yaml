@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Small Daily Habits That Change Your Life
+description: |-
+  Tiny habits that are easy to start and add up over time.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [daily habits, self improvement, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise field
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Small habits that
+  highlight: change everything
+- text: 1. A 10-minute walk after meals
+- text: 2. Read 10 pages a day
+- text: 3. Make your bed every morning
+- text: 4. Write tomorrow's plan tonight
+- text: 5. One workout you never skip

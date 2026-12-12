@@ -1,0 +1,63 @@
+mode: versus
+title: Ego Reps vs Clean Reps 🏋️
+description: |-
+  Heavy and sloppy versus lighter and controlled. One kept progressing. General information, not medical advice.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [good form, gym tips, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Ego Reps
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 30
+  - 30
+  - 30
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    0: More plates!
+    2: Stalled. Frustrated.
+- name: Clean Reps
+  color: '#7FD4FF'
+  counts:
+  - 8
+  - 240
+  - 800
+  - 2900
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: Slow. Controlled.
+    3: Still progressing.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Form first. Weight second.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,65 @@
+mode: versus
+title: 'Consistency vs Intensity: Who Runs Further?'
+description: |-
+  Intensity ran 20 km on day one, then stopped. Consistency ran 3 km a day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [running, consistency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Intensity
+  color: '#FF5A6E'
+  counts:
+  - 20
+  - 20
+  - 20
+  - 20
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    0: 20 km. Day one!
+    1: Still recovering...
+- name: Consistency
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Just 3 km.
+    3: Just 3 km. Again.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Kilometers run:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Consistency beats intensity.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

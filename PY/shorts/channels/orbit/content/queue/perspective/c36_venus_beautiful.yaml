@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Brightest Planet Is a Hot Mess 🪐
+description: |-
+  Venus is the brightest planet in our night sky, but its surface is around 465 °C with crushing pressure. What looks perfect from far away often isn't.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [venus, comparison, social media, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The brightest planet in our sky is *Venus*.
+  query: venus planet
+- text: From here, it looks *beautiful*.
+  query: evening star sunset
+- text: Up close, it's around *465* °C.
+  query: lava flow
+- text: With crushing pressure and acid *clouds*.
+  query: storm clouds
+- text: What looks perfect from far away often *isn't*.
+  query: smartphone social media
+- text: Stop comparing your life to someone's *highlights*.
+  query: sunrise

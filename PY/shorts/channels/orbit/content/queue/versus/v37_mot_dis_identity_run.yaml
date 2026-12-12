@@ -1,0 +1,78 @@
+mode: versus
+title: Motivation vs Discipline vs Identity
+description: |-
+  Motivation runs when it's excited. Discipline runs when it promised. Identity runs because it's a runner.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [identity, running, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 5
+  - 20
+  - 20
+  - 20
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    2: Not today.
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: I promised.
+- name: Identity
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    3: I'm a runner.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Discipline builds identity.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+  caption: Who are you becoming?
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

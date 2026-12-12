@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Be Patient With Results, Impatient With Action
+description: |-
+  Results take time. Action shouldn't. Start fast, then wait patiently.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [patience, action, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Be *impatient* with action.
+  query: running fast
+- text: Start today. Not *someday*.
+  query: calendar
+- text: But be *patient* with results.
+  query: plant growing time lapse
+- text: They take longer than you *want*.
+  query: clock ticking
+- text: Most people do the *opposite*.
+  query: couch
+- text: Slow to start. Quick to *quit*. Don't be them.
+  query: sunrise road

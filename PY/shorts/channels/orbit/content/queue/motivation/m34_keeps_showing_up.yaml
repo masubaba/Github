@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The One Who Keeps Showing Up Wins
+description: |-
+  Talent helps, but in the long run consistency often beats it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [consistency, persistence, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: The most talented person doesn't always *win*.
+  query: running race
+- text: Often, it's the one who keeps *showing up*.
+  query: gym
+- text: On rainy days. On *tired* days.
+  query: running rain
+- text: When nobody's *watching*.
+  query: dark morning running
+- text: Talent quits when it gets *boring*.
+  query: empty stadium
+- text: Consistency doesn't *care*. Be consistent.
+  query: sunrise road

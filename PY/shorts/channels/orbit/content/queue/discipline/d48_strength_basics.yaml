@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Strength Training Basics 🏋️
+description: |-
+  Beginner strength training basics: progressive overload, compound lifts, good form and recovery. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [strength training, beginner gym, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: gym barbell
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Strength training
+  highlight: basics
+- text: 1. Add weight or reps slowly over time
+- text: 2. Master squat, press, row, hinge
+- text: 3. Learn good form first
+- text: 4. Give muscles time to recover
+- text: 5. Be patient for months, not days

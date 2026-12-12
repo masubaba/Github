@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: What Discipline Actually Looks Like
+description: |-
+  Discipline isn't dramatic. It's usually quiet and a little boring.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [discipline, reality, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark morning street
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: What discipline
+  highlight: actually looks like
+- text: Going when you'd rather stay in bed
+- text: Eating the boring meal you planned
+- text: Doing the last set properly
+- text: Closing the app and opening the book
+- text: Quiet. Boring. Powerful

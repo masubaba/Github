@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Years of Training for a Few Days in Space 👨‍🚀
+description: |-
+  Most astronauts train for years before their first flight. The preparation is longer than the mission.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [astronaut, preparation, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Most astronauts train for *years*.
+  query: astronaut
+- text: Before they ever leave the *ground*.
+  query: rocket launch
+- text: Swimming, flying, studying, *repeating*.
+  query: pool training
+- text: The mission might last only a few *days* or months.
+  query: space station
+- text: The preparation is the *real* journey.
+  query: gym
+- text: Train like your launch is *coming*.
+  query: sunrise

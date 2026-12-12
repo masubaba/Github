@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How Long It Really Takes to Build a Habit
+description: |-
+  A UCL study by Lally and colleagues found habits took about 66 days on average to become automatic, with a range of 18 to 254 days. Planning when and where also helps.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [habits, habit science, psychology, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: running road sunrise
+  label: HABIT SCIENCE
+  accent: '0xFF3B3B'
+scenes:
+- text: It doesn't take
+  highlight: 21 days
+- text: In one study it took 66 days on average
+- text: Some people took 18 days, some 254
+- text: Missing one day didn't ruin progress
+- text: 'Tip: decide when and where you''ll do it'
+- text: Be patient. It's building

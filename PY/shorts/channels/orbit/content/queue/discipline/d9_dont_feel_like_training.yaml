@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: When You Don't Feel Like Training
+description: |-
+  What to do on the days you don't want to train. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [gym motivation, workout, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: empty gym
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: When you don't
+  highlight: feel like training
+- text: 1. Just put your shoes on
+- text: 2. Promise yourself only 10 minutes
+- text: 3. Lower the weight, keep the habit
+- text: 4. Feeling sick? Rest. That's discipline too
+- text: Showing up is the win

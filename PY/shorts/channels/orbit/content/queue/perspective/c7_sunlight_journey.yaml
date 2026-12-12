@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Sunlight Takes Ages Before It Reaches You ☀️
+description: |-
+  Energy made in the Sun's core can take many thousands of years to work its way to the surface; estimates vary widely. Then it reaches Earth in about 8 minutes.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [sun, patience, overnight success, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The sunlight on your face has a *secret*.
+  query: sunlight face
+- text: Its energy was made deep in the Sun's *core*.
+  query: sun
+- text: It can take many *thousands* of years to escape.
+  query: sun surface
+- text: Then it reaches Earth in about *8 minutes*.
+  query: sunrise
+- text: That's what 'overnight success' really *looks* like.
+  query: city sunrise
+- text: Years in the dark. Then *suddenly* light.
+  query: sun rays

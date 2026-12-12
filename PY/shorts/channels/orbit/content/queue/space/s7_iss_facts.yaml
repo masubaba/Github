@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Astronauts See About 16 Sunrises a Day 🌅
+description: |-
+  ISS facts: it orbits Earth about every 90 minutes at roughly 28,000 km/h, so the crew sees about 16 sunrises a day, and it has been continuously crewed since 2000.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [iss, astronauts, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Astronauts see about *16* sunrises a day.
+  query: sunrise earth from space
+- text: The space station circles Earth every *90* minutes.
+  query: space station
+- text: It moves at roughly *28,000 km/h*.
+  query: earth from space
+- text: People have lived on it nonstop since *2000*.
+  query: astronaut
+- text: You can sometimes spot it from the ground with no *telescope*.
+  query: night sky
+- text: Follow for more *space* facts.
+  query: stars

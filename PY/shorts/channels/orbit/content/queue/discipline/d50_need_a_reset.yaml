@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Signs You Need a Reset
+description: |-
+  If these sound familiar, it may be time to reset your routine.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [reset, routine, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm ocean sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Signs you
+  highlight: need a reset
+- text: 1. Every day feels the same
+- text: 2. You're always tired but can't rest
+- text: 3. You scroll more than you live
+- text: 4. You've stopped doing what you love
+- text: Start with one small change

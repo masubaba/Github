@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pieces of Mars Have Landed on Earth 🪨
+description: |-
+  Scientists have identified hundreds of meteorites on Earth that came from Mars, blasted off its surface by ancient impacts.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [meteorites, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Pieces of Mars are on Earth right *now*.
+  query: meteorite
+- text: Huge impacts blasted rocks off *Mars*.
+  query: asteroid impact
+- text: Some drifted through space for *millions* of years.
+  query: deep space
+- text: Then they fell to *Earth*.
+  query: meteor shower
+- text: Scientists have identified *hundreds* of them.
+  query: laboratory
+- text: Follow for more *space* facts.
+  query: stars night sky

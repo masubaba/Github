@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Space Is Completely Silent 🔇
+description: |-
+  Sound needs something to travel through, like air or water. Space is a near-perfect vacuum, so sound can't travel there. Astronauts talk by radio.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sound, space, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Space is almost completely *silent*.
+  query: outer space stars
+- text: Sound needs air or water to *travel*.
+  query: sound waves audio
+- text: Space is nearly *empty*.
+  query: deep space
+- text: So an explosion out there would make *no* sound.
+  query: explosion fire
+- text: Astronauts talk to each other by *radio*.
+  query: astronaut
+- text: Follow for more *space* facts.
+  query: stars

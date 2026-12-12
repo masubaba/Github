@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Sun Is Actually White ☀️
+description: |-
+  The Sun gives off light across all visible colors, which combine to look white. It looks yellow or orange from the ground because our atmosphere scatters blue light.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sun, light, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Sun is actually *white*.
+  query: sun
+- text: It gives off all visible colors *together*.
+  query: prism rainbow
+- text: Mixed together, they look *white*.
+  query: white light
+- text: Our air scatters some blue *light*.
+  query: blue sky
+- text: That's why it can look yellow or *orange* from here.
+  query: sunset
+- text: Follow for more *space* facts.
+  query: stars night sky

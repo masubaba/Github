@@ -1,0 +1,63 @@
+mode: versus
+title: Too Hard on Yourself vs Patient With Yourself
+description: |-
+  Being harsh made one quit. Being patient kept the other going.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [self compassion, patience, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pullup
+tempo: 0.9
+lanes:
+- name: Too Harsh
+  color: '#FF5A6E'
+  counts:
+  - 3
+  - 3
+  - 3
+  - 3
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.0
+  bubbles:
+    0: Only 3? Pathetic.
+    1: I give up.
+- name: Patient
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: 3 is a start.
+    2: Proud of this.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Kindness keeps you going.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Habits That Quietly Drain Your Energy
+description: |-
+  Small daily habits that can leave you tired and unmotivated.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [energy, bad habits, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: rain window night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Habits that drain
+  highlight: your energy
+- text: 1. Scrolling the moment you wake up
+- text: 2. Going to bed at random times
+- text: 3. Sitting all day without moving
+- text: 4. Leaving tasks half finished
+- text: 5. Saying yes to everything

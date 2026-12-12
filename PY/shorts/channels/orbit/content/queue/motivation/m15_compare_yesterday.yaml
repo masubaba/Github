@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Comparing Yourself to Them
+description: |-
+  The only fair comparison is the person you were yesterday.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [comparison, self improvement, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop comparing yourself to *them*.
+  query: crowd of people
+- text: You're seeing their chapter twenty. You're on chapter *one*.
+  query: book pages
+- text: Different start. Different *road*.
+  query: empty road sunrise
+- text: There's only one fair *comparison*.
+  query: man looking at mirror
+- text: Who you were *yesterday*.
+  query: sunset
+- text: Beat that person. *Every* day.
+  query: running

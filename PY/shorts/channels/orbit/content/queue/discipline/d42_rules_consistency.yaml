@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: The Rules of Consistency
+description: |-
+  How to stay consistent when motivation fades.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [consistency, habits, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: running road sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: The rules of
+  highlight: consistency
+- text: 1. Lower the bar on bad days
+- text: 2. Same time, same place
+- text: 3. Track it where you can see it
+- text: 4. Never miss twice
+- text: 5. Think in years, not weeks

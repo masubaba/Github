@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Moon Is Slowly Leaving Us 🌙
+description: |-
+  Moon facts: it drifts away about 3.8 cm per year, we always see the same side, 12 people have walked on it and footprints can last a very long time there.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, apollo, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Moon is slowly *leaving* us.
+  query: moon
+- text: It drifts away about *3.8 cm* every year.
+  query: full moon
+- text: We always see the *same* side of it.
+  query: moon closeup
+- text: Only *12* people have ever walked on it.
+  query: astronaut
+- text: With no wind or rain, footprints can last a very *long* time.
+  query: moon surface
+- text: Follow for more *space* facts.
+  query: night sky

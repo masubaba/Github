@@ -1,0 +1,66 @@
+mode: versus
+title: 'Scrolling vs Learning: One Hour a Day'
+description: |-
+  Same hour every day. One spent it scrolling, one spent it learning.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [screen time, learning, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Scrolling
+  color: '#FF5A6E'
+  counts:
+  - 60
+  - 1800
+  - 6000
+  - 21900
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 2.0
+  bubbles:
+    0: One more video
+    3: What did I learn?
+- name: Learning
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 30
+  - 100
+  - 365
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    3: 365 hours of skill.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: One hour a day.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+  caption: 'Videos watched vs lessons:'
+  caption_color: '#E9EEFF'
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: What will your hour build?
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Set Goals You'll Actually Reach 🎯
+description: |-
+  Make goals specific, small and written down, then plan when you'll work on them.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [goals, goal setting, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook desk
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Goals you'll
+  highlight: actually reach
+- text: 1. Make it specific, not 'get fit'
+- text: 2. Write it down
+- text: 3. Break it into weekly steps
+- text: 4. Decide when and where you'll work on it
+- text: 5. Review it every Sunday

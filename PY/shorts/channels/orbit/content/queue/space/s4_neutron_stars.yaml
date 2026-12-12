@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: A Teaspoon of This Star Weighs Billions of Tons ⭐
+description: |-
+  Neutron star facts: about 20 km across yet more massive than the Sun, a teaspoon would weigh billions of tons and some spin hundreds of times per second.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [neutron star, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A teaspoon of this star weighs billions of *tons*.
+  query: bright star space
+- text: It's called a *neutron* star.
+  query: galaxy
+- text: It's only about *20 km* across.
+  query: city aerial
+- text: Yet it can hold *more* mass than our Sun.
+  query: sun
+- text: Some spin *hundreds* of times every second.
+  query: spinning star space
+- text: They form when giant stars *collapse*.
+  query: nebula
+- text: Follow for more *space* facts.
+  query: night sky

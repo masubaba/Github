@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Hardest Reps Count the Most
+description: |-
+  Growth often happens near the end of a hard set, when quitting looks most tempting. Train safely and with good form.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [gym motivation, hard work, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: The first reps are *easy*.
+  query: weightlifting
+- text: Anyone can do *those*.
+  query: gym
+- text: The last ones, when it *burns*...
+  query: bench press
+- text: that's where most people *stop*.
+  query: man resting gym
+- text: And that's where the *change* happens.
+  query: deadlift
+- text: Keep good form. Finish the *set*.
+  query: gym
+- text: Life works the *same* way.
+  query: sunrise

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Sun Won't Last Forever 🌅
+description: |-
+  Sun facts: it's a middle-aged star about 4.6 billion years old. In roughly 5 billion years it will swell into a red giant, then leave behind a white dwarf.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sun, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Sun won't last *forever*.
+  query: sun
+- text: It's about *4.6 billion* years old.
+  query: sunset
+- text: That makes it a *middle-aged* star.
+  query: stars
+- text: In about *5 billion* years, it will swell into a red giant.
+  query: red sun sunset
+- text: Then it will shrink into a *white dwarf*.
+  query: bright star space
+- text: Follow for more *space* facts.
+  query: night sky

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You're Closer Than You Think
+description: |-
+  When it feels hardest is often right before things start to click. Don't quit in the middle.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [keep going, dont quit, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You're *closer* than you think.
+  query: mountain climb
+- text: Most people quit in the *middle*.
+  query: empty road
+- text: When the excitement is gone and results aren't here *yet*.
+  query: rain window
+- text: That boring middle is where it's *built*.
+  query: gym
+- text: Don't quit right before it *clicks*.
+  query: running
+- text: Keep *going*. You'll see.
+  query: sunrise mountain top

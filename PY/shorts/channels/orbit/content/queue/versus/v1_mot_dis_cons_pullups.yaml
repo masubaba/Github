@@ -1,0 +1,82 @@
+mode: versus
+title: 'Motivation vs Discipline vs Consistency: 365 Days of Pull-Ups'
+description: |-
+  Motivation starts loud. Distraction never really starts. Discipline just keeps showing up.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [pull ups, calisthenics, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pullup
+tempo: 0.9
+lanes:
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 12
+  - 12
+  - 12
+  - 12
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    0: LET'S GO!
+    1: Not feeling it...
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1825
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Same time. Every day.
+  winner: true
+- name: Distraction
+  color: '#FF5A6E'
+  counts:
+  - 2
+  - 2
+  - 2
+  - 2
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.7
+  bubbles:
+    0: Just one sec...
+    1: I'll start Monday.
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: Motivation fades.
+  caption_color: '#FFB020'
+- title: DAY 100
+  seconds: 5.5
+  caption: Discipline doesn't need a feeling.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+  caption: Small reps. Every day.
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

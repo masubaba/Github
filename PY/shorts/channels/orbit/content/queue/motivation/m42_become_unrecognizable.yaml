@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Give Yourself One Year
+description: |-
+  One focused year of training, learning and better habits can change more than you think.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [glow up, transformation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Give yourself *one* year.
+  query: calendar
+- text: One year of training *consistently*.
+  query: weightlifting
+- text: One year of better *sleep*.
+  query: calm bedroom night
+- text: One year of learning instead of *scrolling*.
+  query: man reading book
+- text: You won't recognize the person in the *mirror*.
+  query: man looking at mirror
+- text: A year passes *anyway*. Use it.
+  query: time lapse city

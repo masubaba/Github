@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Actually Wake Up Early ⏰
+description: |-
+  Wake up earlier by shifting slowly, keeping a consistent schedule and getting light in the morning.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [wake up early, morning routine, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise window
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to actually
+  highlight: wake up early
+- text: 1. Shift your alarm 15 minutes at a time
+- text: 2. Go to bed earlier, not just wake earlier
+- text: 3. Put your alarm across the room
+- text: 4. Get light right away
+- text: 5. Keep it the same on weekends

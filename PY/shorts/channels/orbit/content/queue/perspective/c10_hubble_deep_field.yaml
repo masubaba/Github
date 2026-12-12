@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Nothing Days Aren't Empty 🔭
+description: |-
+  In 1995, Hubble stared at a tiny, empty-looking patch of sky. The Hubble Deep Field revealed around 3,000 galaxies.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [hubble, galaxies, perspective, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1995, scientists pointed Hubble at *nothing*.
+  query: telescope
+- text: A tiny, dark, *empty* patch of sky.
+  query: night sky
+- text: They stared at it for about *10* days.
+  query: stars
+- text: It held around *3,000* galaxies.
+  query: galaxies
+- text: Your 'nothing' days aren't *empty* either.
+  query: man looking at stars
+- text: Look closer. You're *building* something.
+  query: galaxy

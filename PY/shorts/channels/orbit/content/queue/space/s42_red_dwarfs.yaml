@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Most Common Stars Are Ones You Can't See ⭐
+description: |-
+  Red dwarfs are the most common type of star in the Milky Way, yet none are visible to the naked eye. They burn so slowly they can last trillions of years.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [red dwarf, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Most stars are ones you can't *see*.
+  query: stars night sky
+- text: They're called red *dwarfs*.
+  query: red star
+- text: They make up most of the stars in our *galaxy*.
+  query: milky way
+- text: But they're too dim to see without a *telescope*.
+  query: telescope
+- text: They burn so slowly they can last *trillions* of years.
+  query: galaxy
+- text: Follow for more *space* facts.
+  query: night sky

@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Nobody Sees the Work. Everyone Sees the Result.
+description: |-
+  The work nobody sees is the work that builds the result everybody notices.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [hard work, unseen work, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Nobody sees the early *mornings*.
+  query: dark morning running
+- text: Nobody sees the reps when you're *tired*.
+  query: gym night
+- text: Nobody claps for the days you *didn't* quit.
+  query: empty stadium
+- text: But one day, they'll see the *result*.
+  query: sunrise
+- text: And they'll call it *luck*.
+  query: city lights
+- text: You'll know it was every *quiet* day.
+  query: man tying shoes
+- text: Keep working where nobody's *watching*.
+  query: running alone road

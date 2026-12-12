@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: A Good Plan Today Beats a Perfect Plan Never
+description: |-
+  You don't need the perfect program. You need one you actually follow.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [perfectionism, action, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Still searching for the *perfect* plan?
+  query: man searching phone
+- text: The perfect workout. The perfect *diet*.
+  query: laptop research
+- text: 'Here''s the truth: it doesn''t *exist*.'
+  query: empty road
+- text: A good plan you follow beats a perfect one you *don't*.
+  query: gym
+- text: Pick one. Start. Adjust as you *go*.
+  query: running
+- text: Action fixes what planning *can't*.
+  query: sunrise

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Black Hole Facts That Bend Your Brain 🕳️
+description: |-
+  Black hole facts: not even light escapes, time runs slower near them, the Milky Way's center holds one about 4 million times the Sun's mass and the first image was released in 2019.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [black hole, galaxy, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Black hole facts that *bend* your brain.
+  query: black hole
+- text: Not even *light* can escape one.
+  query: galaxy
+- text: Time runs *slower* close to them.
+  query: clock ticking
+- text: Our galaxy's center has one about *4 million* times the Sun's mass.
+  query: milky way
+- text: The first *image* of a black hole came out in 2019.
+  query: telescope
+- text: Follow for more *space* facts.
+  query: stars

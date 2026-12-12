@@ -1,0 +1,78 @@
+mode: versus
+title: 'Ego vs Discipline vs Patience: The Pull-Up Bar'
+description: |-
+  Ego wanted it fast. Discipline did the work. Patience trusted the timeline.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [pull ups, patience, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pullup
+tempo: 0.9
+lanes:
+- name: Ego
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 10
+  - 10
+  - 10
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.7
+  bubbles:
+    0: Watch THIS.
+    1: Too slow. Quit.
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+- name: Patience
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 45
+  - 250
+  - 1300
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    1: Slow is fine.
+    3: Told you.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Pull-ups done:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Slow progress is progress.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

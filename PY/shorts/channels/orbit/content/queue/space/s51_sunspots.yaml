@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Sun Has Spots and a Cycle 🌞
+description: |-
+  Sunspots are cooler, darker regions on the Sun caused by magnetic activity. Their number rises and falls in a cycle of about 11 years.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sun, sunspots, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Sun has *spots*.
+  query: sun surface
+- text: Sunspots are cooler, darker *patches*.
+  query: sun
+- text: They're caused by twisted magnetic *fields*.
+  query: solar flare
+- text: Some are bigger than *Earth*.
+  query: earth from space
+- text: Their number rises and falls every *11* years or so.
+  query: time lapse sky
+- text: Follow for more *space* facts.
+  query: stars night sky

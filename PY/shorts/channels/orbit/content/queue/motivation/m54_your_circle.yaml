@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Circle Shapes Your Habits
+description: |-
+  The people around you influence what feels normal. Spend more time around people who pull you up.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [friends, environment, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Look at the people around *you*.
+  query: friends talking
+- text: Their habits slowly become *normal* to you.
+  query: people walking
+- text: Around lazy, lazy feels *fine*.
+  query: couch
+- text: Around driven people, effort feels *normal*.
+  query: friends running
+- text: You don't have to drop anyone. Just *add* people.
+  query: gym partners
+- text: Find people who pull you *up*.
+  query: mountain climbers

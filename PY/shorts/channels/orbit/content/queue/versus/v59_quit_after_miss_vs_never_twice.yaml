@@ -1,0 +1,65 @@
+mode: versus
+title: Quits After Missing vs Never Misses Twice
+description: |-
+  Both missed a day. One quit, one got back the next day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [habits, consistency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: All or Nothing
+  color: '#FF5A6E'
+  counts:
+  - 8
+  - 8
+  - 8
+  - 8
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.0
+  bubbles:
+    1: Missed one. Ruined.
+- name: Never Twice
+  color: '#5BE38C'
+  counts:
+  - 8
+  - 250
+  - 850
+  - 3100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Missed one. Back now.
+  winner: true
+stages:
+- title: DAY 9
+  seconds: 5.5
+  caption: Both miss a day.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Never miss twice.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Kilometers run:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

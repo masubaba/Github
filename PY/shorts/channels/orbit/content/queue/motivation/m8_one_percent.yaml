@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Get 1% Better Every Day. Here's the Math.
+description: |-
+  1.01 to the power of 365 is about 37.8. 0.99 to the power of 365 is about 0.03. Small daily choices add up.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [1 percent better, compound effect, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: What if you got just *1%* better every day?
+  query: running sunrise
+- text: 1.01 to the power of 365 is about *37.8*.
+  query: calculator
+- text: Now flip it. Get 1% *worse* every day.
+  query: rain window
+- text: 0.99 to the power of 365 is about *0.03*.
+  query: dark room
+- text: Same tiny steps. Completely different *direction*.
+  query: two roads
+- text: Real life isn't that clean. But the *idea* is.
+  query: weightlifting
+- text: Small daily choices *add up*. Choose well.
+  query: mountain path

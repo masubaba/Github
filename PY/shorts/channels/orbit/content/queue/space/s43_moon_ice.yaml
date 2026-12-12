@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: There's Ice on the Moon 🧊
+description: |-
+  Scientists confirmed water ice in permanently shadowed craters near the Moon's poles. Future missions hope to use it for water, air and fuel.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, water ice, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: There's *ice* on the Moon.
+  query: moon closeup
+- text: It hides in craters that never see *sunlight*.
+  query: moon crater
+- text: Near the Moon's *poles*.
+  query: moon in space
+- text: Scientists confirmed it in *2018*.
+  query: telescope
+- text: Future astronauts might turn it into water and *fuel*.
+  query: astronaut
+- text: Follow for more *space* facts.
+  query: stars night sky

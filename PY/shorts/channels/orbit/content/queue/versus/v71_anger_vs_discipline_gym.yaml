@@ -1,0 +1,64 @@
+mode: versus
+title: Training Angry vs Training Disciplined
+description: |-
+  Anger burns hot for a week. Discipline burns steady for years.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gym motivation, anger, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Anger
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 40
+  - 40
+  - 40
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.9
+  bubbles:
+    0: I'll show them!
+    2: Anger wore off.
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1825
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    3: Didn't need anger.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Emotions run out.
+  caption_color: '#FF5A6E'
+- title: DAY 365
+  seconds: 5.5
+  caption: Discipline doesn't.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

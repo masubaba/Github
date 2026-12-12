@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Auroras Happen on Other Planets Too 🌌
+description: |-
+  Auroras happen when charged particles from the Sun hit a planet's atmosphere, guided by its magnetic field. Jupiter and Saturn have auroras too.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [aurora, northern lights, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Auroras happen on other planets *too*.
+  query: aurora
+- text: They start with particles from the *Sun*.
+  query: sun
+- text: Earth's magnetic field guides them toward the *poles*.
+  query: earth from space
+- text: They hit the air and make it *glow*.
+  query: northern lights
+- text: Jupiter and Saturn have auroras *too*.
+  query: jupiter
+- text: Follow for more *space* facts.
+  query: night sky

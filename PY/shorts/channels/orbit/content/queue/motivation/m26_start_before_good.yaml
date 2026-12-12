@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Start Before You're Good
+description: |-
+  Everyone who's good at something started out bad at it. Being a beginner is the price of entry.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [beginner, start now, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You don't start because you're *good*.
+  query: beginner gym
+- text: You get good because you *start*.
+  query: running
+- text: Every expert was once *terrible*.
+  query: guitar
+- text: Every strong lifter once struggled with the *bar*.
+  query: barbell
+- text: Being a beginner is just the *entry fee*.
+  query: open door light
+- text: Pay it. Then *keep* going.
+  query: sunrise road

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Discomfort Is the Price of Growth
+description: |-
+  Growth usually feels uncomfortable while it's happening. That feeling is often a sign you're doing it right.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [growth, discomfort, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Growth doesn't feel *good* while it's happening.
+  query: weightlifting
+- text: It feels *awkward*.
+  query: beginner gym
+- text: It feels slow. It feels *hard*.
+  query: running uphill
+- text: That feeling isn't a sign to *stop*.
+  query: rain window
+- text: It's the *price* of becoming more.
+  query: mountain climb
+- text: Pay it. It's *worth* it.
+  query: sunrise mountain top

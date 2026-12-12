@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Stop Saying These to Yourself
+description: |-
+  Self-talk matters. Replace these phrases with better ones.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [self talk, mindset, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: man looking at mirror
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Stop saying
+  highlight: these to yourself
+- text: 1. 'I'm just not that kind of person'
+- text: 2. 'It's too late for me'
+- text: 3. 'I'll start when I'm ready'
+- text: 4. 'I always mess things up'
+- text: Talk to yourself like a coach

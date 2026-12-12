@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: That Voice in Your Head Isn't Always Right
+description: |-
+  Your inner critic is loud, but it's not always accurate. Treat it like an opinion, not a fact.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [inner critic, self doubt, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: That voice in your head isn't always *right*.
+  query: man thinking at night
+- text: '''You''ll fail.'' ''You''re not good *enough*.'''
+  query: dark room
+- text: It's loud. But loud isn't the same as *true*.
+  query: storm clouds
+- text: Treat it like an *opinion*, not a fact.
+  query: man walking
+- text: Then prove it *wrong*.
+  query: weightlifting
+- text: Again and *again*.
+  query: running sunrise

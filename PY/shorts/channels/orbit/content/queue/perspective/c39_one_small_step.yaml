@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: One Small Step 👣
+description: |-
+  On 20 July 1969, Neil Armstrong stepped onto the Moon and said, 'That's one small step for man, one giant leap for mankind.'
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [apollo 11, neil armstrong, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1969, a man stepped onto the *Moon*.
+  query: astronaut on moon
+- text: Neil Armstrong called it 'one small *step*.'
+  query: footprint on moon
+- text: Years of work came down to *one* step.
+  query: moon surface
+- text: Every giant leap starts *small*.
+  query: first step
+- text: What's your small step *today*?
+  query: man walking road
+- text: Take it. Then take *another*.
+  query: sunrise

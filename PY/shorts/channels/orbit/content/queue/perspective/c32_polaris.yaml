@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The North Star Isn't the Brightest ⭐
+description: |-
+  Polaris, the North Star, is only around the 48th brightest star in the night sky, yet it has guided travelers for centuries because it barely moves.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [north star, polaris, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The North Star isn't the *brightest* star.
+  query: north star night sky
+- text: It's only around the *48th* brightest.
+  query: stars night sky
+- text: But it barely *moves*.
+  query: star trails
+- text: That's why travelers used it to find their *way*.
+  query: old compass
+- text: You don't need to be the brightest.
+  query: man looking at stars
+- text: Be *steady*. People will follow.
+  query: sunrise

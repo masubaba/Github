@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Starting Over
+description: |-
+  You don't need a fresh start every time you slip. Just continue where you are.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [consistency, restart, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop starting *over*.
+  query: calendar
+- text: You slipped. Okay. You didn't lose *everything*.
+  query: man resting
+- text: Your progress didn't *vanish*.
+  query: gym
+- text: You don't need a new plan. A new *Monday*.
+  query: notebook
+- text: You need to *continue*.
+  query: running road
+- text: Right where you *are*.
+  query: sunrise

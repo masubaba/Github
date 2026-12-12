@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Discipline vs Motivation
+description: |-
+  Motivation feels good. Discipline gets results.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [discipline vs motivation, mindset, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: boxing gym
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Motivation vs
+  highlight: discipline
+- text: 'Motivation: ''I feel like it'''
+- text: 'Discipline: ''I said I would'''
+- text: 'Motivation: depends on your mood'
+- text: 'Discipline: depends on your decision'
+- text: Use motivation. Rely on discipline

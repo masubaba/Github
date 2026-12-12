@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: This Dry Crater Was Once a Lake 🌊
+description: |-
+  Jezero Crater on Mars is dry today, but billions of years ago it held a lake. Seasons change, even for planets.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [mars, seasons of life, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: This crater on Mars is completely *dry*.
+  query: mars surface
+- text: But billions of years ago, it was a *lake*.
+  query: lake
+- text: Rivers once flowed *into* it.
+  query: river delta
+- text: Planets change. *Seasons* change.
+  query: time lapse sky
+- text: Your dry season won't last *forever*.
+  query: desert road
+- text: Keep *going*.
+  query: sunrise

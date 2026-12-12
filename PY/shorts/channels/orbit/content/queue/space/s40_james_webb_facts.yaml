@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Telescope That Unfolded in Space 🔭
+description: |-
+  James Webb Space Telescope facts: launched on 25 December 2021, it orbits about 1.5 million km from Earth, has a 6.5 m gold-coated mirror and a sunshield about the size of a tennis court.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [james webb, telescope, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This telescope *unfolded* in space.
+  query: telescope
+- text: The James Webb launched on *Christmas Day* 2021.
+  query: rocket launch
+- text: It sits about *1.5 million* km from Earth.
+  query: deep space
+- text: Its gold-coated mirror is *6.5* meters wide.
+  query: gold
+- text: Its sunshield is about the size of a tennis *court*.
+  query: tennis court aerial
+- text: Follow for more *space* facts.
+  query: galaxy

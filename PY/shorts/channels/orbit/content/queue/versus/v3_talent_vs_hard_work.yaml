@@ -1,0 +1,67 @@
+mode: versus
+title: 'Talent vs Hard Work: 365 Days of Running 🏃'
+description: |-
+  Talent started fast. Hard work never stopped.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [running, talent vs hard work, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Talent
+  color: '#B48CFF'
+  counts:
+  - 10
+  - 40
+  - 40
+  - 40
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.5
+  bubbles:
+    0: This is easy.
+    2: I'm naturally good.
+- name: Hard Work
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: One more km.
+    3: Still going.
+  winner: true
+stages:
+- title: KM 1
+  seconds: 5
+  caption: Talent starts ahead.
+  caption_color: '#B48CFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Talent stopped practicing.
+  caption_color: '#B48CFF'
+- title: DAY 365
+  seconds: 5.5
+  caption: Hard work beats talent.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,64 @@
+mode: versus
+title: Training for Likes vs Training for You
+description: |-
+  One trained for photos. One trained for themselves.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [social media, gym motivation, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: For Likes
+  color: '#B48CFF'
+  counts:
+  - 5
+  - 30
+  - 30
+  - 30
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.4
+  bubbles:
+    0: Gym selfie first.
+    2: Not enough likes.
+- name: For Me
+  color: '#FFB020'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Didn't post. Trained.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Approval runs out.
+  caption_color: '#B48CFF'
+- title: DAY 365
+  seconds: 5.5
+  caption: Train for you.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

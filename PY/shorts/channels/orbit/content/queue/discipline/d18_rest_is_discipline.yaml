@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rest Is Discipline Too 😴
+description: |-
+  Training hard means resting smart. General information, not medical advice. Talk to a professional if you're unwell.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [rest, recovery, gym, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm bedroom night
+  label: RECOVERY
+  accent: '0xFF3B3B'
+scenes:
+- text: Rest is
+  highlight: discipline too
+- text: 1. Muscles grow while you recover
+- text: 2. Sleep is your best free tool
+- text: 3. A rest day isn't a lazy day
+- text: 4. Sick or injured? Rest first
+- text: Train hard. Recover harder

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Study Rules for Exam Season 📚
+description: |-
+  Simple study rules that actually help: active recall, short sessions, sleep and no phone.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [study tips, exams, students, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk books lamp
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Study rules for
+  highlight: exam season
+- text: 1. Test yourself, don't just reread
+- text: 2. Short sessions, real breaks
+- text: 3. Phone in another room
+- text: 4. Don't skip sleep before the exam
+- text: 5. Start with the hardest subject

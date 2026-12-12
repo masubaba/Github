@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Future You Is Watching Right Now
+description: |-
+  Every choice today is a message to the person you'll be in a year. Make it a good one.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [future self, self improvement, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Imagine the *future* you is watching right now.
+  query: man looking at mirror
+- text: The one you'll be a *year* from today.
+  query: time lapse sky
+- text: Every rep. Every early *alarm*.
+  query: alarm clock
+- text: Every time you chose *hard* over easy.
+  query: running rain
+- text: That person is built by *today's* choices.
+  query: weightlifting
+- text: So make them proud. Or make them *wait*.
+  query: sunrise city
+- text: Your call. They're *watching*.
+  query: man silhouette sunset

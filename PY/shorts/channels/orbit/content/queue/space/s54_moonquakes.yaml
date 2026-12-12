@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Moon Has Earthquakes. Well, Moonquakes 🌕
+description: |-
+  Seismometers left by Apollo astronauts recorded moonquakes. Some shallow moonquakes lasted for many minutes.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, moonquakes, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Moon has *quakes*.
+  query: moon closeup
+- text: Scientists call them *moonquakes*.
+  query: moon surface
+- text: Apollo astronauts left instruments to *detect* them.
+  query: astronaut on moon
+- text: Some shook for many *minutes*.
+  query: seismograph
+- text: The Moon is less quiet than it *looks*.
+  query: full moon night sky
+- text: Follow for more *space* facts.
+  query: stars night sky

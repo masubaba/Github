@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: How Did We Get a Moon? 🌕
+description: |-
+  The leading theory says a Mars-sized body, often called Theia, crashed into the young Earth about 4.5 billion years ago, and the debris formed the Moon.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, giant impact, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: How did Earth get a *Moon*?
+  query: full moon night sky
+- text: The leading theory is a giant *crash*.
+  query: asteroid impact
+- text: A Mars-sized body hit the young *Earth*.
+  query: planet collision
+- text: Scientists often call it *Theia*.
+  query: planet in space
+- text: The debris came together to form the *Moon*.
+  query: moon in space
+- text: Follow for more *space* facts.
+  query: stars night sky

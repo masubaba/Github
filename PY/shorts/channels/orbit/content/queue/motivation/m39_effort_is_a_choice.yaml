@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Talent Is Luck. Effort Is a Choice.
+description: |-
+  You can't choose your starting point, but you can choose how hard you work from here.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [effort, hard work, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You didn't choose your *talent*.
+  query: man looking at mirror
+- text: You didn't choose where you *started*.
+  query: small town road
+- text: But you *do* choose your effort.
+  query: weightlifting
+- text: Every single day, it's *your* call.
+  query: alarm clock
+- text: Effort is the one thing nobody can *take*.
+  query: boxing training
+- text: So *use* it.
+  query: sunrise mountain

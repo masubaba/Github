@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: This Spacecraft Never Stopped Going 🛰️
+description: |-
+  Voyager 1 launched in 1977 and is still sending data from interstellar space, farther than any human-made object.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [voyager 1, persistence, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1977, a small spacecraft *left* Earth.
+  query: rocket launch
+- text: Its name is *Voyager 1*.
+  query: voyager spacecraft
+- text: It's now farther away than anything humans ever *built*.
+  query: deep space
+- text: Its power is fading. It's still *talking* to us.
+  query: radio telescope
+- text: Decades later, still *going*.
+  query: stars
+- text: Be the one who *keeps* going.
+  query: man walking road

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Space Station Was Built Piece by Piece 🛰️
+description: |-
+  The International Space Station was assembled in orbit over many years, using more than 40 assembly flights.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [iss, building, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The space station wasn't launched in *one* go.
+  query: space station
+- text: It was built piece by *piece*.
+  query: earth from space
+- text: Over *40* assembly flights.
+  query: rocket launch
+- text: It took more than a *decade*.
+  query: clouds time lapse
+- text: Big goals work the *same* way.
+  query: building construction
+- text: One piece today. Then *another*.
+  query: sunrise

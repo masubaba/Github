@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Sun's Outer Layer Is Hotter Than Its Surface 🔥
+description: |-
+  The Sun's surface is about 5,500 °C, but its outer atmosphere, the corona, reaches over a million degrees. Scientists are still studying why.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sun, corona, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The Sun's outer layer is hotter than its *surface*.
+  query: sun
+- text: The surface is about *5,500* °C.
+  query: sun surface
+- text: But the corona reaches over a *million* degrees.
+  query: solar eclipse corona
+- text: Moving away from the heat, it gets *hotter*.
+  query: fire flames
+- text: Scientists are still *studying* why.
+  query: telescope
+- text: Follow for more *space* facts.
+  query: stars night sky

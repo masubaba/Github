@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: What Is a Light-Year, Really? ✨
+description: |-
+  A light-year is a distance, not a time: about 9.46 trillion km. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [light year, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A light-year is a distance, not a *time*.
+  query: stars
+- text: It's how far light travels in one *year*.
+  query: light beam dark
+- text: That's about *9.46 trillion* kilometers.
+  query: galaxy
+- text: The nearest star after the Sun is about *4.2* light-years away.
+  query: night sky
+- text: So its light left it more than *4 years* ago.
+  query: starry sky
+- text: Follow for more *space* facts.
+  query: milky way

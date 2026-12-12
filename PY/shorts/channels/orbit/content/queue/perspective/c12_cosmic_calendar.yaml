@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: If the Universe Were One Year Old 🗓️
+description: |-
+  Squeeze 13.8 billion years into one calendar year and modern humans appear only in the last few minutes of December 31.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [cosmic calendar, universe, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Imagine the universe's history as *one* year.
+  query: galaxy
+- text: The Big Bang happens on January *1st*.
+  query: bright light burst
+- text: Earth forms in early *September*.
+  query: planet earth
+- text: Modern humans appear in the last few *minutes* of December 31.
+  query: clock midnight
+- text: Your whole life is a blink of that *blink*.
+  query: stars
+- text: So stop wasting it on *fear*. Go.
+  query: sunrise

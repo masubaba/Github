@@ -1,0 +1,65 @@
+mode: versus
+title: Envy vs Inspiration
+description: |-
+  Both saw someone better. One got bitter, one got to work.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [envy, inspiration, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Envy
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Must be genetics.
+    2: Must be luck.
+- name: Inspiration
+  color: '#FFB020'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: How did he do it?
+    3: Now they ask me.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same moment.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Turn envy into fuel.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

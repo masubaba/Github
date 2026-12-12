@@ -1,0 +1,69 @@
+mode: versus
+title: 'Worried vs Prepared: The Big Presentation'
+description: |-
+  Worrying feels like work. Preparing actually is.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [anxiety, preparation, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Worried
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: What if I mess up?
+    2: Can't stop thinking
+- name: Prepared
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 5
+  - 10
+  - 14
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: 'Practice run #5.'
+    3: Ready.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Presentation in 2 weeks.
+  caption_color: '#E9EEFF'
+- title: DAY 5
+  seconds: 5
+  caption: 'Practice runs:'
+  caption_color: '#E9EEFF'
+- title: DAY 10
+  seconds: 5.5
+  caption: Worry isn't preparation.
+  caption_color: '#B48CFF'
+- title: DAY 14
+  seconds: 5.5
+  caption: Prepared beats nervous.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Phone Is Quietly Stealing Your Dreams
+description: |-
+  A few hours of scrolling a day adds up to weeks every year. Take some of that time back.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [screen time, focus, phone addiction, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your phone is quietly stealing your *dreams*.
+  query: phone scrolling night
+- text: Two hours a day doesn't sound like *much*.
+  query: clock ticking
+- text: But that's over *700* hours a year.
+  query: calendar
+- text: That's a new skill. A new body. A *finished* project.
+  query: gym
+- text: Nobody's taking your time. You're *giving* it away.
+  query: smartphone scrolling
+- text: Take back *one* hour. Just one.
+  query: man reading
+- text: See what you *build* with it.
+  query: sunrise

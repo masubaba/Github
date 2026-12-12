@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Why the Beginning Is Always the Hardest 🚀
+description: |-
+  A rocket fights hardest against gravity at launch, burning a large share of its fuel early. Starting anything works the same way.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [rocket, starting, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Why is the *beginning* always the hardest?
+  query: rocket launch
+- text: Look at a rocket *launch*.
+  query: rocket launch
+- text: It burns a huge share of its fuel *early*.
+  query: rocket launch fire
+- text: Fighting gravity at full *weight*.
+  query: rocket launch smoke
+- text: Once it's moving, it gets *easier*.
+  query: earth from space
+- text: Your first weeks will feel the *heaviest*.
+  query: running
+- text: Push through the launch. Then *fly*.
+  query: stars

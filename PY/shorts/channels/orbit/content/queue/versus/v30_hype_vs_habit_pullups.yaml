@@ -1,0 +1,64 @@
+mode: versus
+title: 'Hype vs Habit: Pull-Ups for a Year'
+description: |-
+  Hype is a spark. Habit is the engine.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [pull ups, habits, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pullup
+tempo: 0.9
+lanes:
+- name: Hype
+  color: '#FFB020'
+  counts:
+  - 15
+  - 30
+  - 30
+  - 30
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.7
+  bubbles:
+    0: Watched a video. GO!
+    2: New video. New hype.
+- name: Habit
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    3: Didn't need hype.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: Hype fades.
+  caption_color: '#FFB020'
+- title: DAY 100
+  seconds: 5.5
+  caption: Habits stay.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

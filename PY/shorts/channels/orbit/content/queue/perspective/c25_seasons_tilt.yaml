@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Your Season Is About Your Angle 🌍
+description: |-
+  Seasons aren't caused by Earth's distance from the Sun. Earth is actually closest to the Sun in early January. Seasons come from Earth's tilt.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [seasons, earth, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Earth is closest to the Sun in *January*.
+  query: earth from space
+- text: Yet it's *winter* in the north.
+  query: snowfall
+- text: Seasons don't come from *distance*.
+  query: sun
+- text: They come from Earth's *tilt*.
+  query: planet earth
+- text: Your hard season might not be about *where* you are.
+  query: man walking snow
+- text: Maybe it's about your *angle*. Change it.
+  query: sunrise

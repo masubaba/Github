@@ -1,0 +1,61 @@
+mode: versus
+title: Gym Once a Week vs 3 Times a Week
+description: |-
+  52 workouts a year versus 156. Consistency adds up fast.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gym, workout frequency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: 1x a Week
+  color: '#B48CFF'
+  counts:
+  - 1
+  - 4
+  - 14
+  - 52
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+- name: 3x a Week
+  color: '#7FD4FF'
+  counts:
+  - 1
+  - 12
+  - 42
+  - 156
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    3: 156 sessions.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+  caption: Frequency adds up.
+  caption_color: '#7FD4FF'
+- title: WEEK 52
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

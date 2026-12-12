@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Planets Started as Dust 🪐
+description: |-
+  Planets form from tiny grains of dust in a disk around a young star, slowly sticking together over millions of years.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [planets, small beginnings, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Every planet started as *dust*.
+  query: dust particles light
+- text: Tiny grains around a young *star*.
+  query: nebula space
+- text: Slowly sticking *together*.
+  query: galaxy
+- text: For millions of *years*.
+  query: time lapse night sky
+- text: Until they became *worlds*.
+  query: planet in space
+- text: Your small start is *enough*.
+  query: sunrise

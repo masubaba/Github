@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Planned for 5 Flights. It Flew 72 🚁
+description: |-
+  NASA's Ingenuity helicopter was planned for up to five test flights on Mars. It flew 72 times before its mission ended in 2024.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [ingenuity, mars, exceed expectations, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: A tiny helicopter went to *Mars*.
+  query: mars
+- text: It was planned for up to *five* flights.
+  query: drone flying desert
+- text: Just a test. Nothing *more*.
+  query: red desert dunes
+- text: It ended up flying *72* times.
+  query: drone flying desert
+- text: They gave it a *limit*. It ignored it.
+  query: mars surface
+- text: Be like *Ingenuity*. Fly past the plan.
+  query: sunrise

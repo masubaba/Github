@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Nobody Is Watching You That Closely
+description: |-
+  Research on the 'spotlight effect' suggests people notice us far less than we think. Go try the thing.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [spotlight effect, confidence, gym anxiety, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Scared people will *judge* you at the gym?
+  query: gym
+- text: 'Here''s the thing: they''re barely *looking*.'
+  query: people walking
+- text: Psychologists call it the *spotlight effect*.
+  query: stage spotlight
+- text: We think people notice us far *more* than they do.
+  query: crowd of people
+- text: Everyone's busy worrying about *themselves*.
+  query: man in headphones
+- text: So go. Try the thing. Look *new* at it.
+  query: weightlifting
+- text: Nobody remembers your first day. You *will*.
+  query: sunrise

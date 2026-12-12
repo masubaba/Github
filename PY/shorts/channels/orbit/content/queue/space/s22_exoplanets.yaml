@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: There Are Thousands of Planets Beyond Our Sun 🪐
+description: |-
+  Exoplanet facts: the first planet around a Sun-like star, 51 Pegasi b, was found in 1995 and later won a Nobel Prize. Over 6,000 exoplanets have now been confirmed.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [exoplanets, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: There are *thousands* of planets beyond our Sun.
+  query: planet in space
+- text: Scientists call them *exoplanets*.
+  query: galaxy
+- text: The first one around a Sun-like star was found in *1995*.
+  query: telescope
+- text: That discovery later won a *Nobel* Prize.
+  query: gold medal
+- text: Today, over *6,000* have been confirmed.
+  query: stars
+- text: Follow for more *space* facts.
+  query: night sky

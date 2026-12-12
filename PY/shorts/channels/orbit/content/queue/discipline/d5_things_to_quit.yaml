@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Quit These to Become Unstoppable
+description: |-
+  Habits worth quitting if you want more focus and discipline.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [bad habits, focus, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark city night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Quit these to
+  highlight: level up
+- text: 1. Waiting for motivation
+- text: 2. Doomscrolling before bed
+- text: 3. Comparing your day 1 to their day 1000
+- text: 4. Starting over every Monday
+- text: 5. Saying 'I'll start tomorrow'

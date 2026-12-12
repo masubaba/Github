@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Win the Morning, Win the Day
+description: |-
+  The first hour sets the tone. Win a few small battles early and the rest of the day gets easier.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [morning routine, productivity, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Win the *morning*. Win the day.
+  query: sunrise city
+- text: The first hour sets the *tone*.
+  query: alarm clock
+- text: Snooze five times, and you start the day *losing*.
+  query: bed
+- text: Get up on the first alarm. That's win *one*.
+  query: man waking up
+- text: Water, daylight, a little movement. Wins *two* to four.
+  query: morning stretch
+- text: Small wins early make big wins *easier*.
+  query: running sunrise
+- text: Tomorrow, try *winning* first.
+  query: sunrise mountain

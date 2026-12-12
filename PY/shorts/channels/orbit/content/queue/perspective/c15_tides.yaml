@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Moon Moves Oceans Without Touching Them 🌊
+description: |-
+  The Moon's gravity raises tides across Earth's oceans from about 384,000 km away. Quiet, steady pull can move a lot.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [tides, moon, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Moon moves entire *oceans*.
+  query: ocean waves
+- text: From about *384,000* km away.
+  query: moon
+- text: Without ever *touching* them.
+  query: night ocean
+- text: Just a steady, quiet *pull*.
+  query: tide beach
+- text: Your habits are like that *pull*.
+  query: running beach
+- text: Quiet. Steady. Moving your whole *life*.
+  query: sunrise ocean

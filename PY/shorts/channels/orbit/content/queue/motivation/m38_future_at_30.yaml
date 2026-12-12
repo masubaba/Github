@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: What Will You Wish You Started Today?
+description: |-
+  Picture yourself five years from now. What would that person wish you started today?
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [future self, regret, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Five years from now, you'll *wish* something.
+  query: man looking at horizon
+- text: That you started training *earlier*.
+  query: gym
+- text: That you learned that *skill*.
+  query: learning laptop
+- text: That you stopped wasting *nights*.
+  query: smartphone scrolling night
+- text: The good news? You can still start *today*.
+  query: sunrise
+- text: Give future you something to *thank* you for.
+  query: running sunrise

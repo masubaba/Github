@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Small Pulls Add Up 🌑
+description: |-
+  Mars' moon Phobos is slowly spiraling inward. Over tens of millions of years, that small pull is expected to tear it apart. Bad habits work the same way.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [phobos, bad habits, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Mars' moon Phobos is getting *closer*.
+  query: mars
+- text: Just a tiny bit every *year*.
+  query: moon in space
+- text: One day, that pull may tear it *apart*.
+  query: debris space
+- text: Bad habits pull the *same* way.
+  query: smartphone scrolling night
+- text: Slowly. *Quietly*.
+  query: dark room
+- text: Notice the pull *early*. Change orbit.
+  query: sunrise

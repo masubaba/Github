@@ -1,0 +1,64 @@
+mode: versus
+title: '''No Time'' vs 15 Minutes a Day'
+description: |-
+  15 minutes a day is over 90 hours a year.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [no time, busy, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: No Time
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Too busy.
+    2: Maybe on vacation.
+- name: 15 Min/Day
+  color: '#5BE38C'
+  counts:
+  - 15
+  - 450
+  - 1500
+  - 5475
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Just 15 minutes.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Minutes trained:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: 5,475 minutes = 91 hours.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

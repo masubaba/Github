@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Negotiating With Yourself
+description: |-
+  The longer you debate a habit, the more likely you are to skip it. Decide once, then just do it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [self talk, self discipline, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop *negotiating* with yourself.
+  query: man thinking dark room
+- text: '''Maybe later.'' ''Just today.'' ''*Tomorrow* for sure.'''
+  query: alarm clock snooze
+- text: Every debate gives the lazy side a *vote*.
+  query: couch
+- text: Disciplined people don't win the argument. They *skip* it.
+  query: man tying shoes
+- text: The decision was made *yesterday*.
+  query: calendar
+- text: Today, you just *execute*.
+  query: gym
+- text: No meeting. No vote. *Go*.
+  query: running sunrise

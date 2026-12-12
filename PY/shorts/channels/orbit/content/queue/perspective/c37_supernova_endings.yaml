@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Some Endings Create New Beginnings 💥
+description: |-
+  When massive stars explode as supernovae, they scatter elements into space that end up in new stars and planets.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [supernova, new beginnings, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: When a giant star dies, it *explodes*.
+  query: supernova
+- text: It's called a *supernova*.
+  query: bright light burst
+- text: It scatters elements across *space*.
+  query: nebula space
+- text: Those elements build new stars and *planets*.
+  query: galaxy
+- text: An ending can be what makes the next thing *possible*.
+  query: sunrise
+- text: Your hard ending might be a *beginning*.
+  query: man walking road

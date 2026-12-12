@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Scared? That Means It Matters
+description: |-
+  Nervousness before something important is normal. It often means you care.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [fear, courage, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Scared to *start*?
+  query: man standing at edge
+- text: Nervous before the big *day*?
+  query: stadium tunnel
+- text: That feeling usually means it *matters*.
+  query: heartbeat
+- text: Nobody's nervous about things they don't care *about*.
+  query: couch
+- text: Courage isn't feeling no fear.
+  query: boxing ring
+- text: It's feeling it and going *anyway*.
+  query: sunrise mountain

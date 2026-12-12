@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for a Deep Focus Session 📚
+description: |-
+  A simple focus routine: one task, phone away, 25 minutes on and 5 minutes off.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [focus, study tips, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk night lamp
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for
+  highlight: deep focus
+- text: 1. Pick one task, not five
+- text: 2. Phone in another room
+- text: 3. 25 minutes on, 5 minutes off
+- text: 4. Write distractions down, don't follow them
+- text: 5. Stop while you still have energy

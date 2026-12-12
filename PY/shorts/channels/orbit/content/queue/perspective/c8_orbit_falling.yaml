@@ -17,9 +17,9 @@ scenes:
 - text: It's always falling toward *Earth*.
   query: earth from space
 - text: But it moves forward so fast, it keeps *missing*.
-  query: orbit
+  query: satellite orbiting earth
 - text: That's what an *orbit* is.
-  query: satellite
+  query: satellite orbiting earth
 - text: You'll fall too. That's *fine*.
   query: man running
 - text: Just keep moving *forward* while you fall.

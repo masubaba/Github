@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Mars Has Storms That Cover the Whole Planet 🌪️
+description: |-
+  Mars dust storms can grow to cover the entire planet. A global storm in 2018 ended NASA's Opportunity rover mission.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [mars, dust storm, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Mars has storms that can cover the whole *planet*.
+  query: dust storm
+- text: Dust can block out the *Sun* for weeks.
+  query: mars
+- text: In 2018, a global storm hit *Mars*.
+  query: red desert dunes
+- text: It ended NASA's Opportunity rover *mission*.
+  query: mars rover
+- text: Its solar panels were covered in *dust*.
+  query: solar panels
+- text: Follow for more *space* facts.
+  query: stars night sky

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Night Rules for a Better Tomorrow 🌙
+description: |-
+  A simple evening routine that sets up a disciplined morning.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [night routine, sleep, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: night city window
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Night rules for a
+  highlight: better tomorrow
+- text: 1. Write down tomorrow's top 3 tasks
+- text: 2. Lay out your gym clothes
+- text: 3. Screens off before bed
+- text: 4. Go to sleep at the same time
+- text: Tomorrow starts tonight

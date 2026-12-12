@@ -1,0 +1,61 @@
+mode: versus
+title: '''Tomorrow'' vs ''Today'': One Year Later'
+description: |-
+  One always started tomorrow. One started today.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [procrastination, start today, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Tomorrow
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: I'll start tomorrow.
+    2: Tomorrow. For real.
+    3: Next year then.
+- name: Today
+  color: '#5BE38C'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Tomorrow never shows up.
+  caption_color: '#FF5A6E'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

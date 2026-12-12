@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You Become What You Repeat
+description: |-
+  Who you are is mostly built by what you do again and again.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [identity, habits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You become what you *repeat*.
+  query: running track
+- text: Not what you do *once*.
+  query: fireworks
+- text: One workout won't change your *body*.
+  query: gym
+- text: One book won't change your *mind*.
+  query: open book
+- text: But a hundred of them *will*.
+  query: library books
+- text: 'So ask yourself: what am I *repeating*?'
+  query: man looking at mirror
+- text: Because that's who you're *becoming*.
+  query: sunrise

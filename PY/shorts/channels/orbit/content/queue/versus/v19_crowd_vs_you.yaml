@@ -1,0 +1,65 @@
+mode: versus
+title: 'The Crowd vs You: Friday Night'
+description: |-
+  They went out every Friday. You trained every Friday. A year later?
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [sacrifice, discipline, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: The Crowd
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Come out tonight!
+    2: You're boring.
+- name: You
+  color: '#FFB020'
+  counts:
+  - 1
+  - 4
+  - 14
+  - 52
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Not tonight.
+    3: Worth it.
+  winner: true
+stages:
+- title: FRIDAY 1
+  seconds: 5.5
+  caption: Friday night.
+  caption_color: '#E9EEFF'
+- title: FRIDAY 4
+  seconds: 5.5
+- title: FRIDAY 14
+  seconds: 5.5
+  caption: 'Fridays trained:'
+  caption_color: '#E9EEFF'
+- title: FRIDAY 52
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

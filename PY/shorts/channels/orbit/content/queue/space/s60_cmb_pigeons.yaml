@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: They Blamed the Big Bang on Pigeons 🐦
+description: |-
+  In 1964–65, Arno Penzias and Robert Wilson found a strange radio hiss. They even cleaned out pigeon droppings from their antenna. The signal was the afterglow of the Big Bang.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [big bang, cosmic microwave background, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Two scientists heard a strange *hiss*.
+  query: radio antenna
+- text: It came from every direction in the *sky*.
+  query: night sky
+- text: They even cleaned pigeon droppings from their *antenna*.
+  query: pigeons
+- text: The hiss didn't *stop*.
+  query: radio static
+- text: It was the afterglow of the *Big Bang*.
+  query: universe galaxies space
+- text: It won them a *Nobel* Prize.
+  query: gold medal
+- text: Follow for more *space* facts.
+  query: stars night sky

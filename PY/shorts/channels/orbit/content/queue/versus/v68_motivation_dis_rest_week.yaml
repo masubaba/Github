@@ -1,0 +1,64 @@
+mode: versus
+title: 'Motivation vs Discipline: Week Two'
+description: |-
+  Week one is easy. Week two is where most people stop.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gym, week two, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 5
+  - 10
+  - 10
+  - 10
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    0: Best week ever!
+    2: Sore. Done.
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 5
+  - 10
+  - 14
+  - 52
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Sore. Still went.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+- title: WEEK 2
+  seconds: 5.5
+- title: WEEK 3
+  seconds: 5.5
+  caption: Week two decides it.
+  caption_color: '#7FD4FF'
+- title: WEEK 12
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

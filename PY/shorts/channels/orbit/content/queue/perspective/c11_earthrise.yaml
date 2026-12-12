@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Photo That Changed How We See Earth 🌍
+description: |-
+  On 24 December 1968, Apollo 8 astronaut Bill Anders photographed Earth rising over the Moon. The photo is known as Earthrise.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earthrise, apollo 8, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1968, astronauts saw Earth *rise*.
+  query: earth from moon
+- text: Apollo 8 was orbiting the *Moon*.
+  query: moon surface
+- text: Bill Anders took a photo now called *Earthrise*.
+  query: earth from space
+- text: Our whole world, small and *fragile*.
+  query: blue planet
+- text: Sometimes you need *distance* to see clearly.
+  query: mountain view
+- text: Step back from your problem. Look *again*.
+  query: sunrise

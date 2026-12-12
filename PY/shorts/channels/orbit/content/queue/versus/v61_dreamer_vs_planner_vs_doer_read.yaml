@@ -1,0 +1,79 @@
+mode: versus
+title: 'Wishing vs Planning vs Doing: Learn a Language'
+description: |-
+  Wishing never opened the book. Planning made a beautiful schedule. Doing studied 20 minutes a day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [language learning, action, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Wishing
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: I wish I spoke it.
+- name: Planning
+  color: '#FFB020'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    1: Color-coded plan!
+- name: Doing
+  color: '#5BE38C'
+  counts:
+  - 20
+  - 600
+  - 2000
+  - 7300
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Getting it.
+    3: Speaking now.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Minutes studied:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Only doing counts.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

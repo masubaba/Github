@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Motivation Will Leave You. Discipline Won't.
+description: |-
+  Motivation comes and goes. Discipline is what gets you to the gym on the days you don't feel like it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [gym motivation, discipline over motivation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Motivation is a *guest*. It never stays long.
+  query: empty gym
+- text: It shows up on January *first*.
+  query: fireworks
+- text: And it's gone by *February*.
+  query: rain window
+- text: Discipline is different. It *lives* with you.
+  query: weightlifting
+- text: It doesn't ask how you *feel*.
+  query: boxing training
+- text: 'It just asks: what did you *promise*?'
+  query: man tying shoes
+- text: Stop waiting to feel it. *Build* it.
+  query: deadlift

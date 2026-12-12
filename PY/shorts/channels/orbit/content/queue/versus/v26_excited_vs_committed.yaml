@@ -1,0 +1,64 @@
+mode: versus
+title: 'Excited vs Committed: Who''s Still Running?'
+description: |-
+  Excitement fades in weeks. Commitment doesn't check how it feels.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [commitment, running, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Excited
+  color: '#FFB020'
+  counts:
+  - 5
+  - 40
+  - 40
+  - 40
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    0: Best idea EVER!
+    2: Lost interest.
+- name: Committed
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Doesn't matter. Run.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Excitement is temporary.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+  caption: Commitment is a decision.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

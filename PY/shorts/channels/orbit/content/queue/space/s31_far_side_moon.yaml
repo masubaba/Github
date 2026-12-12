@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The 'Dark Side' of the Moon Isn't Dark 🌗
+description: |-
+  The far side of the Moon gets as much sunlight as the near side. We just never see it from Earth. China's Chang'e 4 made the first soft landing there in 2019.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [moon, far side of the moon, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The 'dark side' of the Moon isn't *dark*.
+  query: moon in space
+- text: It gets just as much *sunlight*.
+  query: moon closeup
+- text: We just never see it from *Earth*.
+  query: full moon night sky
+- text: The Moon spins once for every *orbit*.
+  query: moon rotating
+- text: The first landing on the far side came in *2019*.
+  query: moon surface
+- text: Follow for more *space* facts.
+  query: stars night sky

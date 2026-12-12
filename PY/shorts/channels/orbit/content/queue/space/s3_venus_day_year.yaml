@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: On Venus, a Day Is Longer Than a Year 🪐
+description: |-
+  Venus facts: one rotation takes about 243 Earth days while one orbit takes about 225, it spins backwards and it's the hottest planet at around 465 °C.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [venus, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: On Venus, a day is longer than a *year*.
+  query: venus planet
+- text: One spin takes about *243* Earth days.
+  query: planet rotating
+- text: One trip around the Sun takes about *225*.
+  query: solar system
+- text: It also spins *backwards* compared to most planets.
+  query: planet in space
+- text: And it's the *hottest* planet, around 465 °C.
+  query: lava flow
+- text: Hotter than Mercury, which is closer to the *Sun*.
+  query: sun
+- text: Follow for more *space* facts.
+  query: stars

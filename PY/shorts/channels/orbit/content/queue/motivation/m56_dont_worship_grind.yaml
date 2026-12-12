@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Respect the Grind. Don't Worship It.
+description: |-
+  Hard work matters, but so does rest, people and joy. Balance makes discipline last.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [balance, burnout, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Work hard. But don't *worship* the grind.
+  query: man working late
+- text: No sleep isn't a *badge*.
+  query: tired man
+- text: Skipping every friend isn't *discipline*.
+  query: man alone night
+- text: Burnout isn't *success*.
+  query: rain window
+- text: Train hard. Rest well. Laugh *often*.
+  query: friends laughing
+- text: That's how you last for *decades*.
+  query: sunrise mountain

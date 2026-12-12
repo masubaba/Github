@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Do This Instead of Scrolling
+description: |-
+  Easy swaps for the moments you reach for your phone.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [phone addiction, better habits, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: park walk
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Do this instead
+  highlight: of scrolling
+- text: 1. Take a 10-minute walk
+- text: 2. Read 5 pages of a book
+- text: 3. Do 20 push-ups
+- text: 4. Tidy one small area
+- text: 5. Call someone you care about

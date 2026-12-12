@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Build Real Confidence
+description: |-
+  Real confidence often comes from keeping promises to yourself and building skills.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [confidence, self esteem, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: mountain top sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to build
+  highlight: real confidence
+- text: 1. Keep small promises to yourself
+- text: 2. Prepare more than you think you need
+- text: 3. Do one scary thing a week
+- text: 4. Track how far you've come
+- text: 5. Get good at something

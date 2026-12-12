@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Ordinary Days Build Extraordinary Results
+description: |-
+  There's rarely one big moment. Results come from a lot of normal days done well.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [consistency, daily habits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: There won't be one big *moment*.
+  query: fireworks
+- text: No movie scene. No *montage*.
+  query: cinema screen
+- text: Just a lot of *ordinary* days.
+  query: calendar
+- text: Done a little *better* than average.
+  query: gym
+- text: That's how extraordinary is *built*.
+  query: building construction
+- text: Make today a good *ordinary* day.
+  query: sunrise

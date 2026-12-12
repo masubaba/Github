@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Shooting Stars Are Tiny ☄️
+description: |-
+  Most shooting stars are meteors from bits of space dust, many no bigger than a grain of sand, burning up in Earth's atmosphere.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [shooting stars, meteors, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Shooting stars aren't *stars*.
+  query: shooting star
+- text: Most are tiny bits of space *dust*.
+  query: meteor shower
+- text: Many are no bigger than a grain of *sand*.
+  query: sand grains closeup
+- text: Yet they light up the whole *sky*.
+  query: night sky
+- text: Being small doesn't mean you can't *shine*.
+  query: man looking at stars
+- text: Start small. Burn *bright*.
+  query: stars

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: There's a Giant Hexagon on Saturn ⬡
+description: |-
+  Saturn's north pole has a six-sided jet stream pattern wider than Earth, first spotted by the Voyager missions in the early 1980s.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [saturn, hexagon, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: There's a giant *hexagon* on Saturn.
+  query: saturn
+- text: It's a six-sided storm pattern at its north *pole*.
+  query: hexagon pattern
+- text: It's wider than *Earth*.
+  query: earth from space
+- text: Voyager first spotted it in the early *1980s*.
+  query: spacecraft in space
+- text: Cassini later studied it up *close*.
+  query: saturn rings space
+- text: Follow for more *space* facts.
+  query: stars night sky

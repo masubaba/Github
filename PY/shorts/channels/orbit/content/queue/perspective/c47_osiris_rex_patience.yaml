@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Seven Years for a Handful of Dust 🪨
+description: |-
+  NASA's OSIRIS-REx launched in 2016, collected a sample from asteroid Bennu and returned it to Earth in 2023. Big goals take patience.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [osiris-rex, patience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 2016, a spacecraft left for an *asteroid*.
+  query: rocket launch
+- text: 'Its mission: grab a little *dust*.'
+  query: asteroid space
+- text: It touched asteroid Bennu for just *seconds*.
+  query: rocky surface
+- text: The sample landed back on Earth in *2023*.
+  query: desert
+- text: Seven years for one *handful*.
+  query: sand grains closeup
+- text: Big goals take *patience*.
+  query: sunrise

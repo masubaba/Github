@@ -1,0 +1,67 @@
+mode: versus
+title: 'Solo vs Gym Partner: Who Skips Less?'
+description: |-
+  Having someone waiting for you makes skipping harder.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gym partner, accountability, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Solo
+  color: '#B48CFF'
+  counts:
+  - 3
+  - 50
+  - 120
+  - 350
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Skipping today...
+    3: Off and on.
+- name: With Partner
+  color: '#FFB020'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: He's waiting. Go.
+    2: Can't let him down.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Accountability works.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+  caption: Who's your gym partner?
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

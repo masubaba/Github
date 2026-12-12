@@ -1,0 +1,65 @@
+mode: versus
+title: 'Drifting vs Planned: Same Week, Different Results'
+description: |-
+  One let the week happen. One planned it on Sunday.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [planning, productivity, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Drifting
+  color: '#FFB020'
+  counts:
+  - 2
+  - 8
+  - 20
+  - 70
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Let's see how it goes
+    2: Where did it go?
+- name: Planned
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Top 3 for the week.
+    2: On schedule.
+  winner: true
+stages:
+- title: SUNDAY
+  seconds: 5.5
+  caption: 'Hours of real work:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+  caption: A plan is a decision.
+  caption_color: '#5BE38C'
+- title: WEEK 52
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

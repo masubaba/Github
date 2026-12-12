@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Simple Habits for a Sharper Mind 🧠
+description: |-
+  Simple, well-supported habits for focus: sleep, movement, reading and fewer distractions. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [focus, brain, habits, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: forest morning
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Habits for a
+  highlight: sharper mind
+- text: 1. Protect your sleep
+- text: 2. Move your body daily
+- text: 3. Read something real every day
+- text: 4. Do one thing at a time
+- text: 5. Spend time outside

@@ -1,0 +1,65 @@
+mode: versus
+title: 'Excuses vs Results: One Year of Push-Ups'
+description: |-
+  You can have excuses or results. Not both.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [push ups, excuses, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Excuses
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Too tired today.
+    1: Too busy.
+    2: Maybe next year.
+- name: Results
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.1
+  bubbles:
+    2: 10 a day.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same goal. Different choice.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: 10 push-ups a day = 3,650.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Stay Disciplined on Holidays 🎄
+description: |-
+  Enjoy the holidays without losing all your progress.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [holidays, consistency, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: snowy city night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Stay disciplined
+  highlight: on holidays
+- text: 1. Keep one daily habit no matter what
+- text: 2. Short workouts still count
+- text: 3. Enjoy the food, don't stress
+- text: 4. Keep your wake-up time close
+- text: 5. Rest without guilt

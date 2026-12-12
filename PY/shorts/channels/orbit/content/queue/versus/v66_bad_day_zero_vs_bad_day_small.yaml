@@ -1,0 +1,64 @@
+mode: versus
+title: 'Bad Day: Zero vs Something Small'
+description: |-
+  On bad days, one did nothing. One did the smallest version.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [bad days, consistency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Zero
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 150
+  - 300
+  - 600
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Bad day. Skip.
+    3: Lots of bad days.
+- name: Something
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 290
+  - 950
+  - 3400
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Bad day. 5 reps.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: Bad days happen.
+  caption_color: '#E9EEFF'
+- title: DAY 100
+  seconds: 5.5
+  caption: Small beats zero.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

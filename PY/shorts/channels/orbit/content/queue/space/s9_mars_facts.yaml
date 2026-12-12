@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: On Mars, Sunsets Are Blue 🔵
+description: |-
+  Mars facts: sunsets look bluish because of fine dust, Olympus Mons is about two and a half times taller than Everest, a day is about 24 hours 37 minutes and it has two small moons.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [mars, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: On Mars, sunsets look *blue*.
+  query: mars
+- text: Fine dust scatters blue light near the *Sun*.
+  query: sunset
+- text: Olympus Mons is about *2.5 times* taller than Everest.
+  query: mountain
+- text: A Mars day lasts about 24 hours and 37 *minutes*.
+  query: clock ticking
+- text: It has two small moons, *Phobos* and Deimos.
+  query: moon
+- text: Follow for more *space* facts.
+  query: red desert dunes

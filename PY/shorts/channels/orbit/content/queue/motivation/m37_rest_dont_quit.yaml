@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Rest If You Must. Just Don't Quit.
+description: |-
+  Taking a break is not the same as giving up. Recover, then come back.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [rest, dont quit, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Tired? *Rest*.
+  query: calm bedroom night
+- text: Burned out? Take a *break*.
+  query: man resting
+- text: Rest is part of the *plan*.
+  query: calm lake
+- text: But resting and *quitting* aren't the same.
+  query: two roads
+- text: Rest to come back *stronger*.
+  query: running sunrise
+- text: Just don't *quit*.
+  query: mountain climb

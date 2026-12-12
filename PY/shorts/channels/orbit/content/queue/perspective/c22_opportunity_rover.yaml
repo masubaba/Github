@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Built for 90 Days. Lasted 15 Years 🤖
+description: |-
+  NASA's Opportunity rover landed on Mars in 2004 with a planned mission of about 90 days. It kept working for nearly 15 years.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [opportunity rover, mars, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: A robot was built to last *90 days*.
+  query: mars rover
+- text: Its name was *Opportunity*.
+  query: mars
+- text: It landed on Mars in *2004*.
+  query: mars surface
+- text: It kept working for nearly *15 years*.
+  query: red desert dunes
+- text: Nobody expected it to go that *far*.
+  query: desert road
+- text: Don't let anyone set your *limit*.
+  query: sunrise

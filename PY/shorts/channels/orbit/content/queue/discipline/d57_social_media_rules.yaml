@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Social Media Rules for a Clear Mind 📱
+description: |-
+  Use social media without letting it use you.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [social media, focus, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: smartphone dark desk
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Social media rules
+  highlight: for a clear mind
+- text: 1. Unfollow accounts that make you feel worse
+- text: 2. Set a daily time limit
+- text: 3. No scrolling in bed
+- text: 4. Create more than you consume
+- text: '5. Remember: it''s highlights'

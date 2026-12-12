@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Day One or One Day? You Decide.
+description: |-
+  The difference between 'one day' and 'day one' is a single decision. Make it today.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [new beginning, start today, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: '''One day'' and ''day one'' use the same *words*.'
+  query: calendar
+- text: But they lead to completely different *lives*.
+  query: two roads
+- text: '''One day'' is a wish you keep *postponing*.'
+  query: man on couch
+- text: '''Day one'' is a *decision* you make now.'
+  query: sunrise
+- text: Nobody remembers the perfect plan you never *started*.
+  query: notebook
+- text: They remember what you actually *did*.
+  query: running track
+- text: So which one is it? *Day one* or one day?
+  query: man looking at horizon

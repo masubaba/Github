@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: On Mercury, One Day Lasts Two Years 🪐
+description: |-
+  Mercury facts: a year is about 88 Earth days, but sunrise to sunrise takes about 176 Earth days, so one solar day lasts about two Mercury years. It has no moons.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [mercury, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: On Mercury, one day lasts two *years*.
+  query: mercury planet
+- text: A year there is about *88* Earth days.
+  query: solar system
+- text: But sunrise to sunrise takes about *176*.
+  query: sunrise
+- text: Daytime can hit about *430* °C.
+  query: fire flames
+- text: Nights can drop to about minus *180* °C.
+  query: ice closeup
+- text: And it has *no* moons at all.
+  query: planet in space
+- text: Follow for more *space* facts.
+  query: stars

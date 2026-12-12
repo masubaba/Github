@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Earth Is Surrounded by Space Junk 🛰️
+description: |-
+  Tens of thousands of pieces of debris are tracked orbiting Earth, and the space station sometimes has to move to avoid them.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [space junk, satellites, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Earth is surrounded by space *junk*.
+  query: satellite orbiting earth
+- text: Old satellites, rocket parts, *fragments*.
+  query: space debris
+- text: '*Tens of thousands* of pieces are tracked.'
+  query: earth from space
+- text: They move faster than *bullets*.
+  query: bullet slow motion
+- text: The space station sometimes *moves* to dodge them.
+  query: space station
+- text: Follow for more *space* facts.
+  query: stars night sky

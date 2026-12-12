@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stop Looking for a Shortcut
+description: |-
+  Most shortcuts are just longer roads with better marketing. Do the work.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [shortcuts, hard work, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop looking for a *shortcut*.
+  query: man searching phone
+- text: The 'secret' program. The *magic* trick.
+  query: smartphone ads
+- text: Most shortcuts are long roads with good *marketing*.
+  query: long empty road
+- text: The real path is simple. It's just *not* easy.
+  query: mountain path
+- text: Show up. Do the work. *Repeat*.
+  query: gym
+- text: That's the shortcut. There isn't *another*.
+  query: sunrise road

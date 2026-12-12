@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Your Dark Spots Still Shine ☀️
+description: |-
+  Sunspots look dark only because they're cooler than the rest of the Sun. On their own, they would still glow brightly.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [sunspots, self worth, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Sunspots look *dark*.
+  query: sun surface
+- text: But they're only dark *next* to the rest of the Sun.
+  query: sun
+- text: On their own, they'd still *glow* brightly.
+  query: bright light
+- text: You compare your worst parts to others' *best*.
+  query: smartphone social media
+- text: Your 'dark spots' still *shine*.
+  query: man looking at stars
+- text: Stop judging them in *bad* lighting.
+  query: sunrise

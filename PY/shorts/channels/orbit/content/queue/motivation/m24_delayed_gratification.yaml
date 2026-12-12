@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Best Things Take Longer
+description: |-
+  The things worth having usually take longer than the things that feel good now.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [patience, delayed gratification, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: The best things usually take *longer*.
+  query: mountain path
+- text: A strong body takes *years*.
+  query: weightlifting
+- text: Real skill takes *years*.
+  query: piano
+- text: Scrolling takes *seconds*. That's the trap.
+  query: smartphone scrolling
+- text: Easy now usually means *harder* later.
+  query: storm clouds
+- text: Choose the thing that *pays* you back.
+  query: sunrise

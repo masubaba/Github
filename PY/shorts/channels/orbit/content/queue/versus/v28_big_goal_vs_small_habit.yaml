@@ -1,0 +1,65 @@
+mode: versus
+title: 'Big Goal vs Small Habit: 100 vs 10 Push-Ups a Day'
+description: |-
+  100 push-ups a day sounded amazing. 10 a day actually happened.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [push ups, small habits, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: 100 a Day
+  color: '#FF5A6E'
+  counts:
+  - 100
+  - 300
+  - 300
+  - 300
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.7
+  bubbles:
+    0: 100 every day!
+    2: Too much. Quit.
+- name: 10 a Day
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Just 10.
+    3: Still just 10.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Push-ups done:'
+  caption_color: '#E9EEFF'
+- title: DAY 3
+  seconds: 5
+- title: DAY 100
+  seconds: 5.5
+  caption: Small habits survive.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

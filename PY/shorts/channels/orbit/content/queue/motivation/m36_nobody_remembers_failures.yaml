@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Nobody Remembers Your Failures Like You Do
+description: |-
+  You replay your mistakes far more than anyone else does. Let them go and try again.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [failure, overthinking, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You still think about that *mistake*.
+  query: man thinking at night
+- text: You replay it again and *again*.
+  query: rain window night
+- text: 'Here''s the truth: most people already *forgot*.'
+  query: crowd of people
+- text: They're busy with their *own* lives.
+  query: busy city street
+- text: So stop letting it *hold* you back.
+  query: man walking city
+- text: Try again. *Nobody's* keeping score.
+  query: sunrise

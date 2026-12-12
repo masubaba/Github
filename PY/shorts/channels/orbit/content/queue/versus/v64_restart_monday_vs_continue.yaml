@@ -1,0 +1,64 @@
+mode: versus
+title: Restarting Every Monday vs Just Continuing
+description: |-
+  One kept waiting for a fresh start. One just kept going after bad days.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [restart, consistency, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Monday Restarter
+  color: '#B48CFF'
+  counts:
+  - 10
+  - 40
+  - 90
+  - 200
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.2
+  bubbles:
+    1: Fresh start Monday!
+    2: Fresh start AGAIN.
+- name: Continuer
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Bad day. Continue.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: You don't need a new start.
+  caption_color: '#E9EEFF'
+- title: DAY 100
+  seconds: 5.5
+  caption: Just continue.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

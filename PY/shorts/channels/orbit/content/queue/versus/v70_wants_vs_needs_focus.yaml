@@ -1,0 +1,64 @@
+mode: versus
+title: Doing What's Easy vs Doing What's Needed
+description: |-
+  Easy feels good. Needed gets results.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [discipline, priorities, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Easy
+  color: '#FFB020'
+  counts:
+  - 30
+  - 900
+  - 3000
+  - 11000
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.6
+  bubbles:
+    0: Fun stuff first.
+    3: Deadline tomorrow?!
+- name: Needed
+  color: '#7FD4FF'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Hard thing first.
+  winner: true
+stages:
+- title: MONDAY
+  seconds: 5.5
+  caption: 'Minutes of easy vs needed:'
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+  caption: Hard things first.
+  caption_color: '#7FD4FF'
+- title: WEEK 52
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

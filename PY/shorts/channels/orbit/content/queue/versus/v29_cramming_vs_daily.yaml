@@ -1,0 +1,66 @@
+mode: versus
+title: Cramming vs Studying Daily 📚
+description: |-
+  One studied everything the night before. One studied 30 minutes every day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [studying, exams, students, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Crammer
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 200
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'on'
+  speed: 2.0
+  bubbles:
+    0: Plenty of time.
+    3: ALL NIGHT. PANIC.
+- name: Daily
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 1500
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    3: Just reviewing.
+  winner: true
+stages:
+- title: WEEK 1
+  seconds: 5.5
+  caption: Exam in 10 weeks.
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5
+- title: WEEK 9
+  seconds: 5.5
+  caption: 'Pages studied:'
+  caption_color: '#E9EEFF'
+- title: EXAM EVE
+  seconds: 5.5
+  caption: Calm beats panic.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

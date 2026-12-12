@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Spacecraft Use Gravity to Go Faster 🛰️
+description: |-
+  A gravity assist lets a spacecraft use a planet's gravity to change speed and direction. Voyager used them to reach the outer planets.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [gravity assist, voyager, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Spacecraft use gravity to go *faster*.
+  query: spacecraft
+- text: They swing close to a planet on *purpose*.
+  query: jupiter
+- text: The pull that could trap them becomes a *slingshot*.
+  query: planet in space
+- text: Voyager used this to reach the *outer* planets.
+  query: saturn
+- text: What pulls you down can also *launch* you.
+  query: rocket launch
+- text: Use the pressure. *Slingshot*.
+  query: stars

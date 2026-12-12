@@ -1,0 +1,64 @@
+mode: versus
+title: 'Planner vs Doer: Who Builds the Body?'
+description: |-
+  The planner has the perfect spreadsheet. The doer has a year of training.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [planning, action, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Planner
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Making a spreadsheet
+    2: Version 14 of plan.
+- name: Doer
+  color: '#FFB020'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Good enough plan.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same goal.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Action beats planning.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

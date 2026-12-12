@@ -1,0 +1,66 @@
+mode: versus
+title: 'Perfectionist vs Action Taker: Who Gets Fit?'
+description: |-
+  The perfectionist is still planning. The action taker is already a year in.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [perfectionism, action, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Perfectionist
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Need a better plan.
+    1: Still researching...
+    3: Almost ready...
+- name: Action Taker
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 200
+  - 800
+  - 3000
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.1
+  bubbles:
+    0: Ugly start. Fine.
+    2: Getting better.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Same goal: get fit.'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Done beats perfect.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

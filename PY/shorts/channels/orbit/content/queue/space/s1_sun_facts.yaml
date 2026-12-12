@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Sun Facts That Sound Impossible ☀️
+description: |-
+  Sun facts: about 99.8% of the Solar System's mass, roughly 1.3 million Earths could fit inside, sunlight takes about 8 minutes to reach us and the core is around 15 million °C.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [sun, solar system, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Sun facts that sound *impossible*.
+  query: sun
+- text: The Sun holds about *99.8%* of the Solar System's mass.
+  query: solar system
+- text: Roughly *1.3 million* Earths could fit inside it.
+  query: earth from space
+- text: Its core is around *15 million* degrees Celsius.
+  query: fire flames
+- text: Sunlight takes about *8 minutes* to reach Earth.
+  query: sunrise
+- text: So you always see the Sun as it was in the *past*.
+  query: sunset
+- text: Follow for more *space* facts.
+  query: stars

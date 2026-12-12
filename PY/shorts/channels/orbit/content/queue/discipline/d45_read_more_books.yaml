@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Read More Books 📖
+description: |-
+  Simple tricks to make reading a daily habit.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [reading, books, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: open book coffee
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to read
+  highlight: more books
+- text: 1. Read 10 pages a day
+- text: 2. Always carry a book
+- text: 3. Read before bed instead of scrolling
+- text: 4. Quit books you don't enjoy
+- text: 5. Track what you finish

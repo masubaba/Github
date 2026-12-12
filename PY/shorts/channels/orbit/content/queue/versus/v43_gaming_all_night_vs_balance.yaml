@@ -1,0 +1,67 @@
+mode: versus
+title: Gaming All Night vs Gaming + Training
+description: |-
+  You don't have to quit games. One just added training and sleep.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gaming, balance, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: All-Nighter
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: One more match.
+    2: 4 AM again...
+- name: Balanced
+  color: '#5BE38C'
+  counts:
+  - 3
+  - 40
+  - 140
+  - 500
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Train, then play.
+    3: Better aim too.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Both love games.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Balance isn't quitting.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

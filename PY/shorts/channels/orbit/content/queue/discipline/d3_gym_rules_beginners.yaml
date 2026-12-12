@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Gym Rules Nobody Tells Beginners 🏋️
+description: |-
+  Simple gym rules for beginners: warm up, form before weight, track your lifts and recover well. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [gym tips, beginner gym, workout, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: gym weights
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Gym rules nobody
+  highlight: tells beginners
+- text: 1. Warm up before heavy sets
+- text: 2. Form first, weight second
+- text: 3. Write down your lifts
+- text: 4. Sleep is part of training
+- text: 5. Show up more than you show off

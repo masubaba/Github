@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Bad Day? Go Move Your Body
+description: |-
+  Research suggests physical activity can help lift mood and reduce stress. A walk or workout won't fix everything, but it often helps. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [exercise, mood, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Bad day? Go move your *body*.
+  query: running road
+- text: It won't fix *everything*.
+  query: rain window
+- text: But research suggests exercise can lift your *mood*.
+  query: gym
+- text: A walk. Some push-ups. A few *sprints*.
+  query: walking park
+- text: Your mind follows your *body*.
+  query: man running sunrise
+- text: Come back *lighter*.
+  query: sunrise

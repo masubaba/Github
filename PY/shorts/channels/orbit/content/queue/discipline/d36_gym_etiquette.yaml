@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Gym Etiquette Everyone Should Know 🏋️
+description: |-
+  Basic gym manners that make training better for everyone.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [gym etiquette, gym tips, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: gym weights rack
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Gym etiquette
+  highlight: everyone should know
+- text: 1. Put your weights back
+- text: 2. Wipe down the bench
+- text: 3. Don't camp on machines between sets
+- text: 4. Ask before you share equipment
+- text: 5. Don't film people without asking

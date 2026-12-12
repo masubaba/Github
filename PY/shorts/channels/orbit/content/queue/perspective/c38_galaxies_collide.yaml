@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: When Galaxies Collide, Stars Rarely Hit 🌌
+description: |-
+  When galaxies merge, individual stars almost never collide, because the space between them is enormous.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [galaxies, calm, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: When galaxies collide, stars almost never *hit*.
+  query: galaxies
+- text: There's just so much *space* between them.
+  query: deep space
+- text: Total chaos on a huge scale.
+  query: nebula space
+- text: Yet each star keeps its *path*.
+  query: bright star space
+- text: Chaos around you doesn't have to *hit* you.
+  query: man meditating
+- text: Keep your *path*.
+  query: sunrise road

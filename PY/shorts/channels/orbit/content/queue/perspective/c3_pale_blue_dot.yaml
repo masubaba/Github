@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Every Problem You Have Fits on This Dot
+description: |-
+  In 1990, Voyager 1 photographed Earth from about 6 billion km away. Carl Sagan called it the Pale Blue Dot.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [pale blue dot, voyager, carl sagan, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1990, a spacecraft looked *back* at Earth.
+  query: voyager spacecraft
+- text: Voyager 1 was about *6 billion* km away.
+  query: deep space
+- text: Earth was less than a single *pixel*.
+  query: stars
+- text: Carl Sagan called it the *Pale Blue Dot*.
+  query: earth from space small
+- text: Every worry you have fits on that *dot*.
+  query: earth from space
+- text: Maybe the bad day isn't so *big*.
+  query: sunset
+- text: Breathe. Then go do something *great*.
+  query: sunrise

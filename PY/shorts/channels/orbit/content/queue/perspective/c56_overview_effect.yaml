@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: What Astronauts Feel When They See Earth 🌍
+description: |-
+  Many astronauts describe a shift in perspective called the 'overview effect' when they see Earth from space: a planet with no visible borders.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [overview effect, astronauts, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Many astronauts come back *changed*.
+  query: astronaut
+- text: They see Earth from space, with no *borders*.
+  query: earth from space
+- text: It's called the *overview effect*.
+  query: planet earth
+- text: Small worries suddenly look *small*.
+  query: blue planet
+- text: You don't need a rocket to zoom *out*.
+  query: mountain view
+- text: Just look at the *bigger* picture.
+  query: sunrise

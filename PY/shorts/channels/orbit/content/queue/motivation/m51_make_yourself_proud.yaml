@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Make Yourself Proud, Not Them
+description: |-
+  Chasing approval is exhausting. Build a life you're proud of when nobody's clapping.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [self worth, approval, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop trying to impress *them*.
+  query: crowd of people
+- text: They're not the ones living your *life*.
+  query: man walking city
+- text: Approval runs out *fast*.
+  query: smartphone likes
+- text: Self-respect *lasts*.
+  query: man looking at mirror
+- text: Train so *you* are proud.
+  query: gym
+- text: Live so *you* can look yourself in the eye.
+  query: sunrise mountain top

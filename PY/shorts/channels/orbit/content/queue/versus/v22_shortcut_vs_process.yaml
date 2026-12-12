@@ -1,0 +1,66 @@
+mode: versus
+title: 'Shortcut vs Process: One Year in the Gym'
+description: |-
+  One kept looking for a hack. One trusted the boring process.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [shortcuts, gym, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Shortcut
+  color: '#B48CFF'
+  counts:
+  - 3
+  - 10
+  - 15
+  - 20
+  states:
+  - 'on'
+  - 'off'
+  - 'on'
+  - 'off'
+  speed: 1.2
+  bubbles:
+    1: Found a new hack!
+    3: Starting over again
+- name: Process
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1100
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Same basics.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: New program every week.
+  caption_color: '#B48CFF'
+- title: DAY 100
+  seconds: 5.5
+  caption: Same plan. Every week.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Workouts done:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

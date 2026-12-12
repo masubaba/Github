@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: One of Mars' Moons Is Doomed 🌑
+description: |-
+  Phobos, the larger moon of Mars, is slowly spiraling inward. In tens of millions of years it's expected to break apart or crash into Mars.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [phobos, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: One of Mars' moons is *doomed*.
+  query: mars
+- text: Its name is *Phobos*.
+  query: asteroid space
+- text: It's slowly spiraling *closer* to Mars.
+  query: moon in space
+- text: In tens of millions of years, it may break *apart*.
+  query: debris space
+- text: It might even form a ring around *Mars*.
+  query: saturn rings space
+- text: Follow for more *space* facts.
+  query: stars night sky

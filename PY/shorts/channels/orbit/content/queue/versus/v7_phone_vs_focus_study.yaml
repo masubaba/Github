@@ -1,0 +1,66 @@
+mode: versus
+title: 'Phone vs Focus: Who Studies More? 📖'
+description: |-
+  One studied with the phone on the desk. One put it in another room.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [studying, phone addiction, students, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Phone on Desk
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 20
+  - 60
+  - 200
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.5
+  bubbles:
+    0: Just one notification
+    2: Where did time go?
+- name: Phone Away
+  color: '#5BE38C'
+  counts:
+  - 20
+  - 600
+  - 2000
+  - 7300
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Deep focus.
+  winner: true
+stages:
+- title: HOUR 1
+  seconds: 5.5
+  caption: Same desk. Same exam.
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+- title: WEEK 14
+  seconds: 5.5
+  caption: 'Pages read:'
+  caption_color: '#E9EEFF'
+- title: EXAM DAY
+  seconds: 5.5
+  caption: Where's your phone right now?
+  caption_color: '#FF5A6E'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

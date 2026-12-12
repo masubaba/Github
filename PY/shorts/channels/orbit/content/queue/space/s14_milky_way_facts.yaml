@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Our Galaxy Is Mind-Blowingly Huge 🌌
+description: |-
+  Milky Way facts: it holds roughly 100 to 400 billion stars, is about 100,000 light-years across and the Sun takes roughly 230 million years to orbit its center once.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [milky way, galaxy, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Our galaxy is mind-blowingly *huge*.
+  query: milky way
+- text: It has roughly *100 to 400* billion stars.
+  query: stars
+- text: Light takes about *100,000* years to cross it.
+  query: galaxy
+- text: The Sun circles the center every *230* million years or so.
+  query: sun
+- text: One lap takes longer than *dinosaurs* ruled Earth.
+  query: dinosaur skeleton
+- text: Follow for more *space* facts.
+  query: night sky

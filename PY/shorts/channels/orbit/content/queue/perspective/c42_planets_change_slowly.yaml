@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Even Planets Change, Slowly 🌍
+description: |-
+  Around 400 million years ago, an Earth day was only about 22 hours. Even a planet changes, given time.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth, change, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Earth's days used to be about *22* hours.
+  query: earth from space
+- text: Slowly, over millions of years, they got *longer*.
+  query: time lapse sky
+- text: A whole *planet* changed.
+  query: planet earth
+- text: Too slowly to *notice*.
+  query: clock ticking
+- text: If a planet can change, so can *you*.
+  query: man looking at mirror
+- text: Give it *time*.
+  query: sunrise

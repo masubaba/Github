@@ -1,0 +1,64 @@
+mode: versus
+title: Screens Before Bed vs Book Before Bed
+description: |-
+  Same 30 minutes before sleep. Different nights, different mornings.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [sleep, reading, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Screens
+  color: '#FF5A6E'
+  counts:
+  - 30
+  - 900
+  - 3000
+  - 11000
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.8
+  bubbles:
+    0: Just one more...
+    2: Tired again.
+- name: Book
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: Falling asleep easy
+  winner: true
+stages:
+- title: NIGHT 1
+  seconds: 5.5
+  caption: 'Minutes scrolled vs pages read:'
+  caption_color: '#E9EEFF'
+- title: NIGHT 30
+  seconds: 5.5
+- title: NIGHT 100
+  seconds: 5.5
+- title: NIGHT 365
+  seconds: 5.5
+  caption: Protect your last 30 minutes.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

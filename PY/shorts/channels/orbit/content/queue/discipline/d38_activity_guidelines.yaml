@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How Much Exercise Do You Actually Need?
+description: |-
+  The WHO recommends adults get at least 150 to 300 minutes of moderate activity a week and do muscle-strengthening activities at least two days a week. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [exercise, fitness guidelines, health, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: running park
+  label: HABIT SCIENCE
+  accent: '0xFF3B3B'
+scenes:
+- text: How much exercise
+  highlight: do you need?
+- text: 'WHO advice for adults:'
+- text: 150 to 300 minutes of moderate activity a week
+- text: Or 75 to 150 minutes of vigorous activity
+- text: Strength training at least 2 days a week
+- text: Some is better than none

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Signs Your Habits Are Working
+description: |-
+  Quiet signs your new habits are starting to stick.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [habits, progress, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: running road sunrise
+  label: HABIT SCIENCE
+  accent: '0xFF3B3B'
+scenes:
+- text: Signs your habits
+  highlight: are working
+- text: 1. You do them without thinking
+- text: 2. Skipping feels strange
+- text: 3. Your energy is steadier
+- text: 4. You trust yourself more
+- text: Stay patient

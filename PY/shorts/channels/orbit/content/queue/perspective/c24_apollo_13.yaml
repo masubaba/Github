@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Successful Failure 🚀
+description: |-
+  In 1970, an oxygen tank exploded on Apollo 13. The Moon landing was cancelled, but the crew and mission control improvised and the astronauts returned home safely.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [apollo 13, problem solving, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1970, Apollo 13 was headed to the *Moon*.
+  query: rocket launch
+- text: Then an oxygen tank *exploded*.
+  query: spacecraft
+- text: The landing was off. Survival was the *mission*.
+  query: moon
+- text: The team improvised with what they *had*.
+  query: control room screens
+- text: All three astronauts came home *safely*.
+  query: ocean
+- text: When the plan breaks, you can still *win*.
+  query: sunrise

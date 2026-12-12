@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: There's Always a Bigger Mountain ⛰️
+description: |-
+  Everest is about 8.8 km tall. Olympus Mons on Mars is about 22 km. There will always be a bigger mountain, so climb your own.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [mountains, comparison, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Everest is about *8.8 km* tall.
+  query: mount everest
+- text: On Mars, Olympus Mons is about *22 km*.
+  query: mars
+- text: There's always a *bigger* mountain.
+  query: mountains
+- text: Always someone *ahead* of you.
+  query: climbers
+- text: Comparing will *never* end.
+  query: crowd of people
+- text: So climb *your* mountain. One step at a time.
+  query: hiking

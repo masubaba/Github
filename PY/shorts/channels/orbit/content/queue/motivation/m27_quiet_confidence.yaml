@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Move in Silence. Let Results Talk.
+description: |-
+  Announcing goals can feel like progress. Doing the work quietly usually works better.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [quiet confidence, self improvement, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Stop *announcing* your plans.
+  query: phone social media
+- text: Talking about it can feel like *doing* it.
+  query: people talking
+- text: But talking is not the same as *doing*.
+  query: empty gym
+- text: So put your head down and work *quietly*.
+  query: man training alone
+- text: Let people notice the *change*.
+  query: man walking city
+- text: Results are *louder* than words.
+  query: sunrise

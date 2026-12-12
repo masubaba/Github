@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Learn Any Skill Faster
+description: |-
+  Practice with focus, get feedback and work on your weak spots.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [learning, skills, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: man writing notebook
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to learn
+  highlight: any skill faster
+- text: 1. Practice a little every day
+- text: 2. Focus on what you're bad at
+- text: 3. Get feedback early
+- text: 4. Teach it to someone
+- text: 5. Expect to be bad at first

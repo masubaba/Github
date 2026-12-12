@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Asteroid Belt Is Mostly Empty 🌑
+description: |-
+  Asteroid belt facts: unlike in movies, the asteroids are very far apart, spacecraft cross it safely, and its total mass is only a few percent of the Moon's.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [asteroid belt, asteroids, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The asteroid belt is mostly *empty*.
+  query: asteroid space
+- text: In movies, ships dodge rocks every *second*.
+  query: spacecraft in space
+- text: In reality, asteroids are usually *very* far apart.
+  query: deep space
+- text: Spacecraft have crossed it *safely* many times.
+  query: spacecraft
+- text: All of it together has only a few percent of the *Moon's* mass.
+  query: moon
+- text: Follow for more *space* facts.
+  query: stars

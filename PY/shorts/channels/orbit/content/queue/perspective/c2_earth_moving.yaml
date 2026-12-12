@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: You're Moving Right Now. You Just Can't Feel It 🌍
+description: |-
+  Earth travels around the Sun at about 30 km per second, yet it feels perfectly still. Progress often feels the same way.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth, progress, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Right now, you're moving about *30 km* every second.
+  query: earth from space
+- text: That's Earth's speed around the *Sun*.
+  query: solar system
+- text: And you can't *feel* a thing.
+  query: calm field
+- text: Progress often works the *same* way.
+  query: running road
+- text: It feels like nothing is *changing*.
+  query: man sitting
+- text: But you're moving *faster* than you think.
+  query: earth rotating
+- text: So keep *going*. Trust it.
+  query: sunrise earth

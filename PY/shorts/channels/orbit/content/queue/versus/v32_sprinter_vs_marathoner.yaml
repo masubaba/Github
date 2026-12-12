@@ -1,0 +1,67 @@
+mode: versus
+title: 'Sprinter vs Marathoner: The Self-Improvement Race'
+description: |-
+  One went all-in for a week. One built slowly for a year.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [self improvement, patience, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Sprinter
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 70
+  - 70
+  - 70
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 2.0
+  bubbles:
+    0: Changing EVERYTHING!
+    2: Exhausted.
+- name: Marathoner
+  color: '#7FD4FF'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    0: Slow and steady.
+    3: Still steady.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Self-improvement race.
+  caption_color: '#E9EEFF'
+- title: DAY 7
+  seconds: 5
+- title: DAY 100
+  seconds: 5.5
+  caption: This race is long.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+  caption: Pace yourself.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

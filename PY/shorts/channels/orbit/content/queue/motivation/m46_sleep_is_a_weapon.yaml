@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Sleep Is Your Secret Weapon
+description: |-
+  Sleep supports training, focus and mood. Protecting it is part of discipline. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [sleep, recovery, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Want to train harder? *Sleep*.
+  query: calm bedroom night
+- text: Your body *recovers* while you sleep.
+  query: sleeping peacefully
+- text: Your mind *sorts* the day.
+  query: night sky
+- text: Staying up late isn't hustle. It's *borrowing*.
+  query: smartphone scrolling night
+- text: And you pay it back with *interest*.
+  query: tired man
+- text: Protect your sleep like it's *training*.
+  query: sunrise window

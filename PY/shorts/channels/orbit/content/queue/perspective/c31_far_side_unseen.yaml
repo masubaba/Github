@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Unseen Doesn't Mean Not There 🌗
+description: |-
+  We never see the far side of the Moon from Earth, yet it's always there and gets just as much sunlight. Your unseen work counts too.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [moon, unseen work, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: We never see the far side of the *Moon*.
+  query: full moon night sky
+- text: Not from anywhere on *Earth*.
+  query: earth from space
+- text: But it's always *there*.
+  query: moon in space
+- text: And it gets just as much *sunlight*.
+  query: moon closeup
+- text: Your unseen work is like that *side*.
+  query: man training alone
+- text: Nobody sees it. It still *counts*.
+  query: sunrise

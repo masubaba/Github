@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Stop Overthinking
+description: |-
+  Simple ways to get out of your head and into action.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [overthinking, anxiety tips, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm lake
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to stop
+  highlight: overthinking
+- text: 1. Write the thought down
+- text: '2. Ask: can I act on this now?'
+- text: 3. Set a 10-minute worry limit
+- text: 4. Take one tiny action
+- text: 5. Move your body

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Comet's Tail Doesn't Trail Behind It ☄️
+description: |-
+  A comet's tail points away from the Sun, pushed by sunlight and the solar wind, not simply behind the comet's path.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [comets, solar wind, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A comet's tail doesn't always trail *behind* it.
+  query: comet night sky
+- text: It points away from the *Sun*.
+  query: sun
+- text: Sunlight and solar wind *push* it.
+  query: solar flare
+- text: So sometimes the tail leads the *way*.
+  query: comet
+- text: Many comets have *two* tails.
+  query: night sky
+- text: Follow for more *space* facts.
+  query: stars night sky

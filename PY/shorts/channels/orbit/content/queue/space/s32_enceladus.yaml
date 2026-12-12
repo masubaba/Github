@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Moon Sprays Water Into Space 💦
+description: |-
+  Enceladus, a small moon of Saturn, shoots jets of water vapor and ice from cracks near its south pole. NASA's Cassini flew through the plumes.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [enceladus, saturn, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This moon sprays water into *space*.
+  query: geyser
+- text: It's called *Enceladus*, a moon of Saturn.
+  query: saturn
+- text: Jets of ice and vapor shoot from its *south* pole.
+  query: ice closeup
+- text: There's likely an *ocean* under its ice.
+  query: ocean underwater
+- text: The Cassini spacecraft flew right *through* the spray.
+  query: spacecraft in space
+- text: Follow for more *space* facts.
+  query: stars night sky

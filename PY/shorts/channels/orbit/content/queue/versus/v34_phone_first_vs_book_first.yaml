@@ -1,0 +1,64 @@
+mode: versus
+title: 'Phone First vs Book First: Your Morning'
+description: |-
+  Same morning, two choices. One year later, the difference is huge.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [morning routine, reading, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Phone First
+  color: '#FF5A6E'
+  counts:
+  - 30
+  - 900
+  - 3000
+  - 11000
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.8
+  bubbles:
+    0: Just checking...
+    3: Can't focus.
+- name: Book First
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    2: Calm mornings.
+  winner: true
+stages:
+- title: 7:00 AM
+  seconds: 5.5
+  caption: 'Minutes scrolled vs pages read:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: First choice of the day matters.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

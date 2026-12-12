@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Slowest Stars Last the Longest ⭐
+description: |-
+  Red dwarf stars burn their fuel very slowly, so they can shine for trillions of years, far longer than bright, massive stars.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [red dwarf, slow and steady, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The brightest stars burn out *fastest*.
+  query: bright star space
+- text: Some last only a few million *years*.
+  query: supernova
+- text: Small red dwarfs burn *slowly*.
+  query: red star
+- text: They can shine for *trillions* of years.
+  query: stars night sky
+- text: You don't have to burn out to *shine*.
+  query: man walking road
+- text: Slow and steady *outlasts* everything.
+  query: sunrise

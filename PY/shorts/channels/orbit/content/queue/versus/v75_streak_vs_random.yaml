@@ -1,0 +1,62 @@
+mode: versus
+title: Random Workouts vs A Simple Streak
+description: |-
+  Random effort feels busy. A simple daily streak builds momentum.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [streak, habits, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Random
+  color: '#B48CFF'
+  counts:
+  - 3
+  - 30
+  - 90
+  - 260
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.2
+  bubbles:
+    1: When I feel like it
+- name: Streak
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Day 100 streak.
+    3: Day 365 streak.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: Momentum is built daily.
+  caption_color: '#7FD4FF'
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

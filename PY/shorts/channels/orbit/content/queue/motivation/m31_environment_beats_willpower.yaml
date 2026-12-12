@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Environment Beats Your Willpower
+description: |-
+  Willpower runs out. A well-designed environment keeps working. Make good habits easy and bad ones hard.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [environment design, habits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your environment is *stronger* than your willpower.
+  query: clean desk morning light
+- text: Snacks on the counter? You'll *eat* them.
+  query: snacks on table
+- text: Phone on the bed? You'll *scroll*.
+  query: smartphone in bed night
+- text: So stop *fighting* yourself.
+  query: man thinking dark room
+- text: Put the shoes by the door. The book on the *pillow*.
+  query: running shoes by door
+- text: Make good habits *easy*. Bad ones annoying.
+  query: organized room
+- text: Design your room. It will *design* you.
+  query: sunrise window

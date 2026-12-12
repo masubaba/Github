@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Comet Visits Once Every 76 Years ☄️
+description: |-
+  Halley's Comet returns about every 76 years. It was last seen from Earth in 1986 and is expected back in 2061.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [halley's comet, comets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This comet visits about once every *76* years.
+  query: comet night sky
+- text: It's called *Halley's* Comet.
+  query: night sky
+- text: It was last seen from Earth in *1986*.
+  query: stars
+- text: It's expected back in *2061*.
+  query: calendar
+- text: Many people only get *one* chance to see it.
+  query: man looking at stars
+- text: Follow for more *space* facts.
+  query: milky way

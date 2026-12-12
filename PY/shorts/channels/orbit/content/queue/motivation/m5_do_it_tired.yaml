@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Do It Tired. Do It Anyway.
+description: |-
+  You won't always feel fresh. Doing it tired, even a smaller version, is how habits survive bad days.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [consistency, gym motivation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You won't always feel *ready*.
+  query: tired man
+- text: Some days you'll be tired, stressed, and *unmotivated*.
+  query: rain window night
+- text: Do it *anyway*. Just show up.
+  query: gym
+- text: Even a *smaller* version counts.
+  query: running road
+- text: Ten minutes beats *zero* minutes.
+  query: stopwatch
+- text: Bad-day effort keeps the *habit* alive.
+  query: push ups
+- text: And habits are what build the *person*.
+  query: sunrise mountain

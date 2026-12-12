@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Stars You See Are the Past ✨
+description: |-
+  Starlight takes years to reach us, so we see stars as they were. Your effort works the same way: the results show up later.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [stars, patience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The stars you see tonight are the *past*.
+  query: starry sky
+- text: Their light left them *years* ago.
+  query: stars
+- text: Some of it left before you were *born*.
+  query: milky way
+- text: Your work is like *starlight*.
+  query: man looking at stars
+- text: What you do today shows up *later*.
+  query: time lapse night sky
+- text: So don't judge your effort by today's *view*.
+  query: night sky mountain
+- text: The light is already on its *way*.
+  query: stars galaxy

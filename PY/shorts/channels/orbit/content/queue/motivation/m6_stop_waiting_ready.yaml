@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You'll Never Feel Ready. Start Anyway.
+description: |-
+  Feeling ready usually comes after you start, not before. Take the first small step.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [start now, overcome fear, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You're waiting to feel *ready*.
+  query: man sitting thinking
+- text: 'Here''s the truth: ready *never* comes first.'
+  query: dark road
+- text: Confidence comes *after* you start.
+  query: climbing
+- text: Nobody felt ready on their first *day*.
+  query: first step
+- text: They started scared, and got *better*.
+  query: boxing
+- text: So take one small, *ugly* first step.
+  query: man running
+- text: Ready is something you *become*.
+  query: sunrise mountain top

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Parts of You Are 13 Billion Years Old ✨
+description: |-
+  Most of the hydrogen in your body formed shortly after the Big Bang, about 13.8 billion years ago.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [big bang, hydrogen, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Parts of you are *billions* of years old.
+  query: galaxy
+- text: The hydrogen in your body formed after the *Big Bang*.
+  query: bright light burst
+- text: About *13.8 billion* years ago.
+  query: universe galaxies space
+- text: It's been through stars, clouds, *oceans*.
+  query: nebula space
+- text: Now it's *you*.
+  query: man looking at stars
+- text: Don't waste something that *old*.
+  query: sunrise

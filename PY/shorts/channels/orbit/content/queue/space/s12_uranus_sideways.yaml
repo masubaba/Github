@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Planet Rolls on Its Side 🪐
+description: |-
+  Uranus facts: it is tilted about 98 degrees, so it rolls around the Sun on its side. One orbit takes about 84 years, so each pole gets about 42 years of sunlight, then 42 of darkness.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [uranus, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This planet rolls around the Sun on its *side*.
+  query: uranus planet
+- text: Uranus is tilted about *98* degrees.
+  query: planet rotating
+- text: One trip around the Sun takes about *84* years.
+  query: solar system
+- text: Each pole gets about *42* years of sunlight.
+  query: sun
+- text: Then about 42 years of *darkness*.
+  query: dark night sky
+- text: Follow for more *space* facts.
+  query: stars

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Perseverance Landed in an Ancient Lake 🌊
+description: |-
+  NASA's Perseverance rover landed in Jezero Crater on Mars in 2021. Billions of years ago, it held a lake. The rover collects rock samples there.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [perseverance, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: A rover landed in an ancient lake on *Mars*.
+  query: mars surface
+- text: Its name is *Perseverance*.
+  query: mars rover
+- text: It touched down in Jezero Crater in *2021*.
+  query: crater
+- text: Billions of years ago, that crater held *water*.
+  query: lake
+- text: The rover collects rock samples that may hold clues about *life*.
+  query: rocks closeup
+- text: Follow for more *space* facts.
+  query: stars night sky

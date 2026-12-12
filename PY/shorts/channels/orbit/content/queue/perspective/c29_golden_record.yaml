@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: We Sent a Message to Strangers in Space 💿
+description: |-
+  Voyager 1 and 2 each carry a Golden Record with sounds and images of Earth, a message for anyone who might find it.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [voyager golden record, legacy, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1977, we sent a *message* into space.
+  query: voyager spacecraft
+- text: A golden record on each *Voyager* probe.
+  query: vinyl record spinning
+- text: Sounds and pictures of life on *Earth*.
+  query: planet earth
+- text: For anyone who might find it, *someday*.
+  query: deep space
+- text: What would *your* record say about you?
+  query: man looking at stars
+- text: Live like it's being *recorded*.
+  query: sunrise

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Find Your Why
+description: |-
+  When the reason is strong enough, the hard days get easier to face.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [purpose, motivation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Why do you want *this*?
+  query: man looking at horizon
+- text: Not the surface answer. The *real* one.
+  query: dark room window light
+- text: A weak why breaks on the first hard *day*.
+  query: rain window
+- text: A strong why gets you out of *bed*.
+  query: man waking up early
+- text: Write it down. Read it when you want to *quit*.
+  query: notebook writing
+- text: Your why is your *fuel*.
+  query: running sunrise

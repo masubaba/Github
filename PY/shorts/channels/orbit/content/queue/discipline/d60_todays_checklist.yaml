@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Today's Discipline Checklist ✅
+description: |-
+  A simple checklist for a disciplined day.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [checklist, daily routine, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: notebook coffee
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Today's
+  highlight: discipline checklist
+- text: 1. Woke up on the first alarm
+- text: 2. Moved my body
+- text: 3. Did the hardest task
+- text: 4. Limited my phone
+- text: 5. Going to bed on time

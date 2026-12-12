@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Don't Wait for Monday
+description: |-
+  The best day to start is today, even with a small version of the plan.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [start today, procrastination, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Don't wait for *Monday*.
+  query: calendar
+- text: Monday doesn't have *magic* powers.
+  query: alarm clock
+- text: It's just a day you can *hide* behind.
+  query: couch
+- text: Start on a random *Thursday* afternoon.
+  query: city afternoon
+- text: Start small. Start *messy*.
+  query: running
+- text: Just start. Start it *today*.
+  query: sunrise

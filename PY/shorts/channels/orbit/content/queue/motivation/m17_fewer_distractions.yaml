@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: You Don't Need More Time
+description: |-
+  Most of us don't need more hours. We need fewer distractions in the hours we already have.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [focus, productivity, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You don't need *more* time.
+  query: clock ticking
+- text: You need *fewer* distractions.
+  query: phone notifications
+- text: One focused hour can beat four *scattered* ones.
+  query: desk work
+- text: Close the tabs. Silence the *phone*.
+  query: laptop
+- text: Pick one thing. Give it your *full* attention.
+  query: man writing
+- text: Watch how much time you *suddenly* have.
+  query: sunrise

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Morning Rules for a Disciplined Day ☀️
+description: |-
+  A few simple morning rules that make the rest of the day easier.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [morning routine, productivity, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise window
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Morning rules for a
+  highlight: disciplined day
+- text: 1. Don't touch your phone first
+- text: 2. Make your bed in one minute
+- text: 3. Drink a glass of water
+- text: 4. Get some daylight early
+- text: 5. Do the hardest task first

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Every Rep Is a Vote
+description: |-
+  Each small action is a vote for the kind of person you're becoming.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [identity, habits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Every rep is a *vote*.
+  query: weightlifting
+- text: Every page you read is a *vote*.
+  query: open book
+- text: Every early alarm is a *vote*.
+  query: alarm clock
+- text: For the person you're *becoming*.
+  query: man looking at mirror
+- text: You don't need every vote. Just the *majority*.
+  query: running
+- text: Keep *voting*.
+  query: sunrise

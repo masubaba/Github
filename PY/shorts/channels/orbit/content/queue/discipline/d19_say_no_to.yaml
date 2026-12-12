@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Things Disciplined People Say No To
+description: |-
+  Saying no to small things makes room for the big ones.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [boundaries, discipline, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark city night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Learn to say
+  highlight: no to these
+- text: 1. 'Just one more episode'
+- text: 2. Plans that wreck your sleep
+- text: 3. Checking your phone every minute
+- text: 4. Quitting on day three
+- text: Every no is a yes to your goal

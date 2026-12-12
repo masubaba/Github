@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The Lonely Phase of Getting Better
+description: |-
+  When you start changing, not everyone will understand. That's often part of growth.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [growth, change, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Getting better can feel *lonely*.
+  query: man walking alone
+- text: You say no to plans. You leave *early*.
+  query: night city
+- text: Some people won't *understand*.
+  query: crowd of people
+- text: That doesn't mean you're *wrong*.
+  query: man looking at horizon
+- text: It means you're *changing*.
+  query: sunrise
+- text: The right people will *catch up*.
+  query: friends running

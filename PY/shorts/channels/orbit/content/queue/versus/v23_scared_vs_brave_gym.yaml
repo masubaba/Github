@@ -1,0 +1,67 @@
+mode: versus
+title: 'Scared vs Brave: The First Day at the Gym'
+description: |-
+  Both were nervous. Only one walked in anyway.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gym anxiety, beginner gym, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Scared
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Everyone will stare.
+    2: Maybe next month.
+- name: Brave
+  color: '#FFB020'
+  counts:
+  - 1
+  - 20
+  - 70
+  - 250
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Nervous. Going anyway.
+    2: Nobody even looked.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Both are nervous.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Nobody's watching that closely.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Sessions trained:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

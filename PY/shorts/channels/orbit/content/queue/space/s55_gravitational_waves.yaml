@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Space Itself Can Ripple 🌊
+description: |-
+  In 2015, LIGO detected gravitational waves from two black holes merging about 1.3 billion light-years away. The discovery won the 2017 Nobel Prize in Physics.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [gravitational waves, black holes, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Space itself can *ripple*.
+  query: water ripples
+- text: Einstein predicted it about a century *ago*.
+  query: math equations
+- text: In 2015, detectors finally *felt* one.
+  query: laboratory
+- text: It came from two black holes *merging*.
+  query: black hole
+- text: About *1.3 billion* light-years away.
+  query: deep space
+- text: The discovery won a *Nobel* Prize.
+  query: gold medal
+- text: Follow for more *space* facts.
+  query: stars night sky

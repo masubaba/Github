@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Comfort Zone Is Quietly Costing You
+description: |-
+  Comfort feels safe, but staying there too long has a price. Growth lives a little past it.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [comfort zone, growth mindset, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your comfort zone feels *safe*.
+  query: cozy room
+- text: But it's quietly *expensive*.
+  query: man scrolling phone
+- text: It costs you the body you *wanted*.
+  query: gym
+- text: The skills you *meant* to learn.
+  query: books
+- text: The person you could have *become*.
+  query: mountain climber
+- text: You don't need a giant leap. Just one *step* past it.
+  query: first step
+- text: Every day. That's how you *grow*.
+  query: sunrise

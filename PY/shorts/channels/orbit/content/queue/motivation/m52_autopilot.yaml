@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Are You Living on Autopilot?
+description: |-
+  Wake, scroll, work, scroll, sleep. Take back control of one part of your day.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [autopilot, intentional living, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Wake up. Scroll. Work. Scroll. *Sleep*.
+  query: smartphone scrolling night
+- text: Repeat for *years*.
+  query: time lapse city
+- text: That's not a life. That's *autopilot*.
+  query: highway traffic
+- text: Take back *one* part of your day.
+  query: man walking park
+- text: One hour that's truly *yours*.
+  query: man reading book
+- text: Then take back *another*.
+  query: sunrise

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: 'Max Q: The Moment of Most Pressure 🚀'
+description: |-
+  During launch, rockets pass through 'Max Q', the point of maximum aerodynamic pressure. Engineers often throttle down to get through it safely.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [rocket launch, pressure, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Every rocket launch has a *dangerous* moment.
+  query: rocket launch
+- text: Engineers call it '*Max Q*'.
+  query: rocket launch smoke
+- text: The point of maximum *pressure* on the rocket.
+  query: rocket launch fire
+- text: Many rockets ease off the throttle to get *through* it.
+  query: control room screens
+- text: Then they speed up toward *space*.
+  query: earth from space
+- text: Under pressure? Ease off. Survive it. Then *accelerate*.
+  query: sunrise

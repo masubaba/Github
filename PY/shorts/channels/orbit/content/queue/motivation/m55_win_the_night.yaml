@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Tomorrow Is Won the Night Before
+description: |-
+  A good morning starts the evening before: plan, prepare and sleep on time.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [night routine, preparation, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Tomorrow is won the night *before*.
+  query: night city window
+- text: Clothes ready. Bag *packed*.
+  query: gym bag
+- text: Top three tasks *written*.
+  query: notebook writing
+- text: Phone away. Lights *off*.
+  query: dark bedroom
+- text: You wake up with the decisions already *made*.
+  query: sunrise window
+- text: All that's left is to *execute*.
+  query: running sunrise

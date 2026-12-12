@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: A Planet Where It May Rain Iron 🌧️
+description: |-
+  On the exoplanet WASP-76b, the day side is so hot that iron vaporizes. Scientists think it may condense and fall as iron rain on the cooler night side.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [exoplanets, wasp-76b, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: There's a planet where it may rain *iron*.
+  query: rain closeup
+- text: Astronomers call it *WASP-76b*.
+  query: planet in space
+- text: Its day side is hot enough to turn iron into *vapor*.
+  query: molten metal
+- text: Winds carry it to the cooler night *side*.
+  query: storm clouds lightning
+- text: There, it may fall as iron *rain*.
+  query: dark rain
+- text: Follow for more *space* facts.
+  query: stars night sky

@@ -1,0 +1,66 @@
+mode: versus
+title: 0% vs 1% Better Every Day
+description: |-
+  Doing nothing keeps you the same. A little every day compounds.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [1 percent better, compound effect, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: 0% Better
+  color: '#FF5A6E'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    1: Same as last month.
+    3: Same as last year.
+- name: 1% Better
+  color: '#7FD4FF'
+  counts:
+  - 1
+  - 35
+  - 120
+  - 365
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.1
+  bubbles:
+    2: A little more.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Tiny difference.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Small steps add up.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+  caption: Which line are you on?
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

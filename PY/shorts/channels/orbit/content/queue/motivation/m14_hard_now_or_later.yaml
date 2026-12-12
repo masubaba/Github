@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Hard Now or Hard Later. Pick One.
+description: |-
+  Most things are hard either way. You get to choose when you pay the price.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [choices, hard work, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Life is *hard* either way.
+  query: storm clouds
+- text: Training is hard. Being out of shape is *hard*.
+  query: gym
+- text: Studying is hard. Regret is *hard*.
+  query: books
+- text: Saving is hard. Being broke is *hard*.
+  query: coins
+- text: You don't get to skip the hard. You pick *which* one.
+  query: two roads
+- text: Pick the hard that *builds* you.
+  query: mountain climb

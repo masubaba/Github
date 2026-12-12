@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules of Mental Toughness
+description: |-
+  Simple rules for staying steady when things get hard.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [mental toughness, resilience, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: storm ocean
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules of
+  highlight: mental toughness
+- text: 1. Control what you can, drop the rest
+- text: 2. Feel it, then keep going
+- text: 3. Do hard things on purpose
+- text: 4. Don't decide when you're upset
+- text: 5. Ask for help when you need it

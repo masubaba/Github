@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: She Noticed What Others Missed 🔭
+description: |-
+  In 1967, Jocelyn Bell Burnell noticed a tiny odd mark in miles of chart paper. It led to the discovery of pulsars.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [jocelyn bell burnell, attention to detail, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 1967, a student checked miles of *data* by hand.
+  query: paper charts
+- text: Her name was Jocelyn Bell *Burnell*.
+  query: radio telescope
+- text: She noticed a tiny, odd *mark*.
+  query: magnifying glass
+- text: Most would have *ignored* it.
+  query: desk papers
+- text: It led to the discovery of *pulsars*.
+  query: bright star space
+- text: Small details matter. *Pay* attention.
+  query: sunrise

@@ -1,0 +1,68 @@
+mode: versus
+title: 'Busy vs Focused: Who Gets More Done?'
+description: |-
+  Busy answered every message. Focused finished the one thing that mattered.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [productivity, focus, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Busy
+  color: '#FFB020'
+  counts:
+  - 10
+  - 30
+  - 60
+  - 90
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.8
+  bubbles:
+    0: Replying to emails
+    2: So busy today!
+- name: Focused
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.8
+  bubbles:
+    1: One thing at a time.
+  winner: true
+stages:
+- title: MONDAY
+  seconds: 5.5
+  caption: Same 8 hours.
+  caption_color: '#E9EEFF'
+- title: WEEK 4
+  seconds: 5.5
+  caption: Busy feels productive.
+  caption_color: '#FFB020'
+- title: WEEK 14
+  seconds: 5.5
+  caption: Focused is productive.
+  caption_color: '#5BE38C'
+- title: WEEK 52
+  seconds: 5.5
+  caption: 'Real work finished:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

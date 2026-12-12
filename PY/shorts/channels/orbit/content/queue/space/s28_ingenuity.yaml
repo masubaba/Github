@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The First Helicopter on Another Planet 🚁
+description: |-
+  NASA's Ingenuity helicopter made the first powered flight on another planet on Mars in April 2021. Planned for up to five flights, it flew 72 times.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [ingenuity, mars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Humans flew a helicopter on *Mars*.
+  query: mars
+- text: It was called *Ingenuity*.
+  query: drone flying desert
+- text: Its first flight was in April *2021*.
+  query: mars surface
+- text: It was planned for up to *five* flights.
+  query: red desert dunes
+- text: It ended up flying *72* times.
+  query: drone flying desert
+- text: Follow for more *space* facts.
+  query: stars

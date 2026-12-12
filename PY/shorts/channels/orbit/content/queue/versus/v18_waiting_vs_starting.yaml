@@ -1,0 +1,63 @@
+mode: versus
+title: Waiting for Motivation vs Starting Anyway
+description: |-
+  Motivation usually shows up after you start, not before.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [motivation, start now, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Waiting
+  color: '#FFB020'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Waiting to feel it
+    3: Still waiting...
+- name: Starting
+  color: '#7FD4FF'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1825
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Don't feel it. Go.
+    2: Now I feel it.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Motivation follows action.
+  caption_color: '#7FD4FF'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,69 @@
+mode: versus
+title: 'Fixed Mindset vs Growth Mindset: Learning a Skill'
+description: |-
+  'I'm just not good at this' versus 'I'm not good at this yet'.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [growth mindset, learning, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Fixed
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 5
+  - 5
+  - 5
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.8
+  bubbles:
+    0: I'm just not smart.
+    1: Why even try?
+- name: Growth
+  color: '#5BE38C'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1800
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Not good... yet.
+    2: Getting it now.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same hard book.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+  caption: 'One word makes the difference:'
+  caption_color: '#E9EEFF'
+- title: DAY 100
+  seconds: 5.5
+  caption: '''Yet.'''
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Pages understood:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

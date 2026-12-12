@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: It Took a Planet-Sized Team to See a Black Hole 🕳️
+description: |-
+  The Event Horizon Telescope linked radio telescopes around the world to act like one Earth-sized telescope, producing the first black hole image in 2019.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [black hole, teamwork, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: No single telescope could see a black *hole*.
+  query: radio telescope
+- text: So scientists linked telescopes across the *world*.
+  query: earth from space
+- text: Together, they worked like one Earth-sized *dish*.
+  query: satellite dish
+- text: In 2019, we saw a black hole for the first *time*.
+  query: black hole
+- text: Some goals need a *team*.
+  query: teamwork
+- text: Don't be too proud to *ask*.
+  query: sunrise

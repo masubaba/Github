@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: 4 Signs You're Becoming More Disciplined
+description: |-
+  Small signs your discipline is growing, even if you can't see big results yet.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [signs, growth, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: sunrise mountain
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: 4 signs you're
+  highlight: getting stronger
+- text: 1. You start even when you don't feel like it
+- text: 2. Bad days don't erase your progress
+- text: 3. You need fewer reminders
+- text: 4. Your excuses sound weaker to you
+- text: Keep going. It's working

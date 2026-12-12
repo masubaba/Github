@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Discipline Is Self-Respect
+description: |-
+  Keeping promises to yourself is a form of self-respect. Every kept promise builds trust in yourself.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [self respect, self worth, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Discipline isn't a *punishment*. Not at all.
+  query: man looking at mirror
+- text: It's a form of *self-respect*.
+  query: sunrise
+- text: Every time you keep a promise to yourself...
+  query: man running
+- text: you start to *trust* yourself more.
+  query: mountain top
+- text: Every time you break one, that trust gets *weaker*.
+  query: rain window
+- text: Keep small promises. *Daily*.
+  query: notebook checklist
+- text: That's how you become someone you *believe*.
+  query: man silhouette sunset

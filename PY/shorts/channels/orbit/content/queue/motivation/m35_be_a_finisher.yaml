@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Be the Person Who Finishes
+description: |-
+  Starting is exciting. Finishing is rare. Be the person who finishes what they start.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [finish what you start, discipline, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Anyone can *start*.
+  query: starting line track
+- text: Starting is *exciting*.
+  query: fireworks
+- text: The middle is boring. The end is *hard*.
+  query: empty road
+- text: That's why most things never get *finished*.
+  query: unfinished building
+- text: Be the *rare* one.
+  query: man running alone
+- text: Finish the set. The book. The *plan*.
+  query: finish line

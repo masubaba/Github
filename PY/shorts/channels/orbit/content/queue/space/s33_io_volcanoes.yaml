@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Most Volcanic Place in the Solar System 🌋
+description: |-
+  Io, a moon of Jupiter, is the most volcanically active body in the Solar System, with hundreds of active volcanoes driven by Jupiter's gravity.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [io, jupiter, volcanoes, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The most volcanic place in the Solar System isn't *Earth*.
+  query: volcano eruption
+- text: It's *Io*, a moon of Jupiter.
+  query: jupiter
+- text: It has *hundreds* of active volcanoes.
+  query: lava flow
+- text: Jupiter's gravity squeezes it like a *stress* ball.
+  query: volcano
+- text: That squeezing *heats* its insides.
+  query: lava
+- text: Follow for more *space* facts.
+  query: stars night sky

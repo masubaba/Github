@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: It Might Rain Diamonds on Neptune 💎
+description: |-
+  Scientists think that deep inside Neptune and Uranus, extreme pressure may squeeze carbon into diamonds that sink like rain. Lab experiments support the idea.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [neptune, uranus, diamonds, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: It might rain *diamonds* on Neptune.
+  query: diamond sparkle
+- text: Deep inside, the pressure is *extreme*.
+  query: neptune planet
+- text: Scientists think carbon may get squeezed into *diamonds*.
+  query: diamond
+- text: Then they could sink like *rain*.
+  query: rain closeup
+- text: Lab experiments *support* the idea.
+  query: laboratory
+- text: Follow for more *space* facts.
+  query: stars night sky

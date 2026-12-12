@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: 'Don''t Waste Your Weekend: 5 Rules'
+description: |-
+  Rest on the weekend without losing your momentum.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [weekend, routine, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: city morning
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Weekend rules to
+  highlight: keep momentum
+- text: 1. Wake up within an hour of normal
+- text: 2. Move your body at least once
+- text: 3. Rest on purpose, not by accident
+- text: 4. Plan your Monday on Sunday
+- text: 5. Enjoy it without guilt

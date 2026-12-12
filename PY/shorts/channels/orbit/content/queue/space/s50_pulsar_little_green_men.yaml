@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Signal Nicknamed 'Little Green Men' 👽
+description: |-
+  In 1967, Jocelyn Bell Burnell found a strangely regular radio signal. It was jokingly labeled LGM-1, for 'little green men'. It turned out to be the first pulsar.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [pulsar, jocelyn bell burnell, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: In 1967, scientists found a strange radio *signal*.
+  query: radio telescope
+- text: It pulsed with near-perfect *timing*.
+  query: clock ticking
+- text: They jokingly called it 'Little Green *Men*'.
+  query: alien
+- text: Jocelyn Bell Burnell had *spotted* it.
+  query: telescope
+- text: 'It was the first *pulsar*: a spinning dead star.'
+  query: bright star space
+- text: Follow for more *space* facts.
+  query: stars night sky

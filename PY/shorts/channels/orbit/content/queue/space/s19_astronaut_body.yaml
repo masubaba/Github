@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Astronauts Get Taller in Space 📏
+description: |-
+  In microgravity, the spine can stretch, making astronauts temporarily up to about 3% taller. Without gravity, muscles and bones weaken, so ISS crews exercise around two hours a day.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [astronauts, human body, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Astronauts get *taller* in space.
+  query: astronaut
+- text: Without gravity, the spine can *stretch*.
+  query: space station
+- text: Up to about *3%* taller, but only for a while.
+  query: measuring tape
+- text: Muscles and bones also get *weaker* up there.
+  query: astronaut floating
+- text: So crews exercise around *two* hours a day.
+  query: treadmill
+- text: Follow for more *space* facts.
+  query: earth from space

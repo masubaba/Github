@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: The Farthest Thing You Can See With Your Eyes 👁️
+description: |-
+  The Andromeda Galaxy is about 2.5 million light-years away and, under dark skies, is visible to the naked eye. It's moving toward us at roughly 110 km per second.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [andromeda, galaxy, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This is the farthest thing most people can see with bare *eyes*.
+  query: andromeda galaxy
+- text: It's called the *Andromeda* Galaxy.
+  query: galaxy
+- text: It's about *2.5 million* light-years away.
+  query: stars
+- text: Under dark skies, it looks like a faint *smudge*.
+  query: night sky
+- text: Its light left it before modern humans *existed*.
+  query: milky way
+- text: And it's moving toward us at about *110 km* per second.
+  query: galaxy
+- text: Follow for more *space* facts.
+  query: stars

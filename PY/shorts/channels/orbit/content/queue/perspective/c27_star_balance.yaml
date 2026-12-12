@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Stars Survive by Balance ⭐
+description: |-
+  A star stays stable because the outward push from fusion in its core balances the inward pull of gravity.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [stars, balance, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Every star is in a constant *fight*.
+  query: bright star space
+- text: Gravity pulls it *inward*.
+  query: galaxy
+- text: Energy from its core pushes *outward*.
+  query: sun
+- text: As long as they balance, the star *shines*.
+  query: sun rays
+- text: Push hard. Rest well. Keep the *balance*.
+  query: man meditating
+- text: That's how you shine for a *long* time.
+  query: stars

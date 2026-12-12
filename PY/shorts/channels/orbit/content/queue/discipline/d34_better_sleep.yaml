@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Simple Habits for Better Sleep 😴
+description: |-
+  Well-known sleep habits: a regular schedule, a dark and cool room, less caffeine late in the day and fewer screens before bed. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [sleep, sleep tips, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm bedroom night
+  label: RECOVERY
+  accent: '0xFF3B3B'
+scenes:
+- text: Habits for
+  highlight: better sleep
+- text: 1. Same bedtime, even on weekends
+- text: 2. Keep your room dark and cool
+- text: 3. No caffeine late in the day
+- text: 4. Screens away before bed
+- text: 5. Get daylight in the morning

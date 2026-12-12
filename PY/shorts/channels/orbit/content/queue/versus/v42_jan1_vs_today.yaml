@@ -1,0 +1,67 @@
+mode: versus
+title: Starting January 1st vs Starting Today
+description: |-
+  Why wait for a new year? One started in December and was weeks ahead.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [new year resolution, start today, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Jan 1st Starter
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 20
+  - 20
+  states:
+  - 'off'
+  - 'off'
+  - 'on'
+  - 'off'
+  speed: 1.4
+  bubbles:
+    0: New year, new me.
+    2: OK, starting now!
+    3: Next year then.
+- name: Today Starter
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 200
+  - 450
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Why wait?
+  winner: true
+stages:
+- title: DEC 12
+  seconds: 5.5
+  caption: 'Push-ups done:'
+  caption_color: '#E9EEFF'
+- title: DEC 31
+  seconds: 5
+- title: JAN 15
+  seconds: 5.5
+  caption: Motivation had a deadline.
+  caption_color: '#B48CFF'
+- title: ONE YEAR
+  seconds: 5.5
+  caption: The best day is today.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

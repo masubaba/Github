@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Space Is Closer Than Your Goals Feel 🚀
+description: |-
+  Space begins about 100 km up, roughly an hour's drive straight up. Many big goals are closer than they feel.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [space, goals, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Space starts only about *100 km* up.
+  query: earth from space
+- text: Roughly an hour's drive, *straight* up.
+  query: car driving highway
+- text: It feels impossibly *far*.
+  query: night sky
+- text: But it's *closer* than it seems.
+  query: atmosphere from space
+- text: Your goal might be *too*.
+  query: mountain top
+- text: Start driving. *Up*.
+  query: rocket launch

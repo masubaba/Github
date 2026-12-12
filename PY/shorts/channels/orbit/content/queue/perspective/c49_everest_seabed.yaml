@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Top of Everest Was Once the Seafloor ⛰️
+description: |-
+  Rocks near the summit of Mount Everest contain fossils of sea creatures. They formed on an ancient seafloor and were pushed up as India collided with Asia.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [everest, rise, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The top of Everest was once the *seafloor*.
+  query: mount everest
+- text: Rocks near the summit hold fossils of sea *creatures*.
+  query: fossil
+- text: Continents collided and pushed them *up*.
+  query: mountains
+- text: From the bottom of the sea to the top of the *world*.
+  query: mountain top sunrise
+- text: Where you start isn't where you *end*.
+  query: man climbing mountain
+- text: So *rise*.
+  query: sunrise mountain

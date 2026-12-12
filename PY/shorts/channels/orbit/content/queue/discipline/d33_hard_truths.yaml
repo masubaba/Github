@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Hard Truths Nobody Tells You
+description: |-
+  A few honest truths about progress and discipline.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [hard truths, life lessons, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark city night
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Hard truths
+  highlight: nobody tells you
+- text: 1. Nobody is coming to save you
+- text: 2. Motivation won't show up daily
+- text: 3. Results take longer than you want
+- text: 4. Comfort can quietly hold you back
+- text: 5. You can start today

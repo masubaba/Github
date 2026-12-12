@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Moon Has Lakes, But Not of Water 🌕
+description: |-
+  Titan facts: Saturn's largest moon has a thick atmosphere and lakes of liquid methane and ethane. The Huygens probe landed there in 2005.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [titan, saturn, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This moon has lakes, but not of *water*.
+  query: lake
+- text: Titan is Saturn's *largest* moon.
+  query: saturn
+- text: Its lakes are liquid *methane* and ethane.
+  query: dark lake
+- text: It has a thicker atmosphere than *Earth*.
+  query: fog landscape
+- text: A probe called Huygens landed there in *2005*.
+  query: spacecraft
+- text: Follow for more *space* facts.
+  query: night sky

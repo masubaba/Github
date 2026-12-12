@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Even Standing Still, You're Racing Through Space 🌌
+description: |-
+  Our Solar System orbits the center of the Milky Way at roughly 220 to 230 km per second.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [milky way, progress, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Even sitting still, you're *racing* through space.
+  query: milky way
+- text: Our Solar System orbits the galaxy's *center*.
+  query: galaxy
+- text: At roughly *220 km* every second.
+  query: light trails
+- text: You can't feel it at *all*.
+  query: calm field
+- text: Some progress is like that.
+  query: man walking road
+- text: Invisible. But *real*.
+  query: sunrise

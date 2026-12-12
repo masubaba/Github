@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Saturn Facts That Sound Fake 🪐
+description: |-
+  Saturn facts: its average density is lower than water, its rings are mostly ice and in many places only tens of meters thick, and it has more known moons than any other planet.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [saturn, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Saturn facts that sound *fake*.
+  query: saturn
+- text: Its average density is *lower* than water's.
+  query: water closeup
+- text: Its rings are mostly made of *ice*.
+  query: ice closeup
+- text: They're huge, but often just tens of meters *thick*.
+  query: saturn rings space
+- text: Saturn has more known *moons* than any other planet.
+  query: moon
+- text: Follow for more *space* facts.
+  query: night sky

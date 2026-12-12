@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Universe Is Bigger Than Its Age Suggests 🌌
+description: |-
+  The universe is about 13.8 billion years old, but because space has been expanding, the observable universe is about 93 billion light-years across.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [universe, cosmology, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: The universe is about *13.8 billion* years old.
+  query: galaxy
+- text: So it should be 13.8 billion light-years *wide*, right?
+  query: stars
+- text: Nope. Space itself has been *expanding*.
+  query: universe galaxies space
+- text: The observable universe is about *93 billion* light-years across.
+  query: galaxies
+- text: And that's only the part we can *see*.
+  query: deep space
+- text: Follow for more *space* facts.
+  query: night sky

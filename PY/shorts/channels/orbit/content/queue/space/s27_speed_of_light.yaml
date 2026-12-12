@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Light Could Circle Earth 7 Times in a Second ⚡
+description: |-
+  Light travels about 300,000 km per second: around Earth about 7.5 times in one second and to the Moon in about 1.3 seconds.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [speed of light, physics, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Light could circle Earth about *7.5* times in one second.
+  query: light beam dark
+- text: It moves about *300,000* km per second.
+  query: laser light beam
+- text: Light from the Moon reaches us in about *1.3* seconds.
+  query: moon
+- text: From the Sun, about *8* minutes.
+  query: sun
+- text: Nothing with mass can reach that *speed*.
+  query: galaxy
+- text: Follow for more *space* facts.
+  query: stars

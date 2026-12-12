@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Space Is Only About 100 km Away 🚗
+description: |-
+  The Kármán line, a common boundary of space, is about 100 km up. That's roughly an hour's drive, if you could drive straight up.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [karman line, space, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Space is closer than you *think*.
+  query: earth from space
+- text: A common boundary is about *100 km* up.
+  query: atmosphere from space
+- text: It's called the Kármán *line*.
+  query: blue sky clouds
+- text: If you could drive straight up, that's about an *hour*.
+  query: car driving highway
+- text: Getting fast enough to *stay* there is the hard part.
+  query: rocket launch
+- text: Follow for more *space* facts.
+  query: stars night sky

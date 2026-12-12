@@ -1,0 +1,66 @@
+mode: versus
+title: 'Quitter vs Finisher: The 100-Day Challenge'
+description: |-
+  Both started the same 100-day challenge. Only one finished.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [100 day challenge, finish what you start, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: pushup
+tempo: 0.9
+lanes:
+- name: Quitter
+  color: '#FF5A6E'
+  counts:
+  - 20
+  - 60
+  - 60
+  - 60
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.0
+  bubbles:
+    2: This is boring.
+- name: Finisher
+  color: '#5BE38C'
+  counts:
+  - 20
+  - 600
+  - 1500
+  - 2000
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Boring is fine.
+    3: Day 100. Done.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 100-day push-up challenge.
+  caption_color: '#E9EEFF'
+- title: DAY 3
+  seconds: 5
+- title: DAY 50
+  seconds: 5.5
+  caption: The boring middle.
+  caption_color: '#FFB020'
+- title: DAY 100
+  seconds: 5.5
+  caption: Finishers are rare.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

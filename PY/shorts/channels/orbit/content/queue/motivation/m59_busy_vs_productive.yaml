@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Busy Isn't the Same as Productive
+description: |-
+  Being busy feels like progress. Being productive actually is.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [productivity, focus, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Busy isn't the same as *productive*.
+  query: busy office
+- text: Busy is answering every *message*.
+  query: smartphone notifications
+- text: Productive is finishing the *important* thing.
+  query: man writing notebook
+- text: Busy feels like *progress*.
+  query: running treadmill
+- text: Productive *is* progress.
+  query: mountain climb
+- text: Do less. Finish *more*.
+  query: sunrise

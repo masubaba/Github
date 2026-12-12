@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Storm Couldn't Stop This Rover 🤖
+description: |-
+  During the 2018 global dust storm on Mars, solar-powered Opportunity went silent, but nuclear-powered Curiosity kept working because its power came from inside.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [curiosity rover, resilience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: In 2018, a dust storm covered all of *Mars*.
+  query: dust storm
+- text: One rover ran on *sunlight*.
+  query: solar panels
+- text: It went *silent*.
+  query: mars rover
+- text: Another rover had its own *power* source inside.
+  query: mars surface
+- text: Curiosity kept *working*.
+  query: red desert dunes
+- text: Don't rely on sunny days. Build power *inside*.
+  query: man training alone

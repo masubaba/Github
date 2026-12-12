@@ -1,0 +1,65 @@
+mode: versus
+title: Watching Tutorials vs Actually Building
+description: |-
+  One watched 500 tutorials. One built 50 small projects.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [learning, tutorial hell, coding, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Watching
+  color: '#B48CFF'
+  counts:
+  - 5
+  - 100
+  - 300
+  - 500
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.6
+  bubbles:
+    1: One more tutorial.
+    3: Can't build alone.
+- name: Building
+  color: '#5BE38C'
+  counts:
+  - 1
+  - 5
+  - 15
+  - 50
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    1: It broke. Learned.
+    3: Shipped 50 projects.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Tutorials vs projects:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Doing teaches more.
+  caption_color: '#5BE38C'
+- title: DAY 365
+  seconds: 5.5
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

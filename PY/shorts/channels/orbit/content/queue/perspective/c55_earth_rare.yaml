@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: You Live on the Only Known Planet With Life 🌍
+description: |-
+  Out of thousands of known planets, Earth is still the only place where we know life exists.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [earth, gratitude, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Thousands of planets have been *found*.
+  query: planet in space
+- text: Earth is still the only one known to have *life*.
+  query: earth from space
+- text: Water. Air. The right *distance*.
+  query: ocean waves
+- text: You're living somewhere *rare*.
+  query: forest sunlight
+- text: Every sunrise here is something no other known world *has*.
+  query: sunrise ocean
+- text: Don't waste your days *here*.
+  query: sunrise

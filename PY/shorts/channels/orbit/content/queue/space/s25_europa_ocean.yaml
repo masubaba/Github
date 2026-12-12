@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: This Moon May Have More Water Than Earth 🌊
+description: |-
+  Europa facts: under its icy shell, Jupiter's moon Europa likely hides a salty ocean that may hold about twice as much water as all of Earth's oceans. NASA's Europa Clipper is on its way.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [europa, jupiter, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: This moon may have more water than *Earth*.
+  query: ice closeup
+- text: Europa is one of Jupiter's *moons*.
+  query: jupiter
+- text: Under its icy shell, there's likely a salty *ocean*.
+  query: ocean
+- text: It may hold about *twice* as much water as Earth's oceans.
+  query: deep sea
+- text: NASA's Europa Clipper is on its *way*.
+  query: rocket launch
+- text: Follow for more *space* facts.
+  query: stars

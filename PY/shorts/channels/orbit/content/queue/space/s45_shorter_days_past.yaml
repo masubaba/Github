@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Earth's Days Used to Be Shorter ⏰
+description: |-
+  Around 400 million years ago, a day on Earth lasted only about 22 hours. The Moon's tides have been slowly braking Earth's spin.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [earth, time, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Days on Earth used to be *shorter*.
+  query: time lapse sky
+- text: About 400 million years ago, a day lasted about *22* hours.
+  query: ancient fossils
+- text: Fossil corals helped show *this*.
+  query: coral reef
+- text: The Moon's tides slowly *brake* Earth's spin.
+  query: ocean waves
+- text: So days keep getting a tiny bit *longer*.
+  query: clock ticking
+- text: Follow for more *space* facts.
+  query: stars night sky

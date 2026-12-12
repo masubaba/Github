@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Rules for Better Self-Talk
+description: |-
+  How you talk to yourself shapes how you act.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [self talk, mental health, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: calm lake sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Rules for better
+  highlight: self-talk
+- text: 1. Talk to yourself like a friend
+- text: 2. Replace 'I can't' with 'not yet'
+- text: 3. Focus on what you can control
+- text: 4. Remember past wins
+- text: 5. Mistakes are lessons, not labels

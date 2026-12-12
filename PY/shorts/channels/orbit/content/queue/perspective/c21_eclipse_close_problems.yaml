@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Why Small Problems Look So Big 🌑
+description: |-
+  The Sun is about 400 times wider than the Moon, but also about 400 times farther away, so the Moon can cover it in a total eclipse.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [eclipse, perspective, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Sun is about *400* times wider than the Moon.
+  query: sun
+- text: But it's also about 400 times *farther* away.
+  query: moon
+- text: So during an eclipse, the Moon *covers* it.
+  query: solar eclipse
+- text: A small thing, held close, can block the whole *sky*.
+  query: solar eclipse
+- text: Problems work the *same* way.
+  query: man thinking
+- text: Step back. It's smaller than it *looks*.
+  query: sunrise

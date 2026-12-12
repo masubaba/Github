@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Small Changes Move Worlds 🌙
+description: |-
+  The Moon drifts about 3.8 cm away from Earth every year. Tiny changes, repeated long enough, add up.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [moon, consistency, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Moon moves about *3.8 cm* away every year.
+  query: moon
+- text: About as fast as your *fingernails* grow.
+  query: hand closeup nails
+- text: Too small to *notice*.
+  query: night sky
+- text: But over millions of years, it *adds up*.
+  query: time lapse moon
+- text: Your habits work the *same* way.
+  query: notebook
+- text: Tiny changes. Repeated. *Huge* result.
+  query: sunrise

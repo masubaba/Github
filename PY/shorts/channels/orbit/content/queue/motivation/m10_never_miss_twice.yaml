@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: The One Rule That Saves Your Habits
+description: |-
+  Missing once is human. Missing twice starts a new pattern. Get back on track the very next day.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [habits, consistency, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: You *will* miss a day. Everyone does.
+  query: rain window
+- text: Missing once is *human*.
+  query: man resting
+- text: Missing twice is the start of a new *habit*.
+  query: couch phone
+- text: 'So here''s the rule: never miss *twice*.'
+  query: calendar
+- text: Skipped the gym today? Go *tomorrow*.
+  query: gym
+- text: Even if it's short. Even if it's *ugly*.
+  query: push ups
+- text: One bad day doesn't *ruin* you. Two might.
+  query: sunrise running

@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: How to Stop Procrastinating Today
+description: |-
+  Simple tricks to start when you don't want to: shrink the task, use the 2-minute rule and remove distractions.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [procrastination, productivity, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk night lamp
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: How to stop
+  highlight: procrastinating
+- text: 1. Make the task embarrassingly small
+- text: 2. If it takes 2 minutes, do it now
+- text: 3. Put your phone in another room
+- text: 4. Set a 10-minute timer and begin
+- text: Starting is the hardest part

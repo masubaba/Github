@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Our Closest Star Neighbor Is a Triple System ⭐
+description: |-
+  Alpha Centauri is a system of three stars about 4.2 to 4.4 light-years away. Proxima Centauri, a small red dwarf, is the closest star to the Sun.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [alpha centauri, stars, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Our closest star neighbor is actually *three* stars.
+  query: stars night sky
+- text: It's called *Alpha Centauri*.
+  query: bright star space
+- text: Two stars are similar to our *Sun*.
+  query: sun
+- text: The third, *Proxima*, is a small red dwarf.
+  query: red star
+- text: Proxima is the closest star to the Sun, about *4.2* light-years.
+  query: deep space
+- text: Follow for more *space* facts.
+  query: milky way

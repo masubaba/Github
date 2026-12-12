@@ -1,0 +1,64 @@
+mode: versus
+title: Distracted by Drama vs Focused on Goals
+description: |-
+  Drama is loud. Goals are quiet. Choose where your attention goes.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [focus, drama, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Drama
+  color: '#FF5A6E'
+  counts:
+  - 5
+  - 5
+  - 5
+  - 5
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.6
+  bubbles:
+    0: Did you see that?!
+    2: Group chat is wild.
+- name: Focus
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    2: Muted the chat.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+  caption: Attention is limited.
+  caption_color: '#E9EEFF'
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Pages read:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Body Is a Record of Your Habits
+description: |-
+  Your energy, posture and strength mostly reflect what you do every day.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [fitness, habits, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your body is a *record*.
+  query: man looking at mirror
+- text: Of how you *sleep*.
+  query: bed
+- text: Of how you *move*.
+  query: running
+- text: Of what you do *daily*, not occasionally.
+  query: calendar
+- text: Don't like the record? *Change* the habits.
+  query: gym
+- text: It starts writing a new story *today*.
+  query: sunrise

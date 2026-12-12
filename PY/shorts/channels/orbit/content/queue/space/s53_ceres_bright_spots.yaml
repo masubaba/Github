@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: The Mystery Bright Spots on Ceres ✨
+description: |-
+  Ceres is the largest object in the asteroid belt and a dwarf planet. NASA's Dawn spacecraft found its bright spots were mostly salt deposits.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [ceres, dwarf planet, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Scientists spotted strange bright spots on *Ceres*.
+  query: asteroid space
+- text: Ceres is the biggest object in the asteroid *belt*.
+  query: asteroid belt
+- text: It's a *dwarf* planet.
+  query: planet in space
+- text: NASA's Dawn spacecraft went to take a *look*.
+  query: spacecraft in space
+- text: The spots turned out to be mostly *salt*.
+  query: salt crystals
+- text: Follow for more *space* facts.
+  query: stars night sky

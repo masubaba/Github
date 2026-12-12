@@ -1,0 +1,64 @@
+mode: versus
+title: Snoozer vs First-Alarm Riser
+description: |-
+  Five snoozes a day adds up. One got up on the first alarm.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [wake up early, snooze, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Snoozer
+  color: '#B48CFF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: 5 more minutes...
+    1: Late again.
+- name: First Alarm
+  color: '#FFB020'
+  counts:
+  - 1
+  - 30
+  - 100
+  - 365
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Up. Shoes. Out.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: 'Morning runs:'
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: Win the first decision.
+  caption_color: '#FFB020'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

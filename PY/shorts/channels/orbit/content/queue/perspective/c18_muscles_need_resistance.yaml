@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Why Astronauts Lose Muscle in Space 💪
+description: |-
+  In microgravity, muscles and bones weaken because they don't fight gravity. ISS crews exercise around two hours a day to stay strong.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [astronauts, strength, resistance, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Astronauts lose muscle in *space*.
+  query: astronaut floating
+- text: No gravity means nothing to *push* against.
+  query: space station
+- text: So muscles and bones get *weaker*.
+  query: earth from space
+- text: They train about *two* hours a day to stay strong.
+  query: treadmill
+- text: Strength always needs *resistance*.
+  query: weightlifting
+- text: Your hard days aren't against you. They're *building* you.
+  query: gym

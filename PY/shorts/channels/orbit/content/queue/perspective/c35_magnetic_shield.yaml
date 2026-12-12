@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Earth Has an Invisible Shield 🛡️
+description: |-
+  Earth's magnetic field helps protect us from charged particles streaming from the Sun. Healthy boundaries protect you too.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [magnetic field, boundaries, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Earth has an invisible *shield*.
+  query: earth from space
+- text: Its magnetic field deflects particles from the *Sun*.
+  query: sun
+- text: Without it, life here would be much *harder*.
+  query: planet in space
+- text: You need a shield *too*.
+  query: man walking alone
+- text: Boundaries. Saying *no*. Protecting your time.
+  query: closed door
+- text: Guard your *energy*.
+  query: northern lights

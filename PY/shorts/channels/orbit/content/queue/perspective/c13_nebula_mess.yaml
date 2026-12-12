@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Stars Are Born in Chaos 🌌
+description: |-
+  Stars form inside nebulae, huge clouds of gas and dust that collapse under gravity. Messy beginnings can create beautiful things.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [nebula, new beginnings, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Stars are born in *chaos*.
+  query: nebula
+- text: Huge, messy clouds of gas and *dust*.
+  query: nebula space
+- text: Gravity slowly pulls them *together*.
+  query: galaxy
+- text: Until something finally *ignites*.
+  query: bright star space
+- text: If your life feels messy right now...
+  query: rain window
+- text: maybe something is *forming*.
+  query: stars

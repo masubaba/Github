@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: You Can't See What's Hidden by Noise 🌌
+description: |-
+  City light hides the Milky Way from more than a third of humanity, according to a 2016 study. Remove the noise and you see what was always there.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [light pollution, milky way, focus, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Milky Way is above you *every* night.
+  query: milky way
+- text: But more than a third of people can't *see* it.
+  query: city lights night
+- text: City light *hides* it.
+  query: city skyline night
+- text: Drive away from the noise, and there it *is*.
+  query: milky way over mountains
+- text: Your focus works the *same* way.
+  query: smartphone notifications
+- text: Cut the noise. See what's *there*.
+  query: starry sky

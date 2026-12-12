@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Habits to Start in Your 20s
+description: |-
+  Habits that pay off for decades if you start early.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [20s, life advice, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: city sunrise
+  label: DISCIPLINE
+  accent: '0xFF3B3B'
+scenes:
+- text: Habits to start
+  highlight: in your 20s
+- text: 1. Train your body regularly
+- text: 2. Save a part of every income
+- text: 3. Read every day
+- text: 4. Protect your sleep
+- text: 5. Learn a valuable skill

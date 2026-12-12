@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Stuck? The Plateau Is Part of the Path
+description: |-
+  Progress is rarely a straight line. Plateaus are normal; keep showing up and adjust patiently.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [plateau, progress, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Feel *stuck*? Good. That's normal.
+  query: mountain plateau
+- text: Progress is never a straight *line*.
+  query: rising graph chart
+- text: It climbs. It stalls. Then it *jumps*.
+  query: running up stairs
+- text: Most people quit in the *flat* part.
+  query: empty road
+- text: Keep showing up. Adjust a *little*.
+  query: gym
+- text: The next jump is closer than it *looks*.
+  query: mountain top

@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Excuses Are Lying to You
+description: |-
+  Excuses feel like reasons. Usually they're just fear in disguise.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [excuses, mindset, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Your excuses are *lying* to you.
+  query: rain window
+- text: '''I''m too busy'' often means ''*not* a priority''.'
+  query: calendar
+- text: '''I''m too tired'' often means ''*not* today''.'
+  query: couch
+- text: '''I''ll start Monday'' means ''*not* yet''.'
+  query: alarm clock
+- text: Be honest with yourself. Then *choose*.
+  query: man looking at mirror
+- text: No excuse ever built anything. *Go*.
+  query: running

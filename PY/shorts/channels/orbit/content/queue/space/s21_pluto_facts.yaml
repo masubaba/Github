@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Pluto Has a Giant Heart 💙
+description: |-
+  Pluto facts: reclassified as a dwarf planet in 2006, photographed up close by New Horizons in 2015, with a huge heart-shaped region, and one orbit takes about 248 years.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [pluto, dwarf planet, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Pluto has a giant *heart*.
+  query: pluto planet
+- text: A huge heart-shaped region on its *surface*.
+  query: planet surface
+- text: We first saw it up close in *2015*.
+  query: spacecraft
+- text: Pluto was reclassified as a dwarf planet in *2006*.
+  query: stars
+- text: One orbit around the Sun takes about *248* years.
+  query: solar system
+- text: Follow for more *space* facts.
+  query: night sky

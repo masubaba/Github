@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Gym Mistakes That Slow Your Progress 🏋️
+description: |-
+  Common gym mistakes to avoid. General information, not medical advice.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [gym mistakes, workout tips, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: gym weights
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Gym mistakes that
+  highlight: slow your progress
+- text: 1. Lifting with your ego, not your form
+- text: 2. Training without a plan
+- text: 3. Skipping your warm-up
+- text: 4. Changing programs every week
+- text: 5. Ignoring sleep

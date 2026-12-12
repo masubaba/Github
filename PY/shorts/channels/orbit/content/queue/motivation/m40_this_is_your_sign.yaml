@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: If You're Seeing This, It's Your Sign
+description: |-
+  This is your reminder to start the thing you keep putting off.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [sign, start now, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: If you're seeing this, it's your *sign*.
+  query: night sky
+- text: Start the thing you keep putting *off*.
+  query: notebook desk
+- text: The workout. The project. The *call*.
+  query: gym
+- text: Not tomorrow. Not *Monday*.
+  query: calendar
+- text: Close this app, and do *five* minutes of it.
+  query: smartphone closing app
+- text: Five minutes. *Go*.
+  query: running sunrise

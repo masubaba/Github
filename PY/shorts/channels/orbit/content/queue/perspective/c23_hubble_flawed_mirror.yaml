@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Hubble Started as a Failure 🔭
+description: |-
+  When Hubble launched in 1990, its main mirror had a tiny flaw and images were blurry. Astronauts fixed it in 1993, and it became one of the most famous telescopes ever.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [hubble, comeback, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Hubble telescope started as a *failure*.
+  query: telescope
+- text: It launched in 1990 with a flawed *mirror*.
+  query: outer space stars
+- text: Its first images were *blurry*.
+  query: blurry city lights bokeh
+- text: In 1993, astronauts *fixed* it in orbit.
+  query: astronaut
+- text: Then it changed how we see the *universe*.
+  query: galaxy
+- text: A bad start is not the *end*.
+  query: sunrise

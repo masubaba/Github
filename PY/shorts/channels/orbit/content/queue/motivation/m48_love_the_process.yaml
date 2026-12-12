@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Fall in Love With the Process
+description: |-
+  If you only love the result, you'll hate most of the journey. Learn to enjoy the daily work.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [process, mindset, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: If you only love the *result*...
+  query: trophy
+- text: you'll hate *most* of the journey.
+  query: long empty road
+- text: The result is a *moment*.
+  query: fireworks
+- text: The process is *every* day.
+  query: gym
+- text: Learn to enjoy the reps. The early *mornings*.
+  query: dark morning running
+- text: Then results become a *bonus*.
+  query: sunrise mountain top

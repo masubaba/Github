@@ -1,0 +1,64 @@
+mode: versus
+title: All-In Diet Mode vs Small Changes
+description: |-
+  Extreme changes rarely last. Small changes can. General information, not medical or nutrition advice.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [habits, sustainable, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: All-In
+  color: '#FF5A6E'
+  counts:
+  - 10
+  - 25
+  - 25
+  - 25
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.8
+  bubbles:
+    0: Changing EVERYTHING
+    2: Can't keep this up.
+- name: Small Steps
+  color: '#5BE38C'
+  counts:
+  - 2
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: One change at a time
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+  caption: Extreme rarely lasts.
+  caption_color: '#FF5A6E'
+- title: DAY 365
+  seconds: 5.5
+  caption: Small lasts.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

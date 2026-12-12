@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Your Younger Self Is Counting on You
+description: |-
+  Remember the kid who dreamed big. Don't let them down.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [dreams, inner child, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Remember the kid you *were*?
+  query: child looking at stars
+- text: The one with *huge* dreams?
+  query: child running
+- text: They thought you'd be *unstoppable*.
+  query: rocket launch
+- text: You still *can* be.
+  query: man looking at horizon
+- text: Don't let them down. *Start* again.
+  query: running sunrise
+- text: Make that kid *proud*.
+  query: sunrise mountain top

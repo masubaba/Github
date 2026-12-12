@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Pressure Doesn't Always Break Things 💎
+description: |-
+  Natural diamonds form from carbon under intense heat and pressure deep inside the Earth. Pressure can shape you too.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [diamond, pressure, resilience, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Pressure doesn't always *break* things.
+  query: diamond
+- text: Natural diamonds form deep inside the *Earth*.
+  query: underground rocks
+- text: Carbon under huge heat and *pressure*.
+  query: lava flow
+- text: Over a very, very *long* time.
+  query: clouds time lapse
+- text: Maybe your hard season is *shaping* you.
+  query: man walking rain
+- text: Not crushing you. *Forming* you.
+  query: diamond sparkle

@@ -1,0 +1,25 @@
+mode: info
+style: fast_facts
+title: Neptune Was Found With Math 🧮
+description: |-
+  Neptune facts: astronomers predicted its position from Uranus's odd orbit and found it in 1846. Its winds are the fastest known in the Solar System and one orbit takes about 165 years.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [neptune, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Neptune was found with *math*.
+  query: neptune planet
+- text: Uranus wasn't moving the way it *should*.
+  query: planet in space
+- text: Astronomers calculated where an unseen planet must *be*.
+  query: math equations
+- text: In *1846*, they looked, and there it was.
+  query: telescope
+- text: Its winds are the *fastest* known in the Solar System.
+  query: storm clouds lightning
+- text: One orbit takes about *165* years.
+  query: solar system
+- text: Follow for more *space* facts.
+  query: stars

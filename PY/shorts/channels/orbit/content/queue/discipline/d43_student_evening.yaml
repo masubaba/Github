@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Evening Routine for Students 🎒
+description: |-
+  A simple evening routine to study, rest and wake up ready.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [students, study routine, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: desk books lamp
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Evening routine
+  highlight: for students
+- text: 1. Review today's notes for 20 minutes
+- text: 2. Pack your bag for tomorrow
+- text: 3. One hour of focused study
+- text: 4. Phone away an hour before bed
+- text: 5. Same bedtime every night

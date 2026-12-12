@@ -1,0 +1,67 @@
+mode: versus
+title: 'Motivation vs Discipline: The 5 AM Run'
+description: |-
+  Motivation woke up once. Discipline wakes up every day.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [morning routine, 5am, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 5
+  - 5
+  - 5
+  - 5
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 1.6
+  bubbles:
+    0: 5 AM club, baby!
+    1: '*snooze*'
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 3
+  - 90
+  - 300
+  - 1095
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    1: Alarm. Shoes. Go.
+    3: Didn't think. Ran.
+  winner: true
+stages:
+- title: 5:00 AM
+  seconds: 5.5
+  caption: Day 1.
+  caption_color: '#E9EEFF'
+- title: DAY 7
+  seconds: 5.5
+  caption: The alarm feels louder.
+  caption_color: '#FFB020'
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Kilometers run:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

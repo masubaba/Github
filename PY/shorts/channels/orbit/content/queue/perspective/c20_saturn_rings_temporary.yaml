@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: Saturn's Rings Won't Last Forever 🪐
+description: |-
+  Many scientists think Saturn's rings are slowly losing material and may fade over millions of years. Even the most beautiful things change.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [saturn, time, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: Saturn's rings may not last *forever*.
+  query: saturn
+- text: They're slowly losing *material*.
+  query: saturn rings space
+- text: Over millions of years, they could *fade*.
+  query: clouds time lapse
+- text: We just happen to live when they *shine*.
+  query: stars
+- text: Your time is limited too. That's not *sad*.
+  query: sunset
+- text: It's a reason to *start*.
+  query: sunrise

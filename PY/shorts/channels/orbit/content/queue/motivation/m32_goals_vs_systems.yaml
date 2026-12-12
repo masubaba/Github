@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Goals Don't Change You. Systems Do.
+description: |-
+  Everyone wants the same goals. The difference is the daily system that gets you there.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [goals, systems, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Everyone has the same *goals*.
+  query: crowd of people
+- text: Get fit. Get rich. Be *happy*.
+  query: city lights
+- text: Goals don't separate people. *Systems* do.
+  query: running track
+- text: A goal is where you want to *go*.
+  query: mountain top
+- text: A system is what you do every *day*.
+  query: notebook checklist
+- text: Fix the system, and the goal takes care of *itself*.
+  query: gym

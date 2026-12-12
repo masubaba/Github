@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: We Reached the Moon With Less Power Than Your Phone 📱
+description: |-
+  The Apollo Guidance Computer had only about 4 KB of memory, far less than any modern smartphone. Tools matter, but people matter more.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [apollo, computers, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: We landed on the Moon with very little *computing* power.
+  query: astronaut on moon
+- text: The Apollo computer had about *4 KB* of memory.
+  query: old computer
+- text: Your phone has *millions* of times more.
+  query: smartphone
+- text: They didn't have better *tools*.
+  query: rocket launch
+- text: They had a goal and *discipline*.
+  query: control room screens
+- text: Stop waiting for perfect *tools*. Start.
+  query: sunrise

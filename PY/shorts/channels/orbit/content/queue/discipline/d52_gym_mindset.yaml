@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: The Gym Mindset Rules 🏋️
+description: |-
+  Mindset rules that keep you training for years.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [gym mindset, gym motivation, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: dark gym
+  label: GYM RULES
+  accent: '0xFF3B3B'
+scenes:
+- text: Gym
+  highlight: mindset rules
+- text: 1. Compete with last week's you
+- text: 2. Progress over perfection
+- text: 3. Bad sessions still count
+- text: 4. Leave your phone in the locker
+- text: 5. Think in years

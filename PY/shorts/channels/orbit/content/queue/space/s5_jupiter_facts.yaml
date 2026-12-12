@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Jupiter Is Way Bigger Than You Think 🪐
+description: |-
+  Jupiter facts: more than 1,300 Earths could fit inside, a day is under 10 hours, the Great Red Spot is a storm wider than Earth and it has dozens of moons.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [jupiter, planets, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Jupiter is way *bigger* than you think.
+  query: jupiter
+- text: More than *1,300* Earths could fit inside it.
+  query: earth from space
+- text: Yet a day there lasts under *10 hours*.
+  query: planet rotating
+- text: Its Great Red Spot is a storm wider than *Earth*.
+  query: storm clouds
+- text: It has *dozens* of known moons.
+  query: moon
+- text: Follow for more *space* facts.
+  query: stars

@@ -1,0 +1,23 @@
+mode: info
+style: fast_facts
+title: Earth Is Spinning Faster Than a Jet ✈️
+description: |-
+  Earth facts: at the equator, the ground moves at about 1,670 km/h as Earth spins. Earth bulges at the equator and isn't a perfect sphere.
+
+  Follow Orbit Mindset for more space facts.
+  #shorts #space #universe
+tags: [earth, planet earth, space, space facts, universe, astronomy, science, shorts]
+music_category: space
+scenes:
+- text: Earth is spinning faster than a *jet*.
+  query: earth from space
+- text: At the equator, you move about *1,670 km/h*.
+  query: earth rotating
+- text: You don't feel it because everything moves *with* you.
+  query: calm ocean
+- text: All that spinning makes Earth *bulge* at the middle.
+  query: planet earth
+- text: So it's not a perfect *sphere*.
+  query: spinning globe
+- text: Follow for more *space* facts.
+  query: stars

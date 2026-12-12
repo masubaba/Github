@@ -1,0 +1,22 @@
+mode: text
+style: psych_list
+title: Phone Rules for a Focused Life 📱
+description: |-
+  Simple phone rules to protect your focus and sleep.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #selfimprovement
+tags: [phone, screen time, focus, discipline, self discipline, habits, gym motivation, self improvement, shorts]
+music_category: motivation
+style_overrides:
+  shared_query: phone dark desk
+  label: FOCUS
+  accent: '0xFF3B3B'
+scenes:
+- text: Phone rules for a
+  highlight: focused life
+- text: 1. No phone for the first 30 minutes
+- text: 2. Turn off non-essential notifications
+- text: 3. Keep it out of the bedroom
+- text: 4. Grayscale mode when you need focus
+- text: 5. Delete the app you can't control

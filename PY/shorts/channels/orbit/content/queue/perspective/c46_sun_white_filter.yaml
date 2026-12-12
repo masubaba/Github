@@ -1,0 +1,26 @@
+mode: info
+style: fast_facts
+profile: doc_blend
+title: The Sun Isn't Yellow. Your View Is 🌅
+description: |-
+  The Sun's light is white. It looks yellow or orange from the ground because our atmosphere scatters blue light. What you see depends on your filter.
+
+  Follow Orbit Mindset for perspective and discipline.
+  #shorts #perspective #universe
+tags: [perspective, sun, perspective, universe, motivation, mindset, space, shorts]
+music_category: space
+style_overrides:
+  accent: '0x7FD4FF'
+scenes:
+- text: The Sun isn't really *yellow*.
+  query: sun
+- text: Its light is *white*.
+  query: white light
+- text: Our atmosphere *changes* how it looks.
+  query: sunset
+- text: What you see depends on your *filter*.
+  query: man looking at horizon
+- text: Same with your *problems*.
+  query: man thinking
+- text: Change the filter. See it *differently*.
+  query: sunrise

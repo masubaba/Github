@@ -1,0 +1,28 @@
+mode: info
+style: fast_facts
+profile: doc_onyx
+title: Nobody Is Coming to Save You
+description: |-
+  A short reminder: no one is coming to do the work for you. That's good news. It means it's up to you.
+
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline
+tags: [self discipline, life advice, motivation, discipline, self improvement, mindset, motivational speech, shorts]
+music_category: motivation
+style_overrides:
+  accent: '0xFFB020'
+scenes:
+- text: Nobody is *coming* to save you.
+  query: man walking alone night city
+- text: No perfect Monday. No sign from the *sky*.
+  query: rain city night
+- text: And honestly? That's the *best* news you'll hear today.
+  query: sunrise mountain
+- text: Because it means *you* hold the keys.
+  query: man looking at city
+- text: Your body. Your habits. Your *mornings*.
+  query: running sunrise
+- text: Nobody can do your push-ups for *you*.
+  query: push ups
+- text: So stop waiting. Go *save* yourself.
+  query: man running stairs

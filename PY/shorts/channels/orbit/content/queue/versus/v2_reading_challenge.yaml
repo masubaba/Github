@@ -1,0 +1,84 @@
+mode: versus
+title: 'Distraction vs Motivation vs Focus: The Reading Challenge 📚'
+description: |-
+  Three readers, one book challenge. Only one kept turning pages.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [reading, books, focus, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: read
+tempo: 0.9
+lanes:
+- name: Distraction
+  color: '#FF5A6E'
+  counts:
+  - 3
+  - 3
+  - 3
+  - 3
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.6
+  bubbles:
+    0: Just one sec...
+    1: 5 more minutes...
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 40
+  - 90
+  - 90
+  - 90
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.5
+  bubbles:
+    0: 100 pages today!
+    2: Not feeling it...
+- name: Focus
+  color: '#5BE38C'
+  counts:
+  - 10
+  - 300
+  - 1000
+  - 3650
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 0.9
+  bubbles:
+    3: Next page.
+  winner: true
+stages:
+- title: PAGE 1
+  seconds: 5
+  caption: Reading challenge.
+  caption_color: '#E9EEFF'
+- title: HOUR 1
+  seconds: 5.5
+  caption: The phone buzzes.
+  caption_color: '#FF5A6E'
+- title: DAY 10
+  seconds: 5.5
+  caption: Motivation runs out.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+  caption: Focus just kept reading.
+  caption_color: '#5BE38C'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

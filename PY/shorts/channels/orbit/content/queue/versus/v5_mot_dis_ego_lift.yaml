@@ -1,0 +1,84 @@
+mode: versus
+title: 'Motivation vs Discipline vs Ego: Who Lasts in the Gym? 🏋️'
+description: |-
+  Ego lifts heavy once. Motivation lifts when it feels like it. Discipline lifts for years.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [gym, ego lifting, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: lift
+tempo: 0.9
+lanes:
+- name: Motivation
+  color: '#FFB020'
+  counts:
+  - 8
+  - 20
+  - 20
+  - 20
+  states:
+  - 'on'
+  - 'on'
+  - 'off'
+  - 'off'
+  speed: 1.4
+  bubbles:
+    0: New year, new me!
+    2: Skipping today...
+- name: Discipline
+  color: '#7FD4FF'
+  counts:
+  - 5
+  - 150
+  - 500
+  - 1825
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    3: Same plan.
+  winner: true
+- name: Ego
+  color: '#FF5A6E'
+  counts:
+  - 3
+  - 3
+  - 3
+  - 3
+  states:
+  - 'on'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.6
+  bubbles:
+    0: Add more plates!
+    1: My back...
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: Same gym. Same day.
+  caption_color: '#E9EEFF'
+- title: DAY 30
+  seconds: 5.5
+  caption: Ego lifted too heavy.
+  caption_color: '#FF5A6E'
+- title: DAY 100
+  seconds: 5.5
+  caption: Motivation found excuses.
+  caption_color: '#FFB020'
+- title: DAY 365
+  seconds: 5.5
+  caption: Discipline just stayed.
+  caption_color: '#7FD4FF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

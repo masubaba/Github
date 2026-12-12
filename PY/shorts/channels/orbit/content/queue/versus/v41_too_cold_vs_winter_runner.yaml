@@ -1,0 +1,65 @@
+mode: versus
+title: '''Too Cold'' vs Winter Runner ❄️'
+description: |-
+  One waited for spring. One put on a jacket.
+
+  Which one are you? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation
+tags: [winter running, excuses, motivation vs discipline, discipline, motivation, which one are you, stickman, shorts]
+music_category: motivation
+action: run
+tempo: 0.9
+lanes:
+- name: Too Cold
+  color: '#7FD4FF'
+  counts:
+  - 0
+  - 0
+  - 0
+  - 0
+  states:
+  - 'off'
+  - 'off'
+  - 'off'
+  - 'off'
+  speed: 0.5
+  bubbles:
+    0: Too cold outside.
+    2: Waiting for spring.
+- name: Winter Runner
+  color: '#FFB020'
+  counts:
+  - 3
+  - 60
+  - 200
+  - 730
+  states:
+  - 'on'
+  - 'on'
+  - 'on'
+  - 'on'
+  speed: 1.0
+  bubbles:
+    0: Jacket on. Go.
+    3: Spring me is ready.
+  winner: true
+stages:
+- title: DAY 1
+  seconds: 5.5
+  caption: December. Freezing.
+  caption_color: '#7FD4FF'
+- title: DAY 30
+  seconds: 5.5
+- title: DAY 100
+  seconds: 5.5
+- title: DAY 365
+  seconds: 5.5
+  caption: 'Kilometers run:'
+  caption_color: '#E9EEFF'
+ending:
+  text: |-
+    WHICH ONE
+    ARE YOU?
+  seconds: 4
+  sub: Comment your color below

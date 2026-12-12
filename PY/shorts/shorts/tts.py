@@ -8,10 +8,29 @@ from pathlib import Path
 from .common import resolve, run
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=4)
 def _load_voice(model: str):
     from piper_tts import PiperVoice  # pip paketi: piper-tts
     return PiperVoice.load(model)
+
+
+SYN_KEYS = ("length_scale", "noise_scale", "noise_w_scale", "sentence_silence", "volume")
+
+
+def apply_profile(cfg: dict) -> dict:
+    """Ses profilini (ses + hız + vurgu) tts ayarlarına uygular. Senaryodaki 'voice' önceliklidir."""
+    name = cfg.get("profile") or cfg.get("default_profile")
+    if not name:
+        return cfg
+    profiles = cfg.get("profiles") or {}
+    if name not in profiles:
+        raise ValueError(f"Bilinmeyen ses profili: {name} (seçenekler: {', '.join(profiles)})")
+    out = dict(cfg)
+    for k, v in profiles[name].items():
+        if k == "voice" and cfg.get("voice"):
+            continue
+        out[k] = v
+    return out
 
 
 def model_path(cfg: dict) -> Path:
@@ -28,7 +47,7 @@ def model_path(cfg: dict) -> Path:
 def _piper(text: str, out: Path, cfg: dict) -> None:
     from piper_tts import SynthesisConfig
     voice = _load_voice(str(model_path(cfg)))
-    syn = SynthesisConfig(length_scale=float(cfg.get("length_scale", 1.0)))
+    syn = SynthesisConfig(**{k: float(cfg[k]) for k in SYN_KEYS if cfg.get(k) is not None})
     with wave.open(str(out), "wb") as wf:
         voice.synthesize_wav(text, wf, syn_config=syn)
 
@@ -58,6 +77,7 @@ def piper_available(cfg: dict) -> bool:
 def synthesize(text: str, out: Path, cfg: dict) -> str:
     """WAV üretir, kullanılan motorun adını döner."""
     out.parent.mkdir(parents=True, exist_ok=True)
+    cfg = apply_profile(cfg)
     if cfg.get("engine", "piper") == "piper" and piper_available(cfg):
         _piper(text, out, cfg)
         return "piper"

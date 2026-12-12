@@ -106,7 +106,7 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     work = OUTPUT / name / "parts"
     work.mkdir(parents=True, exist_ok=True)
 
-    cfg = {**cfg, "tts": {**cfg["tts"], "voice": script.get("voice")}}
+    cfg = {**cfg, "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": script.get("profile")}}
     track = _pick_music(script)
     if mode == "relax" and not track:
         raise FileNotFoundError(

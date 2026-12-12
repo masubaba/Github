@@ -45,6 +45,34 @@ def cmd_check(cfg: dict) -> int:
     return 0 if ok else 1
 
 
+DEMO_TEXT = {
+    "hype_facts": "Did you know? An octopus has three hearts and blue blood. Wait until you hear the next one!",
+    "documentary": "Deep beneath the ocean surface, life has found a way to survive in complete darkness.",
+    "calm_therapist": "Take a slow breath. Naming your feelings can make them a little easier to handle.",
+    "bestie": "Okay, this tiny habit changed my mornings. Seriously, you have to try it.",
+    "british_storyteller": "In the winter of sixteen sixty six, a small bakery fire changed London forever.",
+    "british_elegant": "Confidence is not about being perfect. It is about being comfortable with who you are.",
+    "casual_guy": "Here are three things nobody tells you about saving money. Number one is my favorite.",
+    "mystery_night": "Nobody knows who sent the letters. And to this day, the case remains unsolved.",
+}
+
+
+def cmd_voices(cfg: dict, text: str | None, only: str | None) -> int:
+    from shorts.common import OUTPUT, ffmpeg
+    out_dir = OUTPUT / "ses_ornekleri"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for name in (cfg["tts"].get("profiles") or {}):
+        if only and name != only:
+            continue
+        wav = out_dir / f"{name}.wav"
+        engine = tts.synthesize(text or DEMO_TEXT.get(name, "This is a sample of my voice."), wav, dict(cfg["tts"], profile=name))
+        mp3 = wav.with_suffix(".mp3")
+        ffmpeg("-i", wav, "-b:a", "128k", mp3)
+        wav.unlink()
+        print(f"  {name}: {mp3} ({engine})")
+    return 0
+
+
 KEY_NAMES = {"pixabay": "PIXABAY_API_KEY", "pexels": "PEXELS_API_KEY"}
 
 
@@ -81,6 +109,9 @@ def main() -> int:
     u.add_argument("video")
     u.add_argument("script")
     u.add_argument("--privacy", choices=["private", "unlisted", "public"])
+    vo = sp.add_parser("voices", help="Her ses profili için örnek mp3 üretir")
+    vo.add_argument("--text", help="Tüm profillerde okunacak metin (boşsa profile özel örnek)")
+    vo.add_argument("--profile", help="Sadece bu profil")
     k = sp.add_parser("set-key", help="API anahtarını .env dosyasına güvenle yazar")
     k.add_argument("service", choices=list(KEY_NAMES))
     a = ap.parse_args()
@@ -90,6 +121,8 @@ def main() -> int:
     cfg = load_config(a.config)
     if a.cmd == "check":
         return cmd_check(cfg)
+    if a.cmd == "voices":
+        return cmd_voices(cfg, a.text, a.profile)
 
     from shorts import upload, video  # ağır içe aktarmaları geciktir
 

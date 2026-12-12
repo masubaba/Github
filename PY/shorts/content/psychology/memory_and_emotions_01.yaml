@@ -2,6 +2,7 @@
 # Kurallar: araştırmayla desteklenen bilgiler; "can", "may", "studies suggest" gibi ölçülü dil;
 # teşhis/tedavi tavsiyesi yok; abartılı "beynini hackle" tarzı iddialar yok.
 mode: info
+profile: calm_therapist  # ses profili (config.yaml > tts.profiles)
 title: "3 Psychology Facts About Your Mind"
 description: "Research-backed psychology facts in under a minute. This is general information, not medical advice."
 tags: ["psychology", "psychology facts", "mind", "mental health", "learning"]

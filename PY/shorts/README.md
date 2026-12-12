@@ -68,3 +68,20 @@ Daha süslü animasyonlu şablonlar istenirse ayrı bir Remotion (Node.js) proje
 ## Python
 
 `C:\WORKS\.venv` resmi Python 3.14 ile oluşturuldu (3.15'te Piper'ın ihtiyaç duyduğu onnxruntime henüz yok). Eski MSYS2 ortamı `C:\WORKS\.venv-msys2-yedek` olarak duruyor; sorun çıkmazsa silinebilir.
+
+## Ses profilleri
+
+`config.yaml` → `tts.profiles` içinde 8 hazır profil var (ses + hız + vurgu). Senaryoda `profile: <ad>` yazarak seçilir.
+
+| Profil | Ses | Uygun konu |
+|---|---|---|
+| `hype_facts` | ABD erkek, hızlı | İlginç bilgiler |
+| `documentary` | ABD erkek, derin, yavaş | Doğa, uzay, belgesel |
+| `calm_therapist` | ABD kadın, sakin | Psikoloji, öz bakım |
+| `bestie` | ABD kadın, samimi | Yaşam ipuçları |
+| `british_storyteller` | İngiliz erkek | Tarih, hikâye |
+| `british_elegant` | İngiliz kadın | Motivasyon, kültür |
+| `casual_guy` | ABD erkek, gündelik | Listeler, "3 things..." |
+| `mystery_night` | ABD erkek, alçak, yavaş | Gizemler, karanlık psikoloji |
+
+Örnek sesleri üretmek için: `python main.py voices` → `output\ses_ornekleri\`. Kendi metninle denemek için: `python main.py voices --text "Your sentence here"`.

@@ -33,9 +33,61 @@ subtitles:
 tts:
   engine: "piper"               # piper | sapi  (piper yoksa otomatik sapi'ye düşer)
   default_voice: "en"           # senaryoda 'voice: tr' yazarak değiştirilebilir
+  default_profile: "hype_facts" # senaryoda 'profile: <ad>' ile değiştirilir
   voices:                       # Piper ses modelleri (huggingface.co/rhasspy/piper-voices)
     en: "tools/voices/en_US-lessac-medium.onnx"
     tr: "tools/voices/tr_TR-dfki-medium.onnx"
+    ryan: "tools/voices/en_US-ryan-high.onnx"
+    norman: "tools/voices/en_US-norman-medium.onnx"
+    lessac: "tools/voices/en_US-lessac-medium.onnx"
+    amy: "tools/voices/en_US-amy-medium.onnx"
+    alan: "tools/voices/en_GB-alan-medium.onnx"
+    cori: "tools/voices/en_GB-cori-medium.onnx"
+    joe: "tools/voices/en_US-joe-medium.onnx"
+    john: "tools/voices/en_US-john-medium.onnx"
+  # Ses profilleri = ses + hız (length_scale: büyük = yavaş) + vurgu (noise_scale: büyük = daha canlı)
+  # + cümle arası sessizlik (sentence_silence, sn)
+  profiles:
+    hype_facts:          # Hızlı, enerjik erkek: "Did you know?" / ilginç bilgi videoları
+      voice: ryan
+      length_scale: 0.88
+      noise_scale: 0.75
+      sentence_silence: 0.05
+    documentary:         # Derin, yavaş anlatıcı: doğa, uzay, belgesel havası
+      voice: norman
+      length_scale: 1.12
+      noise_scale: 0.6
+      sentence_silence: 0.3
+    calm_therapist:      # Yumuşak, sakin kadın: psikoloji, öz bakım
+      voice: lessac
+      length_scale: 1.12
+      noise_scale: 0.55
+      sentence_silence: 0.35
+    bestie:              # Samimi, neşeli kadın: yaşam ipuçları, "POV" tarzı
+      voice: amy
+      length_scale: 0.95
+      noise_scale: 0.75
+      sentence_silence: 0.1
+    british_storyteller: # İngiliz erkek anlatıcı: tarih, hikâye, ilginç olaylar
+      voice: alan
+      length_scale: 1.05
+      noise_scale: 0.65
+      sentence_silence: 0.25
+    british_elegant:     # İngiliz kadın, zarif: psikoloji, motivasyon, kültür
+      voice: cori
+      length_scale: 1.0
+      noise_scale: 0.6
+      sentence_silence: 0.2
+    casual_guy:          # Gündelik, arkadaşça erkek: listeler, "3 things..." videoları
+      voice: joe
+      length_scale: 0.95
+      noise_scale: 0.7
+      sentence_silence: 0.1
+    mystery_night:       # Alçak, gerilimli erkek: gizemler, karanlık psikoloji, "creepy facts"
+      voice: john
+      length_scale: 1.18
+      noise_scale: 0.5
+      sentence_silence: 0.45
   length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
   sapi_voice: ""                # boş = sistem varsayılanı
 

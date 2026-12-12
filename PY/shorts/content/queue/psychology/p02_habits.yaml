@@ -1,0 +1,21 @@
+mode: info
+title: The Truth About Building Habits
+description: What research says about forming habits. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: The truth about building habits.
+  query: morning routine
+- text: In one study, new habits took about sixty six days on average to feel automatic. Some took much longer.
+  query: calendar
+- text: Linking a new habit to an old one, like after coffee I stretch, can make it easier to stick to.
+  query: coffee morning
+- text: Missing one day did not ruin habit building in that study. Consistency over time matters more.
+  query: stretching
+- text: Follow for more.
+  query: sunrise

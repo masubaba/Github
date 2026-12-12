@@ -1,0 +1,21 @@
+mode: info
+title: History Facts That Break Your Brain
+description: Timelines that don't feel real. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: History facts that break your brain.
+  query: ancient history
+- text: Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.
+  query: pyramids egypt
+- text: Oxford University is older than the Aztec Empire.
+  query: old university
+- text: Woolly mammoths were still alive when the pyramids of Egypt were being built.
+  query: mammoth
+- text: Follow for more.
+  query: ancient ruins

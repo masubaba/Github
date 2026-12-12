@@ -1,0 +1,21 @@
+mode: info
+title: Science Facts That Sound Like Magic
+description: Real science that feels like magic. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Science facts that sound like magic.
+  query: science laboratory
+- text: At a special point called the triple point, water can boil and freeze at the same time.
+  query: boiling water
+- text: A bolt of lightning is about five times hotter than the surface of the Sun.
+  query: lightning
+- text: Light from the Sun takes about eight minutes to reach Earth.
+  query: sun
+- text: Follow for more.
+  query: sunrise

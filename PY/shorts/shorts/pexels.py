@@ -7,7 +7,7 @@ from pathlib import Path
 
 import requests
 
-from .common import CACHE, env
+from .common import CACHE, env, remember_clip, used_clips
 
 API = "https://api.pexels.com/videos/search"
 
@@ -38,7 +38,11 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
     if not videos:
         return None
     long_enough = [v for v in videos if v.get("duration", 0) >= min_duration]
-    video = random.choice(long_enough or videos)
+    pool = long_enough or videos
+    used = used_clips()
+    pool = [v for v in pool if f"pexels:{v.get('id')}" not in used] or pool
+    video = random.choice(pool)
+    remember_clip(f"pexels:{video.get('id')}")
     f = _pick_file(video, want_w)
     if not f:
         return None

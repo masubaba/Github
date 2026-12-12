@@ -37,6 +37,26 @@ def load_script(path: str | Path) -> dict:
     return data
 
 
+CLIP_HISTORY = CACHE / "clip_history.json"
+
+
+def used_clips() -> set[str]:
+    try:
+        return set(json.loads(CLIP_HISTORY.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        return set()
+
+
+def remember_clip(key: str, keep: int = 400) -> None:
+    try:
+        hist = json.loads(CLIP_HISTORY.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        hist = []
+    hist = [h for h in hist if h != key] + [key]
+    CLIP_HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    CLIP_HISTORY.write_text(json.dumps(hist[-keep:]), encoding="utf-8")
+
+
 def resolve(p: str | Path) -> Path:
     p = Path(p)
     return p if p.is_absolute() else ROOT / p

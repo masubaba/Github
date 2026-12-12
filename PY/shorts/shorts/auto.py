@@ -1,0 +1,143 @@
+"""Tam otomasyon: kuyruktan sıradaki senaryoyu al, üret, YouTube'a private yükle, arşivle, kayıt tut.
+
+Klasörler:
+  content/queue/<konu>/*.yaml   sırada bekleyenler (konu = relax | facts | psychology)
+  content/done/<konu>/          yüklenenler buraya taşınır
+  logs/auto_log.csv             her işin kaydı
+  logs/auto_state.json          üretildi ama yüklenmedi bilgisi, son konu
+"""
+from __future__ import annotations
+
+import csv
+import json
+import shutil
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from . import upload as yt
+from . import video
+from .common import ROOT, load_script
+
+QUEUE = ROOT / "content" / "queue"
+DONE = ROOT / "content" / "done"
+LOGS = ROOT / "logs"
+STATE = LOGS / "auto_state.json"
+LOG_CSV = LOGS / "auto_log.csv"
+
+
+def _load_state() -> dict:
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"built": {}, "last_topic": None}
+
+
+def _save_state(st: dict) -> None:
+    LOGS.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def _log(row: dict) -> None:
+    LOGS.mkdir(parents=True, exist_ok=True)
+    new = not LOG_CSV.exists()
+    with open(LOG_CSV, "a", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=["zaman", "konu", "senaryo", "baslik", "durum", "video", "youtube"])
+        if new:
+            w.writeheader()
+        w.writerow(row)
+
+
+def queue_status(topics: list[str]) -> dict[str, int]:
+    return {t: len(list((QUEUE / t).glob("*.yaml"))) for t in topics}
+
+
+def _next_publish_at(hhmm: str) -> str | None:
+    """'18:00' -> bir sonraki 18:00 (yerel saat), YouTube'un istediği UTC ISO biçiminde."""
+    if not hhmm:
+        return None
+    h, m = map(int, hhmm.split(":"))
+    now = datetime.now().astimezone()
+    t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    if t <= now + timedelta(minutes=30):
+        t += timedelta(days=1)
+    return t.isoformat(timespec="seconds")
+
+
+def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Path | None:
+    order = topics
+    if only:
+        order = [only]
+    elif st.get("last_topic") in topics:  # sırayı son konudan sonrasından başlat
+        i = topics.index(st["last_topic"])
+        order = topics[i + 1:] + topics[: i + 1]
+    for t in order:
+        for f in sorted((QUEUE / t).glob("*.yaml")):
+            key = f.relative_to(ROOT).as_posix()
+            if key in st["built"] and not uploading:
+                continue  # üretilmiş, yükleme bekliyor; yükleme kapalıysa sıradakine geç
+            return f
+    return None
+
+
+def run(cfg: dict, count: int | None = None, topic: str | None = None,
+        no_upload: bool = False, log=print) -> int:
+    acfg = cfg.get("auto", {})
+    topics = acfg.get("rotation", ["relax", "facts", "psychology"])
+    count = count or int(acfg.get("per_run", 1))
+    can_upload = acfg.get("upload", True) and not no_upload and yt.has_credentials()
+    if acfg.get("upload", True) and not no_upload and not can_upload:
+        log("! YouTube izin dosyası yok: videolar üretilecek, yükleme izin dosyası gelince yapılacak.")
+
+    st = _load_state()
+    done_count = 0
+    for _ in range(count):
+        f = _pick(topics, st, topic, can_upload)
+        if not f:
+            log("Kuyrukta uygun senaryo kalmadı.")
+            break
+        t = f.parent.name
+        key = f.relative_to(ROOT).as_posix()
+        script = load_script(f)
+        now = datetime.now().strftime("%Y-%m-%d %H:%M")
+        log(f"\n=== [{t}] {script.get('title')} ({f.name})")
+        try:
+            built = st["built"].get(key)
+            if built and Path(built).exists():
+                out = Path(built)
+                log(f"  daha önce üretilmiş: {out}")
+            else:
+                out = video.build(script, cfg, name=f.stem, log=log)
+                st["built"][key] = str(out)
+                _save_state(st)
+
+            if not can_upload:
+                _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": script.get("title"),
+                      "durum": "üretildi (yükleme bekliyor)", "video": str(out), "youtube": ""})
+                st["last_topic"] = t
+                _save_state(st)
+                done_count += 1
+                continue
+
+            vid = yt.upload(out, script, cfg, log=log, publish_at=_next_publish_at(acfg.get("publish_at", "")))
+            dest = DONE / t / f.name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(f), str(dest))
+            st["built"].pop(key, None)
+            st["last_topic"] = t
+            _save_state(st)
+            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": script.get("title"),
+                  "durum": "yüklendi", "video": str(out), "youtube": f"https://youtube.com/shorts/{vid}"})
+            done_count += 1
+        except Exception as e:  # bir video bozulsa da diğerleri devam etsin
+            log(f"  ! HATA: {e}")
+            _log({"zaman": now, "konu": t, "senaryo": f.name, "baslik": script.get("title"),
+                  "durum": f"hata: {str(e)[:200]}", "video": "", "youtube": ""})
+            st["last_topic"] = t
+            _save_state(st)
+
+    left = queue_status(topics)
+    log(f"\nBitti: {done_count} video. Kuyrukta kalan: " + ", ".join(f"{k} {v}" for k, v in left.items()))
+    low = [k for k, v in left.items() if v < 3]
+    if low:
+        log("! Kuyruk azalıyor: " + ", ".join(low) + " için yeni senaryo ekle.")
+    return done_count

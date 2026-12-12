@@ -85,3 +85,19 @@ Daha süslü animasyonlu şablonlar istenirse ayrı bir Remotion (Node.js) proje
 | `mystery_night` | ABD erkek, alçak, yavaş | Gizemler, karanlık psikoloji |
 
 Örnek sesleri üretmek için: `python main.py voices` → `output\ses_ornekleri\`. Kendi metninle denemek için: `python main.py voices --text "Your sentence here"`.
+
+## Tam otomasyon
+
+```powershell
+python main.py queue                 # kuyrukta kaç senaryo var
+python main.py auto                  # sıradaki 1 videoyu üret + private yükle
+python main.py auto --count 3        # 3 video
+python main.py auto --no-upload      # sadece üret
+```
+
+- Kuyruk: `content\queue\relax|facts|psychology\*.yaml`. Konular sırayla döner (`config.yaml` → `auto.rotation`).
+- Yüklenen senaryo `content\done\<konu>\` klasörüne taşınır. Kayıt: `logs\auto_log.csv`.
+- İzin dosyası yoksa video üretilir, yükleme izin dosyası gelince yapılır.
+- `auto.publish_at: "18:00"` yazarsan videolar o saatte otomatik yayınlanır. Boş bırakırsan private kalır.
+- Aynı stok görüntü ve müzik art arda kullanılmaz (`cache\clip_history.json`, `cache\music_history.json`).
+- Zamanlayıcı `run_auto.bat` dosyasını çalıştırır. Çıktısı `logs\auto_run.log` dosyasına yazılır.

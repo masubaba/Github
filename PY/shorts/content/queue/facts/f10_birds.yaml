@@ -1,0 +1,21 @@
+mode: info
+title: Birds Are Smarter Than You Think
+description: Incredible facts about birds. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Birds are smarter than you think.
+  query: birds flying
+- text: Hummingbirds can fly backwards.
+  query: hummingbird
+- text: Owls can't move their eyes, so they turn their heads up to two hundred and seventy degrees.
+  query: owl
+- text: Crows can recognize individual human faces, and remember them.
+  query: crow
+- text: Follow for more.
+  query: bird sky

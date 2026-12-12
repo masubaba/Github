@@ -1,0 +1,21 @@
+mode: info
+title: Food Facts That Sound Fake
+description: Your groceries are weirder than you think. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: These food facts sound fake.
+  query: grocery food
+- text: Botanically, bananas are berries. Strawberries are not.
+  query: bananas
+- text: Peanuts are not nuts. They are legumes, like beans and peas.
+  query: peanuts
+- text: In the eighteen thirties, ketchup was sold in the United States as a medicine.
+  query: ketchup
+- text: Follow for more.
+  query: kitchen

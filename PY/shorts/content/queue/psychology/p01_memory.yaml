@@ -1,0 +1,21 @@
+mode: info
+title: How to Remember More (Backed by Research)
+description: Simple memory tips from psychology research. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: Three ways to remember more, backed by research.
+  query: studying
+- text: Testing yourself usually works better than rereading. It's called retrieval practice.
+  query: flashcards
+- text: Spacing your study sessions over days beats cramming the night before.
+  query: calendar desk
+- text: Sleep helps your brain store what you learned during the day.
+  query: sleeping peacefully
+- text: Follow for more psychology.
+  query: calm sunset

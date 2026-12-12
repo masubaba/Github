@@ -1,0 +1,21 @@
+mode: info
+title: People Like You More Than You Think
+description: Psychology of how others see you. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: People like you more than you think.
+  query: friends talking
+- text: After a conversation, people often underestimate how much the other person liked them. Researchers call it the liking gap.
+  query: coffee conversation
+- text: We tend to think others notice our mistakes more than they really do. This is the spotlight effect.
+  query: spotlight
+- text: We often grow to like things simply because we see them more often. It's called the mere exposure effect.
+  query: people smiling
+- text: Follow for more.
+  query: city people

@@ -1,0 +1,21 @@
+mode: info
+title: Your Body Is Doing This Right Now
+description: Facts about the human body. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Your body is doing this right now.
+  query: human body
+- text: Your heart beats around one hundred thousand times every day.
+  query: heartbeat
+- text: Babies are born with about three hundred bones. Adults have two hundred and six.
+  query: baby feet
+- text: The smallest bone in your body is in your ear. It's smaller than a grain of rice.
+  query: ear closeup
+- text: Follow for more.
+  query: person walking

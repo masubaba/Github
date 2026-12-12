@@ -1,0 +1,21 @@
+mode: info
+title: Cute Animal Facts You Didn't Know
+description: Adorable and true animal facts. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Animal facts you probably didn't know.
+  query: cute animals
+- text: A group of flamingos is called a flamboyance.
+  query: flamingos
+- text: Koalas can sleep up to twenty hours a day.
+  query: koala
+- text: Sea otters often hold hands while sleeping, so they don't drift apart.
+  query: sea otter
+- text: Follow for more.
+  query: nature

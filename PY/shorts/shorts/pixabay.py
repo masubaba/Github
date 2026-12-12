@@ -7,7 +7,7 @@ from pathlib import Path
 
 import requests
 
-from .common import CACHE, env
+from .common import CACHE, env, remember_clip, used_clips
 
 API = "https://pixabay.com/api/videos/"
 
@@ -31,7 +31,7 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
         return None
     r = requests.get(
         API,
-        params={"key": key, "q": query[:100], "per_page": max(3, int(cfg.get("per_page", 10))),
+        params={"key": key, "q": query[:100], "per_page": max(3, int(cfg.get("per_page", 20))),
                 "safesearch": "true", "video_type": cfg.get("video_type", "film")},
         timeout=30,
     )
@@ -41,7 +41,11 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int = 1080) -
         return None
     portrait = [h for h in hits if any(f.get("height", 0) > f.get("width", 1) for f in h.get("videos", {}).values())]
     pool = [h for h in (portrait or hits) if h.get("duration", 0) >= min_duration] or portrait or hits
-    f = _pick_file(random.choice(pool), want_w)
+    used = used_clips()
+    pool = [h for h in pool if f"pixabay:{h.get('id')}" not in used] or pool  # daha önce kullanılanları atla
+    hit = random.choice(pool)
+    remember_clip(f"pixabay:{hit.get('id')}")
+    f = _pick_file(hit, want_w)
     if not f:
         return None
 

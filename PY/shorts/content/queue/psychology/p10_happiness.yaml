@@ -1,0 +1,21 @@
+mode: info
+title: Small Things Linked to Happiness
+description: Research on everyday happiness. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: Small things linked to happiness.
+  query: gift giving
+- text: In some studies, spending money on others made people happier than spending it on themselves.
+  query: friends laughing
+- text: Writing down things you're grateful for has been linked to small boosts in mood.
+  query: journal writing
+- text: Close relationships are one of the strongest predictors of long term well being.
+  query: family dinner
+- text: Follow for more.
+  query: sunset friends

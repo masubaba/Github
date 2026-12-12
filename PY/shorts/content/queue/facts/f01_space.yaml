@@ -1,0 +1,21 @@
+mode: info
+title: 3 Space Facts That Feel Unreal
+description: Mind-blowing facts about space. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Three space facts that feel unreal.
+  query: galaxy stars
+- text: A teaspoon of neutron star material would weigh billions of tons on Earth.
+  query: neutron star space
+- text: Saturn is less dense than water. In theory, it could float.
+  query: saturn planet
+- text: Footprints on the Moon could last for millions of years, because there is no wind to erase them.
+  query: moon surface
+- text: Follow for more.
+  query: night sky

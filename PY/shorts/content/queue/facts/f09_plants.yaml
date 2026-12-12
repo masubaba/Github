@@ -1,0 +1,21 @@
+mode: info
+title: Plants Are Way Cooler Than You Think
+description: Amazing facts about plants and trees. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Plants are way cooler than you think.
+  query: plants growing
+- text: Some bamboo species can grow almost a meter in a single day.
+  query: bamboo forest
+- text: One of the oldest known living trees is more than four thousand eight hundred years old.
+  query: ancient tree
+- text: Young sunflowers turn to follow the Sun across the sky.
+  query: sunflower
+- text: Follow for more.
+  query: forest

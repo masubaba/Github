@@ -1,0 +1,21 @@
+mode: info
+title: 3 Calming Facts About Stress
+description: Gentle, research-based ways to handle stress. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: Three calming facts about stress.
+  query: breathing calm
+- text: Slow breathing with longer exhales can help your body shift into a calmer state.
+  query: deep breath
+- text: Even a short walk can help reduce feelings of stress.
+  query: walking park
+- text: Time in nature is linked with lower stress in many studies.
+  query: forest nature
+- text: Follow for more.
+  query: calm lake

@@ -1,0 +1,21 @@
+mode: info
+title: 'Sleep and Your Mood: 3 Facts'
+description: How sleep affects how you feel. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: Three facts about sleep and your mood.
+  query: bed sleep
+- text: After a short night, people tend to react more strongly to negative events.
+  query: tired morning
+- text: Morning daylight helps set your body clock, which can make falling asleep easier at night.
+  query: morning sunlight window
+- text: Going to bed and waking up at similar times helps keep your sleep steady.
+  query: alarm clock
+- text: Follow for more.
+  query: night sky

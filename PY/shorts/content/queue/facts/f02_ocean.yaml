@@ -1,0 +1,21 @@
+mode: info
+title: The Ocean Is Stranger Than You Think
+description: Surprising facts about the ocean. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: The ocean is stranger than you think.
+  query: deep ocean
+- text: Most of the ocean is still unexplored. More than eighty percent has never been mapped in detail.
+  query: underwater dark
+- text: A blue whale's heart can weigh around one hundred and eighty kilograms.
+  query: blue whale
+- text: One tiny jellyfish can turn back into an earlier stage of its life. It's called the immortal jellyfish.
+  query: jellyfish
+- text: Follow for more ocean facts.
+  query: ocean waves

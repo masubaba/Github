@@ -1,0 +1,21 @@
+mode: info
+title: Your Brain Plays Tricks When You Decide
+description: Common thinking shortcuts that shape decisions. General information based on research, not medical advice.
+tags:
+- psychology
+- psychology facts
+- mind
+- self improvement
+- mental health
+- shorts
+scenes:
+- text: Your brain plays tricks when you decide.
+  query: thinking decision
+- text: The first number you hear can pull your estimate toward it. This is called anchoring.
+  query: price tag
+- text: For many people, losing something feels stronger than gaining the same thing. It's called loss aversion.
+  query: money wallet
+- text: Too many options can sometimes make choosing harder and less satisfying.
+  query: shopping choices
+- text: Follow for more.
+  query: crossroads

@@ -33,7 +33,14 @@ def _credentials() -> Credentials:
     return creds
 
 
-def upload(video: Path, script: dict, cfg: dict, privacy: str | None = None, log=print) -> str:
+def has_credentials() -> bool:
+    secrets = resolve(env("YOUTUBE_CLIENT_SECRETS", "credentials/client_secret.json"))
+    token = resolve(env("YOUTUBE_TOKEN_FILE", "credentials/token.json"))
+    return secrets.exists() or token.exists()
+
+
+def upload(video: Path, script: dict, cfg: dict, privacy: str | None = None, log=print,
+           publish_at: str | None = None) -> str:
     ch = cfg["channel"]
     title = script.get("title", video.stem)
     footer = ch.get("description_footer", "")
@@ -53,6 +60,9 @@ def upload(video: Path, script: dict, cfg: dict, privacy: str | None = None, log
             "selfDeclaredMadeForKids": bool(ch.get("made_for_kids", False)),
         },
     }
+    if publish_at:  # planlı yayın: private yüklenir, bu saatte YouTube kendisi herkese açar
+        body["status"]["privacyStatus"] = "private"
+        body["status"]["publishAt"] = publish_at
     yt = build("youtube", "v3", credentials=_credentials())
     req = yt.videos().insert(
         part="snippet,status", body=body,

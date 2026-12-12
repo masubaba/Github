@@ -115,6 +115,11 @@ def main() -> int:
     vo = sp.add_parser("voices", help="Her ses profili için örnek mp3 üretir")
     vo.add_argument("--text", help="Tüm profillerde okunacak metin (boşsa profile özel örnek)")
     vo.add_argument("--profile", help="Sadece bu profil (ya da 'hype_facts_' gibi bir önek)")
+    au = sp.add_parser("auto", help="Kuyruktan sıradaki senaryoyu üret ve yükle")
+    au.add_argument("--count", type=int, help="Kaç video (varsayılan: config auto.per_run)")
+    au.add_argument("--topic", choices=["relax", "facts", "psychology"])
+    au.add_argument("--no-upload", action="store_true")
+    sp.add_parser("queue", help="Kuyruk durumunu göster")
     im = sp.add_parser("import-music", help="İndirilen müzikleri konularına göre assets\\music altına taşır")
     im.add_argument("--from", dest="src", default=str(Path.home() / "Downloads"))
     im.add_argument("--apply", action="store_true", help="Gerçekten taşı (yoksa sadece listeler)")
@@ -122,6 +127,15 @@ def main() -> int:
     k.add_argument("service", choices=list(KEY_NAMES))
     a = ap.parse_args()
 
+    if a.cmd in ("auto", "queue"):
+        from shorts import auto
+        cfg = load_config(a.config)
+        if a.cmd == "queue":
+            for k, v in auto.queue_status(cfg["auto"]["rotation"]).items():
+                print(f"  {k}: {v} senaryo")
+            return 0
+        auto.run(cfg, a.count, a.topic, a.no_upload)
+        return 0
     if a.cmd == "import-music":
         from shorts import music
         music.import_music(Path(a.src), a.apply)

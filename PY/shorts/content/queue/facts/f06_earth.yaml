@@ -1,0 +1,21 @@
+mode: info
+title: Planet Earth Facts That Surprise Everyone
+description: Surprising facts about our planet. Follow for more!
+tags:
+- facts
+- fun facts
+- did you know
+- interesting facts
+- science
+- shorts
+scenes:
+- text: Facts about Earth that surprise everyone.
+  query: earth from space
+- text: The largest desert in the world is not the Sahara. It's Antarctica.
+  query: antarctica ice
+- text: Lightning strikes somewhere on Earth dozens of times every second.
+  query: lightning storm
+- text: Mount Everest is still growing, by a few millimeters each year.
+  query: mount everest
+- text: Follow for more.
+  query: mountains

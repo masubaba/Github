@@ -1,0 +1,15 @@
+mode: info
+style: fast_facts
+title: "Random Facts That Sound Fake (The Last One Is Wild)"
+music_category: facts
+scenes:
+  - text: "Random facts. The *last* one is wild."
+    query: "kinetic sand cutting"
+  - text: "Octopuses have *three* hearts."
+    query: "octopus"
+  - text: "Honey found in ancient Egyptian tombs was still *edible*."
+    query: "honey dripping"
+  - text: "Bananas are berries, but strawberries are *not*."
+    query: "banana"
+  - text: "A day on Venus is *longer* than its year."
+    query: "planet space"

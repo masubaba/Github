@@ -25,6 +25,48 @@ def _drawtext(text_file: Path, sub: dict) -> str:
     )
 
 
+def _tf(work: Path, name: str, text: str) -> Path:
+    p = work / name
+    p.write_text(text, encoding="utf-8", newline="\n")
+    return p
+
+
+def _label(work: Path, i: int, label: str, st: dict) -> str:
+    """Üstte sabit etiket kutusu (ör. PSYCHOLOGY FACTS / Which one would you pick?)."""
+    t = _tf(work, f"s{i:02d}_label.txt", "\n".join(textwrap.wrap(label, int(st.get("label_wrap", 24)))))
+    return (
+        f"drawtext=fontfile='{ff_path(st['font'])}':textfile='{ff_path(t)}':expansion=none"
+        f":fontsize={st.get('label_size', 54)}:fontcolor={st.get('label_color', 'white')}"
+        f":box=1:boxcolor={st.get('label_box', 'black@0.85')}:boxborderw=22"
+        f":borderw={st.get('label_border', 0)}:bordercolor=black"
+        f":line_spacing=10:text_align=C:x=(w-text_w)/2:y={st.get('label_y', 'h*0.12')}"
+    )
+
+
+def _word_captions(work: Path, i: int, text: str, dur: float, st: dict) -> list[str]:
+    """Kelime kelime büyük altyazı. *yıldızlı* kelimeler vurgu renginde. Zamanlama harf sayısına göre."""
+    words = text.split()
+    total = sum(len(w) + 2 for w in words) or 1
+    speech = max(0.1, dur - st.get("tail", 0.35))
+    t, out = 0.0, []
+    for k, w in enumerate(words):
+        d = speech * (len(w) + 2) / total
+        hi = w.startswith("*") or w.rstrip(".,!?;:").endswith("*")
+        clean = w.replace("*", "").strip()
+        if st.get("upper", True):
+            clean = clean.upper()
+        tf = _tf(work, f"s{i:02d}_w{k:02d}.txt", clean)
+        color = st.get("accent", "yellow") if hi else st.get("word_color", "white")
+        out.append(
+            f"drawtext=fontfile='{ff_path(st['font'])}':textfile='{ff_path(tf)}':expansion=none"
+            f":fontsize={st.get('word_size', 96)}:fontcolor={color}:borderw={st.get('word_border', 7)}:bordercolor=black"
+            f":x=(w-text_w)/2:y={st.get('word_y', 'h*0.50')}"
+            f":enable='between(t,{t:.3f},{t + d:.3f})'"
+        )
+        t += d
+    return out
+
+
 def _local(p: str) -> Path:
     return Path(p) if Path(p).is_absolute() else ROOT / p
 
@@ -34,14 +76,23 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
     W, H, fps = v["width"], v["height"], v["fps"]
     text = (scene.get("text") or "").strip()
 
-    if mode == "relax":
+    st = {**cfg["subtitles"], **(cfg.get("style") or {}), **(scene.get("_style") or {})}
+    if mode == "text":
+        # Konuşmasız yazı formatı: süre kelime sayısından, müzik sonra eklenir
+        words = len((text + " " + (scene.get("highlight") or "")).split())
+        dur = float(scene.get("duration") or max(2.5, 1.2 + 0.32 * words))
+        audio_in = ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]
+        engine = "yok"
+        sub["y"] = st.get("text_y", "(h-text_h)/2")
+        fade = 0.0
+    elif mode == "relax":
         # Konuşma yok: süre senaryodan, ses kanalı sessiz (müzik sonra eklenir)
         rx = cfg["relax"]
         dur = float(scene.get("duration", rx["scene_duration"]))
         audio_in = ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]
         engine = "yok"
         sub["y"] = rx.get("text_y", sub["y"])
-        fade = float(rx.get("fade", 0))
+        fade = float(st.get("fade", rx.get("fade", 0)))
     else:
         if not text:
             raise ValueError(f"Sahne {i + 1}: bilgi modunda 'text' zorunlu")
@@ -63,10 +114,21 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         bg = ["-f", "lavfi", "-i", f"color=c={v['background_color']}:s={W}x{H}:r={fps}"]
 
     filters = [f"scale={W}:{H}:force_original_aspect_ratio=increase", f"crop={W}:{H}", f"fps={fps}", "setsar=1"]
-    if text and sub.get("enabled", True):
-        txt = work / f"s{i:02d}_sub.txt"
-        txt.write_text("\n".join(textwrap.wrap(text, sub["max_chars_per_line"])), encoding="utf-8", newline="\n")
+    if st.get("dim"):  # yazı okunsun diye arka planı biraz karart
+        filters.append(f"eq=brightness={-float(st['dim']):.2f}")
+    if st.get("label"):
+        filters.append(_label(work, i, st["label"], st))
+    if text and sub.get("enabled", True) and st.get("captions") == "word" and mode == "info":
+        filters += _word_captions(work, i, text, dur, st)
+    elif text and sub.get("enabled", True):
+        clean = text.replace("*", "")
+        txt = _tf(work, f"s{i:02d}_sub.txt", "\n".join(textwrap.wrap(clean, sub["max_chars_per_line"])))
+        if st.get("text_size"):
+            sub["size"] = st["text_size"]
         filters.append(_drawtext(txt, sub))
+        if scene.get("highlight"):  # alt satır vurgu renginde (ör. "fake friend" kırmızı)
+            hl = {**sub, "color": st.get("accent", "red"), "y": f"({sub['y']})+{int(sub['size'] * 1.3 * len(textwrap.wrap(clean, sub['max_chars_per_line'])))}"}
+            filters.append(_drawtext(_tf(work, f"s{i:02d}_hl.txt", scene["highlight"]), hl))
     if fade > 0 and dur > 2 * fade:
         filters += [f"fade=t=in:st=0:d={fade}", f"fade=t=out:st={dur - fade:.3f}:d={fade}"]
     filters.append("format=yuv420p")
@@ -98,26 +160,40 @@ def _pick_music(script: dict) -> Path | None:
 
 def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     mode = script.get("mode", "info")
-    if mode not in ("info", "relax"):
-        raise ValueError(f"Bilinmeyen mode: {mode} (info ya da relax olmalı)")
+    if mode not in ("info", "relax", "text"):
+        raise ValueError(f"Bilinmeyen mode: {mode} (info, relax ya da text olmalı)")
     name = name or slugify(script.get("title", "video"))
     work = OUTPUT / name / "parts"
     work.mkdir(parents=True, exist_ok=True)
 
-    cfg = {**cfg, "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": script.get("profile")}}
+    preset = (cfg.get("styles") or {}).get(script.get("style"), {}) if isinstance(script.get("style"), str) else (script.get("style") or {})
+    style = {**preset, **(script.get("style_overrides") or {})}
+    if script.get("label"):
+        style["label"] = script["label"]
+    cfg = {**cfg, "style": style,
+           "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": script.get("profile") or style.get("profile")}}
+    scenes = script["scenes"]
+    if style.get("shared_clip") and scenes and not any(sc.get("clip") for sc in scenes):
+        # tüm sahnelerde aynı sakin arka plan (psikoloji yazı formatı)
+        q = style.get("shared_query") or scenes[0].get("query") or "sunset ocean"
+        tot = sum(float(sc.get("duration") or 4) for sc in scenes)
+        clip, _ = stock.fetch_clip(q, tot, cfg, cfg["video"]["width"], log)
+        if clip:
+            scenes = [{**sc, "clip": str(clip), "query": None} for sc in scenes]
     auto = (cfg.get("music") or {}).get("auto_import_from")
     if auto and Path(auto).expanduser().exists():  # yeni inen müzikleri sormadan doğru klasöre al
         music.import_music(Path(auto).expanduser(), apply=True, log=lambda m: log(m) if "taşındı" in m else None)
     track = _pick_music(script)
-    if mode == "relax" and not track:
+    if mode in ("relax", "text") and not track:
         raise FileNotFoundError(
             "Rahatlatıcı videolar için müzik zorunlu: assets\\music\\relax klasörüne müzik koy "
             "(python main.py import-music) "
             "ya da senaryoda 'music: dosya.mp3' yaz."
         )
 
-    log(f"Format: {'rahatlatıcı (konuşmasız)' if mode == 'relax' else 'bilgi (seslendirmeli)'}")
-    parts = [render_scene(i, sc, work, cfg, mode, log) for i, sc in enumerate(script["scenes"])]
+    log(f"Format: {dict(relax='rahatlatıcı (konuşmasız)', text='yazılı (konuşmasız)', info='bilgi (seslendirmeli)')[mode]}"
+        + (f", stil: {script.get('style')}" if script.get("style") else ""))
+    parts = [render_scene(i, sc, work, cfg, mode, log) for i, sc in enumerate(scenes)]
 
     lst = work / "concat.txt"
     lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
@@ -125,7 +201,7 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     ffmpeg("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined)
 
     final = OUTPUT / name / f"{name}.mp4"
-    vol = float(cfg["relax"]["music_volume"] if mode == "relax" else cfg["video"].get("music_volume", 0))
+    vol = float(cfg["relax"]["music_volume"] if mode in ("relax", "text") else cfg["video"].get("music_volume", 0))
     if not track or vol <= 0:
         ffmpeg("-i", joined, "-c", "copy", "-movflags", "+faststart", final)
     else:

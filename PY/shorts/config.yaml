@@ -1,4 +1,4 @@
-﻿# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
+# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
 # sadece buradaki varsayılanları ve content/ altındaki senaryoları değiştir.
 
 channel:
@@ -97,6 +97,13 @@ tts:
       speed: 0.9
       sentence_silence: 0.3
       fx: studio_room
+    doc_blend_fast:
+      description: "doc_blend'in hızlı hali: hızlı bilgi listeleri için (~190 kelime/dk)"
+      engine: kokoro
+      kokoro_voice: {am_onyx: 0.6, am_michael: 0.4}
+      speed: 1.12
+      sentence_silence: 0.05
+      fx: studio_room
     # --- Yeni versiyonlar (beğenilen 1 ve 2 için) ---
     hype_facts_a:
       description: "Doğal hız, temiz stüdyo sesi"
@@ -189,6 +196,36 @@ tts:
       sentence_silence: 0.45
   length_scale: 1.0             # >1 daha yavaş, <1 daha hızlı
   sapi_voice: ""                # boş = sistem varsayılanı
+
+# Örnek videolardan çıkarılan formatlar. Senaryoda 'style: <ad>' yazılır.
+styles:
+  fast_facts:          # hızlı bilgi listesi: kelime kelime büyük altyazı, hızlı kesmeler, hızlı ses
+    captions: word
+    profile: doc_blend_fast
+    font: "C:/Windows/Fonts/impact.ttf"
+    word_size: 104
+    word_y: "h*0.45"
+    accent: "yellow"
+    upper: true
+  psych_list:          # psikoloji yazı listesi: sabit sakin arka plan, üstte etiket, numaralı maddeler, sadece müzik
+    label: "PSYCHOLOGY FACTS"
+    label_box: "0x0F1B2D@0.92"
+    label_size: 52
+    label_y: "h*0.20"
+    shared_clip: true
+    dim: 0.08
+    text_size: 74
+    text_y: "h*0.40"
+    accent: "0xFF3B3B"
+  pick_one:            # rahatlatıcı "hangisini seçerdin" formatı: üstte soru, her sahnede etiket
+    label: "Where would you relax for hours?"
+    label_box: "black@0.0"
+    label_border: 6
+    label_size: 70
+    fade: 0.15
+    label_y: "h*0.22"
+    text_size: 92
+    text_y: "h*0.62"
 
 auto:                           # python main.py auto  (zamanlayıcı bunu çalıştırır)
   per_run: 3                    # her çalışmada kaç video (günde 2 çalışma x 3 = 6 video)

@@ -1,0 +1,12 @@
+mode: text
+style: psych_list
+title: "4 Signs Someone Truly Cares About You"
+music_category: psychology
+style_overrides: {shared_query: "sunset beach waves"}
+scenes:
+  - text: "4 Signs someone"
+    highlight: "truly cares"
+  - text: "1. They remember small details you told them"
+  - text: "2. They check in when you go quiet"
+  - text: "3. They are happy for your wins"
+  - text: "4. They respect your no"

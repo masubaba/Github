@@ -31,9 +31,17 @@ def _ytdlp(url: str, work: Path) -> dict:
         "no_warnings": True,
         "noplaylist": True,
     }
-    with yt_dlp.YoutubeDL(opts) as ydl:
-        info = ydl.extract_info(url, download=True)
-    return info
+    opts["subtitleslangs"] = ["en", "en-orig"]
+    opts["sleep_interval_subtitles"] = 2
+    try:
+        with yt_dlp.YoutubeDL(opts) as ydl:
+            return ydl.extract_info(url, download=True)
+    except Exception as e:  # altyazı sınırı (429) videoyu engellemesin: altyazısız tekrar dene
+        if "subtitle" not in str(e).lower():
+            raise
+        opts.update(writesubtitles=False, writeautomaticsub=False)
+        with yt_dlp.YoutubeDL(opts) as ydl:
+            return ydl.extract_info(url, download=True)
 
 
 def _scene_times(video: Path, threshold: float = 0.3) -> list[float]:

@@ -59,7 +59,8 @@ SYN_KEYS = ("length_scale", "noise_scale", "noise_w_scale", "sentence_silence", 
 
 def apply_profile(cfg: dict) -> dict:
     """Ses profilini (ses + hız + vurgu) tts ayarlarına uygular. Senaryodaki 'voice' önceliklidir."""
-    name = cfg.get("profile") or cfg.get("default_profile")
+    # Senaryo sadece 'voice' verdiyse (ör. voice: tr) varsayılan profil uygulanmaz
+    name = cfg.get("profile") or (None if cfg.get("voice") else cfg.get("default_profile"))
     if not name:
         return cfg
     profiles = cfg.get("profiles") or {}

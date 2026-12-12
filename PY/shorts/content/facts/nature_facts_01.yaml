@@ -1,7 +1,7 @@
 # Konu 2: İlginç bilgiler (İngilizce seslendirme + altyazı).
 # Kural: sadece doğrulanabilir bilgiler; emin olmadığın şeyi yazma.
 mode: info
-profile: hype_facts      # ses profili (config.yaml > tts.profiles)
+profile: doc_blend       # kanalın ana sesi (config.yaml > tts.profiles)
 title: "3 Facts That Sound Fake (But Are True)"
 description: "Quick, surprising facts about nature. Follow for more!"
 tags: ["facts", "fun facts", "did you know", "nature", "science"]

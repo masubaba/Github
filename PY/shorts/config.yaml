@@ -33,7 +33,7 @@ subtitles:
 tts:
   engine: "piper"               # piper | sapi  (piper yoksa otomatik sapi'ye düşer)
   default_voice: "en"           # senaryoda 'voice: tr' yazarak değiştirilebilir
-  default_profile: "hype_facts" # senaryoda 'profile: <ad>' ile değiştirilir
+  default_profile: "doc_blend"  # kanalın ana sesi; senaryoda 'profile: <ad>' ile değiştirilir
   voices:                       # Piper ses modelleri (huggingface.co/rhasspy/piper-voices)
     en: "tools/voices/en_US-lessac-medium.onnx"
     tr: "tools/voices/tr_TR-dfki-medium.onnx"

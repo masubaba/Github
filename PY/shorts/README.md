@@ -24,7 +24,8 @@ C:\WORKS\.venv\Scripts\python.exe main.py build contentilgi_ornek.yaml --upload
 | Sahne süresi | Cümlenin uzunluğu belirler | `duration` (sn) ile sen belirlersin |
 | Yazı | Her cümle altyazı olur | İsteğe bağlı kısa yazı (`text`), ortada |
 | Müzik | İsteğe bağlı, kısık | **Zorunlu**, ana ses |
-| Örnek | `contentilgi_ornek.yaml` | `contentahatlatici_ornek.yaml` |
+| Örnek | `contentilgi_ornek.yaml` | `content
+ahatlatici_ornek.yaml` |
 
 ## Yapılandırma
 

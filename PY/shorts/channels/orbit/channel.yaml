@@ -3,7 +3,7 @@ name: Orbit Mindset
 config:
   auto:
     per_run: 3
-    rotation: ["motivation", "space", "discipline", "perspective"]
+    rotation: ["motivation", "versus", "space", "discipline", "versus", "perspective"]
     upload: true
     publish_at: ""
     daily_limit: 6

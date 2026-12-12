@@ -31,7 +31,7 @@ def load_config(path: str | Path | None = None) -> dict:
 def load_script(path: str | Path) -> dict:
     with open(path, encoding="utf-8") as f:
         data = yaml.safe_load(f)
-    if not data.get("scenes"):
+    if not data.get("scenes") and data.get("mode") != "versus":
         raise ValueError(f"{path}: 'scenes' listesi boş")
     data["_path"] = str(Path(path).resolve())  # müzik konusu klasörden çıkarılır
     return data

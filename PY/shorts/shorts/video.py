@@ -168,8 +168,27 @@ def _pick_ambient(script: dict) -> Path | None:
     return random.choice(files) if files else None
 
 
+def _build_versus(script: dict, cfg: dict, name: str | None, log) -> Path:
+    from . import common, versus
+    name = name or slugify(script.get("title", "video"))
+    final = OUTPUT / name / f"{name}.mp4"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    track = _pick_music(script)
+    versus.FFMPEG = common.need_binary("ffmpeg")
+    log(f"Format: versus (çöp adam animasyonu), {len(script.get('lanes', []))} şerit, {len(script.get('stages', []))} aşama")
+    versus.render(script, str(final), str(track) if track else None, int(cfg["video"].get("fps", 30)))
+    if track:
+        log(f"  müzik ({music.category_for(script)}): {track.name}")
+    else:
+        log("  ! müzik bulunamadı: video sessiz")
+    log(f"Bitti: {final} ({duration(final):.1f} sn)")
+    return final
+
+
 def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     mode = script.get("mode", "info")
+    if mode == "versus":
+        return _build_versus(script, cfg, name, log)
     if mode not in ("info", "relax", "text"):
         raise ValueError(f"Bilinmeyen mode: {mode} (info, relax ya da text olmalı)")
     name = name or slugify(script.get("title", "video"))

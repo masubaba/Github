@@ -102,9 +102,13 @@ def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Pat
     if only:
         order = [only]
     elif st.get("last_topic") in topics:  # sırayı son konudan sonrasından başlat
-        i = topics.index(st["last_topic"])
-        order = topics[i + 1:] + topics[: i + 1]
-    for t in order:
+        i = st.get("last_rot")  # rotasyonda aynı konu birden çok kez geçebilir (ör. m,v,s,d,v,c)
+        if not (isinstance(i, int) and 0 <= i < len(topics) and topics[i] == st["last_topic"]):
+            i = topics.index(st["last_topic"])
+        idx = list(range(i + 1, len(topics))) + list(range(0, i + 1))
+        order = [topics[k] for k in idx]
+        st["_order_idx"] = idx
+    for n, t in enumerate(order):
         for f in sorted((QUEUE / t).glob("*.yaml"), key=_order_key):
             key = f.relative_to(ROOT).as_posix()
             nb = re.search(r'^not_before:\s*"?(\d{4}-\d{2}-\d{2})', f.read_text(encoding="utf-8")[:600], re.M)
@@ -112,7 +116,11 @@ def _pick(topics: list[str], st: dict, only: str | None, uploading: bool) -> Pat
                 continue  # tarihi gelmedi (ör. yılbaşı videoları)
             if key in st["built"] and not uploading:
                 continue  # üretilmiş, yükleme bekliyor; yükleme kapalıysa sıradakine geç
+            idx = st.pop("_order_idx", None)
+            if not only:
+                st["last_rot"] = idx[n] if idx else topics.index(t)
             return f
+    st.pop("_order_idx", None)
     return None
 
 

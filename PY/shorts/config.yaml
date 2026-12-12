@@ -1,4 +1,4 @@
-# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
+﻿# Kanal ve video ayarları. Konudan bağımsızdır: kanal konusu belli olunca
 # sadece buradaki varsayılanları ve content/ altındaki senaryoları değiştir.
 
 channel:
@@ -191,7 +191,7 @@ tts:
   sapi_voice: ""                # boş = sistem varsayılanı
 
 auto:                           # python main.py auto  (zamanlayıcı bunu çalıştırır)
-  per_run: 1                    # her çalışmada kaç video
+  per_run: 3                    # her çalışmada kaç video (günde 2 çalışma x 3 = 6 video)
   rotation: ["relax", "facts", "psychology"]   # konular sırayla döner
   upload: true                  # izin dosyası yoksa sadece üretir, yüklemeyi sonraya bırakır
   publish_at: ""                # "" = private kalır (telefondan sen yayınlarsın); "18:00" = o saatte otomatik yayın

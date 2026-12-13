@@ -845,6 +845,19 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
         a = float(spec.get("background_mix", 0.42))
         for k_ in bgs:
             bgs[k_] = np.clip(bgs[k_] * 0.75 + photo * a * (0.6 if k_ else 1.0), 0, 255).astype(np.float32)
+    def _photo_bg(path, base, mix):
+        im = Image.open(path).convert("RGB")
+        sc = max(W / im.width, H / im.height)
+        im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+        l, t = (im.width - W) // 2, (im.height - H) // 2
+        im = im.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(float(spec.get("background_blur", 3))))
+        return np.clip(base * 0.55 + np.asarray(im, np.float32) * mix, 0, 255).astype(np.float32)
+    # her aşamanın kendi mekanı (ör. evde başlangıç -> spor salonu -> yarışma sahnesi)
+    stage_bgs = None
+    sb = spec.get("stage_backgrounds") or []
+    if len(sb) == ns and all(p_ and os.path.exists(p_) for p_ in sb):
+        mix = float(spec.get("background_mix", 0.62))
+        stage_bgs = [_photo_bg(p_, bgs[False], mix) for p_ in sb]
     stars = star_field()
     rng = np.random.default_rng(11)
     rain = [(rng.uniform(-200, W), rng.uniform(0, H), rng.uniform(0.7, 1.3)) for _ in range(110)]
@@ -879,6 +892,9 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
         ln = Lane()
         ln.name = str(ls["name"]).upper()
         ln.col = hex2rgb(ls.get("color", "#E9EEFF"))
+        ln.label_col = ln.col
+        if spec.get("figure_style") == "mono":
+            ln.col = (238, 242, 255)
         ln.counts = [int(c) for c in ls["counts"]]
         st_ = ls.get("states") or ["on"] * ns
         ln.on = [v not in ("off", False, "quit", "no") for v in st_]
@@ -1051,7 +1067,15 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
         card = cards[si]
         in_card = bool(card) and lt < CARD and not ending
         sc_t = t - scene_start(si)
-        frame = bgs[fx == "stars"].copy()
+        if stage_bgs:
+            frame = stage_bgs[si].copy()
+            if si > 0 and lt < 0.45:  # aşamalar arası yumuşak geçiş
+                k_ = ease_io(lt / 0.45)
+                frame = frame * k_ + stage_bgs[si - 1] * (1 - k_)
+            if fx == "stars":
+                frame *= 0.7
+        else:
+            frame = bgs[fx == "stars"].copy()
         if fx == "stars":
             xs, ys, br, ph, big = stars
             tw_ = br * (0.65 + 0.35 * np.sin(t * 2.3 + ph))
@@ -1092,6 +1116,13 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
                 yy = (y + t * 1500 * sp) % (H + 100) - 100
                 xx = x + (yy / H) * 160
                 d.line([(xx, yy), (xx + 9, yy + 46 * sp)], fill=(88, 98, 132), width=2)
+        if spec.get("head_labels") and not in_card:  # referanslardaki gibi: kavram adı karakterin başının üstünde
+            for li, ln in enumerate(lanes):
+                ex, eff, quit_now, dim = extras[li]
+                hx, hy = heads[li]
+                lc = tuple(int(c * (0.45 if quit_now else 1) * dim) for c in ln.label_col)
+                fl_ = font("black", 30)
+                draw_spaced(d, hx - text_w(fl_, ln.name, 3) / 2, hy - s * 0.17 - 34, ln.name, fl_, lc, 3)
         for li, ln in enumerate(lanes):
             ex, eff, quit_now, dim = extras[li]
             hx, hy = heads[li]
@@ -1185,16 +1216,16 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
                     val, since = counter(ln, t)
                     pop = max(0.0, 1 - since / 0.18)
                     dead = not ln.on[si] and quit_time(ln, si) is None
-                    lc = tuple(int(c * 0.5) for c in ln.col) if dead else ln.col
+                    lc = tuple(int(c * 0.5) for c in ln.label_col) if dead else ln.label_col
                     fl = f_lab
                     while text_w(fl, ln.name, 3) > W / n - 30 and fl.size > 18:
                         fl = font("black", fl.size - 2)
                     draw_spaced(d, cxl - text_w(fl, ln.name, 3) / 2, 300, ln.name, fl, lc, 3)
                     fnum = font("title", int(f_num.size * (1 + 0.22 * pop)))
                     txt = f"{val:,}"
-                    ncol = tuple(int(255 * (1 - 0.4 * pop) + c * 0.4 * pop) for c in ln.col)
+                    ncol = tuple(int(255 * (1 - 0.4 * pop) + c * 0.4 * pop) for c in ln.label_col)
                     if ln.winner and si == ns - 1:
-                        ncol = ln.col
+                        ncol = ln.label_col
                     if dead:
                         ncol = (120, 124, 140)
                     d.text((cxl - fnum.getlength(txt) / 2, 345 - (fnum.size - f_num.size) * 0.5), txt, font=fnum, fill=ncol)
@@ -1208,7 +1239,7 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
                     val, since = counter(ln, t)
                     pop = max(0.0, 1 - since / 0.18)
                     dead = not ln.on[si] and quit_time(ln, si) is None
-                    lc = tuple(int(c * (0.5 if dead else 1)) for c in ln.col)
+                    lc = tuple(int(c * (0.5 if dead else 1)) for c in ln.label_col)
                     txt = f"{ln.name}  {val:,}"
                     fp = font("black", int(f_pill.size * (1 + 0.12 * pop)))
                     tw = fp.getlength(txt)
@@ -1263,7 +1294,7 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
                     cx_ = W / 2 + (li - (n - 1) / 2) * 120
                     r = 28 * ease_back(clamp((dt - li * 0.1) / 0.3))
                     if r > 0:
-                        d.ellipse([cx_ - r, yy + 50 - r, cx_ + r, yy + 50 + r], fill=ln.col)
+                        d.ellipse([cx_ - r, yy + 50 - r, cx_ + r, yy + 50 + r], fill=ln.label_col)
                 if dt > 0.4:
                     ay = yy + 110 + 10 * abs(math.sin(et * 5))
                     d.polygon([(W / 2 - 18, ay), (W / 2 + 18, ay), (W / 2, ay + 24)], fill=(255, 214, 90))
@@ -1286,7 +1317,7 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
            "-r", str(fps), "-i", "-"]
     if music:
         cmd += ["-stream_loop", "-1", "-i", music, "-t", f"{total:.3f}",
-                "-af", f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, total - 1.6):.3f}:d=1.6",
+                "-af", f"loudnorm=I={float(spec.get('loudness', -14)):g}:TP=-1:LRA=9,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, total - 1.6):.3f}:d=1.6",
                 "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "256k"]
     cmd += ["-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)

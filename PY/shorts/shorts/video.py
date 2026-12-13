@@ -384,16 +384,30 @@ def _build_versus(script: dict, cfg: dict, name: str | None, log) -> Path:
     track = _pick_music(script)
     versus.FFMPEG = common.need_binary("ffmpeg")
     vb = cfg.get("versus") or {}
+    script = {**script, **{k: vb[k] for k in ("figure_style", "head_labels", "loudness", "background_mix") if k in vb}}
+    if vb.get("stage_stretch") and script.get("stages"):  # referanslar 35-50 sn: aşamalar biraz daha uzun
+        script["stages"] = [{**st, "seconds": float(st.get("seconds", 6)) * float(vb["stage_stretch"])} for st in script["stages"]]
     if vb.get("ai_background") and not script.get("background_image") and (cfg.get("visual") or {}).get("source") == "ai":
-        try:  # aksiyona uygun sinematik mekan (spor salonu, yağmurlu sokak, çalışma odası)
+        try:  # aksiyona uygun mekanlar; her aşama hikayede bir adım ileri (ev -> salon -> sahne gibi)
             from . import aiimage
             act = str(script.get("action", "pullup")).lower()
-            scene = (vb.get("scenes") or {}).get(act) or vb.get("default_scene", "empty dark gym interior at night")
             ac = {**(cfg.get("ai_image") or {}), "style": vb.get("style", "cinematic film still, moody low-key lighting, no people")}
-            img = aiimage.generate(aiimage.build_prompt(scene, ac), {**cfg, "ai_image": ac}, seed=random.randrange(2**31), log=log)
-            script = {**script, "background_image": str(img)}
+            seq = (vb.get("stage_scenes") or {}).get(act)
+            ns = len(script.get("stages") or [])
+            if seq and ns:
+                imgs = []
+                for i in range(ns):
+                    sc_ = seq[min(len(seq) - 1, round(i * (len(seq) - 1) / max(1, ns - 1)))]
+                    imgs.append(str(aiimage.generate(aiimage.build_prompt(sc_, ac), {**cfg, "ai_image": ac},
+                                                     seed=random.randrange(2**31), log=log)))
+                    log(f"  aşama {i + 1} mekanı: {sc_}")
+                script = {**script, "stage_backgrounds": imgs}
+            else:
+                scene = (vb.get("scenes") or {}).get(act) or vb.get("default_scene", "empty dark gym interior at night")
+                img = aiimage.generate(aiimage.build_prompt(scene, ac), {**cfg, "ai_image": ac}, seed=random.randrange(2**31), log=log)
+                script = {**script, "background_image": str(img)}
+                log(f"  arka plan (yapay zeka): {scene}")
             aiimage.stop(cfg)
-            log(f"  arka plan (yapay zeka): {scene}")
         except Exception as e:
             log(f"  ! yapay zeka arka planı üretilemedi, çizim arka plan kullanılacak: {str(e)[:120]}")
     log(f"Format: versus (çöp adam animasyonu), {len(script.get('lanes', []))} şerit, {len(script.get('stages', []))} aşama")

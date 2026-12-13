@@ -4,19 +4,23 @@ config:
   ai_image:
     style: "epic cinematic film still, dramatic high-contrast lighting, deep shadows, volumetric light, intense determined mood, rich detail, anamorphic lens, full-bleed vertical composition filling the entire frame, one single cohesive scene, plain unbranded clothing, clean frame without any text, letters or logos"
     motion_strength: 0.6
-  versus:                       # çöp adam videoları: yapay zeka ile sinematik mekan arka planı
+  versus:                       # çöp adam videoları (referans: Simply Animated, Stick Guy, MindFrame tarzı)
     ai_background: true
     fps: 60                     # akıcı hareket
     preset: slow
     crf: 16
-    style: "cinematic film still, moody low-key lighting, deep shadows, soft haze, empty scene without any people, full-bleed vertical composition, clean frame without any text, letters or logos"
-    default_scene: "empty dark gym interior at night with warm hanging lamps"
-    scenes:
-      lift: "empty dark industrial gym at night, barbells and weight racks, warm hanging lamps, light haze"
-      pullup: "empty dark industrial gym at night, pull-up bars, warm hanging lamps, light haze"
-      pushup: "empty dark gym floor at night, rubber mats, warm hanging lamps, light haze"
-      run: "empty city street at night after rain, wet asphalt reflecting distant street lights"
-      read: "cozy dark study room at night, tall bookshelves, warm desk lamp glow"
+    figure_style: mono          # beyaz parlayan figürler, kavram rengi sadece etikette
+    head_labels: true           # kavram adı (EGO, DISCIPLINE...) karakterin başının üstünde
+    loudness: -9                # referanslar -6..-9 LUFS: güçlü, net ses
+    stage_stretch: 1.35         # ~35 sn video
+    background_mix: 0.62
+    style: "minimal stylized 3D render, dark moody cinematic environment, soft volumetric light, clean simple geometry, empty scene without any people or characters, full-bleed vertical composition, clean frame without any text, letters or logos"
+    stage_scenes:               # aşamalar ilerledikçe mekan da ilerler (hikaye hissi)
+      lift: ["small dark garage home gym with one bare light bulb", "empty dark industrial gym at night with warm hanging lamps", "empty powerlifting competition stage with spotlights and dark audience seats"]
+      pullup: ["dark park with a single pull-up bar under a street lamp at night", "empty dark gym with pull-up bars and warm hanging lamps", "empty athletics arena at night with bright floodlights"]
+      pushup: ["dim small bedroom floor at night with moonlight through window", "empty dark gym floor with rubber mats and warm lamps", "empty boxing ring in a dark arena with spotlights"]
+      run: ["empty quiet street at dawn with long shadows", "empty city street at night after rain with wet reflections", "empty athletics stadium at night with bright floodlights and running track"]
+      read: ["dark small bedroom with a desk lamp and stacks of books", "quiet empty library at night with tall bookshelves and warm lamps", "empty graduation hall stage with spotlights"]
   auto:
     per_run: 3
     rotation: ["versus"]          # 2026-12-13: Orbit tamamen çöp adam (eski: motivation, versus, space, discipline, versus, perspective)

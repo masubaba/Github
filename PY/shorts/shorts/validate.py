@@ -5,7 +5,7 @@ from pathlib import Path
 
 import yaml
 
-MODES = {"info", "relax", "text", "versus", "story"}
+MODES = {"info", "relax", "text", "versus", "story", "pick"}
 
 
 def check(path: Path, cfg: dict) -> list[str]:
@@ -26,6 +26,14 @@ def check(path: Path, cfg: dict) -> list[str]:
         errs.append(f"başlık boş ya da 100 karakterden uzun ({len(title)})")
     if not d.get("description"):
         errs.append("açıklama yok")
+    if mode == "pick":  # Calmtime seçim videosu
+        opts = d.get("options") or []
+        if not 2 <= len(opts) <= 4:
+            errs.append("pick: 2-4 şık (options) olmalı")
+        for o in opts:
+            if not o.get("query"):
+                errs.append("pick: şıkta 'query' yok")
+        return errs
     if mode == "story":  # hikaye tarzı çöp adam: çekimler
         shots = d.get("shots") or []
         if not 3 <= len(shots) <= 16:

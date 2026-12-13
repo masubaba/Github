@@ -380,6 +380,44 @@ def _pick_ambient(script: dict) -> Path | None:
     return random.choice(files) if files else None
 
 
+def _build_pick(script: dict, cfg: dict, name: str | None, log) -> Path:
+    """Calmtime 'pick' (mode: pick): kanca + dört hareketli yapay zeka manzarası + anlam açıklaması."""
+    from . import aiimage, common, pick, versus
+    name = name or slugify(script.get("title", "video"))
+    final = OUTPUT / name / f"{name}.mp4"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    versus.FFMPEG = common.need_binary("ffmpeg")
+    track = _pick_music(script)
+    amb = _pick_ambient(script)
+    opts = script.get("options") or []
+    log(f"Format: seçim (manzara), {len(opts)} şık, hepsi hareketli")
+    aiimage.VIDEO_SCENES = None  # her şık gerçek video
+    clips = []
+    try:
+        for i, o in enumerate(opts):
+            aiimage.CURRENT_SCENE = i
+            clips.append(aiimage.fetch_clip(o["query"], float(o.get("seconds", 4.0)), cfg, cfg["video"]["width"], log))
+            log(f"  şık {o.get('letter', 'ABCD'[i])}: {Path(clips[-1]).name}")
+    finally:
+        try:
+            aiimage.stop(cfg)
+            from . import tts
+            tts.stop_server()
+        except Exception:
+            pass
+    pick.render(script, clips, final, str(track) if track else None, str(amb) if amb else None,
+                W=cfg["video"]["width"], H=cfg["video"]["height"], fps=int(script.get("fps", 30)), log=log)
+    if track:
+        log(f"  müzik ({music.category_for(script)}): {track.name}")
+    if amb:
+        log(f"  doğa sesi ({script.get('ambient')}): {amb.name}")
+    problems = verify(final, "relax")
+    if problems:
+        raise RuntimeError("son kontrol geçmedi: " + "; ".join(problems))
+    log(f"Bitti: {final} ({duration(final):.1f} sn, son kontrol temiz)")
+    return final
+
+
 def _build_story(script: dict, cfg: dict, name: str | None, log) -> Path:
     """Hikaye tarzı çöp adam (mode: story): çekim başına yapay zeka mekanı + animasyon."""
     from . import common, story, versus
@@ -389,6 +427,7 @@ def _build_story(script: dict, cfg: dict, name: str | None, log) -> Path:
     track = _pick_music(script)
     versus.FFMPEG = common.need_binary("ffmpeg")
     vb = cfg.get("versus") or {}
+    script = {"look": vb.get("story_look", "moody"), **script}  # kanal varsayılan görünümü (Orbit: drawn)
     bgs = None
     if (cfg.get("visual") or {}).get("source") == "ai" and str(script.get("look", "")).lower() != "drawn":
         try:
@@ -549,6 +588,8 @@ def _build_inner(script: dict, cfg: dict, name: str | None = None, log=print) ->
         return _build_versus(script, cfg, name, log)
     if mode == "story":
         return _build_story(script, cfg, name, log)
+    if mode == "pick":
+        return _build_pick(script, cfg, name, log)
     if mode not in ("info", "relax", "text"):
         raise ValueError(f"Bilinmeyen mode: {mode} (info, relax ya da text olmalı)")
     name = name or slugify(script.get("title", "video"))
@@ -608,6 +649,9 @@ def _build_inner(script: dict, cfg: dict, name: str | None = None, log=print) ->
         scenes = [*scenes[:-1], {**scenes[-1], "_last": True}]
     from . import aiimage
     aiimage.plan_videos(len(scenes), cfg)
+    if script.get("still_scenes"):  # bu sahnelerde gerçek video yok (önceki denemede bozulma görüldü): görsel + hareket
+        allv = set(range(len(scenes))) if aiimage.VIDEO_SCENES is None else set(aiimage.VIDEO_SCENES)
+        aiimage.VIDEO_SCENES = allv - {int(x) for x in script["still_scenes"]}
     parts = []
     for i, sc in enumerate(scenes):
         aiimage.CURRENT_SCENE = i

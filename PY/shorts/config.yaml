@@ -260,7 +260,7 @@ styles:
 
 auto:                           # python main.py auto  (zamanlayıcı bunu çalıştırır)
   per_run: 3                    # her çalışmada kaç video (günde 2 çalışma x 3 = 6 video)
-  rotation: ["relax", "facts", "psychology"]   # konular sırayla döner
+  rotation: ["facts", "facts", "relax"]   # 2026-12-13 kullanıcı: bilgi, bilgi, manzara (psikoloji bilgiye katıldı)
   upload: true                  # izin dosyası yoksa sadece üretir, yüklemeyi sonraya bırakır
   publish_at: ""                # "" = private kalır (telefondan sen yayınlarsın); "18:00" = o saatte otomatik yayın
   daily_limit: 6                # günde en fazla bu kadar yükleme (kaçırılan görevler üst üste binse de)

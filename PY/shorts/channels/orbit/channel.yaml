@@ -9,6 +9,7 @@ config:
     fps: 60                     # akıcı hareket
     preset: slow
     crf: 16
+    story_look: drawn           # 2026-12-13 kullanıcı seçti: hikaye videoları çizim mekanlı
     figure_style: mono          # beyaz parlayan figürler, kavram rengi sadece etikette
     head_labels: true           # kavram adı (EGO, DISCIPLINE...) karakterin başının üstünde
     loudness: -9                # referanslar -6..-9 LUFS: güçlü, net ses

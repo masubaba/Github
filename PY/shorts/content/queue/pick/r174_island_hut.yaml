@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Island Hideaway 🏝️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your island *hideaway*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Overwater bungalow, beach hut, jungle hut or island cabin. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- island
+- vacation
+- tropical
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Overwater bungalow
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: overwater bungalow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach hut
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: beach hut, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Jungle hut
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: jungle hut, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Island cabin
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: island cabin, beautiful cinematic scene, gentle natural motion, calm atmosphere

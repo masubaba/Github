@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Boardwalk to Walk 🌾
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a boardwalk to *walk*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Through a marsh, along a beach, in a forest or over a lake. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- boardwalk
+- walk
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Boardwalk marsh
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: boardwalk marsh, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach boardwalk sunset
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: beach boardwalk sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Forest boardwalk
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: forest boardwalk, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Lake boardwalk
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: lake boardwalk, beautiful cinematic scene, gentle natural motion, calm atmosphere

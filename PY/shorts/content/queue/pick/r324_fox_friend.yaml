@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Fox Friend 🦊
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a fox *friend*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Red fox, fennec fox, fox cub or a fox in the snow. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- fox
+- cute animals
+- wildlife
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Red fox
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: red fox, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Fennec fox
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: fennec fox, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Fox cub
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: fox cub, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Fox snow
+  meaning: Warmth
+  fx: snow
+  seconds: 4
+  query: fox snow, beautiful cinematic scene, gentle natural motion, calm atmosphere

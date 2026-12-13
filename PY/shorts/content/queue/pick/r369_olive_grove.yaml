@@ -1,0 +1,51 @@
+mode: pick
+title: Pick an Olive Grove 🫒
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick an olive *grove*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Old olive trees, the harvest, a sunset grove or a Greek hillside. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- olive trees
+- mediterranean
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Olive trees
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: olive trees, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Olive harvest
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: olive harvest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Olive grove sunset
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: olive grove sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Greece olive trees
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: greece olive trees, beautiful cinematic scene, gentle natural motion, calm atmosphere

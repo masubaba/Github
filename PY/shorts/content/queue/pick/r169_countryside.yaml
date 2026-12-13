@@ -1,0 +1,51 @@
+mode: pick
+title: Which Countryside Would You Retire To? 🏡
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Which countryside would you retire *to?*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Tuscany, England, Provence or the Swiss Alps. Pick your quiet life.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- countryside
+- slow living
+- europe
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tuscany
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: tuscany, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: English countryside
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: english countryside, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Provence lavender
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: provence lavender, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Swiss alps meadow
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: swiss alps meadow, beautiful cinematic scene, gentle natural motion, calm atmosphere

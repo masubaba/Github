@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Matcha Treat 🍵
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a matcha *treat*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Matcha latte, matcha cake, matcha ice cream or whisked matcha. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- matcha
+- green tea
+- dessert
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Matcha latte
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: matcha latte, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Matcha cake
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: matcha cake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Matcha ice cream
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: matcha ice cream, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Matcha whisk
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: matcha whisk, beautiful cinematic scene, gentle natural motion, calm atmosphere

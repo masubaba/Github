@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Tea Field to Walk Through 🍃
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a tea field to walk *through*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Rolling hills, misty terraces, sunrise or a tea garden. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- tea fields
+- nature
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tea plantation hills
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: tea plantation hills, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Tea terraces mist
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: tea terraces mist, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Tea field sunrise
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: tea field sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Tea garden
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: tea garden, beautiful cinematic scene, gentle natural motion, calm atmosphere

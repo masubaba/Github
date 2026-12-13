@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Bear Cub to Cuddle 🐻
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a bear cub to *cuddle*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Brown bear cub, polar bear cub, panda cub or black bear cub. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- bears
+- baby animals
+- cute animals
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Brown bear cub
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: brown bear cub, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Polar bear cub
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: polar bear cub, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Panda cub
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: panda cub, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Black bear cub
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: black bear cub, beautiful cinematic scene, gentle natural motion, calm atmosphere

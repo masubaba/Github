@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cactus to Keep 🌵
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a cactus to *keep*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Desert cactus, cactus flower, potted cactus or cactus at sunset. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cactus
+- plants
+- desert
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Desert cactus
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: desert cactus, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cactus flower
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: cactus flower, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Potted cactus
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: potted cactus, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cactus sunset
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: cactus sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere

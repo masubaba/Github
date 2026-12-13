@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Place to Fly a Kite 🪁
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a place to fly a *kite*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A beach, a hill, a field or a park. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- kites
+- summer
+- freedom
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Kite beach
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: kite beach, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Kite hill
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: kite hill, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Kite field
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: kite field, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Kite park
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: kite park, beautiful cinematic scene, gentle natural motion, calm atmosphere

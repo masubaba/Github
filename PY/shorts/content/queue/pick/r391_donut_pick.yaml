@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Donut 🍩
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a *donut*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Glazed, chocolate, sprinkles or strawberry. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- donuts
+- dessert
+- sweet treats
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Glazed donut
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: glazed donut, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Chocolate donut
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: chocolate donut, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Sprinkle donut
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: sprinkle donut, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Strawberry donut
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: strawberry donut, beautiful cinematic scene, gentle natural motion, calm atmosphere

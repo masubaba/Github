@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Courtyard to Rest In 🏛️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a courtyard to rest *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Spanish, Moroccan, Italian or Japanese courtyard. Pick your quiet spot.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- courtyard
+- architecture
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Spanish courtyard
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: spanish courtyard, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Moroccan riad
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: moroccan riad, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Italian courtyard
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: italian courtyard, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Japanese courtyard
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: japanese courtyard, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Cozy Weekend Plan 🛋️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your cozy weekend *plan*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Reading, baking, a movie or a slow walk. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- weekend
+- cozy
+- slow living
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Reading book cozy
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: reading book cozy, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Baking cookies
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: baking cookies, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Movie night
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: movie night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Autumn walk
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: autumn walk, beautiful cinematic scene, gentle natural motion, calm atmosphere

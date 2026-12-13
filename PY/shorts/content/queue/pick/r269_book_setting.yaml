@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Story World 📚
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your story *world*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A fantasy castle, a foggy mystery street, Paris romance or a jungle adventure. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- books
+- stories
+- fantasy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Fantasy castle
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: fantasy castle, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Foggy street night
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: foggy street night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Paris romantic
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: paris romantic, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Jungle adventure
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: jungle adventure, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Bunny to Cuddle 🐰
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a bunny to *cuddle*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'White bunny, lop-eared bunny, baby bunny or a bunny in the grass. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- bunny
+- rabbits
+- cute animals
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: White rabbit
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: white rabbit, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Lop rabbit
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: lop rabbit, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Baby bunny
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: baby bunny, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Rabbit grass
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: rabbit grass, beautiful cinematic scene, gentle natural motion, calm atmosphere

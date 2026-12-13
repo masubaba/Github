@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Hidden Lagoon 🏝️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a hidden *lagoon*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A turquoise lagoon, a lagoon in a cave, a palm lagoon or one from above. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- lagoon
+- tropical
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Turquoise lagoon
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: turquoise lagoon, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cave lagoon
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: cave lagoon, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Palm lagoon
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: palm lagoon, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Lagoon aerial
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: lagoon aerial, beautiful cinematic scene, gentle natural motion, calm atmosphere

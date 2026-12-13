@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Underwater World 🐠
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick your underwater *world*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Coral reefs, kelp forests, jellyfish or sea turtles. Which underwater world would you explore?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- underwater
+- ocean
+- coral reef
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Coral reef fish
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: coral reef fish, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Kelp forest
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: kelp forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Jellyfish blue
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: jellyfish blue, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Sea turtle reef
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: sea turtle reef, beautiful cinematic scene, gentle natural motion, calm atmosphere

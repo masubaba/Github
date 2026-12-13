@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Staircase to Climb 🪜
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a staircase to *climb*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Spiral stairs, garden steps, forest steps or beach stairs. Where do they lead?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- stairs
+- aesthetic
+- architecture
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Spiral staircase
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: spiral staircase, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Garden stairs
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: garden stairs, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Stone steps forest
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: stone steps forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Beach stairs
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: beach stairs, beautiful cinematic scene, gentle natural motion, calm atmosphere

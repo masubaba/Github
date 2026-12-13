@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Cozy Drink ☕
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Choose your cozy *drink*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Hot chocolate, tea, latte or matcha? Pick your cozy drink.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cozy drink
+- hot chocolate
+- tea time
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Hot chocolate
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: hot chocolate, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Tea cup steam
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: tea cup steam, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Latte art
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: latte art, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Matcha
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: matcha, beautiful cinematic scene, gentle natural motion, calm atmosphere

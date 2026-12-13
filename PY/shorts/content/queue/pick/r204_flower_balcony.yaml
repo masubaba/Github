@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Balcony Full of Flowers 🌸
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a balcony full of *flowers*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Paris flowers, green plants, fairy lights or a sea view. Pick your balcony.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- balcony
+- flowers
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Balcony flowers
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: balcony flowers, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Balcony plants
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: balcony plants, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Balcony fairy lights
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: balcony fairy lights, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Balcony sea view
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: balcony sea view, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Zen Spot 🪷
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Choose your zen *spot*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Lotus ponds, stone gardens, tea houses or temple gardens. Pick your calm.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- zen
+- meditation
+- peaceful
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Lotus pond
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: lotus pond, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Stone garden
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: stone garden, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Tea house
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: tea house, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Temple garden
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: temple garden, beautiful cinematic scene, gentle natural motion, calm atmosphere

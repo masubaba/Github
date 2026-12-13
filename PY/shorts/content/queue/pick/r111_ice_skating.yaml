@@ -1,0 +1,51 @@
+mode: pick
+title: Where Would You Go Ice Skating? ⛸️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Where would you go ice *skating?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Frozen lakes, city rinks and winter lights. Where would you skate?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- ice skating
+- winter
+- christmas vibes
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ice skating frozen
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: ice skating frozen lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Ice rink christmas
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: ice rink christmas, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Frozen mountain lake
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: frozen mountain lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Ice rink night lights
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: ice rink night lights, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Burger 🍔
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a *burger*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Classic, cheeseburger, chicken or veggie. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- burger
+- food
+- comfort food
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Classic burger
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: classic burger, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cheeseburger
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: cheeseburger, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Chicken burger
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: chicken burger, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Veggie burger
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: veggie burger, beautiful cinematic scene, gentle natural motion, calm atmosphere

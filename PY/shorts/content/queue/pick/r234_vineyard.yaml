@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Vineyard View 🍇
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a vineyard *view*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Tuscany, sunset, rolling hills or autumn vines. Pick your view.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- vineyard
+- countryside
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Vineyard tuscany
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: vineyard tuscany, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Vineyard sunset
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: vineyard sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Vineyard hills
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: vineyard hills, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Vineyard autumn
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: vineyard autumn, beautiful cinematic scene, gentle natural motion, calm atmosphere

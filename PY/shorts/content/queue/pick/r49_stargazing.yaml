@@ -1,0 +1,51 @@
+mode: pick
+title: Where Would You Watch the Stars? ✨
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Where would you watch the *stars?*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Perfect stargazing spots. Which one would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- stars
+- stargazing
+- night sky
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Desert night stars
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: desert night stars, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mountain stars
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: mountain stars, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Beach night stars
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: beach night stars, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Field night sky
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: field night sky, beautiful cinematic scene, gentle natural motion, calm atmosphere

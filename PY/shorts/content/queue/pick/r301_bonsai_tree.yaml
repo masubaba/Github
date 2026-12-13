@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Bonsai Tree 🌳
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a bonsai *tree*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Pine, maple, flowering or juniper bonsai. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- bonsai
+- trees
+- calm
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Bonsai pine
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: bonsai pine, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Bonsai maple
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: bonsai maple, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Flowering bonsai
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: flowering bonsai, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Juniper bonsai
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: juniper bonsai, beautiful cinematic scene, gentle natural motion, calm atmosphere

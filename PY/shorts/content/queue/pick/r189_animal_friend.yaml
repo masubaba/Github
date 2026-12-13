@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Peaceful Animal Friend 🦌
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a peaceful animal *friend*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A deer, a horse, a cat or a dog. Who would you spend a calm day with?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- animals
+- wholesome
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Deer forest
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: deer forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Horse field
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: horse field, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cat sleeping
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: cat sleeping, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Dog sleeping
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: dog sleeping, beautiful cinematic scene, gentle natural motion, calm atmosphere

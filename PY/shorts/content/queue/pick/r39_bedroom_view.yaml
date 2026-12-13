@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Bedroom With a View 🛏️
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a bedroom with a *view*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Bedrooms with dreamy views. Which one would you sleep in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- bedroom
+- dream home
+- views
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Bedroom ocean view
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: bedroom ocean view, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Bedroom forest view
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: bedroom forest view, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Bedroom city view
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: bedroom city view, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Bedroom mountain view
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: bedroom mountain view, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Pasta Dish 🍝
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a pasta *dish*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Spaghetti, lasagna, carbonara or pesto. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- pasta
+- italian food
+- comfort food
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Spaghetti
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: spaghetti, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Lasagna
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: lasagna, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Carbonara
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: carbonara, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Pesto pasta
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: pesto pasta, beautiful cinematic scene, gentle natural motion, calm atmosphere

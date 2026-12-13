@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Café to Sit In for Hours ☕
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a café to sit in for *hours*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Cozy cafés for slow days. Which one would you pick?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cafe
+- coffee
+- cozy aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cafe rain window
+  meaning: Calm
+  fx: rain
+  seconds: 4
+  query: cafe rain window, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Paris cafe street
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: paris cafe street, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Mountain cafe
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: mountain cafe, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Beach cafe
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: beach cafe, beautiful cinematic scene, gentle natural motion, calm atmosphere

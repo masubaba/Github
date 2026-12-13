@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Bowl of Noodles 🍜
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a bowl of *noodles*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Ramen, udon, pho or noodle soup. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- noodles
+- ramen
+- comfort food
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ramen
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: ramen, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Udon
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: udon, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Pho
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: pho, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Noodle soup
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: noodle soup, beautiful cinematic scene, gentle natural motion, calm atmosphere

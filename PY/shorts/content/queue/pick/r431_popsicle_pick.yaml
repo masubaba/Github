@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Fruit Popsicle 🍭
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a fruit *popsicle*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Strawberry, mango, watermelon or berry. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- popsicle
+- summer
+- dessert
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Strawberry popsicle
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: strawberry popsicle, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mango popsicle
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: mango popsicle, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Watermelon popsicle
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: watermelon popsicle, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Berry popsicle
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: berry popsicle, beautiful cinematic scene, gentle natural motion, calm atmosphere

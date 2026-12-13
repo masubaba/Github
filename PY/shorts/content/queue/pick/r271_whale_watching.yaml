@@ -1,0 +1,51 @@
+mode: pick
+title: Where Would You Watch Whales? 🐋
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Where would you watch *whales?*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'From cliffs, a boat, a kayak or the beach. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- whales
+- ocean
+- wildlife
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ocean cliffs
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: ocean cliffs, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Whale watching boat
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: whale watching boat, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Kayak ocean
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: kayak ocean, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Beach whales
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: beach whales, beautiful cinematic scene, gentle natural motion, calm atmosphere

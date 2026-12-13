@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Ocean Floor 🐚
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your ocean *floor*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Sand ripples, starfish, sea grass or coral. Which ocean floor would you explore?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- ocean floor
+- underwater
+- calm
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Sand ripples underwater
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: sand ripples underwater, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Starfish ocean floor
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: starfish ocean floor, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Sea grass
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: sea grass, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Coral floor
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: coral floor, beautiful cinematic scene, gentle natural motion, calm atmosphere

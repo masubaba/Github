@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Kayak Spot 🛶
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Choose your kayak *spot*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Lakes, sea caves, rivers or fjords. Where would you paddle?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- kayak
+- adventure
+- water
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Kayak lake
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: kayak lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Kayak sea cave
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: kayak sea cave, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Kayak river
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: kayak river, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Kayak fjord
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: kayak fjord, beautiful cinematic scene, gentle natural motion, calm atmosphere

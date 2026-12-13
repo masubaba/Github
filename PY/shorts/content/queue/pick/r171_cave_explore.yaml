@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cave to Explore 🕳️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a cave to *explore*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Ice caves, sea caves, cave lakes or glowworm caves. Which would you explore?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- caves
+- adventure
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ice cave
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: ice cave, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Sea cave
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: sea cave, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cave lake
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: cave lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Glowworm cave
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: glowworm cave, beautiful cinematic scene, gentle natural motion, calm atmosphere

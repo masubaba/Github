@@ -1,0 +1,51 @@
+mode: pick
+title: Which Market Would You Wander? 🏮
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Which market would you *wander?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Christmas market, flower market, night market or fruit market. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- markets
+- travel
+- street food
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Christmas market
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: christmas market, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Flower market
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: flower market, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Night market asia
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: night market asia, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Fruit market
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: fruit market, beautiful cinematic scene, gentle natural motion, calm atmosphere

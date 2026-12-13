@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Fountain to Make a Wish ⛲
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a fountain to make a *wish*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'A grand city fountain, a garden fountain, a night fountain or a stone fountain. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- fountain
+- travel
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Trevi fountain
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: trevi fountain, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Garden fountain
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: garden fountain, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Fountain night lights
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: fountain night lights, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Stone fountain
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: stone fountain, beautiful cinematic scene, gentle natural motion, calm atmosphere

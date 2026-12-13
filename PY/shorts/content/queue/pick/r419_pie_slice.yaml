@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Slice of Pie 🥧
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a slice of *pie*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Apple, cherry, pumpkin or lemon meringue. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- pie
+- dessert
+- baking
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Apple pie
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: apple pie, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cherry pie
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: cherry pie, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Pumpkin pie
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: pumpkin pie, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Lemon meringue pie
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: lemon meringue pie, beautiful cinematic scene, gentle natural motion, calm atmosphere

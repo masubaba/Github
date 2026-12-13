@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Morning Walk 🚶
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick your morning *walk*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Beach, forest, city park or mountain trail. Where would you walk this morning?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- morning walk
+- morning routine
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Beach morning walk
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: beach morning walk, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Forest morning
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: forest morning, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: City park morning
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: city park morning, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mountain trail morning
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: mountain trail morning, beautiful cinematic scene, gentle natural motion, calm atmosphere

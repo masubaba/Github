@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Rainy Day Spot ☔
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Choose your rainy day *spot*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Where would you spend a rainy day? Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- rainy day
+- rain
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Rain window coffee
+  meaning: Clarity
+  fx: rain
+  seconds: 4
+  query: rain window coffee, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Tent rain
+  meaning: Wonder
+  fx: rain
+  seconds: 4
+  query: tent rain, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Car rain night
+  meaning: Comfort
+  fx: rain
+  seconds: 4
+  query: car rain night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Porch rain
+  meaning: Strength
+  fx: rain
+  seconds: 4
+  query: porch rain, beautiful cinematic scene, gentle natural motion, calm atmosphere

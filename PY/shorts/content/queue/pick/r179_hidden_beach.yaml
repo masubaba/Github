@@ -1,0 +1,51 @@
+mode: pick
+title: Choose a Hidden Beach 🏖️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Choose a hidden *beach*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Secret coves and quiet lagoons. Which hidden beach would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- hidden beach
+- travel
+- paradise
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Hidden cove
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: hidden cove, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Lagoon
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: lagoon, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cliffs beach
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: cliffs beach, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cave beach
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: cave beach, beautiful cinematic scene, gentle natural motion, calm atmosphere

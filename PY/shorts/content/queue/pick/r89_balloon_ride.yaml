@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Hot Air Balloon Ride 🎈
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a hot air balloon *ride*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Floating above the world. Which balloon ride would you take?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- hot air balloon
+- travel
+- sky
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cappadocia balloons
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: cappadocia balloons, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Balloon mountains
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: balloon mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Balloon sunset
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: balloon sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Balloon desert
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: balloon desert, beautiful cinematic scene, gentle natural motion, calm atmosphere

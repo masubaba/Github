@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cookie 🍪
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a *cookie*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Chocolate chip, oatmeal, sugar cookies or cookies with milk. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cookies
+- baking
+- sweet treats
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Chocolate chip cookies
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: chocolate chip cookies, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Oatmeal cookies
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: oatmeal cookies, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Sugar cookies
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: sugar cookies, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cookies milk
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: cookies milk, beautiful cinematic scene, gentle natural motion, calm atmosphere

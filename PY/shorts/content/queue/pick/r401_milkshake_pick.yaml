@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Milkshake 🥤
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a *milkshake*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Chocolate, strawberry, vanilla or cookies and cream. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- milkshake
+- dessert
+- drinks
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Chocolate milkshake
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: chocolate milkshake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Strawberry milkshake
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: strawberry milkshake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Vanilla milkshake
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: vanilla milkshake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Oreo milkshake
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: oreo milkshake, beautiful cinematic scene, gentle natural motion, calm atmosphere

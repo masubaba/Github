@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Lighthouse to Live In 🏠
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a lighthouse to live *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Lighthouses by the sea. Which one would you call home?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- lighthouse
+- ocean
+- coastal
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Lighthouse storm
+  meaning: Freedom
+  fx: rain
+  seconds: 4
+  query: lighthouse storm, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Lighthouse sunset
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: lighthouse sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Lighthouse snow
+  meaning: Courage
+  fx: snow
+  seconds: 4
+  query: lighthouse snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Lighthouse cliff
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: lighthouse cliff, beautiful cinematic scene, gentle natural motion, calm atmosphere

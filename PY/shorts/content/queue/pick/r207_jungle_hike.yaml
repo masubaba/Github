@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Jungle Adventure 🌴
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your jungle *adventure*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Jungle trails, rope bridges, waterfalls or misty canopies. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- jungle
+- adventure
+- rainforest
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Rainforest trail
+  meaning: Warmth
+  fx: rain
+  seconds: 4
+  query: rainforest trail, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Jungle bridge
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: jungle bridge, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Jungle waterfall
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: jungle waterfall, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Misty jungle
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: misty jungle, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Night Sky Over Water 🌙
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a night sky over *water*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Moonlight, stars, auroras or city lights over water. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- night sky
+- reflection
+- calm
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Moon reflection lake
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: moon reflection lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Stars ocean night
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: stars ocean night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Aurora lake
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: aurora lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: City lights river
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: city lights river night, beautiful cinematic scene, gentle natural motion, calm atmosphere

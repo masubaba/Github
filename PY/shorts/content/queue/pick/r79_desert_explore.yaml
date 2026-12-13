@@ -1,0 +1,51 @@
+mode: pick
+title: Which Desert Would You Explore? 🏜️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Which desert would you *explore?*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Dunes, canyons, oases or starry deserts. Pick your adventure.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- desert
+- adventure
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Sand dunes
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: sand dunes, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Canyon
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: canyon, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Desert oasis
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: desert oasis, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Desert night
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: desert night, beautiful cinematic scene, gentle natural motion, calm atmosphere

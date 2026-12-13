@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Plant-Filled Room 🪴
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a plant-filled *room*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Rooms full of plants. Which green space would you relax in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- plants
+- plant room
+- urban jungle
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Plant room
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: plant room, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Indoor jungle
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: indoor jungle, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cactus garden
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: cactus garden, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Herb garden
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: herb garden, beautiful cinematic scene, gentle natural motion, calm atmosphere

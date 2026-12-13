@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Bento Box 🍱
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a bento *box*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Classic, sushi, cute or colorful veggie bento. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- bento
+- japanese food
+- lunch
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Bento box
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: bento box, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Sushi bento
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: sushi bento, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cute bento
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: cute bento, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Vegetable bento
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: vegetable bento, beautiful cinematic scene, gentle natural motion, calm atmosphere

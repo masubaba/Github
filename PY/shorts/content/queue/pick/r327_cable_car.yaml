@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cable Car Ride 🚡
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a cable car *ride*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Over the mountains, over the snow, a gondola or at sunset. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cable car
+- mountains
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cable car mountains
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: cable car mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cable car snow
+  meaning: Wonder
+  fx: snow
+  seconds: 4
+  query: cable car snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Gondola lift
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: gondola lift, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cable car sunset
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: cable car sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere

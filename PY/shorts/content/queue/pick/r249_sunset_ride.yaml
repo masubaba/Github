@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Sunset Ride 🌅
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Choose your sunset *ride*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Horse on the beach, bike, boat or train. How would you ride into the sunset?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- sunset
+- ride
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Horse beach sunset
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: horse beach sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Bike sunset
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: bike sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Boat sunset
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: boat sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Train sunset
+  meaning: Courage
+  fx: rain
+  seconds: 4
+  query: train sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere

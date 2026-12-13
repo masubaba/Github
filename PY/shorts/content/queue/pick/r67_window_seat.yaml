@@ -1,0 +1,51 @@
+mode: pick
+title: Which Window Seat Would You Choose? 🪟
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Which window seat would you *choose?*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Plane, train, café or night bus. Pick your window seat.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- window seat
+- travel
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Airplane window clouds
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: airplane window clouds, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Train window view
+  meaning: Peace
+  fx: rain
+  seconds: 4
+  query: train window view, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cafe window rain
+  meaning: Joy
+  fx: rain
+  seconds: 4
+  query: cafe window rain, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Bus window city night
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: bus window city night, beautiful cinematic scene, gentle natural motion, calm atmosphere

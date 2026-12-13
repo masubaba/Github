@@ -1,0 +1,51 @@
+mode: pick
+title: Which Island Would You Escape To? 🏝️
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Which island would you escape *to?*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Island escapes for a quiet life. Which one is yours?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- island
+- travel
+- escape
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tropical island aerial
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: tropical island aerial, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Lighthouse island
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: lighthouse island, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Greek island
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: greek island, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Misty island
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: misty island, beautiful cinematic scene, gentle natural motion, calm atmosphere

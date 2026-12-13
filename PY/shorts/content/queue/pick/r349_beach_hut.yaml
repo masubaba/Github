@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Beach Hut 🏖️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a beach *hut*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Colorful huts, a hut at sunset, a cabana or a wooden beach house. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- beach
+- summer
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Colorful beach huts
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: colorful beach huts, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach hut sunset
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: beach hut sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Beach cabana
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: beach cabana, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Wooden beach house
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: wooden beach house, beautiful cinematic scene, gentle natural motion, calm atmosphere

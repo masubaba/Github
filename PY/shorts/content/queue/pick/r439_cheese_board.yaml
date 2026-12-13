@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cheese Treat 🧀
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a cheese *treat*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A cheese board, brie, fondue or grilled cheese. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cheese
+- food
+- comfort food
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cheese board
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: cheese board, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Brie cheese
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: brie cheese, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cheese fondue
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: cheese fondue, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Grilled cheese
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: grilled cheese, beautiful cinematic scene, gentle natural motion, calm atmosphere

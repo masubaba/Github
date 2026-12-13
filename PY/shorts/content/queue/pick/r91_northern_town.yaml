@@ -1,0 +1,52 @@
+mode: pick
+title: Which Northern Place Would You Visit? 🏔️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Which northern place would you *visit?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Norway, Iceland, Lapland or Alaska. Which northern escape would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- norway
+- iceland
+- nordic
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Norway fjord village
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: norway fjord village, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Iceland landscape
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: iceland landscape, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Lapland snow
+  meaning: Comfort
+  fx: snow
+  seconds: 4
+  query: lapland snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Alaska mountains
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: alaska mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere

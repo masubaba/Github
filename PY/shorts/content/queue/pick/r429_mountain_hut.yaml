@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Mountain Hut to Sleep In 🏔️
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a mountain hut to sleep *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'An alpine hut, a mountain refuge, a stone hut or a hut under the stars. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- mountain hut
+- mountains
+- adventure
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Alpine hut
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: alpine hut, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mountain refuge
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: mountain refuge, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Stone hut mountains
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: stone hut mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mountain hut stars
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: mountain hut stars, beautiful cinematic scene, gentle natural motion, calm atmosphere

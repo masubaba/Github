@@ -1,0 +1,51 @@
+mode: pick
+title: Which Bed Would You Fall Asleep In? 🛏️
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Which bed would you fall asleep *in?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Canopy beds, attic beds and cabin beds. Which one would you sleep in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cozy bed
+- bedroom
+- sleep
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Canopy bed
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: canopy bed, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Attic bedroom
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: attic bedroom, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Bed window rain
+  meaning: Warmth
+  fx: rain
+  seconds: 4
+  query: bed window rain, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cabin bed
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: cabin bed, beautiful cinematic scene, gentle natural motion, calm atmosphere

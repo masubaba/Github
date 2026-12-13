@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Train Ride View 🚂
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a train ride *view*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Stone viaducts, mountain railways, coastal tracks or snowy trains. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- train
+- railway
+- scenic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Train viaduct
+  meaning: Rest
+  fx: rain
+  seconds: 4
+  query: train viaduct, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mountain railway
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: mountain railway, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Coastal train
+  meaning: Strength
+  fx: rain
+  seconds: 4
+  query: coastal train, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Snow train
+  meaning: Adventure
+  fx: snow
+  seconds: 4
+  query: snow train, beautiful cinematic scene, gentle natural motion, calm atmosphere

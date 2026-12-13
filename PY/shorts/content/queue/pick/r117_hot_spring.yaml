@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Hot Spring to Relax In ♨️
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a hot spring to relax *in*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Steaming hot springs in beautiful places. Which one would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- hot spring
+- onsen
+- relax
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Hot spring snow
+  meaning: Hope
+  fx: snow
+  seconds: 4
+  query: hot spring snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Hot spring mountains
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: hot spring mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Japanese onsen
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: japanese onsen, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Steaming pool nature
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: steaming pool nature, beautiful cinematic scene, gentle natural motion, calm atmosphere

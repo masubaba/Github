@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Garden Gazebo 🌿
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a garden *gazebo*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'In a garden, by a lake, a white gazebo or one with lights. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- gazebo
+- garden
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Gazebo garden
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: gazebo garden, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Gazebo lake
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: gazebo lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: White gazebo
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: white gazebo, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Gazebo lights
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: gazebo lights, beautiful cinematic scene, gentle natural motion, calm atmosphere

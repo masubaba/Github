@@ -1,0 +1,51 @@
+mode: pick
+title: Which Garden Gate Would You Open? 🚪
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Which garden gate would you *open?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Wooden gate, iron gate, flower arch or stone arch. Which one leads you in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- garden
+- secret garden
+- cottagecore
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Wooden gate garden
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: wooden gate garden, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Iron gate
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: iron gate, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Flower arch
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: flower arch, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Stone arch
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: stone arch, beautiful cinematic scene, gentle natural motion, calm atmosphere

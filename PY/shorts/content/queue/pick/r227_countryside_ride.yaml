@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Countryside Ride 🚲
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Choose your countryside *ride*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Bicycle, horse, train or vintage car. How would you ride through the countryside?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- countryside
+- slow travel
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Bicycle countryside
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: bicycle countryside, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Horse riding field
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: horse riding field, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Train fields
+  meaning: Healing
+  fx: rain
+  seconds: 4
+  query: train fields, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Vintage car road
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: vintage car road, beautiful cinematic scene, gentle natural motion, calm atmosphere

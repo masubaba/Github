@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Picnic Spot 🧺
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Choose your picnic *spot*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Perfect picnic spots for a sunny day. Which one is yours?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- picnic
+- spring
+- summer
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Lakeside picnic
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: lakeside picnic, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Flower meadow
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: flower meadow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Beach picnic
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: beach picnic, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Autumn park
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: autumn park, beautiful cinematic scene, gentle natural motion, calm atmosphere

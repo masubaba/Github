@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Colorful Town to Live In 🏘️
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a colorful town to live *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Pastel houses and colorful harbors. Which town would you live in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- colorful houses
+- travel
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Colorful houses town
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: colorful houses town, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Pastel street
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: pastel street, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Burano
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: burano, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Colorful harbor
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: colorful harbor, beautiful cinematic scene, gentle natural motion, calm atmosphere

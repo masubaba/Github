@@ -1,0 +1,51 @@
+mode: pick
+title: Which Room Would You Fall Asleep In? 😴
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Which room would you fall asleep *in?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Cozy rooms to fall asleep in. Pick A, B, C or D.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cozy room
+- sleep aesthetic
+- cozy vibes
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cozy bedroom rain
+  meaning: Warmth
+  fx: rain
+  seconds: 4
+  query: cozy bedroom rain window, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cabin fireplace night
+  meaning: Courage
+  fx: embers
+  seconds: 4
+  query: cabin fireplace night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Attic room night
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: attic room night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Bedroom candles
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: bedroom candles, beautiful cinematic scene, gentle natural motion, calm atmosphere

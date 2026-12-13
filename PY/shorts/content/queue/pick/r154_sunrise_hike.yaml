@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Sunrise Hike 🌄
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Choose your sunrise *hike*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Mountain, forest, desert or beach. Where would you watch the sunrise?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- sunrise
+- hiking
+- morning
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Mountain summit sunrise
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: mountain summit sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Forest sunrise
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: forest sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Desert sunrise
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: desert sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Beach sunrise
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: beach sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere

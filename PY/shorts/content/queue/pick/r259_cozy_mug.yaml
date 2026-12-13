@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Cozy Mug ☕
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your cozy *mug*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Coffee, tea by the snow, hot chocolate or a mug with a book. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cozy
+- hot drinks
+- hygge
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Coffee mug
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: coffee mug, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Tea mug snow
+  meaning: Rest
+  fx: snow
+  seconds: 4
+  query: tea mug snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Hot chocolate marshmallow
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: hot chocolate marshmallow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mug book
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: mug book, beautiful cinematic scene, gentle natural motion, calm atmosphere

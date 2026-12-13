@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Tiny House to Live In 🏡
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a tiny house to live *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'In the forest, on the beach, in the mountains or in the snow. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- tiny house
+- dream home
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tiny house forest
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: tiny house forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Tiny house beach
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: tiny house beach, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Tiny house mountains
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: tiny house mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Tiny house snow
+  meaning: Courage
+  fx: snow
+  seconds: 4
+  query: tiny house snow, beautiful cinematic scene, gentle natural motion, calm atmosphere

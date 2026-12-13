@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Chair With a View 🪑
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a chair with a *view*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A dock, a beach, a garden or a mountain. Where would you sit all afternoon?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- views
+- relax
+- slow living
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Chair dock lake
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: chair dock lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach chair
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: beach chair, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Garden chair
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: garden chair, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Chair mountain view
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: chair mountain view, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Smoothie 🥤
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a *smoothie*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Strawberry, mango, green or mixed berry. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- smoothie
+- healthy food
+- fruit
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Strawberry smoothie
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: strawberry smoothie, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mango smoothie
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: mango smoothie, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Green smoothie
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: green smoothie, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Berry smoothie
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: berry smoothie, beautiful cinematic scene, gentle natural motion, calm atmosphere

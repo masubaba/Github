@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Breakfast With a View ☀️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a breakfast with a *view*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Ocean balcony, breakfast in bed, garden or Paris café. Pick your morning.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- breakfast
+- morning
+- slow living
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Breakfast balcony ocean
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: breakfast balcony ocean, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Breakfast in bed
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: breakfast in bed, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Breakfast garden
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: breakfast garden, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Breakfast cafe paris
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: breakfast cafe paris, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Balcony View 🌆
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your balcony *view*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Which balcony view would you wake up to every morning?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- balcony
+- views
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Paris rooftops
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: paris rooftops, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Ocean balcony
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: ocean balcony, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Snowy mountains view
+  meaning: Healing
+  fx: snow
+  seconds: 4
+  query: snowy mountains view, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: City night skyline
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: city night skyline, beautiful cinematic scene, gentle natural motion, calm atmosphere

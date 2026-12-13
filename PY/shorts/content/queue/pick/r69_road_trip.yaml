@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Dream Road Trip 🛣️
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your dream road *trip*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Dream road trips. Which road would you drive?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- road trip
+- travel
+- scenic drive
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Coastal road
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: coastal road, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Desert highway
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: desert highway, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Autumn road
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: autumn road, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mountain pass road
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: mountain pass road, beautiful cinematic scene, gentle natural motion, calm atmosphere

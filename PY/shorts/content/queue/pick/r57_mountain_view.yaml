@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Mountain View 🏔️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Choose your mountain *view*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Breathtaking mountain views. Pick the one you''d wake up to.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- mountains
+- views
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Alps village
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: alps village, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mountain lake reflection
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: mountain lake reflection, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Snowy peaks sunrise
+  meaning: Adventure
+  fx: snow
+  seconds: 4
+  query: snowy peaks sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Misty mountains
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: misty mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere

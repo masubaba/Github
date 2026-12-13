@@ -1,0 +1,51 @@
+mode: pick
+title: Choose Your Ferry Ride ⛴️
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Choose your ferry *ride*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Sunset ferries, seagulls and fjords. Which ride would you take?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- ferry
+- sea travel
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ferry sunset
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: ferry sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Istanbul ferry seagulls
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: istanbul ferry seagulls, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Ferry fjord
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: ferry fjord, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Ferry island
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: ferry island, beautiful cinematic scene, gentle natural motion, calm atmosphere

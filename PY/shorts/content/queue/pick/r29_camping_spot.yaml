@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Camping Spot ⛺
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your camping *spot*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Dreamy camping spots for a quiet night. Which one is yours?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- camping
+- outdoors
+- campfire
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tent lake
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: tent lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Desert camp stars
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: desert camp stars, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Campfire forest
+  meaning: Balance
+  fx: embers
+  seconds: 4
+  query: campfire forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mountain tent
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: mountain tent, beautiful cinematic scene, gentle natural motion, calm atmosphere

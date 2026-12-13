@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Forest Clearing 🌲
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a forest *clearing*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Sunlit, mossy, flowery or snowy clearing. Where would you rest?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- forest
+- nature
+- peaceful
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Sunlit forest clearing
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: sunlit forest clearing, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mossy forest
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: mossy forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Flower meadow forest
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: flower meadow forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Snowy clearing
+  meaning: Adventure
+  fx: snow
+  seconds: 4
+  query: snowy clearing, beautiful cinematic scene, gentle natural motion, calm atmosphere

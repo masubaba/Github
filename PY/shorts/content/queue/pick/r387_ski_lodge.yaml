@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Ski Lodge View 🎿
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a ski lodge *view*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Snowy slopes, a cozy lodge, a chairlift or snowy peaks. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- ski
+- winter
+- mountains
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ski slope
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: ski slope, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Snowy lodge
+  meaning: Hope
+  fx: snow
+  seconds: 4
+  query: snowy lodge, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Chairlift snow
+  meaning: Clarity
+  fx: snow
+  seconds: 4
+  query: chairlift snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Snowy peaks sunrise
+  meaning: Healing
+  fx: snow
+  seconds: 4
+  query: snowy peaks sunrise, beautiful cinematic scene, gentle natural motion, calm atmosphere

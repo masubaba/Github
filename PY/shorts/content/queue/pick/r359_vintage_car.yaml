@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Vintage Car for a Road Trip 🚗
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a vintage car for a road *trip*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'A classic on a country road, a convertible, a retro van or a car by the beach. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- vintage cars
+- road trip
+- retro
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Vintage car road
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: vintage car road, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Classic convertible
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: classic convertible, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Retro van
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: retro van, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Vintage car beach
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: vintage car beach, beautiful cinematic scene, gentle natural motion, calm atmosphere

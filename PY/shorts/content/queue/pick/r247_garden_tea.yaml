@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Garden Tea Spot 🫖
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a garden tea *spot*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Garden tea, picnic tea, rose garden or greenhouse table. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- tea party
+- garden
+- cottagecore
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Garden tea
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: garden tea, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Tea picnic
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: tea picnic, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Rose garden table
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: rose garden table, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Greenhouse table
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: greenhouse table, beautiful cinematic scene, gentle natural motion, calm atmosphere

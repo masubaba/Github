@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cabin to Live In 🌲
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a cabin to live *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Cozy cabins in nature. Which one would you live in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cabin
+- cabin life
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Log cabin snow
+  meaning: Rest
+  fx: snow
+  seconds: 4
+  query: log cabin snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: A frame cabin forest
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: a frame cabin forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Lakeside cabin
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: lakeside cabin, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mountain cabin
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: mountain cabin, beautiful cinematic scene, gentle natural motion, calm atmosphere

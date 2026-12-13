@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Fairytale Forest 🍄
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick your fairytale *forest*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Mushrooms, moss, magical light or fairy lights. Which forest would you enter?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- fairytale
+- enchanted forest
+- magical
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Mushroom forest
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: mushroom forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Moss forest
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: moss forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Enchanted forest light
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: enchanted forest light, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Fairy lights forest
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: fairy lights forest, beautiful cinematic scene, gentle natural motion, calm atmosphere

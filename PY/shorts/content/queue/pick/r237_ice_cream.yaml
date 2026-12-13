@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Ice Cream Flavor 🍦
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick your ice cream *flavor*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Vanilla, chocolate, strawberry or mint. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- ice cream
+- dessert
+- summer
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Vanilla ice cream
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: vanilla ice cream, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Chocolate ice cream
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: chocolate ice cream, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Strawberry ice cream
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: strawberry ice cream, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Mint ice cream
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: mint ice cream, beautiful cinematic scene, gentle natural motion, calm atmosphere

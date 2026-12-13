@@ -1,0 +1,51 @@
+mode: pick
+title: Which Castle Would You Live In? 🏰
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Which castle would you live *in?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Snowy, lakeside, cliffside or forest castles. Which one is yours?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- castle
+- fairytale
+- travel
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Castle snow
+  meaning: Calm
+  fx: snow
+  seconds: 4
+  query: castle snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Castle lake
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: castle lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Castle cliff
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: castle cliff, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Castle forest
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: castle forest, beautiful cinematic scene, gentle natural motion, calm atmosphere

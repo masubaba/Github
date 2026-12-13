@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Baby Goat 🐐
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a baby *goat*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Jumping, napping, snacking or playing with friends. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- baby goats
+- farm animals
+- cute animals
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Baby goat jumping
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: baby goat jumping, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Baby goat sleeping
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: baby goat sleeping, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Baby goat eating
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: baby goat eating, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Baby goats playing
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: baby goats playing, beautiful cinematic scene, gentle natural motion, calm atmosphere

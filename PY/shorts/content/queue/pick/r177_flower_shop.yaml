@@ -1,0 +1,51 @@
+mode: pick
+title: Which Flower Shop Would You Walk Into? 💐
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Which flower shop would you walk *into?*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Tulips, roses, wildflowers or sunflowers. Pick your flower shop.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- flowers
+- flower shop
+- aesthetic
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tulips shop
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: tulips shop, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Roses bouquet
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: roses bouquet, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Wildflowers
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: wildflowers, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Sunflowers bouquet
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: sunflowers bouquet, beautiful cinematic scene, gentle natural motion, calm atmosphere

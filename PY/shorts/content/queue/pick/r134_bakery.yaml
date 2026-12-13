@@ -1,0 +1,51 @@
+mode: pick
+title: Which Bakery Would You Walk Into? 🥐
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Which bakery would you walk *into?*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Fresh bread, pastries, croissants or cupcakes. Pick your bakery.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- bakery
+- pastry
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Bread bakery
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: bread bakery, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Pastry shop
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: pastry shop, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Croissants
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: croissants, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cupcakes
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: cupcakes, beautiful cinematic scene, gentle natural motion, calm atmosphere

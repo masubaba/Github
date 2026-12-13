@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Handmade Pottery Piece 🏺
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a handmade pottery *piece*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'A vase, a bowl, a teapot or a mug. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- pottery
+- ceramics
+- handmade
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Ceramic vase
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: ceramic vase, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Ceramic bowl
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: ceramic bowl, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Ceramic teapot
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: ceramic teapot, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Ceramic mug
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: ceramic mug, beautiful cinematic scene, gentle natural motion, calm atmosphere

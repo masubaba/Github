@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Night Walk 🌙
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a night *walk*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'City streets, a beach, a lantern path or snowy streets. Where would you walk tonight?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- night walk
+- night aesthetic
+- calm
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: City night street
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: city night street, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach night
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: beach night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Lantern path
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: lantern path, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Snowy street night
+  meaning: Freedom
+  fx: snow
+  seconds: 4
+  query: snowy street night, beautiful cinematic scene, gentle natural motion, calm atmosphere

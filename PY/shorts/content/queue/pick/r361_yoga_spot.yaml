@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Spot for Morning Yoga 🧘
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a spot for morning *yoga*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'On the beach, on a mountain, in a garden or at sunrise. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- yoga
+- morning
+- calm
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Beach yoga
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: beach yoga, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Mountain yoga
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: mountain yoga, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Garden yoga
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: garden yoga, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Sunrise yoga
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: sunrise yoga, beautiful cinematic scene, gentle natural motion, calm atmosphere

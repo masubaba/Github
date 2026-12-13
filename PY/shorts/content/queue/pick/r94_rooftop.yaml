@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Rooftop to Relax On 🌇
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a rooftop to relax *on*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'City sunsets, gardens, night lights or a pool. Which rooftop is yours?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- rooftop
+- city views
+- sunset
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Rooftop city sunset
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: rooftop city sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Rooftop garden
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: rooftop garden, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Rooftop night lights
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: rooftop night lights, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Rooftop pool
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: rooftop pool, beautiful cinematic scene, gentle natural motion, calm atmosphere

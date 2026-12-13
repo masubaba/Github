@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Porch to Sit On 🏡
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a porch to sit *on*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Farmhouse, beach, snowy or rainy porch. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- porch
+- slow living
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Farmhouse porch
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: farmhouse porch, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach porch
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: beach porch, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Snowy porch
+  meaning: Strength
+  fx: snow
+  seconds: 4
+  query: snowy porch, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Rainy porch
+  meaning: Hope
+  fx: rain
+  seconds: 4
+  query: rainy porch, beautiful cinematic scene, gentle natural motion, calm atmosphere

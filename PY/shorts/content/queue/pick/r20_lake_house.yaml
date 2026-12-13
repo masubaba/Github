@@ -1,0 +1,51 @@
+mode: pick
+title: Which Lake Would You Live By? 🏞️
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Which lake would you live *by?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Calm lakes to live by. Pick A, B, C or D.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- lake
+- nature
+- cabin life
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Foggy lake morning
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: foggy lake morning, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Autumn lake
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: autumn lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Mountain lake
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: mountain lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Sunset lake dock
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: sunset lake dock, beautiful cinematic scene, gentle natural motion, calm atmosphere

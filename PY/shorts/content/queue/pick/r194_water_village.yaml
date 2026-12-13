@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Village on the Water 🛶
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a village on the *water*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Canals, floating villages and lakeside towns. Which one would you live in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- canals
+- travel
+- water
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Venice canal
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: venice canal, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Amsterdam canal
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: amsterdam canal, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Floating village
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: floating village, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Hallstatt
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: hallstatt, beautiful cinematic scene, gentle natural motion, calm atmosphere

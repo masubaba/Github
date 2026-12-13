@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Blossom Tree 🌸
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick a blossom *tree*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Cherry, magnolia, apple or almond blossoms. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- blossoms
+- spring
+- flowers
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cherry blossom tree
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: cherry blossom tree, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Magnolia tree
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: magnolia tree, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Apple blossom
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: apple blossom, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Almond blossom
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: almond blossom, beautiful cinematic scene, gentle natural motion, calm atmosphere

@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Warm Soup 🍲
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a warm *soup*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Tomato, chicken noodle, pumpkin or lentil. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- soup
+- comfort food
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Tomato soup
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: tomato soup, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Chicken noodle soup
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: chicken noodle soup, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Pumpkin soup
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: pumpkin soup, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Lentil soup
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: lentil soup, beautiful cinematic scene, gentle natural motion, calm atmosphere

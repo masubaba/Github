@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Rice Terrace View 🌾
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a rice terrace *view*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Green terraces, misty terraces, terraces at sunset or terraces with water. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- rice terraces
+- travel
+- nature
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Rice terraces
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: rice terraces, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Rice terraces mist
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: rice terraces mist, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Rice terraces sunset
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: rice terraces sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Rice field water
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: rice field water, beautiful cinematic scene, gentle natural motion, calm atmosphere

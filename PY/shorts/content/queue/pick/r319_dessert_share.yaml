@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Dessert to Share 🍰
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a dessert to *share*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Cheesecake, chocolate cake, tiramisu or fruit tart. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- dessert
+- cake
+- sweet treats
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Cheesecake
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: cheesecake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Chocolate cake
+  meaning: Hope
+  fx: ''
+  seconds: 4
+  query: chocolate cake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Tiramisu
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: tiramisu, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Fruit tart
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: fruit tart, beautiful cinematic scene, gentle natural motion, calm atmosphere

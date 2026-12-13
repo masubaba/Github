@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Winter Escape ❄️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your winter *escape*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Winter escapes for the cold season. Which one would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- winter
+- snow
+- cozy winter
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Snowy cabin night
+  meaning: Wonder
+  fx: snow
+  seconds: 4
+  query: snowy cabin night, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Northern lights
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: northern lights, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Hot spring snow
+  meaning: Clarity
+  fx: snow
+  seconds: 4
+  query: hot spring snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Frozen lake mountains
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: frozen lake mountains, beautiful cinematic scene, gentle natural motion, calm atmosphere

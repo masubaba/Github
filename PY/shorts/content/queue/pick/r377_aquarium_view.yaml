@@ -1,0 +1,51 @@
+mode: pick
+title: Pick an Aquarium to Visit 🐠
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick an aquarium to *visit*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'An underwater tunnel, a jellyfish tank, a shark tank or a coral tank. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- aquarium
+- ocean
+- fish
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Aquarium tunnel
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: aquarium tunnel, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Jellyfish aquarium
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: jellyfish aquarium, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Shark aquarium
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: shark aquarium, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Coral aquarium
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: coral aquarium, beautiful cinematic scene, gentle natural motion, calm atmosphere

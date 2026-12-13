@@ -1,0 +1,51 @@
+mode: pick
+title: Which Path Would You Take? 🚶
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Which path would you *take?*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Forest, beach, mountain or snowy path. Pick the one you''d walk.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- walking
+- nature path
+- peaceful
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Forest path
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: forest path, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach path
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: beach path, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Mountain trail
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: mountain trail, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Snowy path
+  meaning: Love
+  fx: snow
+  seconds: 4
+  query: snowy path, beautiful cinematic scene, gentle natural motion, calm atmosphere

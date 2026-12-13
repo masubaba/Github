@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Hammock Spot 🌴
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your hammock *spot*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Lazy hammock spots for a slow day. Which one would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- hammock
+- relax
+- vacation
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Hammock beach palm
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: hammock beach palm, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Hammock forest
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: hammock forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Hammock mountain view
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: hammock mountain view, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Hammock garden
+  meaning: Comfort
+  fx: ''
+  seconds: 4
+  query: hammock garden, beautiful cinematic scene, gentle natural motion, calm atmosphere

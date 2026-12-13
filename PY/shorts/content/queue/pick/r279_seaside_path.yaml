@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Seaside Path 🌊
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a seaside *path*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Coastal trail, boardwalk, cliff path or dunes. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- coast
+- walking
+- ocean
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Coastal trail
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: coastal trail, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Boardwalk beach
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: boardwalk beach, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Cliff path ocean
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: cliff path ocean, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Sand dunes path
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: sand dunes path, beautiful cinematic scene, gentle natural motion, calm atmosphere

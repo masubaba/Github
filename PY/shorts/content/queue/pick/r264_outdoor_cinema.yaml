@@ -1,0 +1,51 @@
+mode: pick
+title: Pick an Outdoor Movie Night 🎬
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick an outdoor movie *night*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Rooftop, beach, garden or drive-in. Where would you watch a movie?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- movie night
+- outdoor cinema
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Rooftop cinema
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: rooftop cinema, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Beach cinema
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: beach cinema, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Garden projector
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: garden projector, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Drive in cinema
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: drive in cinema, beautiful cinematic scene, gentle natural motion, calm atmosphere

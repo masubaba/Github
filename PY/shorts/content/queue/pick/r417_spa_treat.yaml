@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Spa Treat 🧖
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a spa *treat*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'A petal bath, candles, hot stones or a bubble bath. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- spa
+- self care
+- relax
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Bath petals
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: bath petals, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Spa candles
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: spa candles, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Spa stones
+  meaning: Balance
+  fx: ''
+  seconds: 4
+  query: spa stones, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Bubble bath
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: bubble bath, beautiful cinematic scene, gentle natural motion, calm atmosphere

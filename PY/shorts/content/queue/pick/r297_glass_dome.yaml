@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Glass Dome to Sleep In 🌌
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a glass dome to sleep *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Under the stars, in the snow, in the forest or by the sea. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- glass dome
+- travel
+- dream stay
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Glass dome stars
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: glass dome stars, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Glass dome snow
+  meaning: Strength
+  fx: snow
+  seconds: 4
+  query: glass dome snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Glass house forest
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: glass house forest, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Glass house sea
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: glass house sea, beautiful cinematic scene, gentle natural motion, calm atmosphere

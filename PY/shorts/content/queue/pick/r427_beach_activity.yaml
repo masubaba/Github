@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Beach Day Activity 🏖️
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick a beach day *activity*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Surfing, building a sandcastle, snorkeling or a beach walk. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- beach
+- summer
+- vacation
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Surfing
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: surfing, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Sandcastle
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: sandcastle, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Snorkeling
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: snorkeling, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Beach walk sunset
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: beach walk sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere

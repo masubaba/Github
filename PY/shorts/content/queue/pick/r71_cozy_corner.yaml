@@ -1,0 +1,51 @@
+mode: pick
+title: Which Cozy Corner Would You Sit In? 🛋️
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Which cozy corner would you sit *in?*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Cozy corners for slow evenings. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cozy corner
+- cozy home
+- interior
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Reading nook
+  meaning: Rest
+  fx: ''
+  seconds: 4
+  query: reading nook, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Window seat
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: window seat, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Armchair fireplace
+  meaning: Warmth
+  fx: embers
+  seconds: 4
+  query: armchair fireplace, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cozy room lights
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: cozy room lights, beautiful cinematic scene, gentle natural motion, calm atmosphere

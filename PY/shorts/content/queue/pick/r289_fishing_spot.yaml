@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Fishing Spot 🎣
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your fishing *spot*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'A lake boat, a river, a pier or the ice. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- fishing
+- calm
+- outdoors
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Lake boat fishing
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: lake boat fishing, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: River fishing
+  meaning: Joy
+  fx: ''
+  seconds: 4
+  query: river fishing, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Pier fishing
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: pier fishing, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Ice fishing
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: ice fishing, beautiful cinematic scene, gentle natural motion, calm atmosphere

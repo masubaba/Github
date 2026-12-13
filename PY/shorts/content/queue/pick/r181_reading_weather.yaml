@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Reading Weather 📖
+hook: You only get *ONE*. Choose wisely.
+hook_sub: Your pick says a lot about *you*.
+question: Pick your reading *weather*
+reveal_title: What your pick *says:*
+ending: Comment your *letter*
+description: 'Rain, snow, sunshine or a storm. What''s the perfect weather to read?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- reading
+- books
+- cozy
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Rain window book
+  meaning: Love
+  fx: rain
+  seconds: 4
+  query: rain window book, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Snow window
+  meaning: Courage
+  fx: snow
+  seconds: 4
+  query: snow window, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Sunny garden book
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: sunny garden book, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Storm clouds
+  meaning: Adventure
+  fx: rain
+  seconds: 4
+  query: storm clouds, beautiful cinematic scene, gentle natural motion, calm atmosphere

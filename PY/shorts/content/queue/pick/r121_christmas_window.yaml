@@ -1,0 +1,51 @@
+mode: pick
+title: Which Christmas Window Would You Look Through? 🎄
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Which christmas window would you look *through?*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Cozy Christmas windows on a winter night. Pick one.
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- christmas
+- cozy christmas
+- winter
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Christmas window snow
+  meaning: Warmth
+  fx: snow
+  seconds: 4
+  query: christmas window snow, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Cafe window christmas
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: cafe window christmas, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Shop window lights
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: shop window lights, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Window candles
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: window candles, beautiful cinematic scene, gentle natural motion, calm atmosphere

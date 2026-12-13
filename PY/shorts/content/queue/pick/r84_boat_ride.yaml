@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Boat Ride 🛶
+hook: Stop scrolling. Choose your *escape*.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a boat *ride*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Canoe, sailboat, gondola or rowboat. Which calm ride would you take?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- boat
+- lake
+- sailing
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Canoe lake
+  meaning: Adventure
+  fx: ''
+  seconds: 4
+  query: canoe lake, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Sailboat sunset
+  meaning: Freedom
+  fx: ''
+  seconds: 4
+  query: sailboat sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Gondola venice
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: gondola venice, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Rowboat fog
+  meaning: Love
+  fx: ''
+  seconds: 4
+  query: rowboat fog, beautiful cinematic scene, gentle natural motion, calm atmosphere

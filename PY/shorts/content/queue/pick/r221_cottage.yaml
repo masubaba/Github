@@ -1,0 +1,51 @@
+mode: pick
+title: Pick a Cottage to Live In 🏡
+hook: You can only stay in *ONE* tonight.
+hook_sub: Your pick reveals what you *need*.
+question: Pick a cottage to live *in*
+reveal_title: 'What you *need* right now:'
+ending: Comment your *letter*
+description: 'Riverside, stone, thatched or flower cottage. Which one would you live in?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- cottage
+- cottagecore
+- countryside
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Riverside cottage
+  meaning: Clarity
+  fx: ''
+  seconds: 4
+  query: riverside cottage, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Stone cottage
+  meaning: Healing
+  fx: ''
+  seconds: 4
+  query: stone cottage, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Thatched cottage
+  meaning: Wonder
+  fx: ''
+  seconds: 4
+  query: thatched cottage, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Cottage flowers
+  meaning: Calm
+  fx: ''
+  seconds: 4
+  query: cottage flowers, beautiful cinematic scene, gentle natural motion, calm atmosphere

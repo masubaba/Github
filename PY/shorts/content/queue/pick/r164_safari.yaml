@@ -1,0 +1,51 @@
+mode: pick
+title: Pick Your Safari Moment 🐘
+hook: Don't think. Pick the *first* one you feel.
+hook_sub: It reveals what your *soul* needs.
+question: Pick your safari *moment*
+reveal_title: What your soul *needs:*
+ending: Comment your *letter*
+description: 'Elephants, giraffes, lions or zebras. Which safari moment would you choose?
+
+
+  Comment your pick below 👇
+
+  #shorts #personalitytest #relaxing #calm #aesthetic'
+tags:
+- safari
+- wildlife
+- africa
+- relaxing
+- calm
+- aesthetic
+- satisfying
+- relaxing video
+- shorts
+- personality test
+- pick one
+music_category: relax
+options:
+- letter: A
+  name: Elephants savanna
+  meaning: Strength
+  fx: ''
+  seconds: 4
+  query: elephants savanna, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: B
+  name: Giraffes sunset
+  meaning: Warmth
+  fx: ''
+  seconds: 4
+  query: giraffes sunset, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: C
+  name: Lions savanna
+  meaning: Peace
+  fx: ''
+  seconds: 4
+  query: lions savanna, beautiful cinematic scene, gentle natural motion, calm atmosphere
+- letter: D
+  name: Zebras
+  meaning: Courage
+  fx: ''
+  seconds: 4
+  query: zebras, beautiful cinematic scene, gentle natural motion, calm atmosphere

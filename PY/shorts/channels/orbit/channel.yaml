@@ -19,7 +19,7 @@ config:
       read: "cozy dark study room at night, tall bookshelves, warm desk lamp glow"
   auto:
     per_run: 3
-    rotation: ["motivation", "versus", "space", "discipline", "versus", "perspective"]
+    rotation: ["versus"]          # 2026-12-13: Orbit tamamen çöp adam (eski: motivation, versus, space, discipline, versus, perspective)
     upload: true
     publish_at: ""
     daily_limit: 6

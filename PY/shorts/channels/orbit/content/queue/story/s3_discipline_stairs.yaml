@@ -1,0 +1,72 @@
+mode: story
+title: Discipline Doesn't Negotiate 🪜
+description: |-
+  Distraction tried everything. Discipline kept climbing.
+
+  Which one wins in your life? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation #focus
+tags: [discipline vs distraction, focus, discipline, motivation, stairs, stickman, shorts]
+music_category: motivation
+hook: "Discipline doesn't *negotiate*."
+cast:
+  dis: {label: DISCIPLINE, color: '#7FD1FF'}
+  dst: {label: DISTRACTION, color: '#C77DFF'}
+shots:
+- seconds: 3.2
+  scene: "dark empty theatre stage with black curtains and a soft spotlight, wide shot"
+  caption: "The climb started."
+  props:
+  - {type: stairs, x: [0.0, 1.0], floor: [0.95, 0.45], steps: 14}
+  actors:
+  - {who: dis, pose: climb, x: [0.12, 0.38], floor: [0.90, 0.76]}
+  - {who: dst, pose: stand, x: 0.78, floor: 0.56, face: left, dim: true}
+- seconds: 3.0
+  scene: "dark empty theatre stage with black curtains and a soft spotlight, wide shot"
+  caption: "\"Just one episode.\""
+  props:
+  - {type: stairs, x: [0.0, 1.0], floor: [0.95, 0.45], steps: 14}
+  actors:
+  - {who: dis, pose: climb, x: [0.38, 0.48], floor: [0.76, 0.71]}
+  - {who: dst, pose: point, x: 0.78, floor: 0.56, face: left, dim: true, bubble: "Next episode? *Autoplay*."}
+- seconds: 3.0
+  scene: "dark empty theatre stage with black curtains and a soft spotlight, wide shot"
+  caption: "\"Just 5 minutes on your phone.\""
+  props:
+  - {type: stairs, x: [0.0, 1.0], floor: [0.95, 0.45], steps: 14}
+  actors:
+  - {who: dis, pose: climb, x: [0.48, 0.56], floor: [0.71, 0.67]}
+  - {who: dst, pose: phone, x: 0.80, floor: 0.55, face: left, dim: true}
+- seconds: 2.8
+  scene: "dark empty theatre stage with black curtains and a soft spotlight, wide shot"
+  caption: "Doubt joined in."
+  fx: shake
+  props:
+  - {type: stairs, x: [0.0, 1.0], floor: [0.95, 0.45], steps: 14}
+  actors:
+  - {who: dis, pose: kneel, x: 0.56, floor: 0.67}
+  - {who: dst, label: DOUBT, pose: point, x: 0.80, floor: 0.55, face: left, dim: true, bubble: "Why even *try*?"}
+- seconds: 3.2
+  scene: "dark empty theatre stage with black curtains and a bright spotlight from above, wide shot"
+  caption: "Discipline didn't *argue*."
+  fx: flash
+  props:
+  - {type: stairs, x: [0.0, 1.0], floor: [0.95, 0.45], steps: 14}
+  actors:
+  - {who: dis, pose: climb, x: [0.56, 0.70], floor: [0.67, 0.60]}
+  - {who: dst, pose: fall, x: 0.85, floor: 0.525, face: left, dim: true}
+- seconds: 3.4
+  scene: "bright spotlight on top of a dark stage, glowing doorway of light, wide shot"
+  caption: "It just kept *climbing*."
+  props:
+  - {type: stairs, x: [0.0, 1.0], floor: [0.95, 0.45], steps: 14}
+  actors:
+  - {who: dis, pose: climb, x: [0.70, 0.90], floor: [0.60, 0.50]}
+- seconds: 3.2
+  scene: "bright spotlight on top of a dark stage, glowing doorway of light, wide shot"
+  caption: "The top belongs to the *disciplined*."
+  actors:
+  - {who: dis, pose: celebrate, x: 0.5, floor: 0.80, scale: 1.05}
+  props:
+  - {type: trophy, x: 0.78, floor: 0.80, size: 0.8}
+ending: {text: "Who wins in *your* life?", sub: "Discipline or distraction? 👇", seconds: 3}

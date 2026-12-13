@@ -1,0 +1,64 @@
+mode: story
+title: The One Who Stayed 🏟️
+description: |-
+  Empty seats. One voice. Years later, a full stadium.
+  Never forget who believed in you first.
+
+  Tag the one who stayed 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #motivation #discipline #believe
+tags: [the one who stayed, believe in you, motivation, running, never give up, stickman, shorts]
+music_category: motivation
+cast:
+  runner: {label: RUNNER, color: '#FFFFFF'}
+  fan: {label: "THE ONE WHO STAYED", color: '#FFD166'}
+shots:
+- seconds: 3.2
+  scene: "empty athletics stadium at night, rows of empty blue seats, dim lights, running track, wide shot"
+  caption: "Day 1. Empty stadium."
+  actors:
+  - {who: runner, pose: run, x: [0.1, 0.6], floor: 0.86, scale: 0.6}
+  - {who: fan, pose: stand, x: 0.72, floor: 0.55, scale: 0.55, face: left, bubble: "COME ON!"}
+- seconds: 3.0
+  scene: "empty athletics stadium at night in the rain, empty seats, running track, wide shot"
+  caption: "Everyone else left."
+  fx: rain
+  actors:
+  - {who: runner, pose: fall, x: 0.45, floor: 0.86, scale: 0.6}
+  - {who: fan, pose: stand, x: 0.72, floor: 0.55, scale: 0.55, face: left}
+- seconds: 3.0
+  scene: "empty athletics stadium at night in the rain, empty seats, running track, wide shot"
+  caption: "One voice stayed."
+  fx: rain
+  actors:
+  - {who: runner, pose: kneel, x: 0.40, floor: 0.86, scale: 0.6}
+  - {who: fan, pose: point, x: 0.72, floor: 0.55, scale: 0.55, face: left, bubble: "I *believe* in you."}
+- seconds: 3.4
+  scene: "athletics running track at dawn, long shadows, empty stadium, wide shot"
+  caption: "He trained every day."
+  counter: {label: "DAYS", from: 2, to: 1000}
+  actors:
+  - {who: runner, pose: run, x: [0.1, 0.9], floor: 0.84, scale: 0.75}
+- seconds: 3.4
+  scene: "huge athletics stadium at night full of bright floodlights and a packed blurry crowd, running track, wide shot"
+  caption: "Years later. *Final*."
+  big: "FINAL"
+  big_color: '#FFFFFF'
+  fx: shake
+  actors:
+  - {who: runner, pose: run, x: [0.15, 0.75], floor: 0.86, scale: 0.75}
+- seconds: 3.6
+  scene: "huge athletics stadium at night full of bright floodlights and a packed blurry crowd, winners podium, wide shot"
+  caption: "First place."
+  fx: flash
+  actors:
+  - {who: runner, pose: celebrate, x: 0.42, floor: 0.80, scale: 0.9}
+  props:
+  - {type: trophy, x: 0.70, floor: 0.80, size: 0.8}
+- seconds: 3.6
+  scene: "huge athletics stadium at night full of bright floodlights and a packed blurry crowd, wide shot"
+  caption: "He ran to the *one who stayed*."
+  actors:
+  - {who: runner, pose: walk, x: [0.25, 0.42], floor: 0.82, scale: 0.9}
+  - {who: fan, pose: celebrate, x: 0.62, floor: 0.82, scale: 0.9, face: left}
+ending: {text: "Never forget who *stayed*.", sub: "Tag them below 👇", seconds: 3}

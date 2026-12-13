@@ -1,0 +1,73 @@
+mode: story
+title: How Far Will You Go? 🪨
+description: |-
+  Laziness. Doubt. Criticism. Life.
+  Everything tries to stop you. Only your will decides.
+
+  How far will you go? Comment below 👇
+  Follow Orbit Mindset for daily discipline.
+  #shorts #discipline #motivation #mindset
+tags: [how far will you go, discipline, never give up, motivation, mindset, stickman, shorts]
+music_category: motivation
+hook: "How far will *you* go?"
+cast:
+  you: {label: YOU, color: '#FFFFFF'}
+  lazy: {label: LAZINESS, color: '#FF5A6E'}
+  doubt: {label: DOUBT, color: '#FF5A6E'}
+shots:
+- seconds: 3.0
+  scene: "endless dark desert plain at night under a dim red sky, flat ground, wide shot"
+  caption: "He started running."
+  actors:
+  - {who: you, pose: run, x: [0.15, 0.55], floor: 0.80}
+- seconds: 3.0
+  scene: "endless dark desert plain at night under a dim red sky, flat ground, wide shot"
+  caption: "*Laziness* grabbed his legs."
+  actors:
+  - {who: you, pose: walk, x: [0.45, 0.6], floor: 0.80}
+  - {who: lazy, pose: lie, x: [0.22, 0.38], floor: 0.80, dim: true, bubble: "Stay. Rest. Tomorrow."}
+- seconds: 3.2
+  scene: "rocky dark mountain slope at night under a dim red sky, wide shot"
+  caption: "Then life threw a *rock* at him."
+  fx: shake
+  big: "PUSH"
+  big_at: 1.2
+  actors:
+  - {who: you, pose: push, x: 0.32, floor: 0.80}
+  props:
+  - {type: rock, x: 0.60, floor: 0.80, size: 1.1}
+- seconds: 3.0
+  scene: "dark empty street at night with a crowd of shadows in the distance, wide shot"
+  caption: "People laughed."
+  actors:
+  - {who: you, pose: walk, x: [0.2, 0.4], floor: 0.82}
+  - {who: doubt, label: "CRITICS", pose: point, x: 0.72, floor: 0.82, face: left, dim: true, bubble: "You can't do it. *LOL*"}
+- seconds: 3.0
+  scene: "dark empty street at night with a crowd of shadows in the distance, wide shot"
+  caption: "*Doubt* whispered."
+  actors:
+  - {who: you, pose: kneel, x: 0.45, floor: 0.82}
+  - {who: doubt, pose: stand, x: 0.70, floor: 0.82, face: left, dim: true, bubble: "What if you *fail*?"}
+- seconds: 3.4
+  scene: "dark endless desert plain at night with a faint golden glow on the horizon, wide shot"
+  caption: "He got back up."
+  fx: flash
+  actors:
+  - {who: you, pose: run, x: [0.2, 0.5], floor: 0.80}
+  props:
+  - {type: sign, x: 0.80, floor: 0.80, text: "SUCCESS", size: 0.8}
+- seconds: 3.0
+  scene: "dark endless desert plain at night with a faint golden glow on the horizon, wide shot"
+  caption: "Life can break my legs."
+  actors:
+  - {who: you, pose: fall, x: 0.55, floor: 0.80}
+  props:
+  - {type: sign, x: 0.80, floor: 0.80, text: "SUCCESS", size: 0.8}
+- seconds: 3.6
+  scene: "glowing golden finish line on a dark desert plain at night, warm light, wide shot"
+  caption: "Not my *will*."
+  actors:
+  - {who: you, pose: celebrate, x: 0.48, floor: 0.80, scale: 1.05}
+  props:
+  - {type: sign, x: 0.48, floor: 0.80, text: "SUCCESS", size: 1.0}
+ending: {text: "How far will *you* go?", sub: "Comment below 👇", seconds: 3}

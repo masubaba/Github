@@ -23,7 +23,7 @@ config:
       read: ["dark small bedroom with a desk lamp and stacks of books", "quiet empty library at night with tall bookshelves and warm lamps", "empty graduation hall stage with spotlights"]
   auto:
     per_run: 3
-    rotation: ["versus"]          # 2026-12-13: Orbit tamamen çöp adam (eski: motivation, versus, space, discipline, versus, perspective)
+    rotation: ["story", "versus"]  # 2026-12-13: Orbit tamamen çöp adam: hikaye (referans tarzı) + versus (eski: motivation, versus, space, discipline, versus, perspective)
     upload: true
     publish_at: ""
     daily_limit: 6

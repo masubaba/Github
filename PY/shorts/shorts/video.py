@@ -376,6 +376,44 @@ def _pick_ambient(script: dict) -> Path | None:
     return random.choice(files) if files else None
 
 
+def _build_story(script: dict, cfg: dict, name: str | None, log) -> Path:
+    """Hikaye tarzı çöp adam (mode: story): çekim başına yapay zeka mekanı + animasyon."""
+    from . import common, story, versus
+    name = name or slugify(script.get("title", "video"))
+    final = OUTPUT / name / f"{name}.mp4"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    track = _pick_music(script)
+    versus.FFMPEG = common.need_binary("ffmpeg")
+    vb = cfg.get("versus") or {}
+    bgs = None
+    if (cfg.get("visual") or {}).get("source") == "ai":
+        try:
+            from . import aiimage
+            ac = {**(cfg.get("ai_image") or {}), "style": vb.get("style", "minimal stylized 3D render, dark moody, empty scene without people")}
+            seen, bgs = {}, []
+            for i, sh in enumerate(script.get("shots") or []):
+                sc_ = sh.get("scene")
+                if not sc_:
+                    bgs.append(None)
+                    continue
+                if sc_ not in seen:  # aynı mekan tekrar ederse aynı görsel (tutarlılık)
+                    seen[sc_] = str(aiimage.generate(aiimage.build_prompt(sc_, ac), {**cfg, "ai_image": ac},
+                                                     seed=random.randrange(2**31), log=log))
+                bgs.append(seen[sc_])
+            aiimage.stop(cfg)
+        except Exception as e:
+            log(f"  ! mekan görselleri üretilemedi, düz arka plan kullanılacak: {str(e)[:120]}")
+            bgs = None
+    script = {**script, **({"loudness": vb["loudness"]} if "loudness" in vb else {})}
+    log(f"Format: hikaye (çöp adam), {len(script.get('shots', []))} çekim")
+    story.render(script, str(final), str(track) if track else None, int(vb.get("fps", 60)),
+                 preset=vb.get("preset", "slow"), crf=int(vb.get("crf", 16)), backgrounds=bgs)
+    if track:
+        log(f"  müzik ({music.category_for(script)}): {track.name}")
+    log(f"Bitti: {final} ({duration(final):.1f} sn)")
+    return final
+
+
 def _build_versus(script: dict, cfg: dict, name: str | None, log) -> Path:
     from . import common, versus
     name = name or slugify(script.get("title", "video"))
@@ -487,6 +525,8 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     mode = script.get("mode", "info")
     if mode == "versus":
         return _build_versus(script, cfg, name, log)
+    if mode == "story":
+        return _build_story(script, cfg, name, log)
     if mode not in ("info", "relax", "text"):
         raise ValueError(f"Bilinmeyen mode: {mode} (info, relax ya da text olmalı)")
     name = name or slugify(script.get("title", "video"))

@@ -5,7 +5,7 @@ from pathlib import Path
 
 import yaml
 
-MODES = {"info", "relax", "text", "versus"}
+MODES = {"info", "relax", "text", "versus", "story"}
 
 
 def check(path: Path, cfg: dict) -> list[str]:
@@ -26,6 +26,16 @@ def check(path: Path, cfg: dict) -> list[str]:
         errs.append(f"başlık boş ya da 100 karakterden uzun ({len(title)})")
     if not d.get("description"):
         errs.append("açıklama yok")
+    if mode == "story":  # hikaye tarzı çöp adam: çekimler
+        shots = d.get("shots") or []
+        if not 3 <= len(shots) <= 16:
+            errs.append("story: 3-16 çekim (shots) olmalı")
+        cast = d.get("cast") or {}
+        for i, sh in enumerate(shots):
+            for ac in sh.get("actors") or []:
+                if ac.get("who") not in cast:
+                    errs.append(f"story: çekim {i + 1}: '{ac.get('who')}' cast içinde yok")
+        return errs
     if mode == "versus":  # çöp adam animasyonu: sahne yok, şerit ve aşama var
         lanes, stages = d.get("lanes") or [], d.get("stages") or []
         if not 2 <= len(lanes) <= 3:

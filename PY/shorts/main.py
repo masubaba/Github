@@ -128,6 +128,9 @@ def main() -> int:
     au.add_argument("--count", type=int, help="Kaç video (varsayılan: config auto.per_run)")
     au.add_argument("--topic")
     au.add_argument("--no-upload", action="store_true")
+    au.add_argument("--only-built", action="store_true", help="Sadece önceden üretilmiş videoları yükle (yeni üretim yok)")
+    dy = sp.add_parser("day", help="Günlük düzen: sabahtan 16:00'ya kadar üret, 16:00'da hepsini yükle")
+    dy.add_argument("phase", choices=["produce", "upload", "status"])
     sp.add_parser("queue", help="Kuyruk durumunu göster")
     sp.add_parser("auth", help="YouTube hesabına bağlan (tarayıcı açılır), bağlı kanalı gösterir")
     an = sp.add_parser("analyze", help="Referans YouTube videosunu tarz için incele (video sonra silinir)")
@@ -151,8 +154,11 @@ def main() -> int:
             for k, v in auto.queue_status(cfg["auto"]["rotation"]).items():
                 print(f"  {k}: {v} senaryo")
             return 0
-        auto.run(cfg, a.count, a.topic, a.no_upload)
+        auto.run(cfg, a.count, a.topic, a.no_upload, only_built=a.only_built)
         return 0
+    if a.cmd == "day":
+        from shorts import daily
+        return daily.main(a.phase)
     if a.cmd == "import-music":
         from shorts import music
         music.import_music(Path(a.src), a.apply)

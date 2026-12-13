@@ -333,3 +333,8 @@ ai_video:                       # görselden gerçek video (Wan 2.2 TI2V 5B, Apa
   tail_cut: 0.6                 # üretilen videonun son 0.6 sn'si kullanılmaz (bozulmaya en açık kısım)
   min_similarity: 0.82          # kareler kaynak görsele bu kadar benzemeli (bozulma/kayma kontrolü)
   motion: "subtle natural motion, slow smooth cinematic camera push-in, realistic physics, stable consistent subject"
+day:                            # günlük düzen: sabah bilgisayar açılınca üret, 16:00'da hepsini yükle
+  channels: ["", "orbit", "huzur"]   # "" = Calmtime (varsayılan kanal)
+  per_channel: 3                # her kanal için günde hazırlanacak video
+  last_start: "15:20"           # bu saatten sonra yeni video üretimine başlanmaz (hibrit video ~30 dk)
+  wait_minutes: 45              # 16:00'da üretim sürüyorsa en fazla bu kadar bekle

@@ -98,7 +98,7 @@ def _order_key(f: Path):
     return (-prio, int(num.group(1)) if num else 0, f.name)
 
 
-def _pick(topics: list[str], st: dict, only: str | None, uploading: bool, skip=()) -> Path | None:
+def _pick(topics: list[str], st: dict, only: str | None, uploading: bool, skip=(), only_built: bool = False) -> Path | None:
     order = topics
     if only:
         order = [only]
@@ -114,6 +114,8 @@ def _pick(topics: list[str], st: dict, only: str | None, uploading: bool, skip=(
             key = f.relative_to(ROOT).as_posix()
             if key in skip:
                 continue  # bu çalışmada hata verdi, sıradakine geç
+            if only_built and not (key in st["built"] and Path(st["built"][key]).exists()):
+                continue  # yükleme saatinde sadece önceden üretilmiş videolar
             nb = re.search(r'^not_before:\s*"?(\d{4}-\d{2}-\d{2})', f.read_text(encoding="utf-8")[:600], re.M)
             if nb and nb.group(1) > datetime.now().strftime("%Y-%m-%d"):
                 continue  # tarihi gelmedi (ör. yılbaşı videoları)
@@ -127,9 +129,20 @@ def _pick(topics: list[str], st: dict, only: str | None, uploading: bool, skip=(
     return None
 
 
+def built_count() -> int:
+    """Üretilmiş, yükleme bekleyen video sayısı (dosyası ve senaryosu duran)."""
+    st = _load_state()
+    return sum(1 for k, v in st.get("built", {}).items() if Path(v).exists() and (ROOT / k).exists())
+
+
 def run(cfg: dict, count: int | None = None, topic: str | None = None,
-        no_upload: bool = False, log=print) -> int:
+        no_upload: bool = False, log=print, only_built: bool = False) -> int:
     acfg = cfg.get("auto", {})
+    if only_built:  # 16:00 yüklemesi: yeni üretim yok, sabahtan hazırlananlar yüklenir
+        count = built_count()
+        if not count:
+            log("Yüklenecek hazır video yok.")
+            return 0
     topics = acfg.get("rotation", ["relax", "facts", "psychology"])
     manual = count is not None
     per_run = int(acfg.get("per_run", 1))
@@ -143,7 +156,7 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
         if left <= 0:
             log("Bugünkü yükleme sınırına ulaşıldı. Çıkılıyor.")
             return 0
-        if not manual:  # kaçan çalışmayı telafi et: o saate kadar yüklenmiş olması gereken kadar
+        if not manual and not only_built:  # kaçan çalışmayı telafi et: o saate kadar yüklenmiş olması gereken kadar
             now = datetime.now().strftime("%H:%M")
             passed = sum(1 for x in acfg.get("slots", []) if x <= now)
             count = per_run * max(1, passed) - _uploaded_today()
@@ -158,9 +171,9 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
         log("Başka bir üretim zaten çalışıyor (logs/auto.lock). Çıkılıyor.")
         return 0
     lock.write_text(str(os.getpid()), encoding="utf-8")
-    gpu = _gpu_lock(log)  # kanallar aynı ekran kartını kullanıyor: sırayla üret
+    gpu = None if only_built else _gpu_lock(log)  # kanallar aynı ekran kartını kullanıyor: sırayla üret
     try:
-        return _run(cfg, topics, count, topic, can_upload, acfg, log)
+        return _run(cfg, topics, count, topic, can_upload, acfg, log, only_built)
     finally:
         try:  # ekran kartı/bellek boşalsın
             from . import aiimage, tts
@@ -248,7 +261,7 @@ def _summary(cfg, done_count: int, errors: list[str], left: dict, can_upload: bo
         fh.write("  ·  ".join(parts) + "\n")
 
 
-def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
+def _run(cfg, topics, count, topic, can_upload, acfg, log, only_built=False) -> int:
     st = _load_state()
     fails = st.setdefault("fails", {})
     skip: set[str] = set()
@@ -258,7 +271,7 @@ def _run(cfg, topics, count, topic, can_upload, acfg, log) -> int:
     tries = 0
     while done_count < count and tries < count + 6:  # hatalı senaryo yüzünden hedef eksik kalmasın
         tries += 1
-        f = _pick(topics, st, topic, can_upload, skip)
+        f = _pick(topics, st, topic, can_upload, skip, only_built)
         if not f:
             log("Kuyrukta uygun senaryo kalmadı.")
             break

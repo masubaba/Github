@@ -778,7 +778,7 @@ class Lane:
     pass
 
 
-def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medium"):
+def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medium", crf=19):
     lanes_spec = spec["lanes"]
     stages = spec["stages"]
     action = str(spec.get("action", "pullup")).lower()
@@ -1286,9 +1286,9 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
            "-r", str(fps), "-i", "-"]
     if music:
         cmd += ["-stream_loop", "-1", "-i", music, "-t", f"{total:.3f}",
-                "-af", f"afade=t=in:d=0.15,afade=t=out:st={max(0, total - 1.6):.3f}:d=1.6",
-                "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "192k"]
-    cmd += ["-c:v", "libx264", "-preset", preset, "-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
+                "-af", f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, total - 1.6):.3f}:d=1.6",
+                "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "256k"]
+    cmd += ["-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for fi in range(nfr):
         proc.stdin.write(render_frame(fi).tobytes())

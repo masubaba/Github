@@ -397,7 +397,9 @@ def _build_versus(script: dict, cfg: dict, name: str | None, log) -> Path:
         except Exception as e:
             log(f"  ! yapay zeka arka planı üretilemedi, çizim arka plan kullanılacak: {str(e)[:120]}")
     log(f"Format: versus (çöp adam animasyonu), {len(script.get('lanes', []))} şerit, {len(script.get('stages', []))} aşama")
-    versus.render(script, str(final), str(track) if track else None, int(cfg["video"].get("fps", 30)))
+    # çöp adam: en yüksek kalite (60 kare/sn akıcı hareket, düşük sıkıştırma)
+    versus.render(script, str(final), str(track) if track else None, int(vb.get("fps", 60)),
+                  preset=vb.get("preset", "slow"), crf=int(vb.get("crf", 16)))
     if track:
         log(f"  müzik ({music.category_for(script)}): {track.name}")
     else:

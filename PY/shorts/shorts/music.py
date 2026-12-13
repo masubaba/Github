@@ -32,7 +32,8 @@ def match_track(filename: str, tracks: list[dict]) -> dict | None:
     """Dosya adını katalogdaki parça adıyla eşleştirir (en uzun eşleşen ad kazanır)."""
     name = _norm(Path(filename).stem)
     hits = [t for t in tracks if _norm(t["title"]) and _norm(t["title"]) in name]
-    return max(hits, key=lambda t: len(t["title"])) if hits else None
+    # aynı adlı parçalarda sanatçısı da dosya adında geçen kazanır (ör. iki farklı 'Snowfall')
+    return max(hits, key=lambda t: (_norm(str(t.get("artist", ""))) in name, len(t["title"]))) if hits else None
 
 
 def plan_import(src: Path) -> list[tuple[Path, Path, dict]]:
@@ -84,6 +85,12 @@ def _remember(track: Path) -> None:
     hist = [h for h in _history() if h != track.name] + [track.name]
     HISTORY.parent.mkdir(parents=True, exist_ok=True)
     HISTORY.write_text(json.dumps(hist[-50:], ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+def credit_for(track) -> str:
+    """Parçanın açıklamaya yazılması gereken atıf satırı (manifest 'credit'); yoksa boş."""
+    t = match_track(Path(track).name, catalog()) if track else None
+    return str((t or {}).get("credit") or "").strip()
 
 
 def pick(script: dict) -> tuple[Path | None, str]:

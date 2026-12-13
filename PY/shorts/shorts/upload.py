@@ -63,7 +63,9 @@ def upload(video: Path, script: dict, cfg: dict, privacy: str | None = None, log
     ch = cfg["channel"]
     title = script.get("title", video.stem)
     footer = ch.get("description_footer", "")
-    desc = "\n\n".join(x for x in [script.get("description", ""), footer] if x)
+    side = Path(video).with_suffix(".credit.txt")  # müzik atfı (CC-BY / NCS): yoksa telif talebi gelir
+    credit = side.read_text(encoding="utf-8").strip() if side.exists() else ""
+    desc = "\n\n".join(x for x in [script.get("description", ""), footer, credit] if x)
     tags = list(dict.fromkeys(script.get("tags", []) + ch.get("default_tags", [])))
 
     body = {

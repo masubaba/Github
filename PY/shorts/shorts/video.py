@@ -362,8 +362,12 @@ def _pick_music(script: dict) -> Path | None:
         p = _local(m)
         if not p.exists():
             raise FileNotFoundError(f"Müzik dosyası yok: {p}")
+        _USED_TRACKS.append(p)
         return p
-    return music.pick(script)[0]
+    t = music.pick(script)[0]
+    if t:
+        _USED_TRACKS.append(t)
+    return t
 
 
 def _pick_ambient(script: dict) -> Path | None:
@@ -522,6 +526,24 @@ def _map_profile(t: dict, name: str | None) -> str | None:
 
 
 def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
+    """Videoyu üretir. Kullanılan müzik atıf istiyorsa (CC-BY, NCS) atıf satırı videonun
+    yanına <ad>.credit.txt olarak yazılır; yükleme bunu açıklamaya ekler (yoksa telif talebi gelir)."""
+    _USED_TRACKS.clear()
+    out = _build_inner(script, cfg, name, log)
+    credits = [c for c in dict.fromkeys(music.credit_for(t) for t in _USED_TRACKS) if c]
+    side = Path(out).with_suffix(".credit.txt")
+    if credits:
+        side.write_text("\n\n".join(credits), encoding="utf-8")
+        log("  müzik atfı açıklamaya eklenecek")
+    elif side.exists():
+        side.unlink()
+    return out
+
+
+_USED_TRACKS: list = []
+
+
+def _build_inner(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     mode = script.get("mode", "info")
     if mode == "versus":
         return _build_versus(script, cfg, name, log)

@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Allah Gönüllerde Sevgi Yaratır
-description: '"İman edip güzel işler yapanlar için Rahman olan Allah, gönüllerde bir sevgi yaratacaktır."
-
+description: |-
+  "İman edip de iyi davranışlarda bulunanlara gelince, onlar için çok merhametli olan Allah, (gönüllerde) bir sevgi yaratacaktır."
   (Meryem Suresi, 96)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- meryem suresi
-- sevgi
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [meryem suresi, sevgi, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -30,5 +19,7 @@ style_overrides:
 scenes:
 - text: Sevilmek
   highlight: ister misin?
-- text: İman edip güzel işler yapanlar için Rahman olan Allah, gönüllerde bir sevgi yaratacaktır.
+- text: İman edip de iyi davranışlarda bulunanlara
+- text: gelince, onlar için çok merhametli olan Allah,
+- text: (gönüllerde) bir sevgi yaratacaktır.
 - text: — Meryem Suresi, 96

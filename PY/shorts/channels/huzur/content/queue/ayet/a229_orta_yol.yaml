@@ -1,26 +1,14 @@
 mode: text
 style: psych_list
 title: 'Ne İsraf Ne Cimrilik: Orta Yol'
-description: '"Onlar harcadıklarında ne israf ne de cimrilik ederler; ikisi arasında orta bir yol tutarlar."
-
+description: |-
+  "(O kullar), harcadıklarında ne israf ne de cimrilik ederler; ikisi arasında orta bir yol tutarlar."
   (Furkân Suresi, 67)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- furkan suresi
-- israf
-- denge
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [furkan suresi, israf, denge, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: waves
 style_overrides:
@@ -31,5 +19,6 @@ style_overrides:
 scenes:
 - text: Harcarken
   highlight: ölçü
-- text: Onlar harcadıklarında ne israf ne de cimrilik ederler; ikisi arasında orta bir yol tutarlar.
+- text: (O kullar), harcadıklarında ne israf ne de cimrilik
+- text: ederler; ikisi arasında orta bir yol tutarlar.
 - text: — Furkân Suresi, 67

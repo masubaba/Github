@@ -1,27 +1,15 @@
 mode: text
 style: psych_list
 title: Hz. İbrahim'in Evlatları İçin Duası
-description: 'Kur''an''dan bir dua:
-
-  "Rabbim! Bu şehri güvenli kıl; beni ve oğullarımı putlara tapmaktan uzak tut."
-
+description: |-
+  Kur'an'dan bir dua:
+  "Rabbim! Bu şehri (Mekke'yi) emniyetli kıl, beni ve oğullarımı putlara tapmaktan uzak tut."
   (İbrâhîm Suresi, 35)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Amin demeyi unutma. Huzur Notu
-
-  #shorts #dua #kurandakidualar'
-tags:
-- hz ibrahim
-- evlat
-- dua
-- kurandaki dualar
-- rabbena
-- islam
-- huzur
-- shorts
+  #shorts #dua #kurandakidualar
+tags: [hz ibrahim, evlat, dua, kurandaki dualar, rabbena, islam, huzur, shorts]
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -32,5 +20,6 @@ style_overrides:
 scenes:
 - text: Evlatların
   highlight: için dua
-- text: Rabbim! Bu şehri güvenli kıl; beni ve oğullarımı putlara tapmaktan uzak tut.
+- text: Rabbim! Bu şehri (Mekke'yi) emniyetli kıl,
+- text: beni ve oğullarımı putlara tapmaktan uzak tut.
 - text: — İbrâhîm Suresi, 35

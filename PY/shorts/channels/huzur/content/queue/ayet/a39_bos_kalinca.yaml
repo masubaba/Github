@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Boş Kaldığında Ne Yapmalı?
-description: '"Bir işi bitirince hemen başka bir işe koyul. Ve yalnız Rabbine yönel."
-
+description: |-
+  "Boş kaldın mı hemen (başka) işe koyul. Yalnız Rabbine yönel."
   (İnşirâh Suresi, 7-8)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- inşirah suresi
-- zaman
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [inşirah suresi, zaman, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -30,5 +19,6 @@ style_overrides:
 scenes:
 - text: Boş kaldığında
   highlight: ne yapmalı?
-- text: Bir işi bitirince hemen başka bir işe koyul. Ve yalnız Rabbine yönel.
+- text: Boş kaldın mı hemen (başka) işe koyul.
+- text: Yalnız Rabbine yönel.
 - text: — İnşirâh Suresi, 7-8

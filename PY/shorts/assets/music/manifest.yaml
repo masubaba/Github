@@ -2,6 +2,7 @@
 # Kaynak: YouTube Studio Ses Kitaplığı (atıf gerektirmeyenler). Liste: Calmtime_Shorts müzik listesi.
 # import-music komutu dosya adını 'title' ile eşleştirip parçayı assets\music\<category>\ altına taşır.
 # mood: calm | dramatic | sad   (senaryoda 'music_mood' ile seçilebilir)
+# category: relax | facts | psychology | motivation | space | huzur  (motivation_eski = devre dışı, seçilmez)
 tracks:
   # --- relax ---
   - {title: "Somnia Variation 1 relax and sleep", artist: "Reed Mathis", category: relax, mood: calm}
@@ -58,3 +59,81 @@ tracks:
   - {title: "Kayak", artist: "The Grey Room / Density & Time", category: psychology, mood: sad}
   - {title: "Pretty Filmscore", artist: "Freedom Trail Studio", category: psychology, mood: sad}
   - {title: "A Distant Call", artist: "Dan \"Lebo\" Lebowitz, Tone Seeker", category: psychology, mood: sad}
+  # --- motivation (Orbit Mindset, 12 Ara 2026) ---
+  - {title: "Scale The Mountain", artist: "Density & Time", category: motivation_eski, mood: dramatic}
+  - {title: "Defying Gravity", artist: "Density & Time", category: motivation, mood: dramatic}
+  - {title: "Risen", artist: "Density & Time", category: motivation, mood: dramatic}
+  - {title: "Taking Flight", artist: "Blue Deer Studio", category: motivation_eski, mood: dramatic}
+  - {title: "Cutscene Crush", artist: "Blue Deer Studio", category: motivation_eski, mood: dramatic}
+  - {title: "Challenge Accepted", artist: "The Soundings", category: motivation, mood: dramatic}
+  - {title: "Taking Chances", artist: "The Soundings", category: motivation_eski, mood: dramatic}
+  - {title: "Keep Climbing", artist: "The Soundings", category: motivation, mood: dramatic}
+  - {title: "Hopeful Freedom", artist: "Asher Fulero", category: motivation_eski, mood: calm}
+  - {title: "A New Adventure", artist: "Asher Fulero", category: motivation_eski, mood: calm}
+  - {title: "Dream Big", artist: "Jeremy Korpas", category: motivation_eski, mood: dramatic}
+  - {title: "Panoramic Arrival", artist: "Asher Fulero", category: motivation_eski, mood: dramatic}
+  # --- motivation: güçlü ek (Orbit Mindset, 12 Ara 2026 akşam; gym/trap/epik, sözsüz) ---
+  - {title: "Built to Last (Instrumental)", artist: "NEFFEX", category: motivation, mood: dramatic}
+  - {title: "Manifest It (Instrumental)", artist: "NEFFEX", category: motivation, mood: dramatic}
+  - {title: "Tell Me That I Can't (Instrumental)", artist: "NEFFEX", category: motivation, mood: dramatic}
+  - {title: "It's Only Worth It if You Work for It (Instrumental)", artist: "NEFFEX", category: motivation, mood: dramatic}
+  - {title: "Free Me (Instrumental)", artist: "NEFFEX", category: motivation, mood: dramatic}
+  - {title: "Bite Me (Instrumental)", artist: "NEFFEX", category: motivation, mood: dramatic}
+  - {title: "Warzone", artist: "Anno Domini Beats", category: motivation, mood: dramatic}
+  - {title: "Sinister", artist: "Anno Domini Beats", category: motivation, mood: dramatic}
+  - {title: "Sacrifices", artist: "Anno Domini Beats", category: motivation, mood: dramatic}
+  - {title: "Locked In", artist: "Anno Domini Beats", category: motivation, mood: dramatic}
+  - {title: "Kick It", artist: "Anno Domini Beats", category: motivation, mood: dramatic}
+  - {title: "Decimate", artist: "Jeremy Blake", category: motivation, mood: dramatic}
+  - {title: "Piano Trap Beethoven", artist: "josh pan", category: motivation, mood: dramatic}
+  - {title: "Beast Mode", artist: "The Soundings", category: motivation, mood: dramatic}
+  - {title: "Battle Of The Beast", artist: "The Soundings", category: motivation, mood: dramatic}
+  - {title: "Can't Be Beat", artist: "The Soundings", category: motivation, mood: dramatic}
+  - {title: "The Challenger", artist: "The Soundings", category: motivation, mood: dramatic}
+  - {title: "End Of Valor", artist: "Density & Time", category: motivation, mood: dramatic}
+  - {title: "Rogue Force", artist: "Jimena Contreras", category: motivation, mood: dramatic}
+  # --- space (Orbit Mindset) ---
+  - {title: "Rapid Unscheduled Disassembly", artist: "The Grey Room / Density & Time", category: space, mood: dramatic}
+  - {title: "False Vacuum Decay", artist: "The Grey Room / Density & Time", category: space, mood: dramatic}
+  - {title: "Oumuamua", artist: "Alex Hamlin", category: space, mood: calm}
+  - {title: "Palindrome", artist: "Alex Hamlin", category: space, mood: calm}
+  - {title: "Silica", artist: "Alex Hamlin", category: space, mood: calm}
+  - {title: "Deep Space Sector 9", artist: "Ezra Lipp", category: space, mood: dramatic}
+  - {title: "Milky Way", artist: "John Patitucci", category: space, mood: calm}
+  - {title: "Lake Jupiter", artist: "John Patitucci", category: space, mood: calm}
+  - {title: "Surface of the Moon", artist: "John Patitucci", category: space, mood: calm}
+  - {title: "Moon Vision", artist: "Chris Haugen", category: space, mood: calm}
+  - {title: "AETHER", artist: "Density & Time", category: space, mood: calm}
+  - {title: "The Empty Moons of Jupiter", artist: "DivKid", category: space, mood: sad}
+  # --- huzur (Huzur Notu; davulsuz, sakin) ---
+  - {title: "Somnia Variation 2 relax and sleep", artist: "Reed Mathis", category: huzur, mood: calm}
+  - {title: "Somnia Variation 4 relax and sleep", artist: "Reed Mathis", category: huzur, mood: calm}
+  - {title: "Somnia Variation 6 relax and sleep", artist: "Reed Mathis", category: huzur, mood: calm}
+  - {title: "Somnia Variation 7 relax and sleep", artist: "Reed Mathis", category: huzur, mood: calm}
+  - {title: "Somnia Variation 8 relax and sleep", artist: "Reed Mathis", category: huzur, mood: calm}
+  - {title: "A Flute's Mourning", artist: "Aakash Gandhi", category: huzur, mood: sad}
+  - {title: "Lotus Pond", artist: "Aakash Gandhi", category: huzur, mood: calm}
+  - {title: "The Swan", artist: "The Soundlings", category: huzur, mood: calm}
+  - {title: "Preludes, L117 No 8 La fille aux cheveaux de lin", artist: "The Soundlings", category: huzur, mood: calm}
+  - {title: "Fascination", artist: "Gregory Allison", category: huzur, mood: calm}
+  - {title: "Aomori Wings", artist: "The Mini Vandals", category: huzur, mood: calm}
+  - {title: "Winter, Largo from The Four Seasons, Op.8 (Antonio Vivaldi)", artist: "Golden Cut Reborn", category: huzur, mood: calm}
+  # --- Pixabay (Pixabay Content License, ticari kullanım serbest, Content ID kaydı YOK; 2026-12-13 seçildi) ---
+  - {title: "Run Phonk", artist: "MickeysCat", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Drift Phonk Instrumental", artist: "Sub_Clair", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Phonk Aura Drift Night Ride", artist: "Alex Morgan", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Dark Rawstyle Festival Anthem", artist: "pwlpl", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Crazy Hardstyle Instrumental", artist: "Beat Kitchen", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Hardwave", artist: "mrwashingt0n", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "No Brakes", artist: "Aramexiz", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Caravan", artist: "Aramexiz", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Dynamic Drops", artist: "Saltshaker", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Thunder Of A Thousand Drums", artist: "Psychronic", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Glitch Music", artist: "Alex Morgan", category: motivation, mood: dramatic, source: pixabay}
+  - {title: "Dark Synthwave", artist: "Kulakovka", category: space, mood: dramatic, source: pixabay}
+  - {title: "Cyberpunk Music", artist: "Kulakovka", category: space, mood: dramatic, source: pixabay}
+  - {title: "Dark Synthwave II", artist: "Kulakovka", category: space, mood: dramatic, source: pixabay}
+  - {title: "Synthwave", artist: "Jonas Blakewood", category: space, mood: dramatic, source: pixabay}
+  - {title: "Synthwave Dream", artist: "Miromax", category: space, mood: dramatic, source: pixabay}
+  - {title: "Cinematic Electronic Music", artist: "331music", category: space, mood: dramatic, source: pixabay}
+  - {title: "Serendipity", artist: "Purrple Cat", category: space, mood: calm, source: pixabay}

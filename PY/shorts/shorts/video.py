@@ -248,6 +248,9 @@ def _clip_info(clip) -> tuple[float, int, int]:
     return _CLIP_INFO[k]
 
 
+_PART_DUR: dict = {}
+
+
 def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=print) -> Path:
     v, sub = cfg["video"], dict(cfg["subtitles"])
     W, H, fps = v["width"], v["height"], v["fps"]
@@ -273,22 +276,28 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         if not text:
             raise ValueError(f"Sahne {i + 1}: bilgi modunda 'text' zorunlu")
         wav = work / f"s{i:02d}.wav"
-        engine = tts.synthesize(speech_text(text), wav, cfg["tts"])
+        if scene.get("_wav") and Path(scene["_wav"]).exists():  # ön turda üretildi
+            engine = scene.get("_engine", "?")
+        else:
+            engine = tts.synthesize(speech_text(text), wav, cfg["tts"], log)
         dur = duration(wav) + float(v.get("scene_padding", 0.3))
         audio_in = ["-i", str(wav)]
         fade = 0.0
+
+    # sahneler arası yumuşak geçiş için görüntü biraz uzun üretilir (ses aynı kalır)
+    tail = float(v.get("transition", 0) or 0) if fade == 0 and not scene.get("_last") else 0.0
 
     clip, source = None, None
     if scene.get("clip"):  # yerel klip verilmişse stok siteye gidilmez
         clip, source = _local(scene["clip"]), "yerel"
     elif scene.get("query"):
-        clip, source = stock.fetch_clip(scene["query"], dur, cfg, W, log)
+        clip, source = stock.fetch_clip(scene["query"], dur + tail, cfg, W, log)
 
     pre = []
     if clip:
         cdur = _clip_info(clip)[0]
         start = float(scene.get("clip_start") or 0)
-        if cdur and start and start + dur > cdur:  # ortak klipte sona yaklaşıldı: başa sar
+        if cdur and start and start + dur + tail > cdur:  # ortak klipte sona yaklaşıldı: başa sar
             start = max(0.0, cdur - dur) if cdur > dur else 0.0
         if cdur and cdur - start < dur:
             # Klip sahneden kısa: döngü (aynı görüntünün baştan başlaması) yerine hafifçe yavaşlat
@@ -305,6 +314,8 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         if cw and ch and max(W / cw, H / ch) > 1.15:  # büyütülen klipte yumuşamayı biraz geri al
             filters.append("unsharp=5:5:0.6:5:5:0.0")
     filters += [f"fps={fps}", "setsar=1"]
+    if clip and float(v.get("grain", 0) or 0) > 0:  # ince film greni: görsel ve video sahneleri aynı "çekim" gibi dursun
+        filters.append(f"noise=c0s={float(v['grain']):g}:c0f=t+u")
     if st.get("dim"):  # yazı okunsun diye arka planı biraz karart
         filters.append(f"eq=brightness={-float(st['dim']):.2f}")
     if st.get("label"):
@@ -334,10 +345,11 @@ def render_scene(i: int, scene: dict, work: Path, cfg: dict, mode: str, log=prin
         *bg, *audio_in,
         "-map", "0:v:0", "-map", "1:a:0",
         "-vf", ",".join(filters), "-af", "apad,aresample=48000", "-ac", "2",
-        "-t", f"{dur:.3f}",
+        "-t", f"{dur + tail:.3f}",
         "-c:v", "libx264", "-preset", v["preset"], "-crf", str(v["crf"]), "-maxrate", v.get("maxrate", "8M"), "-bufsize", v.get("bufsize", "16M"), "-r", str(fps),
         "-c:a", "aac", "-b:a", "160k", out,
     )
+    _PART_DUR[str(out)] = (dur, tail)
     log(f"  sahne {i + 1}: {dur:.1f} sn, ses={engine}, arka plan={source or 'düz renk'}")
     return out
 
@@ -371,6 +383,19 @@ def _build_versus(script: dict, cfg: dict, name: str | None, log) -> Path:
     final.parent.mkdir(parents=True, exist_ok=True)
     track = _pick_music(script)
     versus.FFMPEG = common.need_binary("ffmpeg")
+    vb = cfg.get("versus") or {}
+    if vb.get("ai_background") and not script.get("background_image") and (cfg.get("visual") or {}).get("source") == "ai":
+        try:  # aksiyona uygun sinematik mekan (spor salonu, yağmurlu sokak, çalışma odası)
+            from . import aiimage
+            act = str(script.get("action", "pullup")).lower()
+            scene = (vb.get("scenes") or {}).get(act) or vb.get("default_scene", "empty dark gym interior at night")
+            ac = {**(cfg.get("ai_image") or {}), "style": vb.get("style", "cinematic film still, moody low-key lighting, no people")}
+            img = aiimage.generate(aiimage.build_prompt(scene, ac), {**cfg, "ai_image": ac}, seed=random.randrange(2**31), log=log)
+            script = {**script, "background_image": str(img)}
+            aiimage.stop(cfg)
+            log(f"  arka plan (yapay zeka): {scene}")
+        except Exception as e:
+            log(f"  ! yapay zeka arka planı üretilemedi, çizim arka plan kullanılacak: {str(e)[:120]}")
     log(f"Format: versus (çöp adam animasyonu), {len(script.get('lanes', []))} şerit, {len(script.get('stages', []))} aşama")
     versus.render(script, str(final), str(track) if track else None, int(cfg["video"].get("fps", 30)))
     if track:
@@ -379,6 +404,67 @@ def _build_versus(script: dict, cfg: dict, name: str | None, log) -> Path:
         log("  ! müzik bulunamadı: video sessiz")
     log(f"Bitti: {final} ({duration(final):.1f} sn)")
     return final
+
+
+def _join(parts: list, joined: Path, cfg: dict, work: Path) -> None:
+    """Sahneleri birleştir. Geçiş payı olan sahneler arasında yumuşak çapraz geçiş (xfade), ses kesintisiz art arda."""
+    v = cfg["video"]
+    info = [_PART_DUR.get(str(p), (duration(p), 0.0)) for p in parts]
+    if len(parts) < 2 or not any(t > 0 for _, t in info):
+        lst = work / "concat.txt"
+        lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
+        ffmpeg("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined)
+        return
+    args, fl, prev, off = [], [], "[0:v]", 0.0
+    for p in parts:
+        args += ["-i", p]
+    for k in range(1, len(parts)):
+        d, t = info[k - 1]
+        off += d
+        out = f"[v{k}]"
+        if t > 0:
+            fl.append(f"{prev}[{k}:v]xfade=transition={v.get('transition_type', 'fade')}:duration={t:.3f}:offset={off:.3f}{out}")
+        else:  # geçişsiz: düz ekle
+            fl.append(f"{prev}trim=0:{off:.3f},setpts=PTS-STARTPTS[a{k}];[{k}:v]setpts=PTS-STARTPTS[b{k}];[a{k}][b{k}]concat=n=2:v=1:a=0{out}")
+        prev = out
+    for k, (d, t) in enumerate(info):
+        fl.append(f"[{k}:a]atrim=0:{d:.3f},asetpts=PTS-STARTPTS[s{k}]")
+    fl.append("".join(f"[s{k}]" for k in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1[a]")
+    ffmpeg(*args, "-filter_complex", ";".join(fl), "-map", prev, "-map", "[a]",
+           "-c:v", "libx264", "-preset", v["preset"], "-crf", str(v["crf"]), "-maxrate", v.get("maxrate", "8M"),
+           "-bufsize", v.get("bufsize", "16M"), "-r", str(v["fps"]), "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "160k", joined)
+
+
+def verify(path: Path, mode: str) -> list[str]:
+    """Bitmiş videoyu denetle: siyah kare, donmuş görüntü, ses/görüntü süre farkı, sessiz ses."""
+    import json as _j
+    import subprocess as _sp
+    from .common import need_binary
+    probs = []
+    o = _j.loads(_sp.run([need_binary("ffprobe"), "-v", "error", "-show_entries", "stream=codec_type,duration",
+                          "-of", "json", str(path)], capture_output=True, text=True).stdout or "{}")
+    d = {s_.get("codec_type"): float(s_.get("duration") or 0) for s_ in o.get("streams", [])}
+    if "video" not in d or "audio" not in d:
+        return ["görüntü ya da ses kanalı eksik"]
+    if abs(d["video"] - d["audio"]) > 0.25:
+        probs.append(f"ses {d['audio']:.2f} sn / görüntü {d['video']:.2f} sn")
+    r = _sp.run([need_binary("ffmpeg"), "-hide_banner", "-nostats", "-i", str(path),
+                 "-vf", "blackdetect=d=0.4:pix_th=0.06,freezedetect=n=0.0008:d=2.5", "-af", "volumedetect",
+                 "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
+    if "black_start" in r:
+        probs.append("siyah kare/bölüm var")
+    if "freeze_start" in r:
+        probs.append("donmuş görüntü var")
+    m = re.search(r"mean_volume: (-?[\d.]+) dB", r)
+    if m and float(m.group(1)) < -45:
+        probs.append(f"ses neredeyse yok ({m.group(1)} dB)")
+    return probs
+
+
+def _map_profile(t: dict, name: str | None) -> str | None:
+    """Eski profil adını yeni karşılığına çevir (tts.profile_map)."""
+    return (t.get("profile_map") or {}).get(name, name) if name else name
 
 
 def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
@@ -398,7 +484,7 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
     if style.get("label_from_source"):  # Huzur: "AYET" yerine kaynak (sure adı · ayet no)
         style["label"] = _source_label(script.get("scenes") or []) or style.get("label")
     cfg = {**cfg, "style": style,
-           "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": cfg["tts"].get("force_profile") or script.get("profile") or style.get("profile")}}
+           "tts": {**cfg["tts"], "voice": script.get("voice"), "profile": _map_profile(cfg["tts"], cfg["tts"].get("force_profile") or script.get("profile") or style.get("profile") or (None if script.get("voice") else cfg["tts"].get("default_profile")))}}
     scenes = script["scenes"]
     if style.get("resplit") and mode == "text":
         scenes = _resplit(scenes, int(style.get("resplit_words", 12)))
@@ -430,12 +516,27 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
 
     log(f"Format: {dict(relax='rahatlatıcı (konuşmasız)', text='yazılı (konuşmasız)', info='bilgi (seslendirmeli)')[mode]}"
         + (f", stil: {script.get('style')}" if script.get("style") else ""))
-    parts = [render_scene(i, sc, work, cfg, mode, log) for i, sc in enumerate(scenes)]
+    if mode == "info":
+        # Önce tüm sesler (ses modeli bir kez yüklenir), sonra görseller: 8 GB ekran kartında ikisi aynı anda sığmaz
+        cfg["tts"]["_ai_image"] = cfg.get("ai_image") or {}
+        scenes = [dict(sc) for sc in scenes]
+        for i, sc in enumerate(scenes):
+            if (sc.get("text") or "").strip():
+                wav = work / f"s{i:02d}.wav"
+                sc["_engine"] = tts.synthesize(speech_text(sc["text"].strip()), wav, cfg["tts"], log)
+                sc["_wav"] = str(wav)
+        tts.unload_server()
+    if scenes:
+        scenes = [*scenes[:-1], {**scenes[-1], "_last": True}]
+    from . import aiimage
+    aiimage.plan_videos(len(scenes), cfg)
+    parts = []
+    for i, sc in enumerate(scenes):
+        aiimage.CURRENT_SCENE = i
+        parts.append(render_scene(i, sc, work, cfg, mode, log))
 
-    lst = work / "concat.txt"
-    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
     joined = work / "joined.mp4"
-    ffmpeg("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined)
+    _join(parts, joined, cfg, work)
 
     final = OUTPUT / name / f"{name}.mp4"
     vol = float(cfg["relax"]["music_volume"] if mode in ("relax", "text") else cfg["video"].get("music_volume", 0))
@@ -450,7 +551,8 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
             args += ["-stream_loop", "-1", "-i", p]
             fl.append(f"[{k}:a]volume={v},afade=t=in:d=1,afade=t=out:st={total - fo:.3f}:d={fo:.3f}[b{k}]")
         mix = "[0:a]" + "".join(f"[b{k}]" for k in range(1, len(beds) + 1))
-        fl.append(f"{mix}amix=inputs={len(beds) + 1}:duration=first:dropout_transition=0:normalize=0[a]")
+        norm = ",loudnorm=I=-19:TP=-2:LRA=11,aresample=48000" if mode in ("relax", "text") else ""  # sessiz müzik çok kısık kalmasın
+        fl.append(f"{mix}amix=inputs={len(beds) + 1}:duration=first:dropout_transition=0:normalize=0{norm}[a]")
         ffmpeg(*args, "-filter_complex", ";".join(fl),
                "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                "-movflags", "+faststart", final)
@@ -460,7 +562,10 @@ def build(script: dict, cfg: dict, name: str | None = None, log=print) -> Path:
             log(f"  doğa sesi ({script.get('ambient')}): {amb.name}")
 
     total = duration(final)
-    log(f"Bitti: {final} ({total:.1f} sn)")
+    problems = verify(final, mode)
+    if problems:
+        raise RuntimeError("son kontrol geçmedi: " + "; ".join(problems))
+    log(f"Bitti: {final} ({total:.1f} sn, son kontrol temiz)")
     if total > 180:
         log("  ! Uyarı: Shorts için 3 dakikadan uzun.")
     return final

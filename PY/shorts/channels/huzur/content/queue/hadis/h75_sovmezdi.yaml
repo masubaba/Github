@@ -1,26 +1,14 @@
 mode: text
 style: psych_list
 title: Peygamberimiz Kimseye Sövmezdi
-description: 'Enes b. Mâlik anlatıyor:
-
-  "Peygamberimiz kaba sözlü, lanet eden ya da söven biri değildi."
-
+description: |-
+  Enes b. Mâlik anlatıyor:
+  "Peygamberimiz (s.a.v.) kaba sözlü, lanet eden ve söven biri değildi."
   (Kaynak: Buhârî, 6046)
 
-
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #hadis #hadisişerif'
-tags:
-- ahlak
-- dil
-- peygamberimizin ahlakı
-- hadis
-- hadis-i şerif
-- peygamberimiz
-- islam
-- huzur
-- shorts
+  #shorts #hadis #hadisişerif
+tags: [ahlak, dil, peygamberimizin ahlakı, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -31,5 +19,6 @@ style_overrides:
 scenes:
 - text: Kızdığında bile
   highlight: kırıcı değildi
-- text: Peygamberimiz kaba sözlü, lanet eden ya da söven biri değildi.
+- text: Peygamberimiz (s.a.v.) kaba sözlü,
+- text: lanet eden ve söven biri değildi.
 - text: — Buhârî, 6046

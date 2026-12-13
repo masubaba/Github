@@ -1,6 +1,9 @@
 # Huzur Notu — Türkçe, ayet/hadis/dua (yazılı, seslendirmesiz). config.yaml üstüne yazılır.
 name: Huzur Notu
 config:
+  ai_image:
+    style: "serene peaceful landscape photograph, soft golden light, gentle atmosphere, spiritual calm, rich detail, no people, full-bleed vertical composition filling the entire frame, one single cohesive scene, plain unbranded clothing, clean frame without any text, letters, symbols or logos"
+    motion_strength: 0.35
   auto:
     per_run: 3
     rotation: ["ayet", "hadis", "dua"]

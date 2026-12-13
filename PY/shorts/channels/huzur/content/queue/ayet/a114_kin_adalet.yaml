@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Kin Seni Adaletsizliğe Sürüklemesin
-description: '"Bir topluluğa duyduğunuz kin, sizi adaletsizliğe itmesin. Adaletli olun; bu, takvaya daha çok yakışan bir davranıştır."
-
+description: |-
+  "Bir topluluğa duyduğunuz kin, sizi adil davranmamaya itmesin. Adaletli olun; bu, Allah korkusuna daha çok yakışan (bir davranış)tır."
   (Mâide Suresi, 8)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- maide suresi
-- adalet
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [maide suresi, adalet, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -30,5 +19,8 @@ style_overrides:
 scenes:
 - text: Sevmediğine
   highlight: bile adil ol
-- text: Bir topluluğa duyduğunuz kin, sizi adaletsizliğe itmesin. Adaletli olun; bu, takvaya daha çok yakışan bir davranıştır.
+- text: Bir topluluğa duyduğunuz kin,
+- text: sizi adil davranmamaya itmesin.
+- text: Adaletli olun; bu, Allah korkusuna daha
+- text: çok yakışan (bir davranış)tır.
 - text: — Mâide Suresi, 8

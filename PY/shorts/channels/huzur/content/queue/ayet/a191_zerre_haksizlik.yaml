@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Allah Zerre Kadar Haksızlık Etmez
-description: '"Şüphesiz Allah zerre kadar haksızlık etmez. Bir iyilik olursa onu kat kat artırır ve kendi katından büyük bir mükafat verir."
-
+description: |-
+  "Şüphe yok ki Allah zerre kadar haksızlık etmez. (Kulun yaptığı iş, eğer bir kötülük ise, onun cezasını adaletle verir.) İyilik olursa onu katlar (kat kat arttırır), kendinden de büyük mükafat verir."
   (Nisâ Suresi, 40)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- nisa suresi
-- adalet
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [nisa suresi, adalet, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -30,5 +19,9 @@ style_overrides:
 scenes:
 - text: Haksızlığa
   highlight: uğramayacaksın
-- text: Şüphesiz Allah zerre kadar haksızlık etmez. Bir iyilik olursa onu kat kat artırır ve kendi katından büyük bir mükafat verir.
+- text: Şüphe yok ki Allah zerre kadar haksızlık etmez.
+- text: (Kulun yaptığı iş, eğer bir kötülük ise,
+- text: onun cezasını adaletle verir.)
+- text: İyilik olursa onu katlar (kat kat arttırır),
+- text: kendinden de büyük mükafat verir.
 - text: — Nisâ Suresi, 40

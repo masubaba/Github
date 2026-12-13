@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Bir İyiliğe On Kat Karşılık
-description: '"Kim bir iyilikle gelirse ona on katı vardır. Kim de bir kötülükle gelirse, sadece onun dengiyle cezalandırılır. Onlara haksızlık edilmez."
+description: |-
+  "Kim (Allah huzuruna) iyilikle gelirse ona getirdiğinin on katı vardır. Kim de kötülükle gelirse o sadece getirdiğinin dengiyle cezalandırılır. Onlar haksızlığa uğratılmazlar."
+  (En'âm Suresi, 160)
 
-  (En''âm Suresi, 160)
-
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- enam suresi
-- iyilik
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [enam suresi, iyilik, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -30,5 +19,9 @@ style_overrides:
 scenes:
 - text: Bir iyilik
   highlight: on kat
-- text: Kim bir iyilikle gelirse ona on katı vardır. Kim de bir kötülükle gelirse, sadece onun dengiyle cezalandırılır. Onlara haksızlık edilmez.
+- text: Kim (Allah huzuruna) iyilikle gelirse
+- text: ona getirdiğinin on katı vardır.
+- text: Kim de kötülükle gelirse o sadece
+- text: getirdiğinin dengiyle cezalandırılır.
+- text: Onlar haksızlığa uğratılmazlar.
 - text: — En'âm Suresi, 160

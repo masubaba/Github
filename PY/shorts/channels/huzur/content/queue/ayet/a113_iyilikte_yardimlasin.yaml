@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: İyilikte Yardımlaşın
-description: '"İyilik ve takva üzerinde yardımlaşın; günah ve düşmanlık üzerinde yardımlaşmayın."
-
+description: |-
+  "İyilik ve (Allah'ın yasaklarından) sakınma üzerinde yardımlaşın, günah ve düşmanlık üzerine yardımlaşmayın."
   (Mâide Suresi, 2)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- maide suresi
-- yardımlaşma
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [maide suresi, yardımlaşma, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -30,5 +19,6 @@ style_overrides:
 scenes:
 - text: Neyde
   highlight: yardımlaşmalı?
-- text: İyilik ve takva üzerinde yardımlaşın; günah ve düşmanlık üzerinde yardımlaşmayın.
+- text: İyilik ve (Allah'ın yasaklarından) sakınma üzerinde
+- text: yardımlaşın, günah ve düşmanlık üzerine yardımlaşmayın.
 - text: — Mâide Suresi, 2

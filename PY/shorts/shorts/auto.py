@@ -158,10 +158,43 @@ def run(cfg: dict, count: int | None = None, topic: str | None = None,
         log("Başka bir üretim zaten çalışıyor (logs/auto.lock). Çıkılıyor.")
         return 0
     lock.write_text(str(os.getpid()), encoding="utf-8")
+    gpu = _gpu_lock(log)  # kanallar aynı ekran kartını kullanıyor: sırayla üret
     try:
         return _run(cfg, topics, count, topic, can_upload, acfg, log)
     finally:
+        try:  # ekran kartı/bellek boşalsın
+            from . import aiimage, tts
+            aiimage.stop(cfg.get("ai_image") or {})
+            tts.stop_server()
+        except Exception:
+            pass
+        if gpu:
+            gpu.unlink(missing_ok=True)
         lock.unlink(missing_ok=True)
+
+
+def _gpu_lock(log, wait_h: float = 4.0) -> Path | None:
+    """Tüm kanallar için ortak kilit: başka kanal üretiyorsa bitmesini bekle (en fazla wait_h saat)."""
+    from .common import ROOT
+    g = ROOT / "logs" / "gpu.lock"
+    g.parent.mkdir(parents=True, exist_ok=True)
+    t0, said = time.time(), False
+    while time.time() - t0 < wait_h * 3600:
+        try:
+            fd = os.open(g, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode())
+            os.close(fd)
+            return g
+        except FileExistsError:
+            if not _alive(g):  # sahibi ölmüş kilit
+                g.unlink(missing_ok=True)
+                continue
+            if not said:
+                log("Başka bir kanal üretim yapıyor, sıra bekleniyor...")
+                said = True
+            time.sleep(30)
+    log("! 4 saat sıra beklendi, yine de başlanıyor")
+    return None
 
 
 def _alive(lock: Path) -> bool:

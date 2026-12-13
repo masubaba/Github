@@ -13,12 +13,15 @@ channel:
 video:
   width: 1080
   height: 1920
-  fps: 30
+  fps: 24                       # yapay zeka videoları 24 kare/sn: tüm video aynı hızda (tekleme yok)
   crf: 18
   maxrate: "12M"                # bitrate üst sınırı (YouTube 1080p için yeterli, dosya boyutunu sınırlar)
   bufsize: "24M"
   preset: "slow"
   scene_padding: 0.35           # her sahnenin sonuna eklenecek sessizlik (sn)
+  transition: 0.35              # sahneler arası yumuşak çapraz geçiş (sn), 0 = düz kesme
+  transition_type: fade
+  grain: 4                      # ince film greni (0 = kapalı)
   background_color: "0x111111"  # Pexels yoksa düz arka plan
   music_volume: 0.12            # assets/music içinde mp3 varsa rastgele biri eklenir (0 = kapalı)
 
@@ -35,6 +38,13 @@ subtitles:
 tts:
   engine: "piper"               # piper | sapi  (piper yoksa otomatik sapi'ye düşer)
   default_voice: "en"           # senaryoda 'voice: tr' yazarak değiştirilebilir
+  profile_map:                  # senaryodaki eski Kokoro profilleri -> yeni Chatterbox karşılıkları
+    doc_blend: calm_cb
+    doc_onyx: calm_cb
+    doc_michael: calm_cb
+    doc_george: calm_cb
+    doc_lewis: calm_cb
+    doc_blend_fast: calm_cb_fast
   default_profile: "doc_blend"  # kanalın ana sesi; senaryoda 'profile: <ad>' ile değiştirilir
   voices:                       # Piper ses modelleri (huggingface.co/rhasspy/piper-voices)
     en: "tools/voices/en_US-lessac-medium.onnx"
@@ -61,6 +71,27 @@ tts:
     studio: "highpass=f=60,equalizer=f=120:t=q:w=1:g=2,equalizer=f=6500:t=q:w=2:g=-1.5,deesser=i=0.25,acompressor=threshold=-21dB:ratio=2.5:attack=10:release=150:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9"
     studio_room: "highpass=f=60,equalizer=f=120:t=q:w=1:g=2.5,equalizer=f=6500:t=q:w=2:g=-1.5,deesser=i=0.25,acompressor=threshold=-21dB:ratio=2.5:attack=10:release=150:makeup=2,aecho=0.8:0.55:30:0.06,loudnorm=I=-16:TP=-1.5:LRA=9"
   profiles:
+    # --- Chatterbox (13.12): beğenilen Kokoro seslerinin doğal, akıcı hali ---
+    calm_cb:
+      description: "Chatterbox: doc_blend tınısı (Onyx+Michael), sakin ve doğal belgesel anlatıcı"
+      engine: chatterbox
+      cb_lang: en
+      cb_ref_kokoro: {am_onyx: 0.6, am_michael: 0.4}
+      cb_exaggeration: 0.45
+      cb_cfg_weight: 0.5
+      cb_temperature: 0.75
+      fx: studio_room
+    calm_cb_fast:
+      description: "calm_cb'nin hızlı bilgi listeleri için canlı hali"
+      engine: chatterbox
+      cb_lang: en
+      cb_ref_kokoro: {am_onyx: 0.6, am_michael: 0.4}
+      cb_exaggeration: 0.55
+      cb_cfg_weight: 0.45
+      cb_temperature: 0.8
+      cb_sentence_gap: 0.12
+      speed: 1.08
+      fx: studio_room
     # --- Belgesel sesi: Kokoro (en doğal) ---
     doc_george:
       description: "İngiliz, olgun ve derin belgesel anlatıcısı"
@@ -257,3 +288,48 @@ pexels:
 pixabay:
   per_page: 20
   video_type: "film"            # film | animation | all
+
+# --- Görsel kaynağı: ai = yerel yapay zeka görseli (ComfyUI + Z-Image-Turbo, Apache 2.0) + yumuşak hareket
+visual:
+  source: ai                    # ai | stock
+  fallback_stock: true          # görsel üretilemezse stok videoya düş
+  prompt_map:                   # yazı/rakam içeren nesneler yapay zekada bozuk çıkıyor: yazısız karşılıklar
+    calendar: "an hourglass with golden sand running out on a dark wooden table"
+    calendar pages: "an hourglass with golden sand running out on a dark wooden table"
+    clock: "an old pocket watch without numbers lying in soft light"
+    phone: "a person lying in the dark lit only by the glow of a phone held close"
+    phone scrolling: "a person lying in the dark lit only by the glow of a phone held close"
+    book: "an open old book with blurred pages by candlelight"
+    newspaper: "a stack of old folded papers in soft window light"
+    sign: "an empty crossroads in fog at dawn"
+    money: "a dim desk lamp over an empty desk at night"
+    # tek kelimelik eşya sorguları tuhaf kompozisyon veriyor (kameranın önünde dev koltuk vb.): sahne olarak tarif et
+    couch: "a tired person slumped on a couch in a dim living room, wide shot"
+    sofa: "a tired person slumped on a couch in a dim living room, wide shot"
+    bed: "a person lying awake in bed in a dark bedroom, soft moonlight, wide shot"
+    desk: "a lone person working at a desk late at night, lamp light, wide shot"
+    chair: "an empty chair in a quiet dim room, soft window light, wide shot"
+ai_image:
+  comfy_url: "http://127.0.0.1:8188"
+  unet: z_image_turbo_int8_convrot.safetensors
+  text_encoder: qwen_3_4b_fp8_mixed.safetensors
+  vae: ae.safetensors
+  steps: 8
+  gen_width: 1088               # üretim boyutu (16'nın katı), video 1080x1920'ye kırpılır
+  gen_height: 1920
+  motion_strength: 0.5          # 0..1 yakınlaşma/kaydırma miktarı
+  parallax: 0.012               # derinlik efekti (0 = kapalı)
+  candidates: 2                 # her sahne için aday görsel; en temizi otomatik seçilir
+  style: "cinematic photograph, soft natural light, calm serene mood, rich detail, shallow depth of field, shot on 35mm film, full-bleed vertical composition filling the entire frame, one single cohesive scene, plain unbranded clothing, clean frame without any text, letters or logos"
+ai_video:                       # görselden gerçek video (Wan 2.2 TI2V 5B, Apache 2.0); kontrolü geçemezse görsel + hareket
+  enabled: true
+  width: 704
+  height: 1280
+  frames: 121                   # 24 fps'de ~5 sn
+  fps: 24
+  steps: 20
+  cfg: 5
+  max_per_video: 2              # video başına gerçek video sahnesi (açılış + orta); sahne başı ~10 dk
+  tail_cut: 0.6                 # üretilen videonun son 0.6 sn'si kullanılmaz (bozulmaya en açık kısım)
+  min_similarity: 0.82          # kareler kaynak görsele bu kadar benzemeli (bozulma/kayma kontrolü)
+  motion: "subtle natural motion, slow smooth cinematic camera push-in, realistic physics, stable consistent subject"

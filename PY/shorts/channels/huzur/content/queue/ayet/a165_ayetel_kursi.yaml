@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Âyete'l-Kürsî'nin Anlamı 🤍
-description: '"Allah, O''ndan başka ilah yoktur. Diridir, her şeyi ayakta tutandır. O''nu ne uyuklama tutar ne de uyku. Göklerde ve yerde ne varsa hepsi O''nundur. İzni olmadan O''nun katında kim şefaat edebilir? O, kullarının önlerindekini ve arkalarındakini bilir. İnsanlar O''nun ilminden, dilediği kadarı dışında hiçbir şeyi kavrayamazlar. O''nun kürsüsü gökleri ve yeri kaplar; onları korumak O''na zor gelmez. O, yücedir, büyüktür."
-
+description: |-
+  "Allah, O'ndan başka tanrı yoktur; O, hayydir, kayyumdur. Kendisine ne uyku gelir ne de uyuklama. Göklerde ve yerdekilerin hepsi O'nundur. İzni olmadan O'nun katında kim şefaat edebilir? O, kullarının yaptıklarını ve yapacaklarını bilir. (O'na hiçbir şey gizli kalmaz.) O'nun bildirdiklerinin dışında insanlar O'nun ilminden hiçbir şeyi tam olarak bilemezler. O'nun kürsüsü gökleri ve yeri içine alır, onları koruyup gözetmek kendisine zor gelmez. O, yücedir, büyüktür."
   (Bakara Suresi, 255)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- ayetel kürsi
-- bakara suresi
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [ayetel kürsi, bakara suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -30,5 +19,15 @@ style_overrides:
 scenes:
 - text: Âyete'l-Kürsî
   highlight: ne anlatır?
-- text: Allah, O'ndan başka ilah yoktur. Diridir, her şeyi ayakta tutandır. O'nu ne uyuklama tutar ne de uyku. Göklerde ve yerde ne varsa hepsi O'nundur. İzni olmadan O'nun katında kim şefaat edebilir? O, kullarının önlerindekini ve arkalarındakini bilir. İnsanlar O'nun ilminden, dilediği kadarı dışında hiçbir şeyi kavrayamazlar. O'nun kürsüsü gökleri ve yeri kaplar; onları korumak O'na zor gelmez. O, yücedir, büyüktür.
+- text: Allah, O'ndan başka tanrı yoktur; O, hayydir, kayyumdur.
+- text: Kendisine ne uyku gelir ne de uyuklama.
+- text: Göklerde ve yerdekilerin hepsi O'nundur.
+- text: İzni olmadan O'nun katında kim şefaat edebilir?
+- text: O, kullarının yaptıklarını ve yapacaklarını bilir.
+- text: (O'na hiçbir şey gizli kalmaz.)
+- text: O'nun bildirdiklerinin dışında insanlar O'nun
+- text: ilminden hiçbir şeyi tam olarak bilemezler.
+- text: O'nun kürsüsü gökleri ve yeri içine alır,
+- text: onları koruyup gözetmek kendisine zor gelmez.
+- text: O, yücedir, büyüktür.
 - text: — Bakara Suresi, 255

@@ -1,6 +1,19 @@
 # Orbit Mindset — İngilizce, motivasyon + uzay. config.yaml üstüne yazılır.
 name: Orbit Mindset
 config:
+  ai_image:
+    style: "epic cinematic film still, dramatic high-contrast lighting, deep shadows, volumetric light, intense determined mood, rich detail, anamorphic lens, full-bleed vertical composition filling the entire frame, one single cohesive scene, plain unbranded clothing, clean frame without any text, letters or logos"
+    motion_strength: 0.6
+  versus:                       # çöp adam videoları: yapay zeka ile sinematik mekan arka planı
+    ai_background: true
+    style: "cinematic film still, moody low-key lighting, deep shadows, soft haze, empty scene without any people, full-bleed vertical composition, clean frame without any text, letters or logos"
+    default_scene: "empty dark gym interior at night with warm hanging lamps"
+    scenes:
+      lift: "empty dark industrial gym at night, barbells and weight racks, warm hanging lamps, light haze"
+      pullup: "empty dark industrial gym at night, pull-up bars, warm hanging lamps, light haze"
+      pushup: "empty dark gym floor at night, rubber mats, warm hanging lamps, light haze"
+      run: "empty city street at night after rain, wet asphalt reflecting distant street lights"
+      read: "cozy dark study room at night, tall bookshelves, warm desk lamp glow"
   auto:
     per_run: 3
     rotation: ["motivation", "versus", "space", "discipline", "versus", "perspective"]
@@ -36,8 +49,17 @@ config:
     fx_presets:
       cinematic: "highpass=f=65,equalizer=f=100:t=q:w=1:g=3,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3500:t=q:w=1.2:g=2.5,deesser=i=0.35,acompressor=threshold=-24dB:ratio=3.5:attack=4:release=90:makeup=3,aecho=0.85:0.5:40|70:0.08|0.05,loudnorm=I=-14:TP=-1.5:LRA=7"
       cinematic_deep: "rubberband=pitch=0.95:formant=preserved,highpass=f=60,equalizer=f=95:t=q:w=1:g=3.5,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3500:t=q:w=1.2:g=2.5,deesser=i=0.35,acompressor=threshold=-24dB:ratio=3.5:attack=4:release=90:makeup=3,aecho=0.85:0.5:40|70:0.08|0.05,loudnorm=I=-14:TP=-1.5:LRA=7"
-    force_profile: orbit_deep2   # kanalın tek sesi (senaryodaki profil yok sayılır)
+    force_profile: orbit_cb      # Chatterbox (13.12). Eski Kokoro sesi: orbit_deep2
     profiles:
+      orbit_cb:
+        description: "Chatterbox: beğenilen Fenrir sesinin doğal, güçlü ve duygulu hali"
+        engine: chatterbox
+        cb_lang: en
+        cb_ref_kokoro: am_fenrir
+        cb_exaggeration: 0.65
+        cb_cfg_weight: 0.4
+        cb_temperature: 0.8
+        fx: cinematic
       orbit_deep2:
         description: "Fenrir, perde kaydırmasız, sinematik sıcak ton"
         engine: kokoro

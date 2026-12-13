@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Din Nasihattir
-description: 'Peygamberimiz (s.a.v.) buyurdu ki:
-
-  "Din samimiyettir. Kime? diye sorduk. Allah''a, Kitabına, Resulüne, Müslümanların yöneticilerine ve bütün Müslümanlara, buyurdu."
-
+description: |-
+  Peygamberimiz (s.a.v.) buyurdu ki:
+  "Din nasihattir (samimiyettir). 'Kime?' dedik. 'Allah'a, Kitabına, Resulüne, Müslümanların yöneticilerine ve bütün Müslümanlara' buyurdu."
   (Kaynak: Müslim (Nevevî, 40 Hadis, 7))
 
-
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #hadis #hadisişerif'
-tags:
-- samimiyet
-- nasihat
-- hadis
-- hadis-i şerif
-- peygamberimiz
-- islam
-- huzur
-- shorts
+  #shorts #hadis #hadisişerif
+tags: [samimiyet, nasihat, hadis, hadis-i şerif, peygamberimiz, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -30,5 +19,7 @@ style_overrides:
 scenes:
 - text: Din
   highlight: nedir?
-- text: Din samimiyettir. Kime? diye sorduk. Allah'a, Kitabına, Resulüne, Müslümanların yöneticilerine ve bütün Müslümanlara, buyurdu.
+- text: Din nasihattir (samimiyettir). "Kime?" dedik.
+- text: '"Allah''a, Kitabına, Resulüne, Müslümanların'
+- text: yöneticilerine ve bütün Müslümanlara" buyurdu.
 - text: — Müslim (Nevevî, 40 Hadis, 7)

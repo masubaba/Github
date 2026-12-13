@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Şimşek, Korku ve Ümit
-description: '"Korku ve umut vermek için size şimşeği göstermesi, gökten su indirip ölü toprağı onunla diriltmesi de O''nun ayetlerindendir. Şüphesiz bunda aklını kullanan bir toplum için dersler vardır."
-
+description: |-
+  "Yine O'nun delillerindendir ki, size korku ve ümit vermek üzere şimşeği gösteriyor, gökten su indirip ölümünün ardından arzı onunla diriltiyor. Doğrusu bunda, aklını kullanan bir kavim için (alınacak) dersler vardır."
   (Rûm Suresi, 24)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- rum suresi
-- tefekkür
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [rum suresi, tefekkür, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: rain
 style_overrides:
@@ -30,5 +19,9 @@ style_overrides:
 scenes:
 - text: Şimşek
   highlight: çakınca
-- text: Korku ve umut vermek için size şimşeği göstermesi, gökten su indirip ölü toprağı onunla diriltmesi de O'nun ayetlerindendir. Şüphesiz bunda aklını kullanan bir toplum için dersler vardır.
+- text: Yine O'nun delillerindendir ki, size korku ve ümit
+- text: vermek üzere şimşeği gösteriyor, gökten su indirip
+- text: ölümünün ardından arzı onunla diriltiyor.
+- text: Doğrusu bunda, aklını kullanan bir kavim
+- text: için (alınacak) dersler vardır.
 - text: — Rûm Suresi, 24

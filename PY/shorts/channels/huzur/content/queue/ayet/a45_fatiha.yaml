@@ -1,24 +1,14 @@
 mode: text
 style: psych_list
 title: Fâtiha Suresi'nin Anlamı 🤍
-description: '"Rahman ve Rahim olan Allah''ın adıyla. Hamd, alemlerin Rabbi Allah''a mahsustur. O, Rahman''dır, Rahim''dir. Din gününün sahibidir. Yalnız sana kulluk eder, yalnız senden yardım dileriz. Bizi doğru yola ilet. Nimet verdiklerinin yoluna; gazaba uğrayanların ve sapanların yoluna değil."
-
+description: |-
+  "Rahman (ve) rahim (olan) Allah'ın adıyla. Hamd (övme ve övülme), alemlerin Rabbi Allah'a mahsustur. O, rahmandır ve rahimdir. Ceza gününün malikidir. (Rabbimiz!) Ancak sana kulluk ederiz ve yalnız senden medet umarız. Bize doğru yolu göster. Kendilerine lütuf ve ikramda bulunduğun kimselerin yolunu; gazaba uğramışların ve sapmışların yolunu değil."
   (Fâtiha Suresi, 1-7)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- fatiha suresi
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [fatiha suresi, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -29,5 +19,13 @@ style_overrides:
 scenes:
 - text: Her gün okuduğun
   highlight: surenin anlamı
-- text: Rahman ve Rahim olan Allah'ın adıyla. Hamd, alemlerin Rabbi Allah'a mahsustur. O, Rahman'dır, Rahim'dir. Din gününün sahibidir. Yalnız sana kulluk eder, yalnız senden yardım dileriz. Bizi doğru yola ilet. Nimet verdiklerinin yoluna; gazaba uğrayanların ve sapanların yoluna değil.
+- text: Rahman (ve) rahim (olan) Allah'ın adıyla.
+- text: Hamd (övme ve övülme), alemlerin Rabbi Allah'a mahsustur.
+- text: O, rahmandır ve rahimdir.
+- text: Ceza gününün malikidir.
+- text: (Rabbimiz!) Ancak sana kulluk ederiz
+- text: ve yalnız senden medet umarız.
+- text: Bize doğru yolu göster.
+- text: Kendilerine lütuf ve ikramda bulunduğun kimselerin yolunu;
+- text: gazaba uğramışların ve sapmışların yolunu değil.
 - text: — Fâtiha Suresi, 1-7

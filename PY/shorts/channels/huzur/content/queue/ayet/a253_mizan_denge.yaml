@@ -1,26 +1,14 @@
 mode: text
 style: psych_list
 title: Dengeyi Bozmayın
-description: '"Göğü O yükseltti ve dengeyi O koydu. Sakın dengeyi bozmayın. Ölçüyü adaletle tutun ve eksik tartmayın."
-
+description: |-
+  "Göğü Allah yükseltti ve mizanı (dengeyi) O koydu. Sakın dengeyi bozmayın. Ölçüyü adaletle tutun ve eksik tartmayın."
   (Rahmân Suresi, 7-9)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- rahman suresi
-- denge
-- adalet
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [rahman suresi, denge, adalet, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: wind
 style_overrides:
@@ -31,5 +19,7 @@ style_overrides:
 scenes:
 - text: Evrende
   highlight: bir denge var
-- text: Göğü O yükseltti ve dengeyi O koydu. Sakın dengeyi bozmayın. Ölçüyü adaletle tutun ve eksik tartmayın.
+- text: Göğü Allah yükseltti ve mizanı (dengeyi) O koydu.
+- text: Sakın dengeyi bozmayın.
+- text: Ölçüyü adaletle tutun ve eksik tartmayın.
 - text: — Rahmân Suresi, 7-9

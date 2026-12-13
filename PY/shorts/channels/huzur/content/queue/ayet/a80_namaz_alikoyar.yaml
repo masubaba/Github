@@ -1,25 +1,14 @@
 mode: text
 style: psych_list
 title: Namaz Kötülükten Alıkoyar
-description: '"Şüphesiz namaz, hayasızlıktan ve kötülükten alıkoyar. Allah''ı anmak ise elbette en büyük ibadettir."
-
+description: |-
+  "Muhakkak ki, namaz, hayasızlıktan ve kötülükten alıkoyar. Allah'ı anmak elbette (ibadetlerin) en büyüğüdür."
   (Ankebût Suresi, 45)
 
-
-  Meal: Diyanet meallerinden sadeleştirilmiştir.
-
+  Meal: Türkiye Diyanet Vakfı Kur'an-ı Kerim Meali.
   Her gün bir huzur notu için Huzur Notu kanalını takip et.
-
-  #shorts #ayet #kuran'
-tags:
-- ankebut suresi
-- namaz
-- ayet
-- kuran
-- ayet meali
-- islam
-- huzur
-- shorts
+  #shorts #ayet #kuran
+tags: [ankebut suresi, namaz, ayet, kuran, ayet meali, islam, huzur, shorts]
 music_category: huzur
 ambient: birds
 style_overrides:
@@ -30,5 +19,6 @@ style_overrides:
 scenes:
 - text: Namazın
   highlight: bir faydası
-- text: Şüphesiz namaz, hayasızlıktan ve kötülükten alıkoyar. Allah'ı anmak ise elbette en büyük ibadettir.
+- text: Muhakkak ki, namaz, hayasızlıktan ve kötülükten alıkoyar.
+- text: Allah'ı anmak elbette (ibadetlerin) en büyüğüdür.
 - text: — Ankebût Suresi, 45

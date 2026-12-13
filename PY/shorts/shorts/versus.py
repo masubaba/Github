@@ -834,6 +834,17 @@ def render(spec, out, music=None, fps=30, frames=None, sheet=False, preset="medi
         floor_y = None
 
     bgs = {False: build_bg(layout, floor_y, lanes_geo, False), True: build_bg(layout, floor_y, lanes_geo, True)}
+    if spec.get("background_image") and os.path.exists(spec["background_image"]):
+        # yapay zeka ile üretilmiş sinematik mekan: bulanık ve karartılmış, çizilmiş zemin/ışıkların altında
+        im = Image.open(spec["background_image"]).convert("RGB")
+        sc = max(W / im.width, H / im.height)
+        im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+        l, t = (im.width - W) // 2, (im.height - H) // 2
+        im = im.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(float(spec.get("background_blur", 5))))
+        photo = np.asarray(im, np.float32)
+        a = float(spec.get("background_mix", 0.42))
+        for k_ in bgs:
+            bgs[k_] = np.clip(bgs[k_] * 0.75 + photo * a * (0.6 if k_ else 1.0), 0, 255).astype(np.float32)
     stars = star_field()
     rng = np.random.default_rng(11)
     rain = [(rng.uniform(-200, W), rng.uniform(0, H), rng.uniform(0.7, 1.3)) for _ in range(110)]

@@ -26,6 +26,17 @@ def fetch_clip(query: str, min_duration: float, cfg: dict, want_w: int, log=prin
     if boost:  # kanal ayarı: sıradan sorgu yerine daha güçlü/dinamik bir sahne (ör. gym -> boxing training)
         import random
         query = random.choice(boost) if isinstance(boost, list) else str(boost)
+    vis = cfg.get("visual") or {}
+    if vis.get("source") == "ai":  # stok yerine yerel yapay zeka görseli + yumuşak hareket
+        from . import aiimage, tts
+        tts.unload_server()  # ses modeli ekran kartını boşaltsın
+        q = (vis.get("prompt_map") or {}).get(query.strip().lower(), query)
+        try:
+            return aiimage.fetch_clip(q, min_duration, cfg, want_w, log), "ai"
+        except Exception as e:
+            log(f"  ! yapay zeka görseli üretilemedi ({query}): {str(e)[:200]}")
+            if not vis.get("fallback_stock", True):
+                raise
     for name in active_sources(cfg):
         fn = SOURCES[name][0]
         try:

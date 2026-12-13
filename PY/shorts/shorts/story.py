@@ -147,6 +147,10 @@ def _mx(v):
     return v
 
 
+def lerp2(a, b):
+    return ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+
+
 def _lerp2(v, u):
     if isinstance(v, (list, tuple)):
         return float(v[0]) + (float(v[-1]) - float(v[0])) * u
@@ -247,15 +251,15 @@ def draw_stairs(frame, x0, x1, f0, f1, steps):
 
 
 # ------------------------------------------------------------------ render
-def _cover(img_path, dark):
+def _cover(img_path, dark, blur=1.2, vig_k=0.5):
     im = Image.open(img_path).convert("RGB")
     Wb, Hb = int(W * 1.12), int(H * 1.12)  # kamera yaklaşması için pay
     sc = max(Wb / im.width, Hb / im.height)
     im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
     l, t = (im.width - Wb) // 2, (im.height - Hb) // 2
-    a = np.asarray(im.crop((l, t, l + Wb, t + Hb)).filter(ImageFilter.GaussianBlur(1.2)), np.float32) * dark
+    a = np.asarray(im.crop((l, t, l + Wb, t + Hb)).filter(ImageFilter.GaussianBlur(blur)) if blur > 0 else im.crop((l, t, l + Wb, t + Hb)), np.float32) * dark
     ys, xs = np.mgrid[0:Hb, 0:Wb].astype(np.float32)
-    vig = 1 - 0.5 * (((xs - Wb / 2) / (Wb * 0.75)) ** 2 + ((ys - Hb / 2) / (Hb * 0.75)) ** 2)
+    vig = 1 - vig_k * (((xs - Wb / 2) / (Wb * 0.75)) ** 2 + ((ys - Hb / 2) / (Hb * 0.75)) ** 2)
     return a * np.clip(vig, 0.4, 1)[..., None]
 
 
@@ -288,10 +292,21 @@ def render(spec, out, music=None, fps=60, preset="slow", crf=16, backgrounds=Non
     t_end0 = bounds[-1]
     total = t_end0 + end_len
 
+    # görünüm: moody (bulanık, karanlık yapay zeka mekanı) | sharp (net mekan) | drawn (düz renkli çizim mekan)
+    look = str(spec.get("look", "moody")).lower()
     bgs = []
     for i, s in enumerate(shots):
         p = (backgrounds or [None] * ns)[i] if backgrounds else None
-        bgs.append(_cover(p, float(s.get("dark", 0.62))) if p and os.path.exists(p) else _fallback_bg())
+        if look == "drawn":
+            from . import scenes2d
+            bgs.append(scenes2d.array(str(s.get("scene", "")), float(s.get("dark", 1.0))))
+        elif p and os.path.exists(p):
+            if look == "sharp":
+                bgs.append(_cover(p, float(s.get("dark", 0.88)), blur=0, vig_k=0.3))
+            else:
+                bgs.append(_cover(p, float(s.get("dark", 0.62))))
+        else:
+            bgs.append(_fallback_bg())
 
     f_cap = font("black", 50)
     f_hook = font("black", 44)
@@ -393,8 +408,21 @@ def render(spec, out, music=None, fps=60, preset="slow", crf=16, backgrounds=Non
                 m = np.clip(1 - (((xs_ - ox) / (sh_w / 2)) ** 2 + ((ys_ - fy) / (sh_h / 2)) ** 2), 0, 1)[..., None]
                 frame[yy0:min(H, yy1), max(0, xx0):min(W, xx1)] *= (1 - 0.55 * m)
             fig = V.Figure(ox, fy, s, (-0.75, 0.75, -1.35))
-            fig.draw(frame, J, pp, col, glow=(0.25 if dim else 1.0), bright=(0.65 if dim else 1.0))
+            gk = 1.0 / max(1.0, scale) ** 1.3  # yakın çekimde parlama ekranı kaplamasın
+            fig.draw(frame, J, pp, col, glow=(0.25 if dim else 1.0) * gk, bright=(0.65 if dim else 1.0))
             heads.append((ac, who, fig.to_screen(J["head"]), dim, s))
+            if name == "phone":  # elde parlayan telefon
+                hx_, hy_ = fig.to_screen(lerp2(J["lh"], J["rh"]))
+                pw, ph_ = 0.05 * s, 0.09 * s
+                x0_, y0_ = int(hx_ - pw / 2), int(hy_ - ph_ * 0.8)
+                xa, xb, ya, yb = max(0, x0_), min(W, int(x0_ + pw)), max(0, y0_), min(H, int(y0_ + ph_))
+                if xb > xa and yb > ya:
+                    frame[ya:yb, xa:xb] = (30, 30, 36)
+                    m = max(2, int(pw * 0.12))
+                    frame[ya + m:yb - m, xa + m:xb - m] = (150, 200, 255)
+                    gx0, gx1 = max(0, xa - int(pw)), min(W, xb + int(pw))
+                    gy0, gy1 = max(0, ya - int(ph_)), min(H, yb + int(ph_ * 0.5))
+                    frame[gy0:gy1, gx0:gx1] += np.array((20, 34, 60), np.float32)
 
         if sh.get("fx") == "flash" and lt < 0.25:
             frame += 255 * (1 - lt / 0.25) * 0.8

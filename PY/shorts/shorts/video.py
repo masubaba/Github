@@ -390,10 +390,10 @@ def _build_story(script: dict, cfg: dict, name: str | None, log) -> Path:
     versus.FFMPEG = common.need_binary("ffmpeg")
     vb = cfg.get("versus") or {}
     bgs = None
-    if (cfg.get("visual") or {}).get("source") == "ai":
+    if (cfg.get("visual") or {}).get("source") == "ai" and str(script.get("look", "")).lower() != "drawn":
         try:
             from . import aiimage
-            ac = {**(cfg.get("ai_image") or {}), "style": vb.get("style", "minimal stylized 3D render, dark moody, empty scene without people")}
+            ac = {**(cfg.get("ai_image") or {}), "style": vb.get("sharp_style" if str(script.get("look", "")).lower() == "sharp" else "style", "minimal stylized 3D render, dark moody, empty scene without people")}
             seen, bgs = {}, []
             for i, sh in enumerate(script.get("shots") or []):
                 sc_ = sh.get("scene")

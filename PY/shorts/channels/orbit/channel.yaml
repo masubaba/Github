@@ -15,6 +15,7 @@ config:
     stage_stretch: 1.35         # ~35 sn video
     background_mix: 0.62
     style: "minimal stylized 3D render, dark moody cinematic environment, soft volumetric light, clean simple geometry, empty scene without any people or characters, full-bleed vertical composition, clean frame without any text, letters or logos"
+    sharp_style: "minimal stylized 3D render, cinematic environment seen from the side at eye level, straight horizontal floor in the lower fifth of the image, clear sharp details, soft volumetric light, clean simple geometry, empty scene without any people or characters, full-bleed vertical composition, clean frame without any text, letters or logos"
     stage_scenes:               # aşamalar ilerledikçe mekan da ilerler (hikaye hissi)
       lift: ["small dark garage home gym with one bare light bulb", "empty dark industrial gym at night with warm hanging lamps", "empty powerlifting competition stage with spotlights and dark audience seats"]
       pullup: ["dark park with a single pull-up bar under a street lamp at night", "empty dark gym with pull-up bars and warm hanging lamps", "empty athletics arena at night with bright floodlights"]
